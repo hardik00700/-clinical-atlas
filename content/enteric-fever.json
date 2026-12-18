@@ -1,0 +1,278 @@
+{
+  "id": 3,
+  "title": "Enteric fever in India — culture, severity and resistance",
+  "related": [
+    0,
+    1,
+    5,
+    4,
+    2,
+    387
+  ],
+  "refs": {
+    "efIN": [
+      "NCDC India §3.2, printed p.28",
+      "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=35"
+    ],
+    "efIC": [
+      "ICMR syndromes §3.2",
+      "https://amrtg.icmr.org.in/section-info/3/2"
+    ],
+    "efWHO": [
+      "WHO AWaRe adult and child tables pp.48–49",
+      "https://iris.who.int/bitstream/handle/10665/365135/WHO-MHP-HPS-EML-2022.02-eng.pdf#page=53"
+    ],
+    "efCDC": [
+      "CDC Yellow Book • Typhoid and paratyphoid",
+      "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html"
+    ],
+    "efAZ": [
+      "DailyMed • azithromycin tablets",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7711e846-0bb3-486c-8511-f445e264cd98"
+    ],
+    "efCT": [
+      "DailyMed • ceftriaxone injection",
+      "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8351aa37-552d-471d-b293-c564dcb6ec29&type=display"
+    ],
+    "efGI": [
+      "Tropical GI pathology • enteric fever",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7087759/"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Typhoid and paratyphoid",
+      "text": "Salmonella enterica serovar Typhi causes typhoid. Paratyphi A, B and C cause a clinically similar systemic infection. Humans transmit these organisms through faecal contamination of food or water, including during asymptomatic carriage. Ask about shared meals, water supply, clusters and travel even without diarrhoea.",
+      "sources": [
+        "efCDC",
+        "efWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Reconstruct the timeline",
+      "text": "Count days from first fever separately from days on effective therapy. Typical incubation is 6–30 days for typhoid and 1–10 for paratyphoid. Gradually increasing fever, headache, anorexia and abdominal discomfort fit either. Constipation is possible. Children often have diarrhoea. Record prior antibiotics and the last dose before interpreting cultures.",
+      "sources": [
+        "efCDC",
+        "efWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Triage before assigning a label",
+      "text": "Assess circulation, hydration, alertness and oral intake. Ask about blood in stools and examine for diffuse tenderness and guarding. Severe dehydration, profound weakness, bleeding, confusion or persistent high fever warrant hospital assessment. Shock or suspected perforation requires emergency care irrespective of test results.",
+      "sources": [
+        "efIN",
+        "efWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Link histology to the acute abdomen",
+      "text": "The bacteremic phase explains why blood is a useful early specimen. In the ileum, necrosis over Peyer patches produces longitudinal ulcers. Look for abundant histiocytes containing engulfed cells and bacilli. Deep injury can lead to haemorrhage or full-thickness perforation. Biopsy is not a routine diagnostic step.",
+      "sources": [
+        "efGI",
+        "efCDC",
+        "efWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "What does one negative culture mean?",
+      "text": "Obtain blood cultures before antibiotics when feasible without delaying urgent treatment. A single culture detects roughly half of cases. Additional cultures improve yield. Request identification and susceptibility testing. Stool culture is often negative in week one. Marrow culture yields about 80% and is less affected by antibiotics, but sampling is invasive and rarely first line.",
+      "sources": [
+        "efCDC",
+        "efWHO",
+        "efIN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Positive Widal, uncertain diagnosis",
+      "text": "Antibody titres can reflect past infection or vaccination. A positive Widal cannot establish current bacteremia or indicate antibiotic susceptibility. In severe illness assess blood counts, glucose, creatinine and electrolytes for complications. WHO allows limited testing in mild illness. Indian guidance emphasises culture because treatment choices depend on resistance.",
+      "sources": [
+        "efWHO",
+        "efCDC",
+        "efIC"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Avoid anchoring on a fever pattern",
+      "text": "Reopen the undifferentiated fever pathway if the exposure history or course is atypical. Consider malaria and dengue alongside scrub typhus and leptospirosis according to local exposure. Check for urinary, respiratory or CNS localisation. Guarding demands assessment for a surgical abdomen even with culture-confirmed Typhi.",
+      "sources": [
+        "efIN",
+        "efWHO",
+        "efCDC"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Uncomplicated adult • Indian pathway",
+      "text": "For a stable nonpregnant adult with normal organ function who can take oral therapy and return for review, an Indian first-line option is oral azithromycin 20 mg/kg/day for 7 days, maximum 1 g/day. Check local susceptibility and safety first. At 60 kg the calculated 1,200 mg exceeds the cap, so the daily amount is 1,000 mg. Avoid empirical fluoroquinolones.",
+      "sources": [
+        "efIN",
+        "efIC",
+        "efWHO",
+        "efAZ"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Why the WHO dose looks different",
+      "text": "WHO AWaRe gives a separate adult option for mild illness where fluoroquinolone resistance is likely and renal function is normal. Oral azithromycin 1 g once on day 1 then 500 mg every 24 hours, 7 days total if improving and afebrile for 48 hours. Do not add this loading dose to the Indian schedule. Use one locally approved protocol.",
+      "sources": [
+        "efWHO",
+        "efIN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Complicated adult • inpatient care",
+      "text": "For a nonpregnant adult with normal organ function and expected susceptibility, the Indian ceftriaxone option is 2 g IV every 24 hours for 10–14 days. Review cultures promptly. Once improved, afebrile and tolerating oral medication, consider susceptible oral cefixime or co-trimoxazole to finish the same total course. WHO lists 10 days for severe disease if improving and afebrile for 48 hours. Perforation needs separate emergency management.",
+      "sources": [
+        "efIN",
+        "efWHO",
+        "efCT"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "MDR, XDR and travel",
+      "text": "Classic MDR Typhi resists ampicillin, chloramphenicol and co-trimoxazole. XDR typically adds ciprofloxacin and ceftriaxone resistance. Ceftriaxone resistance has been recorded after travel to India and azithromycin resistance in Indian isolates. Indian guidance discourages routine empirical carbapenems. CDC guidance for complicated illness after Pakistan or Iraq exposure addresses a different risk population. Escalate suspected XDR promptly to microbiology and infectious diseases.",
+      "sources": [
+        "efCDC",
+        "efIN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Two distinct targets",
+      "text": "Azithromycin inhibits protein synthesis at the bacterial 50S ribosome. Review nausea and diarrhoea, and urgently evaluate jaundice or palpitations. Ceftriaxone inhibits bacterial cell wall synthesis. New abdominal symptoms during treatment may reflect biliary precipitation, but first exclude dangerous intestinal complications.",
+      "sources": [
+        "efAZ",
+        "efCT",
+        "efWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Before the first dose",
+      "text": "Avoid azithromycin after macrolide or ketolide hypersensitivity or prior azithromycin-associated cholestatic jaundice or hepatic dysfunction. Check QT history, bradyarrhythmia and electrolyte disturbances. Avoid ceftriaxone in known cephalosporin hypersensitivity. Clarify previous severe beta-lactam reactions before selection.",
+      "sources": [
+        "efAZ",
+        "efCT"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Limits of the adult examples",
+      "text": "Isolated renal or hepatic impairment generally requires no ceftriaxone adjustment at up to 2 g/day. With significant renal and hepatic impairment together, monitor closely and do not exceed 2 g/day. Azithromycin exposure increases at GFR below 10 mL/min. Seek individual dosing review. These examples exclude children, neonates, pregnancy and dialysis. Use dedicated protocols.",
+      "sources": [
+        "efCT",
+        "efAZ",
+        "efWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Medication and infusion checks",
+      "text": "Review other QT-prolonging drugs before azithromycin and monitor anticoagulation if taking warfarin. Never mix ceftriaxone with IV calcium or infuse simultaneously through a Y-site. In adults sequential use requires thorough flushing with compatible fluid. Neonates requiring IV calcium must not receive ceftriaxone.",
+      "sources": [
+        "efAZ",
+        "efCT"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Deterioration in weeks two and three",
+      "text": "Intestinal bleeding, perforation and encephalopathy can appear late. Sudden severe pain with rigidity, gastrointestinal bleeding, new confusion or circulatory collapse overrides routine follow-up. Activate emergency assessment for sepsis and bleeding, with immediate surgical evaluation for suspected perforation. Do not await repeat serology.",
+      "sources": [
+        "efCDC",
+        "efWHO",
+        "efIN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Read the temperature curve",
+      "text": "Effective therapy reduces complications and mortality. Fever can persist for 3–5 days as daily peaks fall. If fever persists at day five, reassess susceptibility, diagnosis and possible deep foci such as abscess or bone and joint infection. Deterioration requires earlier review.",
+      "sources": [
+        "efCDC",
+        "efIC"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Recurrence and public health",
+      "text": "Up to 10% relapse 1–3 weeks after recovery. Reassess recurrent fever and obtain cultures to guide retreatment. About 1–4% of treated patients shed organisms for at least 12 months. Follow local clearance rules for food handlers. Discuss safe water, handwashing, sanitation and typhoid vaccination. Typhoid vaccines do not reliably prevent paratyphoid.",
+      "sources": [
+        "efCDC",
+        "efWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original NEET PG practice • day six",
+      "text": "A stable adult has six days of fever, a positive Widal and one negative blood culture. Which best guides antibiotic choice? A Repeat Widal. B Additional blood cultures with susceptibility testing. C Stool microscopy. D Assume ciprofloxacin sensitivity. Answer B. One negative specimen misses many cases. Only isolation among these options allows direct susceptibility testing. This is an original question.",
+      "sources": [
+        "efCDC",
+        "efIC"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "Evidence boundaries",
+      "text": "Use Indian syndrome tables for local treatment decisions, WHO for severity and comparison, CDC for travel and culture interpretation, and product labels for safety. US labels do not establish Indian enteric fever indications. Local resistance rates, paediatric and obstetric regimens, operative protocols and carrier eradication dosing remain outside this review. Educational draft pending clinician review.",
+      "sources": [
+        "efIN",
+        "efIC",
+        "efWHO",
+        "efCDC",
+        "efAZ",
+        "efCT"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

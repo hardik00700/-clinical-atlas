@@ -2,21 +2,22 @@
   "nextTask": "Enteric fever ID 3. See TASKS.md",
   "structuredIds": [
     0,
-    1
+    1,
+    3
   ],
   "summary": {
     "topics": 565,
-    "expanded": 20,
-    "short": 545,
+    "expanded": 21,
+    "short": 544,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 925,
+    "referenceSyntaxChecks": 932,
     "errors": 0,
     "warnings": 357,
-    "missingSections": 4865
+    "missingSections": 4856
   },
   "errors": [],
   "warnings": [
@@ -20252,76 +20253,102 @@
     {
       "id": 3,
       "name": "Enteric fever",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Typhoid and paratyphoid"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Reconstruct the timeline",
+            "Triage before assigning a label"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why the WHO dose looks different",
+            "Link histology to the acute abdomen"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Positive Widal, uncertain diagnosis",
+            "What does one negative culture mean?",
+            "Original NEET PG practice • day six"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Avoid anchoring on a fever pattern"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Uncomplicated adult • Indian pathway",
+            "Why the WHO dose looks different",
+            "Complicated adult • inpatient care",
+            "MDR, XDR and travel"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Two distinct targets"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Before the first dose"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Limits of the adult examples"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Medication and infusion checks"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Deterioration in weeks two and three"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Read the temperature curve"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Recurrence and public health"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Evidence boundaries",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
