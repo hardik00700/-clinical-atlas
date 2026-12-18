@@ -1,0 +1,206 @@
+{
+  "id": 0,
+  "title": "Dengue in India — from recognition to follow-up",
+  "related": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    139,
+    1308,
+    651,
+    114
+  ],
+  "refs": {
+    "indiaDeng": [
+      "NCVBDC India • National Guidelines for Clinical Management of Dengue Fever 2023 (checked Dec 2026)",
+      "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf"
+    ],
+    "dengWHO": [
+      "WHO • Dengue fact sheet, 21 Aug 2025",
+      "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue/"
+    ],
+    "dengWHOguide": [
+      "WHO • Clinical management of arboviral diseases, 2025",
+      "https://www.who.int/publications/b/79410"
+    ],
+    "dengCDCcare": [
+      "CDC • Clinical Care of Dengue, 15 Apr 2026",
+      "https://www.cdc.gov/dengue/hcp/clinical-care/"
+    ],
+    "dengCDCtest": [
+      "CDC • Clinical testing guidance (checked Dec 2026)",
+      "https://www.cdc.gov/dengue/hcp/diagnosis-testing/"
+    ],
+    "dengCDCfeatures": [
+      "CDC • Clinical features of dengue (checked Dec 2026)",
+      "https://www.cdc.gov/dengue/hcp/clinical-signs/index.html"
+    ],
+    "dengLabel": [
+      "DailyMed • acetaminophen label, Aug 2026",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=543f93d1-df14-0bd2-e063-6294a90a4413"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Definition and classification",
+      "text": "Dengue is a mosquito-borne infection caused by dengue virus. Classify clinical illness by the presence of warning signs and severe manifestations. In India, manage according to NCVBDC groups A (mild), B (moderate) and C (severe); these guide outpatient care, observation/admission and urgent emergency care. Do not equate a low platelet count alone with severe disease.",
+      "sources": [
+        "dengWHO",
+        "indiaDeng"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Clinical presentation and bedside assessment",
+      "text": "After an incubation period of roughly 4–10 days, symptomatic illness commonly features abrupt fever, headache, pain behind the eyes, myalgia, nausea and rash. Record the day of illness, drinking, urine output, bleeding and previous dengue. Examine perfusion, hydration, respiratory effort, abdomen and mental state; assess pulse and blood pressure together. A new fall in temperature is not proof of recovery.",
+      "sources": [
+        "dengWHO",
+        "dengCDCfeatures"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Pathophysiology and phases",
+      "text": "Febrile illness is followed in some patients by a critical period near defervescence, often lasting about one to two days. Vascular leakage may concentrate the circulating blood (rising haematocrit) and reduce effective intravascular volume. Ascites or pleural fluid can accumulate. As endothelial leakage resolves, extravascular fluid returns to the circulation; excessive administered fluid can then precipitate overload. Subsequent dengue infection is associated with greater severe-disease risk.",
+      "sources": [
+        "dengCDCfeatures",
+        "dengWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Investigations and diagnostic interpretation",
+      "text": "Use illness day to select tests. CDC recommends NAAT with IgM or NS1 antigen with IgM during days 0–7; the Indian laboratory strategy should follow the local NCVBDC workflow. NS1 or NAAT positivity supports confirmed acute infection; an early negative result does not exclude it. Beyond the first week, IgM is the main test; single-sample IgM is presumptive and flavivirus cross-reactions complicate interpretation. Single-sample IgG is inappropriate for acute confirmation. Trend CBC and haematocrit; check renal/liver function and coagulation where indicated by severity.",
+      "sources": [
+        "dengCDCtest",
+        "indiaDeng"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Differential diagnosis in India",
+      "text": "Consider malaria, chikungunya, scrub typhus, enteric fever, leptospirosis and other locally circulating febrile illnesses. Clinical overlap and coinfections are possible, including when both fever and thrombocytopenia are present. Use exposure history, clinical examination, local disease activity and targeted microbiological investigations. Avoid anchoring on one rapid-test result when the clinical course is atypical.",
+      "sources": [
+        "indiaDeng",
+        "dengCDCtest"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Management and escalation",
+      "text": "Stable patients without warning signs who drink adequately and have reliable follow-up may receive oral rehydration and monitoring. Inability to maintain intake, clinical deterioration or warning signs warrant hospital assessment. For severe disease use an emergency team and the hospital’s weight- and severity-based fluid protocol. Adjust IV crystalloids using repeated examination and haematocrit, urine output, and signs of congestion. Falling haematocrit with persistent instability despite fluid replacement raises concern for occult bleeding. Do not continue resuscitation fluids at an unchanged rate through recovery.",
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare",
+        "dengWHOguide"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Pharmacology and symptom relief",
+      "text": "There is currently no specific antiviral treatment. Paracetamol (acetaminophen) can reduce fever and discomfort. The NCVBDC 2023 general mild-dengue workflow describes 10 mg/kg per oral dose with intervals of at least six hours, and an adult ceiling of 4 g/day. The ceiling is not a target; use the applicable age, weight, organ function and product-specific limits. This adult teaching example is not a paediatric prescribing protocol.",
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Medicines to avoid and transfusion cautions",
+      "text": "Avoid aspirin and NSAIDs such as ibuprofen for dengue symptom relief because of bleeding risk. Routine systemic corticosteroids and platelet transfusion solely for prevention of bleeding are not recommended in CDC guidance. Evaluate clinically significant bleeding and instability urgently; transfusion decisions are individualized and based on the hospital protocol.",
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Dose adjustment and special populations",
+      "text": "Before paracetamol, review measured weight, nutrition, liver injury, alcohol use and all current prescriptions. Liver disease or significant hepatic involvement requires clinician-specific dose review; never apply a universal maximum to these patients. Pregnancy, infancy, older age or relevant comorbidities can change the threshold for admission and monitoring. Seek appropriate specialty review when fluid tolerance or medication safety is uncertain.",
+      "sources": [
+        "dengLabel",
+        "dengCDCcare",
+        "indiaDeng"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Drug interactions and monitoring",
+      "text": "Check cough/cold and combination analgesic preparations for hidden paracetamol; add the total across products. Review alcohol exposure and existing medicines that alter bleeding risk with the treating team. Suspected overdose requires urgent assessment even before symptoms appear.",
+      "sources": [
+        "dengLabel",
+        "indiaDeng"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Complications and warning signs",
+      "text": "Evaluate severe abdominal pain, persistent vomiting, new bleeding, clinical fluid accumulation or altered consciousness promptly. Significant plasma leakage may cause shock or respiratory compromise. Severe haemorrhage and organ injury, including liver, heart or brain involvement, also occur. New breathlessness during fluid treatment or recovery requires reassessment for overload and other causes.",
+      "sources": [
+        "dengCDCfeatures",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Prognosis and recovery",
+      "text": "Most symptomatic patients improve within one to two weeks; severe dengue can be fatal. Timely recognition, monitored supportive treatment and appropriate referral improve outcomes. During the recovery phase, ensure circulation, oral intake and urine output improve rather than judging recovery on the temperature or platelet count alone.",
+      "sources": [
+        "dengWHO",
+        "dengCDCfeatures",
+        "indiaDeng"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Follow-up and prevention",
+      "text": "Arrange close follow-up through the risk period, including clinical review and repeat laboratory testing based on status. Counsel patients to return urgently for warning signs even after fever settles. Prevent mosquito bites (including during daytime) using protective clothing, suitable repellent and screens, and reduce standing water around homes. Follow local vector-control guidance.",
+      "sources": [
+        "indiaDeng",
+        "dengWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "Sources and limits",
+      "text": "National guidance is the primary Indian workflow. CDC testing and clinical-care documents and WHO's 2025 arboviral guideline provide international context. Publication dates differ. Web sources were checked on 18 December 2026; this teaching chapter has no independent clinician sign-off. The complete local emergency and prescribing protocol governs patient care.",
+      "sources": [
+        "indiaDeng",
+        "dengWHOguide",
+        "dengCDCcare",
+        "dengCDCtest"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

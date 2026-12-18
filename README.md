@@ -1,4 +1,4 @@
-# Clinical Atlas India • Study edition 07
+# Clinical Atlas India — Study edition 7.1
 18 December 2026
 
 ## Start on Windows
@@ -8,10 +8,10 @@
 4. The launcher opens an Edge app window with an ephemeral loopback port and per-launch secret. No public site is created. Keep the launch URL private. Close the console when finished. Do not expose the port or use this on a shared Windows account.
 
 ## Expanded chapters
-Select Expanded chapters for 18 adult topics with section references. Underlined clinical terms navigate locally. Related links are automated reading suggestions and may not match the exact context. A mention does not imply causation. Use Back to return. The 547 other entries remain short reviews. The formulary now has 32 selected adult cards. Product examples include US labels. No hospital approval, live guideline updates or patient-specific calculations. Cross-check current Indian prescribing information.
+Select Expanded chapters for 19 adult topics with section references. Underlined clinical terms navigate locally. Related links are automated reading suggestions and may not match the exact context. A mention does not imply causation. Use Back to return. The 546 other entries remain short reviews. The formulary now has 32 selected adult cards. Product examples include US labels. No hospital approval, live guideline updates or patient-specific calculations. Cross-check current Indian prescribing information.
 
 ## Study workflow
-Search a condition, test or medicine. Multiple terms narrow results. Use Ward essentials for a curated teaching set, not a ranking of prevalence. Select Save for favourites and Save notes before moving between entries. The notes file and its exports are unencrypted. NEVER include patient information. The standalone AtlasStudy7.html uses independent browser storage. It has no vault or Ollama interface.
+Search a condition, test or medicine. Multiple terms narrow results. Use Ward essentials for a curated teaching set, not a ranking of prevalence. Select Save for favourites and Save notes before moving between entries. The notes file and its exports are unencrypted. NEVER include patient information. The standalone standalone.html uses independent browser storage. It has no vault or Ollama interface.
 
 Each topic includes three revision prompts and a randomized matching exercise. Some clues overlap between diagnoses. Heart lab sounds and ECGs are synthetic teaching examples only. The emergency section omits protocol branches. Adult dose cards cover selected indications and exclusions only. Always verify against current Indian prescribing information. Laboratory intervals vary by method. Calculator validation is limited to examples. Recall includes one question per topic and 12 original clinical MCQs. These are not official exam questions. Diagrams are schematic teaching aids and omit branches of full protocols. India data separates population surveys and historical case counts. State selection changes dengue and malaria charts only.
 
@@ -29,4 +29,8 @@ Export encrypted backup to a local protected destination. To restore, close all 
 
 ## Evidence boundaries
 565 entries include 315 concise ward reviews plus the original 250 topics covering 160 ICMR workflow topics (conditions, presentations and procedures), 7 fever lessons, 12 WHO-based reviews and 71 additional clinical topics. The library is a static educational compilation. Summaries and exam explanations are original drafts and have not been independently medically signed off. Source links support further reading, not claim-by-claim validation. Publication dates vary. Some official workflows are older or cannot be dated. Four radiology PDF links are identified as unverified. Some topics lack a matched Indian or international guideline. NICE is UK guidance. MSD and WHO fact sheets are reference materials. Look for newer national instructions, local resistance data and current product information before clinical use. Confirm redistribution rights before publishing. No copyrighted PDF collection is bundled.
+
+
+## Development and coverage
+See CHECKPOINT.md and quality/progress.json. Automated checklist entries indicate potential material or gaps; no clinical sign-off. Medicine and lab links open local reference views with a return button. Dengue uses categorized, source-linked rows. Use the existing server and tools; avoid regenerating the entire medical catalog.
 

@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "scope": "Clinical monographs. Procedures and presentations may mark fields not applicable with reviewer rationale.",
+  "statuses": [
+    "missing",
+    "overview",
+    "candidate",
+    "reviewed",
+    "not-applicable"
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "label": "Definition, classification and Indian epidemiology"
+    },
+    {
+      "id": "presentation",
+      "label": "Clinical presentation and examination"
+    },
+    {
+      "id": "pathophysiology",
+      "label": "Pathophysiology and relevant basic sciences"
+    },
+    {
+      "id": "investigations",
+      "label": "Diagnostic criteria and investigations"
+    },
+    {
+      "id": "differential",
+      "label": "Differential diagnosis and distinguishing findings"
+    },
+    {
+      "id": "management",
+      "label": "Management and escalation"
+    },
+    {
+      "id": "pharmacology",
+      "label": "Indication, mechanism, route and dose"
+    },
+    {
+      "id": "contraindications",
+      "label": "Exclusions and contraindications"
+    },
+    {
+      "id": "dose_adjustments",
+      "label": "Renal, hepatic and population dose adjustments"
+    },
+    {
+      "id": "interactions",
+      "label": "Drug interactions and monitoring"
+    },
+    {
+      "id": "complications",
+      "label": "Complications and linked conditions"
+    },
+    {
+      "id": "prognosis",
+      "label": "Natural history and prognosis"
+    },
+    {
+      "id": "follow_up",
+      "label": "Follow-up and prevention"
+    },
+    {
+      "id": "references",
+      "label": "Authoritative references and verification dates"
+    }
+  ],
+  "requirements": {
+    "newChapterRow": {
+      "section": "schema section id",
+      "heading": "nonempty",
+      "text": "nonempty",
+      "sources": "one or more existing source keys",
+      "verifiedOn": "YYYY-MM-DD when source checked",
+      "reviewStatus": "draft, source-reviewed or clinician-reviewed"
+    },
+    "clinicalReview": "A heading match or source link never establishes completeness, verification or medical approval."
+  }
+}

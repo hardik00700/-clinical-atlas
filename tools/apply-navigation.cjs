@@ -1,0 +1,16 @@
+'use strict'
+const fs=require('node:fs'),path=require('node:path'),{root,snapshot}=require('./catalog.cjs'),{validate}=require('./validate.cjs'),schema=require('../quality/schema.json')
+let report=validate(snapshot())
+if(report.errors.length)throw Error('Fix data validation errors first')
+let coverage=Object.fromEntries(report.coverage.map(t=>[t.id,schema.sections.map(x=>['missing','overview','candidate'].indexOf(t.sections[x.id].status))]))
+let block=fs.readFileSync(path.join(__dirname,'navigation.js'),'utf8').replace('/* atlas-navigation-start: generated coverage and navigation, no clinical content */','/* atlas-navigation-start: generated coverage and navigation, no clinical content */\nconst coverageLabels7='+JSON.stringify(schema.sections.map(x=>x.label))+'\nconst coverage7='+JSON.stringify(coverage)+'\n')
+for(let f of ['index.html','standalone.html']){
+ let file=path.join(root,f),h=fs.readFileSync(file,'utf8')
+ let re=/\/\* atlas-navigation-start:[\s\S]*?\/\* atlas-navigation-end \*\//
+ if(re.test(h))h=h.replace(re,()=>block)
+ else{if(!h.includes('function desktop(i){')||!h.includes('wikify6(i);saveStudy(i);'))throw Error('App structure changed')
+ h=h.replace('function desktop(i){',()=>block+'\nfunction desktop(i){').replace('wikify6(i);saveStudy(i);','wikify6(i);saveStudy(i);enrichEntities(i);')}
+ new Function(h.match(/<script>([\s\S]*?)<\/script>/)[1])
+ fs.writeFileSync(file,h)
+}
+console.log('Updated navigation in both V7 builds')
