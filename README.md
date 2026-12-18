@@ -1,4 +1,4 @@
-# Clinical Atlas India — Study edition 7.1
+# Clinical Atlas India — Study edition 7.2
 18 December 2026
 
 ## Start on Windows
@@ -8,7 +8,7 @@
 4. The launcher opens an Edge app window with an ephemeral loopback port and per-launch secret. No public site is created. Keep the launch URL private. Close the console when finished. Do not expose the port or use this on a shared Windows account.
 
 ## Expanded chapters
-Select Expanded chapters for 19 adult topics with section references. Underlined clinical terms navigate locally. Related links are automated reading suggestions and may not match the exact context. A mention does not imply causation. Use Back to return. The 546 other entries remain short reviews. The formulary now has 32 selected adult cards. Product examples include US labels. No hospital approval, live guideline updates or patient-specific calculations. Cross-check current Indian prescribing information.
+Select Expanded chapters for 20 topics with section references. Underlined clinical terms navigate locally. Related links are automated reading suggestions and may not match the exact context. A mention does not imply causation. Use Back to return. The 545 other entries remain short reviews. The formulary now has 32 selected adult cards. Product examples include US labels. No hospital approval, live guideline updates or patient-specific calculations. Cross-check current Indian prescribing information.
 
 ## Study workflow
 Search a condition, test or medicine. Multiple terms narrow results. Use Ward essentials for a curated teaching set, not a ranking of prevalence. Select Save for favourites and Save notes before moving between entries. The notes file and its exports are unencrypted. NEVER include patient information. The standalone standalone.html uses independent browser storage. It has no vault or Ollama interface.
@@ -32,5 +32,6 @@ Export encrypted backup to a local protected destination. To restore, close all 
 
 
 ## Development and coverage
-See CHECKPOINT.md and quality/progress.json. Automated checklist entries indicate potential material or gaps; no clinical sign-off. Medicine and lab links open local reference views with a return button. Dengue uses categorized, source-linked rows. Use the existing server and tools; avoid regenerating the entire medical catalog.
+See HANDOFF.md and PROGRESS.json. Automated checklist entries indicate potential material or gaps; no clinical sign-off. Medicine and lab links open local reference views with a return button. Dengue and malaria use categorized, source-linked rows. Use the existing server and tools; avoid regenerating the entire medical catalog.
+
 

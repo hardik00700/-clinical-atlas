@@ -1,0 +1,216 @@
+{
+  "id": 1,
+  "title": "Malaria in India — clinical recognition and treatment decisions",
+  "related": [
+    0,
+    3,
+    4,
+    5,
+    114,
+    501,
+    1116,
+    1163
+  ],
+  "refs": {
+    "mal0": [
+      "WHO malaria guidelines • August 2025",
+      "https://iris.who.int/bitstream/handle/10665/382254/B09514-eng.pdf#page=21"
+    ],
+    "indiaMal1": [
+      "India NCVBDC • 2025 MPHW training table",
+      "https://ncvbdc.mohfw.gov.in/Doc/Malaria-Training-Module-MPHW-2025.pdf#page=19"
+    ],
+    "mal2": [
+      "CDC • Severe malaria, US pathway",
+      "https://www.cdc.gov/malaria/hcp/clinical-guidance/iv-artesunate-us.html"
+    ],
+    "mal3": [
+      "WHO • Malaria fact sheet",
+      "https://www.who.int/en/news-room/fact-sheets/detail/malaria"
+    ],
+    "mal4": [
+      "CDC • Evaluation and diagnosis",
+      "https://www.cdc.gov/malaria/hcp/clinical-guidance/evaluation-and-diagnosis.html"
+    ],
+    "mal5": [
+      "DailyMed • Coartem label",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7866ec19-dfac-47d4-a53f-511a12643cbf"
+    ],
+    "mal6": [
+      "CDC • Uncomplicated malaria",
+      "https://www.cdc.gov/malaria/hcp/clinical-guidance/treatment-of-uncomplicated-malaria.html"
+    ],
+    "indiaMal7": [
+      "India NCVBDC • ASHA 2025 treatment table",
+      "https://ncvbdc.mohfw.gov.in/Doc/Malaria-Training-Module-ASHA-2025.pdf#page=21"
+    ],
+    "mal8": [
+      "NCVBDC India • dengue differential diagnoses, 2023",
+      "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Which infection and how severe?",
+      "text": "Malaria is a Plasmodium infection usually transmitted by female Anopheles mosquitoes. In India, distinguish falciparum, vivax and mixed infection. Establish severity before selecting an oral regimen. A severe manifestation takes priority over species identification. Travel, local transmission and prior medication affect the assessment. Historical counts in India data are not a personal probability.",
+      "sources": [
+        "mal3",
+        "indiaMal1",
+        "mal2"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "History and physical examination",
+      "text": "Ask about residence and travel, symptom onset, prophylaxis, partial treatment, previous malaria, pregnancy and ability to take fluids. Fever, headache and chills may initially resemble other infections. Do not wait for a periodic pattern. Check mentation, respiratory effort, perfusion, temperature, pallor, jaundice and urine output. Confusion, seizures, respiratory distress, shock or dark urine require urgent assessment.",
+      "sources": [
+        "mal3",
+        "mal4",
+        "mal2"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Blood stages and delayed relapse",
+      "text": "Following liver development, erythrocytic infection causes illness. Red cell loss contributes to anaemia. Falciparum infection can compromise microvascular flow and cause organ injury. Vivax and ovale can leave dormant liver stages called hypnozoites. Clearing circulating parasites alone does not prevent subsequent relapse. Distinguish relapse from reinfection after another exposure and recrudescence after incomplete blood-stage clearance.",
+      "sources": [
+        "mal3",
+        "mal6",
+        "mal0"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Confirmation and serial assessment",
+      "text": "Obtain urgent thick and thin blood films. The thick film improves detection at low density. The thin film helps identify species and estimate parasitaemia. Rapid diagnostic tests can expedite detection but cannot fully replace microscopy for species and burden. If suspicion persists after a negative film, the CDC evaluation pathway repeats smears at 12–24 hour intervals for three sets in total. Do not delay emergency treatment for strongly suspected severe disease pending confirmation.",
+      "sources": [
+        "mal4",
+        "mal2"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Febrile illness in India",
+      "text": "Fever with thrombocytopenia also occurs in dengue. Ask about warning signs around defervescence and review haematocrit trends. Consider enteric fever, scrub typhus, leptospirosis or sepsis according to exposure and examination. A positive result for one pathogen need not explain persistent shock or altered consciousness. Check glucose urgently and evaluate other causes of impaired consciousness in parallel.",
+      "sources": [
+        "mal4",
+        "mal2",
+        "mal8"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Treatment pathway and escalation",
+      "text": "Severe disease requires emergency hospital care, immediate parenteral artesunate and organ support regardless of species. Monitor glucose, neurological state, urine output, haemoglobin, renal function and serial parasite density. When eligible for transition, complete an effective oral course. For uncomplicated disease check species, region of acquisition, pregnancy, weight, adherence and local resistance before selecting therapy.",
+      "sources": [
+        "mal0",
+        "mal2",
+        "indiaMal1"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Indian programme and international protocols",
+      "text": "India’s 2025 training table lists a three-day artemisinin combination for uncomplicated falciparum infection, using artemether–lumefantrine in the northeast and artesunate plus sulfadoxine–pyrimethamine elsewhere. It lists single-dose primaquine on day two for eligible patients. Mixed infection requires a different relapse-prevention decision. Do not extrapolate this schedule to pregnancy or severe disease. Check the current state circular and weight-band chart before prescribing.",
+      "sources": [
+        "indiaMal7",
+        "indiaMal1",
+        "mal0"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Radical cure and haemolysis",
+      "text": "Distinguish the transmission-reduction role of single-dose primaquine in falciparum infection from the anti-relapse course in vivax or ovale disease. For radical cure assess G6PD activity before selecting an 8-aminoquinoline. Deficiency increases the risk of haemolysis. Avoid primaquine and tafenoquine in pregnancy. Lactation and infant G6PD status require specific review. Do not postpone treatment of the blood-stage infection while awaiting radical-cure eligibility.",
+      "sources": [
+        "mal6",
+        "mal0"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Severe malaria and weight",
+      "text": "WHO guidance uses parenteral artesunate 3 mg/kg per dose in children below 20 kg and 2.4 mg/kg per dose in larger children and adults. US CDC guidance uses 2.4 mg/kg across weights. These are distinct protocols. Follow the applicable hospital and national policy throughout. Severe malaria in pregnancy requires urgent parenteral treatment in any trimester. These figures alone do not constitute a full order or infusion schedule.",
+      "sources": [
+        "mal0",
+        "mal2"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Medication reconciliation",
+      "text": "For artemether–lumefantrine, strong CYP3A4 inducers can reduce exposure and compromise efficacy. The Coartem label contraindicates concurrent rifampicin, carbamazepine, phenytoin and St John’s wort. Review other QT-prolonging agents, prior antimalarials and electrolyte disturbances. Ask specifically about tuberculosis treatment. Seek an alternative regimen through specialist review instead of stopping essential therapy independently.",
+      "sources": [
+        "mal5"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Deterioration despite treatment",
+      "text": "Look for cerebral involvement, hypoglycaemia, severe anaemia, acute kidney injury, pulmonary oedema, acidosis and shock. A falling parasite count does not by itself establish organ recovery. Worsening breathlessness or declining urine output requires immediate reassessment, including fluid balance and possible concurrent infection.",
+      "sources": [
+        "mal2",
+        "mal0"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Risk and recovery",
+      "text": "Untreated falciparum malaria may progress rapidly to fatal illness. Young children, pregnant patients and travellers without acquired immunity warrant a low threshold for escalation. Reassess ongoing fever, impaired intake or clinical deterioration for poor absorption, incomplete treatment, resistance, complications or a second diagnosis.",
+      "sources": [
+        "mal3",
+        "mal0"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Monitoring after discharge",
+      "text": "Confirm completion of oral treatment and any indicated radical cure. After IV artesunate, arrange surveillance for delayed haemolytic anaemia. CDC recommends weekly assessment for up to four weeks after initiation. New fatigue, pallor, dark urine or jaundice needs prompt evaluation. Discuss insecticide-treated nets, mosquito bite protection and prompt testing if fever recurs.",
+      "sources": [
+        "mal2",
+        "mal3"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "What the sources cover",
+      "text": "NCVBDC training tables describe the Indian programme. WHO provides international recommendations. CDC material describes US practice and the product label is US-specific. Use current local prescribing and referral protocols for treatment decisions. This chapter has not undergone independent clinical review.",
+      "sources": [
+        "indiaMal1",
+        "indiaMal7",
+        "mal0",
+        "mal2",
+        "mal5"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
