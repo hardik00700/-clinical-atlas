@@ -11,7 +11,7 @@ for(let row of record.rows){
 }
 if(used.size!==keys.size)console.warn('Partial chapter; unresolved sections remain visible in validation')
 for(let [k,r] of Object.entries(record.refs)){if(!r[0]||new URL(r[1]).protocol!=='https:')throw Error('Invalid source '+k);if(s.refs[k]&&JSON.stringify(s.refs[k])!==JSON.stringify(r))throw Error('Source key collision '+k)}
-const chapter={title:record.title,related:record.related,rows:record.rows.map(r=>[r.heading,r.text,r.sources]),sectionMeta:record.rows.map(({section,verifiedOn,reviewStatus})=>({section,verifiedOn,reviewStatus}))}
+const chapter={title:record.title,related:record.related,rows:record.rows.map(r=>[r.heading,r.text,r.sources]),sectionMeta:record.rows.map(({section,verifiedOn,reviewStatus,fields})=>({section,verifiedOn,reviewStatus,fields}))}
 const start='/* atlas-content-'+record.id+'-start */',end='/* atlas-content-'+record.id+'-end */'
 const block=start+'\nObject.assign(refs6,'+JSON.stringify(record.refs)+')\nchapters['+record.id+']='+JSON.stringify(chapter)+'\n'+end
 for(let f of ['index.html','standalone.html']){

@@ -17,9 +17,84 @@
     "feverIN": [
       "NCDC India §3.1",
       "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=34"
+    ],
+    "dox7": [
+      "DailyMed doxycycline hyclate tablets",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cec4368f-2852-443d-9d6f-7ba95807021b"
+    ],
+    "lepIN": [
+      "NCDC India leptospirosis management",
+      "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/File558.pdf#page=10"
+    ],
+    "lepCDC": [
+      "CDC clinical overview",
+      "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/"
     ]
   },
   "rows": [
+    {
+      "section": "definition",
+      "heading": "From animal reservoirs to human disease",
+      "text": "Leptospirosis is a zoonosis caused by pathogenic Leptospira spirochetes. Infected animals shed organisms in urine. After flooding, contaminated wet soil and freshwater can expose people cleaning drains or homes, farming or wading. Ask about skin breaks, prolonged immersion and splashes to the eyes. A bite is unnecessary.",
+      "sources": [
+        "feverDx4",
+        "lepIN"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Risk factors",
+        "4.Travel and exposure history",
+        "16.Microbiology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Two phases explain the tests",
+      "text": "Organisms enter through damaged skin or mucosa, including conjunctiva. During the first week of illness they circulate in blood. As antibodies develop, organisms may be shed in urine. Fever can fall briefly between phases. That improvement does not guarantee that renal or pulmonary complications have been avoided.",
+      "sources": [
+        "feverDx4"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "3.Disease progression",
+        "5.Microbiological investigations"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "The bedside pattern",
+      "text": "Symptoms usually begin 5 to 14 days after exposure, with a wider interval of 2 to 30 days. Ask about abrupt fever, severe headache, photophobia, calf and lower back pain. Inspect the conjunctiva for suffusion. This characteristic redness may be absent. Examine for jaundice and document urine output and respiratory symptoms even if pain dominates.",
+      "sources": [
+        "feverDx4"
+      ],
+      "fields": [
+        "3.Incubation period",
+        "3.Classical presentation",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Recognise severe disease early",
+      "text": "Weil syndrome combines hepatic and renal failure. Do not require that combination before referring. New breathlessness, haemoptysis, oliguria, hypotension or altered consciousness may indicate immediately dangerous disease. Ask whether urine output has fallen since yesterday and whether cough now includes blood.",
+      "sources": [
+        "feverDx4",
+        "lepIN"
+      ],
+      "fields": [
+        "3.Red flags",
+        "15.Eponyms",
+        "11.Emergency recognition"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
     {
       "section": "investigations",
       "heading": "Which specimen today?",
@@ -28,7 +103,11 @@
         "feverDx4"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "draft"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Initial investigation",
+        "5.Microbiological investigations"
+      ]
     },
     {
       "section": "investigations",
@@ -38,7 +117,11 @@
         "feverDx4"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "draft"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Serology",
+        "5.Confirmatory test"
+      ]
     },
     {
       "section": "investigations",
@@ -49,7 +132,192 @@
         "feverIN"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "draft"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Indian guidelines"
+      ]
+    },
+    {
+      "section": "differential",
+      "heading": "Fever after heavy rain",
+      "text": "Calf tenderness with conjunctival suffusion supports leptospirosis. An eschar favours scrub typhus. Severe joint-dominant pain raises chikungunya. Dengue and malaria remain important when fever, thrombocytopenia or jaundice overlap. Select parallel tests using exposures and illness day. A negative early IgM cannot safely close the differential.",
+      "sources": [
+        "feverDx4",
+        "feverIN"
+      ],
+      "fields": [
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Early treatment for mild disease",
+      "text": "Do not postpone antibiotics for a confirmatory result when clinical suspicion is strong. For a stable nonpregnant, nonlactating adult with mild disease and no contraindication, Indian and CDC guidance support oral doxycycline 100 mg twice daily for 7 days. Check ability to take fluids and medicines. New organ dysfunction requires urgent reassessment of this pathway.",
+      "sources": [
+        "lepIN",
+        "lepCDC",
+        "feverDx4",
+        "dox7"
+      ],
+      "fields": [
+        "8.Empirical treatment",
+        "9.Adult dosage",
+        "9.Duration of treatment",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "When oral therapy is insufficient",
+      "text": "Severe disease requires inpatient care. CDC identifies IV penicillin as first choice and ceftriaxone or cefotaxime as alternatives. Assess oxygenation, haemodynamics, electrolytes, fluid balance and renal function. Oliguric renal failure may require dialysis. Respiratory failure may require mechanical ventilation. Drug choice and organ support are separate urgent decisions.",
+      "sources": [
+        "feverDx4",
+        "lepCDC"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "11.Admission criteria",
+        "11.Ward management"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Counselling for oral doxycycline",
+      "text": "This tetracycline inhibits protein synthesis at the bacterial 30S subunit. Swallow tablets with adequate water to reduce oesophageal injury. Discuss photosensitivity with people returning to outdoor work. Painful swallowing or severe skin reactions require prompt review.",
+      "sources": [
+        "dox7"
+      ],
+      "fields": [
+        "9.Mechanism of action",
+        "9.Patient counselling"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Check the host before prescribing",
+      "text": "Prior hypersensitivity to tetracyclines precludes doxycycline. Pregnancy, lactation and childhood require separate treatment selection. The Indian PHC guidance separates these populations. Never transfer an adult regimen or the paediatric scrub typhus schedule to a child with suspected leptospirosis.",
+      "sources": [
+        "lepIN",
+        "lepCDC",
+        "dox7"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Renal failure changes the clinical setting",
+      "text": "Doxycycline serum half-life is similar with normal and severely impaired renal function. That observation does not justify continuing outpatient care in oliguria. Reassess severity and obtain renal dosing advice for the selected inpatient antimicrobial, especially if dialysis is started.",
+      "sources": [
+        "dox7",
+        "feverDx4"
+      ],
+      "fields": [
+        "9.Pharmacokinetics",
+        "11.Referral criteria"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Medication reconciliation",
+      "text": "Iron tablets, bismuth and calcium, aluminium or magnesium antacids reduce doxycycline absorption. Ask when each is taken. Review the schedule with pharmacy. Vomiting also makes oral treatment unreliable.",
+      "sources": [
+        "dox7",
+        "lepIN"
+      ],
+      "fields": [
+        "4.Drug history",
+        "9.Drug interactions"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Fever after the first antibiotic dose",
+      "text": "A Jarisch-Herxheimer reaction can cause fever, headache and muscle pain in the first 24 hours of treatment. Reassess the patient before assigning that label. Circulatory collapse, respiratory decline and reduced urine may reflect progressive severe infection and need immediate care.",
+      "sources": [
+        "feverDx4"
+      ],
+      "fields": [
+        "12.Treatment-related complications",
+        "15.Classical associations"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Read the denominator",
+      "text": "CDC estimates severe multiorgan disease in around 5 to 10% of clinical cases. Among severe cases the fatality estimate is 5 to 15%. Pulmonary haemorrhage carries a particularly high risk. Older age, altered mentation, respiratory insufficiency and oliguria are adverse signs. These estimates cannot predict an individual outcome.",
+      "sources": [
+        "feverDx4"
+      ],
+      "fields": [
+        "14.Mortality",
+        "14.Poor prognostic factors"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "After the flood",
+      "text": "Review urine output, breathing and resolution of any organ injury. Return urgently for breathlessness, bleeding, reduced urine or confusion. Avoid contact with potentially contaminated floodwater. When contact cannot be avoided, cover cuts with waterproof dressings and wear protective boots and clothing.",
+      "sources": [
+        "feverDx4",
+        "lepIN"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Return precautions",
+        "16.PSM"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original MCQ - day nine",
+      "text": "A sanitation worker has persistent fever and calf pain after flooding. First-week serology was negative. Which new specimen is useful for PCR now? A Urine. B Eschar swab. C Hair. D Stool. Answer A. Urinary shedding makes urine useful after week one. Repeat serology also becomes more informative as antibodies develop.",
+      "sources": [
+        "feverDx4"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "Evidence limits",
+      "text": "The specimen windows guide selection and do not guarantee sensitivity. Consult the receiving laboratory on specimen handling. Severe-disease dosing, prophylaxis eligibility and post-AKI surveillance schedules remain outside this review.",
+      "sources": [
+        "feverDx4",
+        "lepIN"
+      ],
+      "fields": [
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
     }
   ]
 }

@@ -16,9 +16,93 @@
     "feverIN": [
       "NCDC India §3.1",
       "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=34"
+    ],
+    "dox7": [
+      "DailyMed doxycycline hyclate tablets",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cec4368f-2852-443d-9d6f-7ba95807021b"
+    ],
+    "scrubIC": [
+      "ICMR 2019, section 2.4",
+      "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf#page=32"
+    ],
+    "scrubTrial": [
+      "Varghese et al. INTREST, NEJM 2023",
+      "https://pubmed.ncbi.nlm.nih.gov/36856615/"
+    ],
+    "scrubPath": [
+      "Scrub typhus pathogenesis and diagnostics",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7431554/"
     ]
   },
   "rows": [
+    {
+      "section": "definition",
+      "heading": "From exposure to fever",
+      "text": "Scrub typhus is a systemic infection caused by Orientia tsutsugamushi. The transmitting stage is the larval trombiculid mite, or chigger. Ask about harvesting, sitting on grass and clearing brush during the preceding fortnight. Abrupt fever often begins 7 to 10 days after infection. A patient may never have noticed a bite.",
+      "sources": [
+        "feverDx5",
+        "scrubIC"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Etiology",
+        "3.Incubation period",
+        "4.Travel and exposure history",
+        "16.Microbiology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Why a small skin lesion matters",
+      "text": "Local infection at the feeding site can produce a necrotic crust and enlarged draining nodes. Dissemination and infection of vascular endothelial cells trigger inflammation in small vessels. Injury across multiple vascular beds helps explain simultaneous lung, kidney and brain disease. The size of the visible lesion is a poor guide to the extent of systemic injury.",
+      "sources": [
+        "scrubPath",
+        "feverDx5"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of complications",
+        "16.Pathology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Search for an eschar with consent",
+      "text": "Ask about headache, myalgia and rash. Explain the examination and ensure privacy before inspecting skin folds, axillae, groin and inframammary areas. Look for a dark adherent crust with surrounding inflammation and examine regional nodes. A hidden eschar may be the strongest clue. Its absence cannot exclude scrub typhus.",
+      "sources": [
+        "scrubIC",
+        "feverDx5"
+      ],
+      "fields": [
+        "4.Systemic examination",
+        "4.Positive findings",
+        "4.Relevant negative findings",
+        "16.Dermatology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Separate disease clues from danger signals",
+      "text": "Thrombocytopenia and rising transaminases fit the diagnosis but overlap with other tropical fevers. Check bilirubin and creatinine and assess urine output, oxygenation and mental state. Deteriorating organ function changes urgency even when the first antibody result is negative. ICMR describes IgM ELISA as a practical test and indirect immunofluorescence as the reference method.",
+      "sources": [
+        "scrubIC",
+        "feverDx5"
+      ],
+      "fields": [
+        "5.Laboratory interpretation",
+        "5.Gold standard investigation",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
     {
       "section": "investigations",
       "heading": "Which specimen today?",
@@ -27,7 +111,11 @@
         "feverDx5"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "draft"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Initial investigation",
+        "5.Microbiological investigations"
+      ]
     },
     {
       "section": "investigations",
@@ -37,7 +125,11 @@
         "feverDx5"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "draft"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Serology",
+        "5.Confirmatory test"
+      ]
     },
     {
       "section": "investigations",
@@ -48,7 +140,193 @@
         "feverIN"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "draft"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Indian guidelines"
+      ]
+    },
+    {
+      "section": "differential",
+      "heading": "Low platelets are not a diagnosis",
+      "text": "Dengue can also cause fever and thrombocytopenia. An eschar with regional nodes shifts suspicion toward scrub typhus. Floodwater exposure, calf pain and conjunctival suffusion favour leptospirosis. Check malaria promptly when exposure fits. A rash alone cannot make this distinction.",
+      "sources": [
+        "feverIN",
+        "scrubIC",
+        "feverDx5"
+      ],
+      "fields": [
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Suspected uncomplicated infection in an adult",
+      "text": "When suspicion is high, begin appropriate treatment without waiting for paired sera. For a stable nonpregnant adult over 45 kg able to swallow, ICMR 2019 lists doxycycline 100 mg orally twice daily for 7 days, up to 15 days. CDC emphasises clinical improvement and at least 3 days of treatment after fever resolves. Review persistent fever and complications before deciding duration.",
+      "sources": [
+        "scrubIC",
+        "feverDx5",
+        "dox7"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "8.Treatment endpoints",
+        "9.Adult dosage",
+        "9.Duration of treatment",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Severe infection and the INTREST trial",
+      "text": "Respiratory failure, shock, confusion or renal failure warrants urgent hospital care and organ support. In severe scrub typhus with organ involvement, the Indian INTREST trial found IV doxycycline plus azithromycin reduced a combined outcome of death, persistent complications or persistent fever compared with either alone. Mortality alone did not differ significantly. This evidence does not establish a need for combination treatment in uncomplicated cases.",
+      "sources": [
+        "scrubTrial",
+        "feverDx5"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "18.Landmark clinical trials",
+        "11.Emergency recognition"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Why the route matters",
+      "text": "Doxycycline is a tetracycline that inhibits bacterial protein synthesis at the 30S ribosomal subunit. A vomiting or obtunded patient may not safely absorb or swallow tablets. Assess the need for hospital-based IV treatment. With tablets use ample water to limit oesophageal injury and counsel about photosensitivity.",
+      "sources": [
+        "dox7",
+        "scrubIC"
+      ],
+      "fields": [
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Patient counselling"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Allergy and pregnancy",
+      "text": "Avoid doxycycline in tetracycline hypersensitivity. Infection in pregnancy carries a substantial risk of pregnancy loss. Obtain urgent obstetric and infectious disease advice on treatment rather than delaying care. CDC recommends doxycycline for suspected scrub typhus in children of all ages. Adult fixed doses must not be copied into paediatric orders.",
+      "sources": [
+        "dox7",
+        "feverDx5"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Pregnancy considerations",
+        "16.Obstetrics and Gynaecology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Interpreting impaired renal clearance",
+      "text": "The product label reports much less urinary excretion in severe renal impairment but similar serum half-life, about 18 to 22 hours. Haemodialysis does not appreciably change that half-life. Check the actual product and patient context. A rising creatinine still signals possible severe infection.",
+      "sources": [
+        "dox7",
+        "feverDx5"
+      ],
+      "fields": [
+        "9.Half-life",
+        "9.Pharmacokinetics"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Why an apparently correct dose may fail",
+      "text": "Ask specifically about iron supplements, bismuth and antacids containing aluminium, magnesium or calcium. Co-administration can reduce oral doxycycline absorption. Check administration times with a pharmacist before attributing persistent symptoms to resistance.",
+      "sources": [
+        "dox7"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "4.Drug history"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "New breathlessness after a week",
+      "text": "Untreated disease can progress after the first week to pneumonitis, acute respiratory distress syndrome, encephalitis, haemorrhage or multiorgan failure. Recheck breathing, circulation, consciousness and urine output immediately. Urgent referral takes priority over collecting convalescent serum.",
+      "sources": [
+        "feverDx5"
+      ],
+      "fields": [
+        "12.Life-threatening complications",
+        "11.Referral criteria"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "What recovery should mean",
+      "text": "Untreated illness can last 14 to 21 days and may be fatal. Falling temperature is encouraging only if alertness, breathing and organ function also improve. A very short antibiotic course risks relapse.",
+      "sources": [
+        "feverDx5"
+      ],
+      "fields": [
+        "1.Natural history",
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Safety net after discharge",
+      "text": "Explain why treatment continues after fever settles. Return urgently for recurrent fever, reduced urine, confusion or new dyspnoea. When diagnostic confirmation matters, arrange the paired sample before the patient leaves and record the date of the acute specimen.",
+      "sources": [
+        "feverDx5"
+      ],
+      "fields": [
+        "14.Return precautions",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original MCQ - early negative serology",
+      "text": "A farm worker has day-four fever, an axillary eschar and negative IgG. Which offers direct early evidence? A Repeat IgG tonight. B Eschar swab PCR. C Widal titre. D Platelet count. Answer B. PCR detects organism DNA before a measurable antibody rise. Platelets help assess illness but cannot identify Orientia.",
+      "sources": [
+        "feverDx5"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "Scope of this review",
+      "text": "The ICMR table predates the severe-disease trial. Apply the evidence to the population studied. IV preparation, paediatric regimens, pregnancy-specific prescribing and critical care protocols need further review before clinical use.",
+      "sources": [
+        "scrubIC",
+        "scrubTrial",
+        "feverDx5"
+      ],
+      "fields": [
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
     }
   ]
 }

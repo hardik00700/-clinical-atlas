@@ -16,9 +16,89 @@
     "feverIN": [
       "NCDC India §3.1",
       "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=34"
+    ],
+    "chIN": [
+      "NCVBDC national clinical guidelines 2023",
+      "https://ncvbdc.mohfw.gov.in/Doc/National-Guidelines-for-Clinical-Management-of-Chikungunya-Fever-2023.pdf"
+    ],
+    "chWHO": [
+      "WHO arboviral disease guideline 2025",
+      "https://iris.who.int/bitstream/handle/10665/381804/9789240111110-eng.pdf#page=52"
+    ],
+    "chCDC": [
+      "CDC clinical signs and outcomes",
+      "https://www.cdc.gov/chikungunya/hcp/clinical-signs/"
+    ],
+    "chPCM": [
+      "DailyMed acetaminophen 500 mg",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84bc5bd7-6ef0-476b-807b-72e9b095a440"
     ]
   },
   "rows": [
+    {
+      "section": "definition",
+      "heading": "A fever that can outlast its acute phase as joint disease",
+      "text": "Chikungunya is an Aedes-transmitted viral infection. The typical incubation is 3 to 7 days, with a range of 1 to 12 days. Ask about local outbreaks, travel and mosquito exposure. Sudden high fever with severe bilateral joint pain is a useful pattern, especially when several household members become ill.",
+      "sources": [
+        "chCDC",
+        "chIN"
+      ],
+      "fields": [
+        "1.Definition",
+        "3.Incubation period",
+        "4.Travel and exposure history"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Why fever and disability follow different timelines",
+      "text": "During early viraemia viral RNA can be detected in serum. Antibodies emerge near the end of the first week. Joint or tendon inflammation can persist after systemic symptoms improve. Persistent pain alone cannot establish continuing viraemia. Distinguish arthralgia from demonstrable synovitis before selecting longer-term care.",
+      "sources": [
+        "chIN",
+        "feverDx2",
+        "chCDC"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "3.Disease progression"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Examine function as well as pain",
+      "text": "Map symmetrical pain, tenderness and swelling in hands, wrists, ankles and feet. Ask whether the patient can grip a cup, walk unaided and perform daily tasks. Look for rash and conjunctivitis. Record joint swelling and range of motion so persistent inflammatory signs can be compared at review.",
+      "sources": [
+        "chIN",
+        "chCDC"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Systemic examination",
+        "16.Orthopedics"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Phase and host risk",
+      "text": "Indian guidance describes acute illness under 3 weeks, a subacute period from about 3 weeks to 3 months and chronic symptoms beyond 3 months. Neonates exposed around delivery, older adults over 65 and patients with diabetes or cardiovascular disease have higher risk of serious illness. Assess them early for organ involvement.",
+      "sources": [
+        "chIN",
+        "chCDC"
+      ],
+      "fields": [
+        "1.Disease staging",
+        "1.Predisposing factors",
+        "7.Risk stratification"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
     {
       "section": "investigations",
       "heading": "Which specimen today?",
@@ -27,7 +107,11 @@
         "feverDx2"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "draft"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Initial investigation",
+        "5.Microbiological investigations"
+      ]
     },
     {
       "section": "investigations",
@@ -37,7 +121,11 @@
         "feverDx2"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "draft"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Serology",
+        "5.Confirmatory test"
+      ]
     },
     {
       "section": "investigations",
@@ -48,7 +136,196 @@
         "feverIN"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "draft"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Indian guidelines"
+      ]
+    },
+    {
+      "section": "differential",
+      "heading": "Dengue changes immediate decisions",
+      "text": "High fever with severe symmetrical polyarthralgia, arthritis or rash favours chikungunya. Marked thrombocytopenia, bleeding or shock raises concern for dengue. Lymphopenia can occur in chikungunya, but neither platelet nor lymphocyte count confirms the virus. Coinfection is possible. Evaluate suspected dengue independently and avoid NSAIDs while the diagnosis remains uncertain.",
+      "sources": [
+        "chCDC",
+        "chWHO",
+        "chIN"
+      ],
+      "fields": [
+        "6.Laboratory differentiation",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Supportive care during the febrile phase",
+      "text": "Assess hydration, oral intake and danger signs. Encourage rest and oral fluids when tolerated. Paracetamol can reduce fever and pain. No specific antiviral is established for routine care. Escalate severe symptoms or organ dysfunction. In pregnancy, labour or abnormal fetal monitoring requires urgent obstetric referral.",
+      "sources": [
+        "chIN",
+        "chWHO"
+      ],
+      "fields": [
+        "8.Supportive management",
+        "11.Referral criteria",
+        "16.Obstetrics and Gynaecology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Adult analgesia and duplicate products",
+      "text": "For an otherwise healthy adult with normal liver function, the Indian guideline lists oral paracetamol 500 mg three or four times daily. Its ceiling is 3 g per 24 hours. Four 500 mg doses total 2 g. The ceiling is a safety limit, not a target. Count every combination cold and pain medicine containing paracetamol or acetaminophen.",
+      "sources": [
+        "chIN",
+        "chPCM"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Maximum dose",
+        "9.Frequency",
+        "9.Patient counselling"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "When to withhold or reconsider",
+      "text": "Avoid paracetamol after a known allergy and do not combine products containing it. Seek immediate medical help for suspected overdose even if the patient initially feels well. A new blistering eruption needs urgent assessment. Do not assume all rash is viral.",
+      "sources": [
+        "chPCM"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Toxicity",
+        "9.Discontinuation criteria"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Limits of the adult dose",
+      "text": "Liver disease and substantial regular alcohol intake increase concern for hepatotoxicity. Obtain individual advice before use. The adult example does not establish dosing for low body weight, organ failure, children, pregnancy or lactation. Do not infer a higher safe dose from a different product warning threshold.",
+      "sources": [
+        "chPCM",
+        "chIN"
+      ],
+      "fields": [
+        "9.Hepatic dose adjustment",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Check anticoagulation",
+      "text": "Ask about warfarin before recommending repeated paracetamol. The product label advises clinician or pharmacist review. Bleeding in a febrile patient also requires urgent evaluation for dengue and other causes regardless of medication history.",
+      "sources": [
+        "chPCM",
+        "chCDC"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "4.Drug history"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Read the NSAID recommendation carefully",
+      "text": "WHO 2025 advises against NSAIDs for acute suspected arboviral disease because dengue may be present and bleeding is a concern. The guideline explicitly excepts confirmed chikungunya and confirmed Zika from this general recommendation. Confirmation is not automatic clearance for NSAIDs. Reassess possible concurrent dengue, renal disease and bleeding risk before considering them.",
+      "sources": [
+        "chWHO",
+        "chIN"
+      ],
+      "fields": [
+        "18.International guidelines",
+        "15.Important exceptions"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Look beyond the joints",
+      "text": "Confusion, new weakness, visual disturbance or cardiopulmonary symptoms need urgent assessment for uncommon complications including meningoencephalitis, myelitis, ocular inflammation or myocarditis. A neurological presentation may be delayed. Do not attribute new weakness simply to painful movement.",
+      "sources": [
+        "chCDC",
+        "chIN"
+      ],
+      "fields": [
+        "12.Systemic complications",
+        "3.Red flags",
+        "16.Ophthalmology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Persistent stiffness is a separate outcome",
+      "text": "Many patients recover from the acute febrile illness within days. Joint symptoms can recur or persist for months and sometimes years. Record functional impact separately from pain intensity. Continued disability deserves reassessment even when temperature and blood counts normalise.",
+      "sources": [
+        "chCDC",
+        "chIN"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "12.Long-term sequelae"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Reassess after the acute phase",
+      "text": "Compare morning stiffness, swelling, walking and hand function against baseline. Introduce graded movement and physiotherapy as tolerated. Persistent swollen joints or disabling symptoms require review for inflammatory arthritis and other diagnoses. Avoid mosquito bites during the first week to limit onward transmission.",
+      "sources": [
+        "chIN",
+        "chCDC"
+      ],
+      "fields": [
+        "14.Rehabilitation",
+        "14.Monitoring targets",
+        "8.Chronic disease management"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original MCQ - choose the window",
+      "text": "On day three a patient has bilateral wrist and ankle pain, fever and negative chikungunya IgM. What best targets the infection now? A Serum RT-PCR. B Repeat IgM in one hour. C Platelet count alone. D Widal. Answer A. Early viraemia favours RNA detection. Revisit serology during convalescence if acute testing is negative and suspicion persists.",
+      "sources": [
+        "feverDx2"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "Scope of this chapter",
+      "text": "The Indian guideline supplies the phase definitions and adult analgesic example. WHO supplies the acute NSAID recommendation. Chronic immunomodulatory therapy, management of perinatal infection and vaccine eligibility require separate review.",
+      "sources": [
+        "chIN",
+        "chWHO"
+      ],
+      "fields": [
+        "18.Clinical limitations",
+        "18.Indian guidelines"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
     }
   ]
 }

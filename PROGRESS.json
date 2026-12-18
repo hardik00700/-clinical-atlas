@@ -1,23 +1,28 @@
 {
-  "nextTask": "Scrub typhus ID 5, then 4 and 2. See TASKS.md",
+  "nextTask": "Deepen fever curriculum and check emergency references. See TASKS.md",
   "structuredIds": [
     0,
     1,
-    3
+    2,
+    3,
+    4,
+    5
   ],
   "summary": {
+    "curriculumItems": 310,
+    "linkedItems": 188,
     "topics": 565,
-    "expanded": 21,
-    "short": 544,
+    "expanded": 24,
+    "short": 541,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 932,
+    "referenceSyntaxChecks": 946,
     "errors": 0,
     "warnings": 357,
-    "missingSections": 4856
+    "missingSections": 4829
   },
   "errors": [],
   "warnings": [
@@ -1452,6 +1457,10 @@
   ],
   "coverage": [
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 95,
       "name": "Atrial Fibrillation",
       "expanded": true,
@@ -1542,6 +1551,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 96,
       "name": "Bradyarrhythmias",
       "expanded": true,
@@ -1630,6 +1643,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 97,
       "name": "Heart failure",
       "expanded": true,
@@ -1732,6 +1749,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 98,
       "name": "NSTEMI",
       "expanded": true,
@@ -1822,6 +1843,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 99,
       "name": "Stable angina",
       "expanded": true,
@@ -1916,6 +1941,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 100,
       "name": "STEMI",
       "expanded": true,
@@ -2010,6 +2039,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 101,
       "name": "Hypertension in Adults",
       "expanded": true,
@@ -2107,6 +2140,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 105,
       "name": "Acute Rhinosinusitis",
       "expanded": false,
@@ -2186,6 +2223,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 106,
       "name": "Chronic Rhinosinusitis",
       "expanded": false,
@@ -2261,6 +2302,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 107,
       "name": "Epistaxis",
       "expanded": false,
@@ -2336,6 +2381,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 108,
       "name": "Hearing Impairment",
       "expanded": false,
@@ -2411,6 +2460,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 109,
       "name": "Neck Space Infection",
       "expanded": false,
@@ -2486,6 +2539,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 110,
       "name": "Otorrhoea",
       "expanded": false,
@@ -2561,6 +2618,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 111,
       "name": "Pharyngitis and Sore Throat",
       "expanded": false,
@@ -2636,6 +2697,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 114,
       "name": "Acute Kidney Injury(AKI)",
       "expanded": true,
@@ -2724,6 +2789,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 115,
       "name": "Chronic Kidney Disease(CKD)",
       "expanded": true,
@@ -2819,6 +2888,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 116,
       "name": "Glomerular Diseases",
       "expanded": false,
@@ -2894,6 +2967,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 117,
       "name": "Urinary Tract Infection(UTI)",
       "expanded": false,
@@ -2973,6 +3050,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 118,
       "name": "Hemodialysis",
       "expanded": false,
@@ -3048,6 +3129,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 119,
       "name": "Peritoneal Dialysis",
       "expanded": false,
@@ -3123,6 +3208,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 122,
       "name": "Acute paralysis",
       "expanded": false,
@@ -3198,6 +3287,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 123,
       "name": "Dementia",
       "expanded": false,
@@ -3273,6 +3366,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 124,
       "name": "Epilepsy",
       "expanded": false,
@@ -3348,6 +3445,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 125,
       "name": "Headache",
       "expanded": false,
@@ -3423,6 +3524,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 126,
       "name": "Neuro-infections",
       "expanded": false,
@@ -3498,6 +3603,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 127,
       "name": "Stroke",
       "expanded": false,
@@ -3576,6 +3685,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 130,
       "name": "Antenatal Diagnosis and Management",
       "expanded": false,
@@ -3651,6 +3764,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 131,
       "name": "Dilatation & Curettage(D&C)",
       "expanded": false,
@@ -3726,6 +3843,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 132,
       "name": "Fibroids and polyps",
       "expanded": false,
@@ -3801,6 +3922,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 133,
       "name": "Heavy menstrual bleeding",
       "expanded": false,
@@ -3876,6 +4001,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 134,
       "name": "Hysterectomy",
       "expanded": false,
@@ -3951,6 +4080,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 135,
       "name": "Post partum haemorrhage(PPH)",
       "expanded": false,
@@ -4029,6 +4162,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 138,
       "name": "Acute Encephalitis Syndrome(AES)",
       "expanded": false,
@@ -4104,6 +4241,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 139,
       "name": "Dengue in children",
       "expanded": false,
@@ -4179,6 +4320,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 140,
       "name": "Diarrhoea in children",
       "expanded": false,
@@ -4254,6 +4399,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 141,
       "name": "Fever in Children",
       "expanded": false,
@@ -4329,6 +4478,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 142,
       "name": "Paediatric sepsis",
       "expanded": false,
@@ -4404,6 +4557,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 143,
       "name": "Severe Acute Malnutrition(SAM)",
       "expanded": false,
@@ -4479,6 +4636,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 144,
       "name": "Severe pneumonia in children",
       "expanded": false,
@@ -4554,6 +4715,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 147,
       "name": "Alcohol Use Disorder",
       "expanded": false,
@@ -4629,6 +4794,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 148,
       "name": "Anxiety and OCD",
       "expanded": false,
@@ -4704,6 +4873,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 149,
       "name": "Child and Adolescent Behavioral Disorders",
       "expanded": false,
@@ -4779,6 +4952,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 150,
       "name": "Child and Adolescent Developmental Disorders",
       "expanded": false,
@@ -4854,6 +5031,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 151,
       "name": "Child and Adolescent Emotional Disorders",
       "expanded": false,
@@ -4929,6 +5110,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 152,
       "name": "Depression",
       "expanded": false,
@@ -5004,6 +5189,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 153,
       "name": "Psychotic Disorders",
       "expanded": false,
@@ -5079,6 +5268,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 154,
       "name": "Somatoform Disorders",
       "expanded": false,
@@ -5154,6 +5347,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 157,
       "name": "Acute respiratory infections(ARI)",
       "expanded": false,
@@ -5229,6 +5426,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 158,
       "name": "Asthma",
       "expanded": false,
@@ -5308,6 +5509,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 159,
       "name": "Chronic Obstructive Pulmonary Disease(COPD)",
       "expanded": false,
@@ -5383,6 +5588,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 160,
       "name": "Respiratory failure",
       "expanded": false,
@@ -5458,6 +5667,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 163,
       "name": "Acute Urinary Retention",
       "expanded": false,
@@ -5533,6 +5746,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 164,
       "name": "Gross hematuria",
       "expanded": false,
@@ -5608,6 +5825,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 165,
       "name": "Male infertility",
       "expanded": false,
@@ -5683,6 +5904,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 166,
       "name": "Renal & Ureteric Stones",
       "expanded": false,
@@ -5758,6 +5983,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 167,
       "name": "Scrotal swelling",
       "expanded": false,
@@ -5833,6 +6062,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 172,
       "name": "Adult Abdominal Tuberculosis",
       "expanded": false,
@@ -5908,6 +6141,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 173,
       "name": "Adult Lymph Node Tuberculosis",
       "expanded": false,
@@ -5983,6 +6220,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 174,
       "name": "Adult Musculoskeletal Tuberculosis",
       "expanded": false,
@@ -6058,6 +6299,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 175,
       "name": "Adult Pericardial Tuberculosis",
       "expanded": false,
@@ -6133,6 +6378,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 176,
       "name": "Adult Pleural Tuberculosis",
       "expanded": false,
@@ -6208,6 +6457,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 177,
       "name": "Adult Tubercular Meningitis",
       "expanded": false,
@@ -6283,6 +6536,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 178,
       "name": "Cutaneous Tuberculosis",
       "expanded": false,
@@ -6358,6 +6615,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 179,
       "name": "Female Genital Tuberculosis",
       "expanded": false,
@@ -6433,6 +6694,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 180,
       "name": "Genitourinary Tuberculosis",
       "expanded": false,
@@ -6508,6 +6773,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 181,
       "name": "Intraocular Tuberculosis",
       "expanded": false,
@@ -6583,6 +6852,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 184,
       "name": "ATT Drug Dosages",
       "expanded": false,
@@ -6658,6 +6931,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 185,
       "name": "ATT Hepatitis",
       "expanded": false,
@@ -6733,6 +7010,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 186,
       "name": "Microbiological Workup for Adult Extrapulmonary TB",
       "expanded": false,
@@ -6808,6 +7089,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 189,
       "name": "Paediatric Abdominal Tuberculosis",
       "expanded": false,
@@ -6883,6 +7168,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 190,
       "name": "Paediatric Intrathoracic Tuberculosis",
       "expanded": false,
@@ -6958,6 +7247,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 191,
       "name": "Paediatric Lymph node Tuberculosis",
       "expanded": false,
@@ -7033,6 +7326,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 192,
       "name": "Paediatric Osteoarticular Tuberculosis",
       "expanded": false,
@@ -7108,6 +7405,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 193,
       "name": "Paediatric Tubercular Meningitis",
       "expanded": false,
@@ -7183,6 +7484,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 197,
       "name": "Acne and rosacea",
       "expanded": false,
@@ -7258,6 +7563,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 198,
       "name": "Alopecia",
       "expanded": false,
@@ -7333,6 +7642,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 199,
       "name": "Bacterial skin Infections",
       "expanded": false,
@@ -7408,6 +7721,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 200,
       "name": "Cutaneous adverse drug reactions Part A",
       "expanded": false,
@@ -7483,6 +7800,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 201,
       "name": "Cutaneous adverse drug reactions Part B",
       "expanded": false,
@@ -7558,6 +7879,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 202,
       "name": "Dermatophytosis",
       "expanded": false,
@@ -7633,6 +7958,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 203,
       "name": "Eczema/Dermatitis",
       "expanded": false,
@@ -7708,6 +8037,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 204,
       "name": "Immunobullous dermatoses",
       "expanded": false,
@@ -7783,6 +8116,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 205,
       "name": "Psoriasis",
       "expanded": false,
@@ -7858,6 +8195,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 206,
       "name": "Rationale use of Topical Steroids",
       "expanded": false,
@@ -7933,6 +8274,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 207,
       "name": "Scabies",
       "expanded": false,
@@ -8008,6 +8353,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 208,
       "name": "Urticaria and angioedema",
       "expanded": false,
@@ -8087,6 +8436,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 209,
       "name": "Varicella and herpes zoster",
       "expanded": false,
@@ -8162,6 +8515,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 210,
       "name": "Vitiligo",
       "expanded": false,
@@ -8237,6 +8594,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 213,
       "name": "Type 1 diabetes mellitus",
       "expanded": true,
@@ -8331,6 +8692,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 214,
       "name": "Type 2 diabetes mellitus",
       "expanded": true,
@@ -8436,6 +8801,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 215,
       "name": "Diabetic Ketoacidosis",
       "expanded": true,
@@ -8525,6 +8894,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 216,
       "name": "Fragility Fractures",
       "expanded": false,
@@ -8600,6 +8973,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 217,
       "name": "Hyponatremia",
       "expanded": false,
@@ -8675,6 +9052,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 218,
       "name": "Hypothyroidism",
       "expanded": false,
@@ -8754,6 +9135,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 221,
       "name": "Gastrointestinal Bleed Part A",
       "expanded": false,
@@ -8829,6 +9214,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 222,
       "name": "Gastrointestinal Bleed Part B",
       "expanded": false,
@@ -8904,6 +9293,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 223,
       "name": "Jaundice",
       "expanded": false,
@@ -8979,6 +9372,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 224,
       "name": "Liver failure",
       "expanded": false,
@@ -9054,6 +9451,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 227,
       "name": "Appendicitis",
       "expanded": false,
@@ -9129,6 +9530,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 228,
       "name": "Common Bile Duct Stone",
       "expanded": false,
@@ -9204,6 +9609,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 229,
       "name": "Diabetic Foot",
       "expanded": true,
@@ -9287,6 +9696,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 230,
       "name": "Gall Stone Disease",
       "expanded": false,
@@ -9362,6 +9775,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 231,
       "name": "Ventral Hernia",
       "expanded": false,
@@ -9437,6 +9854,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 234,
       "name": "Sickle Cell Disease",
       "expanded": false,
@@ -9512,6 +9933,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 237,
       "name": "Female Infertility",
       "expanded": false,
@@ -9587,6 +10012,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 240,
       "name": "Feeds and Fluids",
       "expanded": false,
@@ -9662,6 +10091,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 241,
       "name": "Thermal Care",
       "expanded": false,
@@ -9737,6 +10170,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 242,
       "name": "Neonatal Triage",
       "expanded": false,
@@ -9812,6 +10249,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 243,
       "name": "Neonatal Hypoglycemia",
       "expanded": false,
@@ -9887,6 +10328,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 244,
       "name": "Neonatal Jaundice",
       "expanded": false,
@@ -9962,6 +10407,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 245,
       "name": "Neonatal Seizures",
       "expanded": false,
@@ -10037,6 +10486,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 246,
       "name": "Neonatal Transport",
       "expanded": false,
@@ -10112,6 +10565,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 247,
       "name": "Post Asphyxial Management of Neonates",
       "expanded": false,
@@ -10187,6 +10644,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 248,
       "name": "Respiratory Distress in Neonates",
       "expanded": false,
@@ -10262,6 +10723,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 249,
       "name": "Neonatal Sepsis",
       "expanded": false,
@@ -10337,6 +10802,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 252,
       "name": "Breast Cancer",
       "expanded": false,
@@ -10412,6 +10881,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 253,
       "name": "Oral and Lip Cancer",
       "expanded": false,
@@ -10487,6 +10960,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 254,
       "name": "Lung Cancer",
       "expanded": false,
@@ -10562,6 +11039,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 368,
       "name": "Cataract",
       "expanded": false,
@@ -10637,6 +11118,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 369,
       "name": "Diabetic Retinopathy",
       "expanded": true,
@@ -10722,6 +11207,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 370,
       "name": "Glaucoma",
       "expanded": false,
@@ -10797,6 +11286,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 377,
       "name": "Septic arthritis",
       "expanded": false,
@@ -10872,6 +11365,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 378,
       "name": "Supracondylar fracture of Humerus in Children",
       "expanded": false,
@@ -10947,6 +11444,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 385,
       "name": "Acute Scrotum",
       "expanded": false,
@@ -11022,6 +11523,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 386,
       "name": "Hernia in children/ Congenital Hernia",
       "expanded": false,
@@ -11097,6 +11602,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 387,
       "name": "Constipation",
       "expanded": false,
@@ -11172,6 +11681,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 388,
       "name": "Empyema",
       "expanded": false,
@@ -11247,6 +11760,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 389,
       "name": "Undescended Testes",
       "expanded": false,
@@ -11322,6 +11839,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 399,
       "name": "Acute Aortic Syndrome",
       "expanded": false,
@@ -11397,6 +11918,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 400,
       "name": "Acute Limb Ischemia",
       "expanded": false,
@@ -11472,6 +11997,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 401,
       "name": "Chest Trauma",
       "expanded": false,
@@ -11547,6 +12076,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 402,
       "name": "Chronic Lower Limb Ischemia (CLLI)",
       "expanded": false,
@@ -11629,6 +12162,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 403,
       "name": "Surgical Management of Coronary Artery Disease",
       "expanded": false,
@@ -11704,6 +12241,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 409,
       "name": "Image Guided Drainage of Intra Abdominal Abscess",
       "expanded": false,
@@ -11779,6 +12320,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 410,
       "name": "Image Guided Management of Haemoptysis",
       "expanded": false,
@@ -11854,6 +12399,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 411,
       "name": "Image Guided Therapies for Primary Liver Tumors",
       "expanded": false,
@@ -11929,6 +12478,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 412,
       "name": "Image Guided Management of Obstructive Jaundice",
       "expanded": false,
@@ -12004,6 +12557,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 413,
       "name": "Image Guided Management of Stroke",
       "expanded": false,
@@ -12079,6 +12636,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 414,
       "name": "Image Guided Management of Vaginal Bleeding",
       "expanded": false,
@@ -12154,6 +12715,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 415,
       "name": "Image Guided Management of Varicose Veins (Chronic Venous Insufficiency)",
       "expanded": false,
@@ -12229,6 +12794,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 422,
       "name": "Suspected Brain Tumor",
       "expanded": false,
@@ -12304,6 +12873,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 423,
       "name": "Head Injury",
       "expanded": false,
@@ -12379,6 +12952,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 424,
       "name": "Spinal Injury",
       "expanded": false,
@@ -12454,6 +13031,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 431,
       "name": "Ankle Fractures",
       "expanded": false,
@@ -12529,6 +13110,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 432,
       "name": "Distal Femur Fractures",
       "expanded": false,
@@ -12604,6 +13189,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 433,
       "name": "Fracture Distal End Radius",
       "expanded": false,
@@ -12679,6 +13268,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 434,
       "name": "Fracture Neck of Femur",
       "expanded": false,
@@ -12754,6 +13347,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 435,
       "name": "Hip Osteoarthritis",
       "expanded": false,
@@ -12833,6 +13430,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 436,
       "name": "Intertrochanteric Femoral Fractures",
       "expanded": false,
@@ -12908,6 +13509,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 437,
       "name": "Lower Back Pain",
       "expanded": false,
@@ -12983,6 +13588,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 438,
       "name": "Neck Pain",
       "expanded": false,
@@ -13058,6 +13667,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 439,
       "name": "Open Fractures",
       "expanded": false,
@@ -13133,6 +13746,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 440,
       "name": "Osteoarthritis of Knee Joint",
       "expanded": false,
@@ -13212,6 +13829,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 441,
       "name": "Tibial Plateau Fractures",
       "expanded": false,
@@ -13287,6 +13908,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 447,
       "name": "Acute Rheumatic Fever",
       "expanded": false,
@@ -13362,6 +13987,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 448,
       "name": "Critical Heart Disease in the Newborn",
       "expanded": false,
@@ -13437,6 +14066,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 449,
       "name": "Pediatric Heart Failure",
       "expanded": false,
@@ -13512,6 +14145,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 450,
       "name": "Kawasaki Disease",
       "expanded": false,
@@ -13587,6 +14224,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 451,
       "name": "Left to Right Shunt Lesions",
       "expanded": false,
@@ -13662,6 +14303,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 452,
       "name": "Tachyarrhythmias",
       "expanded": false,
@@ -13737,6 +14382,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 501,
       "name": "Anaemia",
       "expanded": false,
@@ -13812,6 +14461,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 502,
       "name": "Obesity",
       "expanded": false,
@@ -13887,6 +14540,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 503,
       "name": "Hepatitis B",
       "expanded": false,
@@ -13962,6 +14619,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 504,
       "name": "Hepatitis C",
       "expanded": false,
@@ -14037,6 +14698,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 505,
       "name": "Rabies exposure",
       "expanded": false,
@@ -14112,6 +14777,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 506,
       "name": "Acute diarrhoeal disease",
       "expanded": false,
@@ -14187,6 +14856,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 507,
       "name": "Seasonal influenza",
       "expanded": false,
@@ -14266,6 +14939,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 508,
       "name": "Cervical cancer",
       "expanded": false,
@@ -14341,6 +15018,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 509,
       "name": "Measles",
       "expanded": false,
@@ -14416,6 +15097,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 510,
       "name": "HIV infection",
       "expanded": false,
@@ -14491,6 +15176,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 511,
       "name": "Cholera",
       "expanded": false,
@@ -14566,6 +15255,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 512,
       "name": "Leprosy",
       "expanded": false,
@@ -14641,6 +15334,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 600,
       "name": "Iron deficiency anaemia",
       "expanded": false,
@@ -14716,6 +15413,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 601,
       "name": "Vitamin B12 deficiency",
       "expanded": false,
@@ -14791,6 +15492,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 602,
       "name": "Thalassaemia",
       "expanded": false,
@@ -14866,6 +15571,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 603,
       "name": "Haemophilia",
       "expanded": false,
@@ -14941,6 +15650,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 604,
       "name": "Multiple myeloma",
       "expanded": false,
@@ -15016,6 +15729,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 605,
       "name": "Acute myeloid leukaemia",
       "expanded": false,
@@ -15091,6 +15808,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 606,
       "name": "Hodgkin lymphoma",
       "expanded": false,
@@ -15166,6 +15887,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 607,
       "name": "Deep vein thrombosis (DVT)",
       "expanded": false,
@@ -15241,6 +15966,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 608,
       "name": "Pulmonary embolism (PE)",
       "expanded": false,
@@ -15316,6 +16045,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 609,
       "name": "Infective endocarditis",
       "expanded": false,
@@ -15391,6 +16124,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 610,
       "name": "Aortic stenosis",
       "expanded": false,
@@ -15466,6 +16203,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 611,
       "name": "Mitral stenosis",
       "expanded": false,
@@ -15541,6 +16282,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 612,
       "name": "Acute pericarditis",
       "expanded": false,
@@ -15616,6 +16361,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 613,
       "name": "Community-acquired pneumonia in adults",
       "expanded": false,
@@ -15695,6 +16444,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 614,
       "name": "Pneumothorax",
       "expanded": false,
@@ -15770,6 +16523,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 615,
       "name": "Bronchiectasis",
       "expanded": false,
@@ -15845,6 +16602,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 616,
       "name": "Obstructive sleep apnoea",
       "expanded": false,
@@ -15920,6 +16681,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 617,
       "name": "Peptic ulcer disease",
       "expanded": false,
@@ -15995,6 +16760,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 618,
       "name": "Gastro-oesophageal reflux disease (GERD)",
       "expanded": false,
@@ -16073,6 +16842,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 619,
       "name": "Acute pancreatitis",
       "expanded": false,
@@ -16148,6 +16921,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 620,
       "name": "Ulcerative colitis",
       "expanded": false,
@@ -16223,6 +17000,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 621,
       "name": "Crohn disease",
       "expanded": false,
@@ -16298,6 +17079,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 622,
       "name": "Coeliac disease",
       "expanded": false,
@@ -16373,6 +17158,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 623,
       "name": "Cirrhosis",
       "expanded": false,
@@ -16448,6 +17237,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 624,
       "name": "Graves disease",
       "expanded": false,
@@ -16523,6 +17316,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 625,
       "name": "Addison disease",
       "expanded": false,
@@ -16598,6 +17395,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 626,
       "name": "Cushing syndrome",
       "expanded": false,
@@ -16673,6 +17474,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 627,
       "name": "Primary hyperparathyroidism",
       "expanded": false,
@@ -16748,6 +17553,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 628,
       "name": "Polycystic ovary syndrome (PCOS)",
       "expanded": false,
@@ -16823,6 +17632,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 629,
       "name": "Endometriosis",
       "expanded": false,
@@ -16898,6 +17711,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 630,
       "name": "Ectopic pregnancy",
       "expanded": false,
@@ -16973,6 +17790,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 631,
       "name": "Pre-eclampsia and eclampsia",
       "expanded": false,
@@ -17052,6 +17873,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 632,
       "name": "Gestational diabetes",
       "expanded": false,
@@ -17127,6 +17952,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 633,
       "name": "Placenta praevia",
       "expanded": false,
@@ -17202,6 +18031,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 634,
       "name": "Pelvic inflammatory disease",
       "expanded": false,
@@ -17277,6 +18110,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 635,
       "name": "Rheumatoid arthritis",
       "expanded": false,
@@ -17352,6 +18189,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 636,
       "name": "Systemic lupus erythematosus",
       "expanded": false,
@@ -17427,6 +18268,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 637,
       "name": "Gout",
       "expanded": false,
@@ -17502,6 +18347,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 638,
       "name": "Ankylosing spondylitis",
       "expanded": false,
@@ -17577,6 +18426,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 639,
       "name": "Myasthenia gravis",
       "expanded": false,
@@ -17652,6 +18505,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 640,
       "name": "Guillain–Barré syndrome (GBS)",
       "expanded": false,
@@ -17727,6 +18584,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 641,
       "name": "Multiple sclerosis",
       "expanded": false,
@@ -17802,6 +18663,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 642,
       "name": "Parkinson disease",
       "expanded": false,
@@ -17877,6 +18742,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 643,
       "name": "Migraine",
       "expanded": false,
@@ -17956,6 +18825,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 644,
       "name": "Bipolar disorder",
       "expanded": false,
@@ -18031,6 +18904,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 645,
       "name": "Anaphylaxis",
       "expanded": false,
@@ -18109,6 +18986,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 646,
       "name": "Bacterial meningitis",
       "expanded": false,
@@ -18184,6 +19065,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 647,
       "name": "Acute otitis media",
       "expanded": false,
@@ -18259,6 +19144,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 648,
       "name": "Congenital rubella syndrome",
       "expanded": false,
@@ -18334,6 +19223,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 649,
       "name": "Pertussis",
       "expanded": false,
@@ -18409,6 +19302,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 650,
       "name": "Folate deficiency",
       "expanded": false,
@@ -18484,6 +19381,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 651,
       "name": "Immune thrombocytopenia",
       "expanded": false,
@@ -18559,6 +19460,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 652,
       "name": "Disseminated intravascular coagulation",
       "expanded": false,
@@ -18634,6 +19539,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 653,
       "name": "Chronic myeloid leukemia",
       "expanded": false,
@@ -18709,6 +19618,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 654,
       "name": "Acute lymphoblastic leukemia",
       "expanded": false,
@@ -18784,6 +19697,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 655,
       "name": "Nephrotic syndrome",
       "expanded": false,
@@ -18859,6 +19776,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 656,
       "name": "IgA nephropathy",
       "expanded": false,
@@ -18934,6 +19855,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 657,
       "name": "Postinfectious glomerulonephritis",
       "expanded": false,
@@ -19009,6 +19934,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 658,
       "name": "Renal cell carcinoma",
       "expanded": false,
@@ -19084,6 +20013,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 659,
       "name": "Benign prostatic hyperplasia",
       "expanded": false,
@@ -19159,6 +20092,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 660,
       "name": "Prostate cancer",
       "expanded": false,
@@ -19234,6 +20171,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 661,
       "name": "Colorectal cancer",
       "expanded": false,
@@ -19309,6 +20250,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 662,
       "name": "Gastric cancer",
       "expanded": false,
@@ -19384,6 +20329,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 663,
       "name": "Wilson disease",
       "expanded": false,
@@ -19459,6 +20408,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 664,
       "name": "Hemochromatosis",
       "expanded": false,
@@ -19534,6 +20487,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 665,
       "name": "Central diabetes insipidus (AVP deficiency)",
       "expanded": false,
@@ -19609,6 +20566,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 666,
       "name": "SIADH",
       "expanded": false,
@@ -19684,6 +20645,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 667,
       "name": "Pheochromocytoma",
       "expanded": false,
@@ -19759,6 +20724,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 668,
       "name": "Osteosarcoma",
       "expanded": false,
@@ -19834,6 +20803,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 669,
       "name": "Ewing sarcoma",
       "expanded": false,
@@ -19909,6 +20882,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 670,
       "name": "Retinoblastoma",
       "expanded": false,
@@ -19984,6 +20961,53 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "3.Incubation period": [
+            1
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "5.Diagnostic approach": [
+            3
+          ],
+          "6.Common differential diagnoses": [
+            4
+          ],
+          "8.Management algorithm": [
+            5
+          ],
+          "8.Supportive management": [
+            6
+          ],
+          "9.Contraindications": [
+            7
+          ],
+          "9.Hepatic dose adjustment": [
+            8
+          ],
+          "4.Drug history": [
+            9
+          ],
+          "3.Red flags": [
+            10
+          ],
+          "14.Prognosis": [
+            11
+          ],
+          "11.Follow-up instructions": [
+            12
+          ],
+          "18.Clinical limitations": [
+            13
+          ]
+        },
+        "unmapped": 296
+      },
       "id": 0,
       "name": "Dengue",
       "expanded": true,
@@ -20081,6 +21105,53 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "4.Travel and exposure history": [
+            1
+          ],
+          "2.Pathogenesis": [
+            2
+          ],
+          "5.Initial investigation": [
+            3
+          ],
+          "6.Clinical differentiation": [
+            4
+          ],
+          "8.Emergency management": [
+            5
+          ],
+          "18.Indian guidelines": [
+            6
+          ],
+          "9.Adverse effects": [
+            7
+          ],
+          "9.Pediatric dosage": [
+            8
+          ],
+          "9.Drug interactions": [
+            9
+          ],
+          "12.Life-threatening complications": [
+            10
+          ],
+          "1.Natural history": [
+            11
+          ],
+          "11.Follow-up instructions": [
+            12
+          ],
+          "18.Clinical limitations": [
+            13
+          ]
+        },
+        "unmapped": 296
+      },
       "id": 1,
       "name": "Malaria",
       "expanded": true,
@@ -20176,81 +21247,319 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "3.Incubation period": [
+            0
+          ],
+          "4.Travel and exposure history": [
+            0
+          ],
+          "2.Pathophysiology": [
+            1
+          ],
+          "3.Disease progression": [
+            1
+          ],
+          "4.History of presenting illness": [
+            2
+          ],
+          "4.Systemic examination": [
+            2
+          ],
+          "16.Orthopedics": [
+            2
+          ],
+          "1.Disease staging": [
+            3
+          ],
+          "1.Predisposing factors": [
+            3
+          ],
+          "7.Risk stratification": [
+            3
+          ],
+          "5.Initial investigation": [
+            4
+          ],
+          "5.Microbiological investigations": [
+            4
+          ],
+          "5.Serology": [
+            5
+          ],
+          "5.Confirmatory test": [
+            5
+          ],
+          "18.Indian guidelines": [
+            6,
+            18
+          ],
+          "6.Laboratory differentiation": [
+            7
+          ],
+          "6.Dangerous differential diagnoses": [
+            7
+          ],
+          "6.Clinical differentiation": [
+            7
+          ],
+          "8.Supportive management": [
+            8
+          ],
+          "11.Referral criteria": [
+            8
+          ],
+          "16.Obstetrics and Gynaecology": [
+            8
+          ],
+          "9.Adult dosage": [
+            9
+          ],
+          "9.Maximum dose": [
+            9
+          ],
+          "9.Frequency": [
+            9
+          ],
+          "9.Patient counselling": [
+            9
+          ],
+          "9.Contraindications": [
+            10
+          ],
+          "9.Toxicity": [
+            10
+          ],
+          "9.Discontinuation criteria": [
+            10
+          ],
+          "9.Hepatic dose adjustment": [
+            11
+          ],
+          "18.Clinical limitations": [
+            11,
+            18
+          ],
+          "9.Drug interactions": [
+            12
+          ],
+          "4.Drug history": [
+            12
+          ],
+          "18.International guidelines": [
+            13
+          ],
+          "15.Important exceptions": [
+            13
+          ],
+          "12.Systemic complications": [
+            14
+          ],
+          "3.Red flags": [
+            14
+          ],
+          "16.Ophthalmology": [
+            14
+          ],
+          "14.Prognosis": [
+            15
+          ],
+          "12.Long-term sequelae": [
+            15
+          ],
+          "14.Rehabilitation": [
+            16
+          ],
+          "14.Monitoring targets": [
+            16
+          ],
+          "8.Chronic disease management": [
+            16
+          ],
+          "15.Practice MCQs": [
+            17
+          ],
+          "15.Common examination traps": [
+            17
+          ]
+        },
+        "unmapped": 265
+      },
       "id": 2,
       "name": "Chikungunya",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "A fever that can outlast its acute phase as joint disease"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Examine function as well as pain",
+            "Phase and host risk"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why fever and disability follow different timelines"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Interpretation and repeat testing",
+            "Reassess after the acute phase",
+            "Which specimen today?",
+            "India • when to consider serology",
+            "Original MCQ - choose the window"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Dengue changes immediate decisions"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Supportive care during the febrile phase",
+            "Read the NSAID recommendation carefully"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Adult analgesia and duplicate products"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "When to withhold or reconsider"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Limits of the adult dose"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Check anticoagulation"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Look beyond the joints"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Persistent stiffness is a separate outcome"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Reassess after the acute phase"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Scope of this chapter",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Etiology": [
+            0
+          ],
+          "3.Incubation period": [
+            1
+          ],
+          "3.Red flags": [
+            2
+          ],
+          "2.Microscopic pathology": [
+            3
+          ],
+          "5.Initial investigation": [
+            4
+          ],
+          "5.Sensitivity and specificity": [
+            4
+          ],
+          "5.Serology": [
+            5
+          ],
+          "6.Common differential diagnoses": [
+            6
+          ],
+          "9.Adult dosage": [
+            7
+          ],
+          "18.Guideline comparison": [
+            8
+          ],
+          "8.Treatment de-escalation": [
+            9
+          ],
+          "2.Microbiology": [
+            10
+          ],
+          "9.Mechanism of action": [
+            11
+          ],
+          "9.Contraindications": [
+            12
+          ],
+          "9.Renal dose adjustment": [
+            13
+          ],
+          "9.Drug interactions": [
+            14
+          ],
+          "12.Acute complications": [
+            15
+          ],
+          "8.Treatment failure": [
+            16
+          ],
+          "14.Recurrence risk": [
+            17
+          ],
+          "15.Practice MCQs": [
+            18
+          ],
+          "18.Clinical limitations": [
+            19
+          ]
+        },
+        "unmapped": 288
+      },
       "id": 3,
       "name": "Enteric fever",
       "expanded": true,
@@ -20352,156 +21661,503 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Risk factors": [
+            0
+          ],
+          "4.Travel and exposure history": [
+            0
+          ],
+          "16.Microbiology": [
+            0
+          ],
+          "2.Pathogenesis": [
+            1
+          ],
+          "3.Disease progression": [
+            1
+          ],
+          "5.Microbiological investigations": [
+            1,
+            4
+          ],
+          "3.Incubation period": [
+            2
+          ],
+          "3.Classical presentation": [
+            2
+          ],
+          "4.Systemic examination": [
+            2
+          ],
+          "3.Red flags": [
+            3
+          ],
+          "15.Eponyms": [
+            3
+          ],
+          "11.Emergency recognition": [
+            3
+          ],
+          "5.Initial investigation": [
+            4
+          ],
+          "5.Serology": [
+            5
+          ],
+          "5.Confirmatory test": [
+            5
+          ],
+          "18.Indian guidelines": [
+            6
+          ],
+          "6.Clinical differentiation": [
+            7
+          ],
+          "6.Diagnostic pitfalls": [
+            7
+          ],
+          "8.Empirical treatment": [
+            8
+          ],
+          "9.Adult dosage": [
+            8
+          ],
+          "9.Duration of treatment": [
+            8
+          ],
+          "18.Guideline comparison": [
+            8
+          ],
+          "8.Treatment escalation": [
+            9
+          ],
+          "11.Admission criteria": [
+            9
+          ],
+          "11.Ward management": [
+            9
+          ],
+          "9.Mechanism of action": [
+            10
+          ],
+          "9.Patient counselling": [
+            10
+          ],
+          "9.Contraindications": [
+            11
+          ],
+          "18.Clinical limitations": [
+            11,
+            18
+          ],
+          "9.Pharmacokinetics": [
+            12
+          ],
+          "11.Referral criteria": [
+            12
+          ],
+          "4.Drug history": [
+            13
+          ],
+          "9.Drug interactions": [
+            13
+          ],
+          "12.Treatment-related complications": [
+            14
+          ],
+          "15.Classical associations": [
+            14
+          ],
+          "14.Mortality": [
+            15
+          ],
+          "14.Poor prognostic factors": [
+            15
+          ],
+          "14.Primary prevention": [
+            16
+          ],
+          "14.Return precautions": [
+            16
+          ],
+          "16.PSM": [
+            16
+          ],
+          "15.Practice MCQs": [
+            17
+          ],
+          "15.Clinical case scenarios": [
+            17
+          ]
+        },
+        "unmapped": 267
+      },
       "id": 4,
       "name": "Leptospirosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "From animal reservoirs to human disease"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "The bedside pattern",
+            "Recognise severe disease early"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Two phases explain the tests"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Two phases explain the tests",
+            "Interpretation and repeat testing",
+            "Which specimen today?",
+            "India • when to consider serology",
+            "Original MCQ - day nine"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Fever after heavy rain"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Early treatment for mild disease",
+            "When oral therapy is insufficient"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Counselling for oral doxycycline"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Check the host before prescribing"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Renal failure changes the clinical setting"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Medication reconciliation"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Fever after the first antibiotic dose"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Read the denominator"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "After the flood"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Evidence limits",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Etiology": [
+            0
+          ],
+          "3.Incubation period": [
+            0
+          ],
+          "4.Travel and exposure history": [
+            0
+          ],
+          "16.Microbiology": [
+            0
+          ],
+          "2.Pathogenesis": [
+            1
+          ],
+          "2.Pathophysiology": [
+            1
+          ],
+          "2.Mechanism of complications": [
+            1
+          ],
+          "16.Pathology": [
+            1
+          ],
+          "4.Systemic examination": [
+            2
+          ],
+          "4.Positive findings": [
+            2
+          ],
+          "4.Relevant negative findings": [
+            2
+          ],
+          "16.Dermatology": [
+            2
+          ],
+          "5.Laboratory interpretation": [
+            3
+          ],
+          "5.Gold standard investigation": [
+            3
+          ],
+          "3.Red flags": [
+            3
+          ],
+          "5.Initial investigation": [
+            4
+          ],
+          "5.Microbiological investigations": [
+            4
+          ],
+          "5.Serology": [
+            5
+          ],
+          "5.Confirmatory test": [
+            5
+          ],
+          "18.Indian guidelines": [
+            6
+          ],
+          "6.Clinical differentiation": [
+            7
+          ],
+          "6.Diagnostic pitfalls": [
+            7
+          ],
+          "8.First-line treatment": [
+            8
+          ],
+          "8.Treatment endpoints": [
+            8
+          ],
+          "9.Adult dosage": [
+            8
+          ],
+          "9.Duration of treatment": [
+            8
+          ],
+          "18.Guideline comparison": [
+            8
+          ],
+          "8.Treatment escalation": [
+            9
+          ],
+          "18.Landmark clinical trials": [
+            9
+          ],
+          "11.Emergency recognition": [
+            9
+          ],
+          "9.Drug class": [
+            10
+          ],
+          "9.Mechanism of action": [
+            10
+          ],
+          "9.Patient counselling": [
+            10
+          ],
+          "9.Contraindications": [
+            11
+          ],
+          "9.Pregnancy considerations": [
+            11
+          ],
+          "16.Obstetrics and Gynaecology": [
+            11
+          ],
+          "9.Half-life": [
+            12
+          ],
+          "9.Pharmacokinetics": [
+            12
+          ],
+          "9.Drug interactions": [
+            13
+          ],
+          "4.Drug history": [
+            13
+          ],
+          "12.Life-threatening complications": [
+            14
+          ],
+          "11.Referral criteria": [
+            14
+          ],
+          "1.Natural history": [
+            15
+          ],
+          "14.Prognosis": [
+            15
+          ],
+          "14.Return precautions": [
+            16
+          ],
+          "11.Follow-up instructions": [
+            16
+          ],
+          "15.Practice MCQs": [
+            17
+          ],
+          "15.Common examination traps": [
+            17
+          ],
+          "18.Clinical limitations": [
+            18
+          ]
+        },
+        "unmapped": 260
+      },
       "id": 5,
       "name": "Scrub typhus",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "From exposure to fever"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Search for an eschar with consent"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why a small skin lesion matters",
+            "Why the route matters",
+            "Why an apparently correct dose may fail"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Interpretation and repeat testing",
+            "Low platelets are not a diagnosis",
+            "Separate disease clues from danger signals",
+            "Which specimen today?",
+            "India • when to consider serology",
+            "Original MCQ - early negative serology"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Low platelets are not a diagnosis"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Suspected uncomplicated infection in an adult",
+            "Severe infection and the INTREST trial"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why the route matters"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Allergy and pregnancy"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Interpreting impaired renal clearance"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why an apparently correct dose may fail"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "New breathlessness after a week"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "What recovery should mean"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Safety net after discharge"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Scope of this review",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 6,
       "name": "Tuberculosis",
       "expanded": false,
@@ -20577,6 +22233,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1000,
       "name": "Hepatitis A",
       "expanded": false,
@@ -20652,6 +22312,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1001,
       "name": "Hepatitis E",
       "expanded": false,
@@ -20727,6 +22391,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1002,
       "name": "Amoebiasis",
       "expanded": false,
@@ -20802,6 +22470,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1003,
       "name": "Giardiasis",
       "expanded": false,
@@ -20877,6 +22549,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1004,
       "name": "Ascariasis",
       "expanded": false,
@@ -20952,6 +22628,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1005,
       "name": "Hookworm infection",
       "expanded": false,
@@ -21027,6 +22707,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1006,
       "name": "Strongyloidiasis",
       "expanded": false,
@@ -21102,6 +22786,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1007,
       "name": "Enterobiasis",
       "expanded": false,
@@ -21177,6 +22865,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1008,
       "name": "Neurocysticercosis",
       "expanded": false,
@@ -21252,6 +22944,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1009,
       "name": "Hydatid disease",
       "expanded": false,
@@ -21327,6 +23023,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1010,
       "name": "Visceral leishmaniasis",
       "expanded": false,
@@ -21402,6 +23102,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1011,
       "name": "Lymphatic filariasis",
       "expanded": false,
@@ -21477,6 +23181,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1012,
       "name": "Japanese encephalitis",
       "expanded": false,
@@ -21552,6 +23260,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1013,
       "name": "West Nile fever",
       "expanded": false,
@@ -21627,6 +23339,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1014,
       "name": "Zika virus infection",
       "expanded": false,
@@ -21702,6 +23418,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1015,
       "name": "Tetanus",
       "expanded": false,
@@ -21777,6 +23497,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1016,
       "name": "Diphtheria",
       "expanded": false,
@@ -21852,6 +23576,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1017,
       "name": "Mumps",
       "expanded": false,
@@ -21927,6 +23655,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1018,
       "name": "Chickenpox",
       "expanded": false,
@@ -22002,6 +23734,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1019,
       "name": "COVID-19",
       "expanded": false,
@@ -22077,6 +23813,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1020,
       "name": "Rotavirus enteritis",
       "expanded": false,
@@ -22152,6 +23892,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1021,
       "name": "Shigellosis",
       "expanded": false,
@@ -22227,6 +23971,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1022,
       "name": "Nontyphoidal salmonellosis",
       "expanded": false,
@@ -22302,6 +24050,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1023,
       "name": "Campylobacter enteritis",
       "expanded": false,
@@ -22377,6 +24129,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1024,
       "name": "Clostridioides difficile infection",
       "expanded": false,
@@ -22452,6 +24208,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1025,
       "name": "Brucellosis",
       "expanded": false,
@@ -22527,6 +24287,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1026,
       "name": "Melioidosis",
       "expanded": false,
@@ -22602,6 +24366,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1027,
       "name": "Chancroid",
       "expanded": false,
@@ -22677,6 +24445,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1028,
       "name": "Syphilis",
       "expanded": false,
@@ -22752,6 +24524,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1029,
       "name": "Gonorrhoea",
       "expanded": false,
@@ -22827,6 +24603,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1030,
       "name": "Hypertrophic cardiomyopathy",
       "expanded": false,
@@ -22902,6 +24682,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1031,
       "name": "Dilated cardiomyopathy",
       "expanded": false,
@@ -22977,6 +24761,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1032,
       "name": "Restrictive cardiomyopathy",
       "expanded": false,
@@ -23052,6 +24840,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1033,
       "name": "Myocarditis",
       "expanded": false,
@@ -23127,6 +24919,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1034,
       "name": "Cardiac tamponade",
       "expanded": false,
@@ -23202,6 +24998,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1035,
       "name": "Constrictive pericarditis",
       "expanded": false,
@@ -23277,6 +25077,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1036,
       "name": "Mitral regurgitation",
       "expanded": false,
@@ -23352,6 +25156,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1037,
       "name": "Aortic regurgitation",
       "expanded": false,
@@ -23427,6 +25235,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1038,
       "name": "Tricuspid regurgitation",
       "expanded": false,
@@ -23502,6 +25314,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1039,
       "name": "Mitral valve prolapse",
       "expanded": false,
@@ -23577,6 +25393,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1040,
       "name": "Atrial flutter",
       "expanded": false,
@@ -23652,6 +25472,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1041,
       "name": "AV nodal reentrant tachycardia",
       "expanded": false,
@@ -23727,6 +25551,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1042,
       "name": "Wolff Parkinson White syndrome",
       "expanded": false,
@@ -23802,6 +25630,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1043,
       "name": "Ventricular tachycardia",
       "expanded": false,
@@ -23877,6 +25709,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1044,
       "name": "Ventricular fibrillation",
       "expanded": false,
@@ -23955,6 +25791,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1045,
       "name": "Long QT syndrome",
       "expanded": false,
@@ -24030,6 +25870,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1046,
       "name": "Brugada syndrome",
       "expanded": false,
@@ -24105,6 +25949,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1047,
       "name": "Sick sinus syndrome",
       "expanded": false,
@@ -24183,6 +26031,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1048,
       "name": "Complete heart block",
       "expanded": false,
@@ -24261,6 +26113,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1049,
       "name": "Hypertensive emergency",
       "expanded": false,
@@ -24336,6 +26192,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1050,
       "name": "Acute respiratory distress syndrome",
       "expanded": false,
@@ -24411,6 +26271,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1051,
       "name": "Aspiration pneumonia",
       "expanded": false,
@@ -24486,6 +26350,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1052,
       "name": "Lung abscess",
       "expanded": false,
@@ -24561,6 +26429,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1053,
       "name": "Pleural effusion",
       "expanded": false,
@@ -24636,6 +26508,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1054,
       "name": "Idiopathic pulmonary fibrosis",
       "expanded": false,
@@ -24711,6 +26587,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1055,
       "name": "Sarcoidosis",
       "expanded": false,
@@ -24786,6 +26666,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1056,
       "name": "Silicosis",
       "expanded": false,
@@ -24861,6 +26745,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1057,
       "name": "Asbestosis",
       "expanded": false,
@@ -24936,6 +26824,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1058,
       "name": "Hypersensitivity pneumonitis",
       "expanded": false,
@@ -25011,6 +26903,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1059,
       "name": "Pulmonary hypertension",
       "expanded": false,
@@ -25086,6 +26982,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1060,
       "name": "Cor pulmonale",
       "expanded": false,
@@ -25161,6 +27061,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1061,
       "name": "Acute bronchitis",
       "expanded": false,
@@ -25236,6 +27140,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1062,
       "name": "Allergic bronchopulmonary aspergillosis",
       "expanded": false,
@@ -25311,6 +27219,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1063,
       "name": "Pneumocystis pneumonia",
       "expanded": false,
@@ -25386,6 +27298,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1064,
       "name": "Obesity hypoventilation syndrome",
       "expanded": false,
@@ -25461,6 +27377,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1065,
       "name": "Achalasia",
       "expanded": false,
@@ -25536,6 +27456,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1066,
       "name": "Barrett oesophagus",
       "expanded": false,
@@ -25614,6 +27538,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1067,
       "name": "Oesophageal cancer",
       "expanded": false,
@@ -25689,6 +27617,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1068,
       "name": "Mallory Weiss syndrome",
       "expanded": false,
@@ -25764,6 +27696,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1069,
       "name": "Oesophageal rupture",
       "expanded": false,
@@ -25839,6 +27775,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1070,
       "name": "Eosinophilic oesophagitis",
       "expanded": false,
@@ -25914,6 +27854,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1071,
       "name": "Gastritis",
       "expanded": false,
@@ -25989,6 +27933,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1072,
       "name": "Helicobacter pylori infection",
       "expanded": false,
@@ -26064,6 +28012,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1073,
       "name": "Gastroparesis",
       "expanded": false,
@@ -26139,6 +28091,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1074,
       "name": "Norovirus gastroenteritis",
       "expanded": false,
@@ -26214,6 +28170,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1075,
       "name": "Lactose intolerance",
       "expanded": false,
@@ -26289,6 +28249,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1076,
       "name": "Irritable bowel syndrome",
       "expanded": false,
@@ -26364,6 +28328,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1077,
       "name": "Diverticulitis",
       "expanded": false,
@@ -26439,6 +28407,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1078,
       "name": "Small bowel obstruction",
       "expanded": false,
@@ -26514,6 +28486,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1079,
       "name": "Ileus",
       "expanded": false,
@@ -26589,6 +28565,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1080,
       "name": "Sigmoid volvulus",
       "expanded": false,
@@ -26664,6 +28644,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1081,
       "name": "Acute mesenteric ischaemia",
       "expanded": false,
@@ -26739,6 +28723,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1082,
       "name": "Haemorrhoids",
       "expanded": false,
@@ -26814,6 +28802,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1083,
       "name": "Anal fissure",
       "expanded": false,
@@ -26889,6 +28881,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1084,
       "name": "Anorectal abscess",
       "expanded": false,
@@ -26964,6 +28960,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1085,
       "name": "Anal fistula",
       "expanded": false,
@@ -27039,6 +29039,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1086,
       "name": "Rectal prolapse",
       "expanded": false,
@@ -27114,6 +29118,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1087,
       "name": "Acute cholecystitis",
       "expanded": false,
@@ -27189,6 +29197,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1088,
       "name": "Acute cholangitis",
       "expanded": false,
@@ -27264,6 +29276,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1089,
       "name": "Chronic pancreatitis",
       "expanded": false,
@@ -27339,6 +29355,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1090,
       "name": "Pancreatic cancer",
       "expanded": false,
@@ -27414,6 +29434,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1091,
       "name": "Alcohol associated hepatitis",
       "expanded": false,
@@ -27489,6 +29513,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1092,
       "name": "Metabolic dysfunction-associated steatotic liver disease",
       "expanded": false,
@@ -27564,6 +29592,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1093,
       "name": "Hepatic encephalopathy",
       "expanded": false,
@@ -27639,6 +29671,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1094,
       "name": "Spontaneous bacterial peritonitis",
       "expanded": false,
@@ -27714,6 +29750,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1095,
       "name": "Pyelonephritis",
       "expanded": false,
@@ -27789,6 +29829,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1096,
       "name": "Acute cystitis",
       "expanded": false,
@@ -27868,6 +29912,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1097,
       "name": "Acute bacterial prostatitis",
       "expanded": false,
@@ -27943,6 +29991,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1098,
       "name": "Urethritis",
       "expanded": false,
@@ -28022,6 +30074,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1099,
       "name": "Epididymitis",
       "expanded": false,
@@ -28097,6 +30153,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1100,
       "name": "Varicocele",
       "expanded": false,
@@ -28172,6 +30232,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1101,
       "name": "Hydrocele",
       "expanded": false,
@@ -28247,6 +30311,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1102,
       "name": "Testicular cancer",
       "expanded": false,
@@ -28322,6 +30390,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1103,
       "name": "Bladder cancer",
       "expanded": false,
@@ -28397,6 +30469,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1104,
       "name": "Urethral stricture",
       "expanded": false,
@@ -28472,6 +30548,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1105,
       "name": "Polycystic kidney disease",
       "expanded": false,
@@ -28547,6 +30627,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1106,
       "name": "Minimal change disease",
       "expanded": false,
@@ -28622,6 +30706,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1107,
       "name": "Focal segmental glomerulosclerosis",
       "expanded": false,
@@ -28697,6 +30785,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1108,
       "name": "Membranous nephropathy",
       "expanded": false,
@@ -28772,6 +30864,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1109,
       "name": "Acute tubular necrosis",
       "expanded": false,
@@ -28847,6 +30943,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1110,
       "name": "Acute interstitial nephritis",
       "expanded": false,
@@ -28922,6 +31022,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1111,
       "name": "Renal tubular acidosis",
       "expanded": false,
@@ -28997,6 +31101,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1112,
       "name": "Renal artery stenosis",
       "expanded": false,
@@ -29072,6 +31180,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1113,
       "name": "Diabetic kidney disease",
       "expanded": true,
@@ -29178,6 +31290,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1114,
       "name": "Rhabdomyolysis",
       "expanded": false,
@@ -29253,6 +31369,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1115,
       "name": "Hyperosmolar hyperglycaemic state",
       "expanded": true,
@@ -29337,6 +31457,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1116,
       "name": "Hypoglycaemia",
       "expanded": true,
@@ -29425,6 +31549,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1117,
       "name": "Diabetic neuropathy",
       "expanded": true,
@@ -29512,6 +31640,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1118,
       "name": "Metabolic syndrome",
       "expanded": false,
@@ -29587,6 +31719,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1119,
       "name": "Hypertriglyceridaemia",
       "expanded": false,
@@ -29666,6 +31802,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1120,
       "name": "Familial hypercholesterolaemia",
       "expanded": false,
@@ -29745,6 +31885,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1121,
       "name": "Thyroid storm",
       "expanded": false,
@@ -29820,6 +31964,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1122,
       "name": "Myxoedema coma",
       "expanded": false,
@@ -29895,6 +32043,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1123,
       "name": "Hashimoto thyroiditis",
       "expanded": false,
@@ -29974,6 +32126,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1124,
       "name": "Subacute thyroiditis",
       "expanded": false,
@@ -30049,6 +32205,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1125,
       "name": "Papillary thyroid cancer",
       "expanded": false,
@@ -30124,6 +32284,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1126,
       "name": "Medullary thyroid cancer",
       "expanded": false,
@@ -30199,6 +32363,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1127,
       "name": "Hypoparathyroidism",
       "expanded": false,
@@ -30274,6 +32442,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1128,
       "name": "Osteoporosis",
       "expanded": false,
@@ -30349,6 +32521,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1129,
       "name": "Osteomalacia",
       "expanded": false,
@@ -30424,6 +32600,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1130,
       "name": "Acromegaly",
       "expanded": false,
@@ -30499,6 +32679,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1131,
       "name": "Prolactinoma",
       "expanded": false,
@@ -30574,6 +32758,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1132,
       "name": "Hypopituitarism",
       "expanded": false,
@@ -30649,6 +32837,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1133,
       "name": "Primary aldosteronism",
       "expanded": false,
@@ -30724,6 +32916,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1134,
       "name": "Congenital adrenal hyperplasia",
       "expanded": false,
@@ -30799,6 +32995,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1135,
       "name": "Subarachnoid haemorrhage",
       "expanded": false,
@@ -30874,6 +33074,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1136,
       "name": "Intracerebral haemorrhage",
       "expanded": false,
@@ -30949,6 +33153,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1137,
       "name": "Subdural haematoma",
       "expanded": false,
@@ -31024,6 +33232,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1138,
       "name": "Epidural haematoma",
       "expanded": false,
@@ -31099,6 +33311,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1139,
       "name": "Transient ischaemic attack",
       "expanded": false,
@@ -31174,6 +33390,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1140,
       "name": "Cerebral venous thrombosis",
       "expanded": false,
@@ -31249,6 +33469,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1141,
       "name": "Brain abscess",
       "expanded": false,
@@ -31324,6 +33548,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1142,
       "name": "Herpes simplex encephalitis",
       "expanded": false,
@@ -31399,6 +33627,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1143,
       "name": "Neuroleptic malignant syndrome",
       "expanded": false,
@@ -31474,6 +33706,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1144,
       "name": "Status epilepticus",
       "expanded": false,
@@ -31549,6 +33785,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1145,
       "name": "Absence epilepsy",
       "expanded": false,
@@ -31624,6 +33864,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1146,
       "name": "Tension type headache",
       "expanded": false,
@@ -31699,6 +33943,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1147,
       "name": "Cluster headache",
       "expanded": false,
@@ -31774,6 +34022,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1148,
       "name": "Trigeminal neuralgia",
       "expanded": false,
@@ -31849,6 +34101,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1149,
       "name": "Bell palsy",
       "expanded": false,
@@ -31924,6 +34180,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1150,
       "name": "Carpal tunnel syndrome",
       "expanded": false,
@@ -31999,6 +34259,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1151,
       "name": "Amyotrophic lateral sclerosis",
       "expanded": false,
@@ -32074,6 +34338,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1152,
       "name": "Essential tremor",
       "expanded": false,
@@ -32149,6 +34417,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1153,
       "name": "Huntington disease",
       "expanded": false,
@@ -32224,6 +34496,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1154,
       "name": "Alzheimer disease",
       "expanded": false,
@@ -32299,6 +34575,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1155,
       "name": "Vascular dementia",
       "expanded": false,
@@ -32374,6 +34654,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1156,
       "name": "Lewy body dementia",
       "expanded": false,
@@ -32449,6 +34733,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1157,
       "name": "Normal pressure hydrocephalus",
       "expanded": false,
@@ -32524,6 +34812,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1158,
       "name": "Delirium",
       "expanded": false,
@@ -32599,6 +34891,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1159,
       "name": "Wernicke encephalopathy",
       "expanded": false,
@@ -32674,6 +34970,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1160,
       "name": "Aplastic anaemia",
       "expanded": false,
@@ -32749,6 +35049,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1161,
       "name": "Autoimmune haemolytic anaemia",
       "expanded": false,
@@ -32824,6 +35128,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1162,
       "name": "Hereditary spherocytosis",
       "expanded": false,
@@ -32899,6 +35207,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1163,
       "name": "G6PD deficiency",
       "expanded": false,
@@ -32974,6 +35286,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1164,
       "name": "Von Willebrand disease",
       "expanded": false,
@@ -33049,6 +35365,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1165,
       "name": "Thrombotic thrombocytopenic purpura",
       "expanded": false,
@@ -33124,6 +35444,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1166,
       "name": "Haemolytic uraemic syndrome",
       "expanded": false,
@@ -33199,6 +35523,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1167,
       "name": "Heparin induced thrombocytopenia",
       "expanded": false,
@@ -33274,6 +35602,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1168,
       "name": "Polycythaemia vera",
       "expanded": false,
@@ -33349,6 +35681,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1169,
       "name": "Essential thrombocythaemia",
       "expanded": false,
@@ -33424,6 +35760,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1170,
       "name": "Myelofibrosis",
       "expanded": false,
@@ -33499,6 +35839,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1171,
       "name": "Chronic lymphocytic leukaemia",
       "expanded": false,
@@ -33574,6 +35918,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1172,
       "name": "Non Hodgkin lymphoma",
       "expanded": false,
@@ -33649,6 +35997,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1173,
       "name": "Tumour lysis syndrome",
       "expanded": false,
@@ -33724,6 +36076,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1174,
       "name": "Febrile neutropenia",
       "expanded": false,
@@ -33799,6 +36155,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1175,
       "name": "Bronchiolitis",
       "expanded": false,
@@ -33874,6 +36234,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1176,
       "name": "Croup",
       "expanded": false,
@@ -33949,6 +36313,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1177,
       "name": "Epiglottitis",
       "expanded": false,
@@ -34024,6 +36392,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1178,
       "name": "Cystic fibrosis",
       "expanded": false,
@@ -34099,6 +36471,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1179,
       "name": "Neonatal respiratory distress syndrome",
       "expanded": false,
@@ -34174,6 +36550,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1180,
       "name": "Transient tachypnoea of newborn",
       "expanded": false,
@@ -34249,6 +36629,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1181,
       "name": "Meconium aspiration syndrome",
       "expanded": false,
@@ -34324,6 +36708,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1182,
       "name": "Necrotising enterocolitis",
       "expanded": false,
@@ -34399,6 +36787,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1183,
       "name": "Pyloric stenosis",
       "expanded": false,
@@ -34474,6 +36866,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1184,
       "name": "Intussusception",
       "expanded": false,
@@ -34549,6 +36945,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1185,
       "name": "Hirschsprung disease",
       "expanded": false,
@@ -34624,6 +37024,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1186,
       "name": "Biliary atresia",
       "expanded": false,
@@ -34699,6 +37103,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1187,
       "name": "Infantile colic",
       "expanded": false,
@@ -34774,6 +37182,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1188,
       "name": "Rickets",
       "expanded": false,
@@ -34849,6 +37261,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1189,
       "name": "Scurvy",
       "expanded": false,
@@ -34924,6 +37340,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1190,
       "name": "Vitamin A deficiency",
       "expanded": false,
@@ -34999,6 +37419,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1191,
       "name": "Cerebral palsy",
       "expanded": false,
@@ -35074,6 +37498,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1192,
       "name": "Febrile seizures",
       "expanded": false,
@@ -35149,6 +37577,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1193,
       "name": "Down syndrome",
       "expanded": false,
@@ -35224,6 +37656,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1194,
       "name": "Turner syndrome",
       "expanded": false,
@@ -35299,6 +37735,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1195,
       "name": "Tetralogy of Fallot",
       "expanded": false,
@@ -35374,6 +37814,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1196,
       "name": "Ventricular septal defect",
       "expanded": false,
@@ -35449,6 +37893,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1197,
       "name": "Atrial septal defect",
       "expanded": false,
@@ -35524,6 +37972,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1198,
       "name": "Patent ductus arteriosus",
       "expanded": false,
@@ -35599,6 +38051,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1199,
       "name": "Coarctation of aorta",
       "expanded": false,
@@ -35674,6 +38130,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1200,
       "name": "Spontaneous abortion",
       "expanded": false,
@@ -35749,6 +38209,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1201,
       "name": "Septic abortion",
       "expanded": false,
@@ -35824,6 +38288,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1202,
       "name": "Hydatidiform mole",
       "expanded": false,
@@ -35899,6 +38367,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1203,
       "name": "Hyperemesis gravidarum",
       "expanded": false,
@@ -35974,6 +38446,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1204,
       "name": "Placental abruption",
       "expanded": false,
@@ -36049,6 +38525,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1205,
       "name": "HELLP syndrome",
       "expanded": false,
@@ -36128,6 +38608,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1206,
       "name": "Acute fatty liver of pregnancy",
       "expanded": false,
@@ -36203,6 +38687,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1207,
       "name": "Preterm labour",
       "expanded": false,
@@ -36278,6 +38766,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1208,
       "name": "Prelabour rupture of membranes",
       "expanded": false,
@@ -36353,6 +38845,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1209,
       "name": "Chorioamnionitis",
       "expanded": false,
@@ -36428,6 +38924,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1210,
       "name": "Postpartum endometritis",
       "expanded": false,
@@ -36503,6 +39003,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1211,
       "name": "Mastitis",
       "expanded": false,
@@ -36578,6 +39082,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1212,
       "name": "Bacterial vaginosis",
       "expanded": false,
@@ -36653,6 +39161,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1213,
       "name": "Vulvovaginal candidiasis",
       "expanded": false,
@@ -36728,6 +39240,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1214,
       "name": "Trichomoniasis",
       "expanded": false,
@@ -36803,6 +39319,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1215,
       "name": "Genital herpes",
       "expanded": false,
@@ -36878,6 +39398,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1216,
       "name": "Chlamydial infection",
       "expanded": false,
@@ -36957,6 +39481,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1217,
       "name": "Bartholin abscess",
       "expanded": false,
@@ -37032,6 +39560,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1218,
       "name": "Adenomyosis",
       "expanded": false,
@@ -37107,6 +39639,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1219,
       "name": "Ovarian torsion",
       "expanded": false,
@@ -37182,6 +39718,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1220,
       "name": "Ovarian cysts",
       "expanded": false,
@@ -37257,6 +39797,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1221,
       "name": "Ovarian cancer",
       "expanded": false,
@@ -37332,6 +39876,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1222,
       "name": "Endometrial cancer",
       "expanded": false,
@@ -37407,6 +39955,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1223,
       "name": "Uterine prolapse",
       "expanded": false,
@@ -37482,6 +40034,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1224,
       "name": "Stress urinary incontinence",
       "expanded": false,
@@ -37557,6 +40113,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1225,
       "name": "Impetigo",
       "expanded": false,
@@ -37632,6 +40192,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1226,
       "name": "Cellulitis",
       "expanded": false,
@@ -37707,6 +40271,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1227,
       "name": "Erysipelas",
       "expanded": false,
@@ -37782,6 +40350,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1228,
       "name": "Necrotising fasciitis",
       "expanded": false,
@@ -37857,6 +40429,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1229,
       "name": "Folliculitis",
       "expanded": false,
@@ -37932,6 +40508,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1230,
       "name": "Hidradenitis suppurativa",
       "expanded": false,
@@ -38007,6 +40587,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1231,
       "name": "Pityriasis versicolor",
       "expanded": false,
@@ -38082,6 +40666,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1232,
       "name": "Tinea capitis",
       "expanded": false,
@@ -38157,6 +40745,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1233,
       "name": "Onychomycosis",
       "expanded": false,
@@ -38232,6 +40824,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1234,
       "name": "Molluscum contagiosum",
       "expanded": false,
@@ -38307,6 +40903,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1235,
       "name": "Viral warts",
       "expanded": false,
@@ -38382,6 +40982,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1236,
       "name": "Herpes labialis",
       "expanded": false,
@@ -38457,6 +41061,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1237,
       "name": "Pityriasis rosea",
       "expanded": false,
@@ -38532,6 +41140,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1238,
       "name": "Lichen planus",
       "expanded": false,
@@ -38607,6 +41219,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1239,
       "name": "Seborrhoeic dermatitis",
       "expanded": false,
@@ -38682,6 +41298,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1240,
       "name": "Allergic contact dermatitis",
       "expanded": false,
@@ -38757,6 +41377,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1241,
       "name": "Alopecia areata",
       "expanded": false,
@@ -38832,6 +41456,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1242,
       "name": "Pemphigus vulgaris",
       "expanded": false,
@@ -38907,6 +41535,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1243,
       "name": "Bullous pemphigoid",
       "expanded": false,
@@ -38982,6 +41614,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1244,
       "name": "Melanoma",
       "expanded": false,
@@ -39057,6 +41693,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1245,
       "name": "Allergic rhinitis",
       "expanded": false,
@@ -39136,6 +41776,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1246,
       "name": "Nasal polyps",
       "expanded": false,
@@ -39211,6 +41855,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1247,
       "name": "Otitis externa",
       "expanded": false,
@@ -39286,6 +41934,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1248,
       "name": "Cholesteatoma",
       "expanded": false,
@@ -39361,6 +42013,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1249,
       "name": "Mastoiditis",
       "expanded": false,
@@ -39436,6 +42092,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1250,
       "name": "Otosclerosis",
       "expanded": false,
@@ -39511,6 +42171,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1251,
       "name": "Meniere disease",
       "expanded": false,
@@ -39586,6 +42250,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1252,
       "name": "Benign paroxysmal positional vertigo",
       "expanded": false,
@@ -39661,6 +42329,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1253,
       "name": "Vestibular neuritis",
       "expanded": false,
@@ -39736,6 +42408,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1254,
       "name": "Peritonsillar abscess",
       "expanded": false,
@@ -39811,6 +42487,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1255,
       "name": "Tonsillitis",
       "expanded": false,
@@ -39886,6 +42566,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1256,
       "name": "Laryngitis",
       "expanded": false,
@@ -39961,6 +42645,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1257,
       "name": "Laryngeal cancer",
       "expanded": false,
@@ -40036,6 +42724,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1258,
       "name": "Oral candidiasis",
       "expanded": false,
@@ -40111,6 +42803,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1259,
       "name": "Dental abscess",
       "expanded": false,
@@ -40186,6 +42882,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1260,
       "name": "Bacterial conjunctivitis",
       "expanded": false,
@@ -40261,6 +42961,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1261,
       "name": "Viral conjunctivitis",
       "expanded": false,
@@ -40336,6 +43040,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1262,
       "name": "Allergic conjunctivitis",
       "expanded": false,
@@ -40411,6 +43119,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1263,
       "name": "Microbial keratitis",
       "expanded": false,
@@ -40486,6 +43198,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1264,
       "name": "Corneal abrasion",
       "expanded": false,
@@ -40561,6 +43277,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1265,
       "name": "Anterior uveitis",
       "expanded": false,
@@ -40636,6 +43356,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1266,
       "name": "Retinal detachment",
       "expanded": false,
@@ -40711,6 +43435,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1267,
       "name": "Central retinal artery occlusion",
       "expanded": false,
@@ -40786,6 +43514,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1268,
       "name": "Central retinal vein occlusion",
       "expanded": false,
@@ -40861,6 +43593,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1269,
       "name": "Age related macular degeneration",
       "expanded": false,
@@ -40936,6 +43672,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1270,
       "name": "Dry eye disease",
       "expanded": false,
@@ -41011,6 +43751,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1271,
       "name": "Pterygium",
       "expanded": false,
@@ -41086,6 +43830,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1272,
       "name": "Chalazion",
       "expanded": false,
@@ -41161,6 +43909,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1273,
       "name": "Hordeolum",
       "expanded": false,
@@ -41236,6 +43988,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1274,
       "name": "Orbital cellulitis",
       "expanded": false,
@@ -41311,6 +44067,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1275,
       "name": "Osteomyelitis",
       "expanded": false,
@@ -41386,6 +44146,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1276,
       "name": "Adhesive capsulitis",
       "expanded": false,
@@ -41461,6 +44225,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1277,
       "name": "Rotator cuff tendinopathy",
       "expanded": false,
@@ -41536,6 +44304,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1278,
       "name": "Lateral epicondylitis",
       "expanded": false,
@@ -41615,6 +44387,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1279,
       "name": "Plantar fasciitis",
       "expanded": false,
@@ -41690,6 +44466,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1280,
       "name": "Lumbar disc herniation",
       "expanded": false,
@@ -41765,6 +44545,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1281,
       "name": "Lumbar spinal stenosis",
       "expanded": false,
@@ -41840,6 +44624,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1282,
       "name": "Compartment syndrome",
       "expanded": false,
@@ -41915,6 +44703,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1283,
       "name": "Systemic sclerosis",
       "expanded": false,
@@ -41990,6 +44782,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1284,
       "name": "Sjogren syndrome",
       "expanded": false,
@@ -42065,6 +44861,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1285,
       "name": "Dermatomyositis",
       "expanded": false,
@@ -42140,6 +44940,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1286,
       "name": "Polymyalgia rheumatica",
       "expanded": false,
@@ -42215,6 +45019,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1287,
       "name": "Giant cell arteritis",
       "expanded": false,
@@ -42290,6 +45098,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1288,
       "name": "Granulomatosis with polyangiitis",
       "expanded": false,
@@ -42365,6 +45177,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1289,
       "name": "Antiphospholipid syndrome",
       "expanded": false,
@@ -42440,6 +45256,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1290,
       "name": "Generalised anxiety disorder",
       "expanded": false,
@@ -42515,6 +45335,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1291,
       "name": "Panic disorder",
       "expanded": false,
@@ -42590,6 +45414,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1292,
       "name": "Obsessive compulsive disorder",
       "expanded": false,
@@ -42665,6 +45493,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1293,
       "name": "Post traumatic stress disorder",
       "expanded": false,
@@ -42740,6 +45572,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1294,
       "name": "Schizophrenia",
       "expanded": false,
@@ -42815,6 +45651,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1295,
       "name": "Attention deficit hyperactivity disorder",
       "expanded": false,
@@ -42890,6 +45730,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1296,
       "name": "Autism spectrum disorder",
       "expanded": false,
@@ -42965,6 +45809,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1297,
       "name": "Anorexia nervosa",
       "expanded": false,
@@ -43040,6 +45888,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1298,
       "name": "Bulimia nervosa",
       "expanded": false,
@@ -43115,6 +45967,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1299,
       "name": "Opioid use disorder",
       "expanded": false,
@@ -43190,6 +46046,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1300,
       "name": "Heatstroke",
       "expanded": false,
@@ -43265,6 +46125,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1301,
       "name": "Hypothermia",
       "expanded": false,
@@ -43340,6 +46204,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1302,
       "name": "Carbon monoxide poisoning",
       "expanded": false,
@@ -43415,6 +46283,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1303,
       "name": "Organophosphate poisoning",
       "expanded": false,
@@ -43490,6 +46362,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1304,
       "name": "Paracetamol poisoning",
       "expanded": false,
@@ -43565,6 +46441,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1305,
       "name": "Snakebite envenomation",
       "expanded": false,
@@ -43640,6 +46520,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1306,
       "name": "Burns",
       "expanded": false,
@@ -43715,6 +46599,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1307,
       "name": "Drowning",
       "expanded": false,
@@ -43790,6 +46678,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1308,
       "name": "Hypovolaemic shock",
       "expanded": false,
@@ -43865,6 +46757,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1309,
       "name": "Septic shock",
       "expanded": false,
@@ -43940,6 +46836,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1310,
       "name": "Hyperkalaemia",
       "expanded": false,
@@ -44015,6 +46915,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1311,
       "name": "Hypokalaemia",
       "expanded": false,
@@ -44090,6 +46994,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1312,
       "name": "Hypernatraemia",
       "expanded": false,
@@ -44165,6 +47073,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1313,
       "name": "Hypocalcaemia",
       "expanded": false,
@@ -44240,6 +47152,10 @@
       "reviewStatus": "not signed off"
     },
     {
+      "curriculum": {
+        "linked": {},
+        "unmapped": 310
+      },
       "id": 1314,
       "name": "Hypercalcaemia",
       "expanded": false,

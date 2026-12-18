@@ -60,7 +60,10 @@
         "mal2"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
     },
     {
       "section": "presentation",
@@ -72,7 +75,10 @@
         "mal2"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Travel and exposure history"
+      ]
     },
     {
       "section": "pathophysiology",
@@ -84,7 +90,10 @@
         "mal0"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
     },
     {
       "section": "investigations",
@@ -95,7 +104,10 @@
         "mal2"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Initial investigation"
+      ]
     },
     {
       "section": "differential",
@@ -107,7 +119,10 @@
         "mal8"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
     },
     {
       "section": "management",
@@ -119,7 +134,10 @@
         "indiaMal1"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Emergency management"
+      ]
     },
     {
       "section": "pharmacology",
@@ -131,7 +149,10 @@
         "mal0"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Indian guidelines"
+      ]
     },
     {
       "section": "contraindications",
@@ -142,7 +163,10 @@
         "mal0"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Adverse effects"
+      ]
     },
     {
       "section": "dose_adjustments",
@@ -153,7 +177,10 @@
         "mal2"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Pediatric dosage"
+      ]
     },
     {
       "section": "interactions",
@@ -163,7 +190,10 @@
         "mal5"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Drug interactions"
+      ]
     },
     {
       "section": "complications",
@@ -174,7 +204,10 @@
         "mal0"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Life-threatening complications"
+      ]
     },
     {
       "section": "prognosis",
@@ -185,7 +218,10 @@
         "mal0"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
     },
     {
       "section": "follow_up",
@@ -196,7 +232,10 @@
         "mal3"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Follow-up instructions"
+      ]
     },
     {
       "section": "references",
@@ -210,7 +249,10 @@
         "mal5"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
     }
   ]
 }

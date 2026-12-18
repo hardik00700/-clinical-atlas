@@ -49,7 +49,11 @@
         "efWHO"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition",
+        "1.Etiology"
+      ]
     },
     {
       "section": "presentation",
@@ -60,7 +64,10 @@
         "efWHO"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "3.Incubation period"
+      ]
     },
     {
       "section": "presentation",
@@ -71,7 +78,10 @@
         "efWHO"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "3.Red flags"
+      ]
     },
     {
       "section": "pathophysiology",
@@ -83,7 +93,10 @@
         "efWHO"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Microscopic pathology"
+      ]
     },
     {
       "section": "investigations",
@@ -95,7 +108,11 @@
         "efIN"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Initial investigation",
+        "5.Sensitivity and specificity"
+      ]
     },
     {
       "section": "investigations",
@@ -107,7 +124,10 @@
         "efIC"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Serology"
+      ]
     },
     {
       "section": "differential",
@@ -119,7 +139,10 @@
         "efCDC"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Common differential diagnoses"
+      ]
     },
     {
       "section": "management",
@@ -132,7 +155,10 @@
         "efAZ"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Adult dosage"
+      ]
     },
     {
       "section": "management",
@@ -143,7 +169,10 @@
         "efIN"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Guideline comparison"
+      ]
     },
     {
       "section": "management",
@@ -155,7 +184,10 @@
         "efCT"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Treatment de-escalation"
+      ]
     },
     {
       "section": "management",
@@ -166,7 +198,10 @@
         "efIN"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Microbiology"
+      ]
     },
     {
       "section": "pharmacology",
@@ -178,7 +213,10 @@
         "efWHO"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Mechanism of action"
+      ]
     },
     {
       "section": "contraindications",
@@ -189,7 +227,10 @@
         "efCT"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Contraindications"
+      ]
     },
     {
       "section": "dose_adjustments",
@@ -201,7 +242,10 @@
         "efWHO"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Renal dose adjustment"
+      ]
     },
     {
       "section": "interactions",
@@ -212,7 +256,10 @@
         "efCT"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Drug interactions"
+      ]
     },
     {
       "section": "complications",
@@ -224,7 +271,10 @@
         "efIN"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
     },
     {
       "section": "prognosis",
@@ -235,7 +285,10 @@
         "efIC"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Treatment failure"
+      ]
     },
     {
       "section": "follow_up",
@@ -246,7 +299,10 @@
         "efWHO"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Recurrence risk"
+      ]
     },
     {
       "section": "investigations",
@@ -257,7 +313,10 @@
         "efIC"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs"
+      ]
     },
     {
       "section": "references",
@@ -272,7 +331,10 @@
         "efCT"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
     }
   ]
 }

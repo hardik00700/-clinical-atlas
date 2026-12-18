@@ -54,12 +54,64 @@ function enrichEntities(i){
  if(!row)return
  const box=document.createElement('details');box.className='study7 coverage7'
  const count=row.filter(x=>x===0).length
- const sum=document.createElement('summary');sum.textContent='Monograph development checklist · '+count+' sections missing';box.append(sum)
+ const meta=chapters[i]?.sectionMeta||[]
+ const mapped=new Map()
+ meta.forEach((m,j)=>{if(m.reviewStatus!=='draft')for(const key of m.fields||[]){
+  if(!mapped.has(key))mapped.set(key,[])
+  mapped.get(key).push(chapters[i].rows[j])
+ }})
+ const sum=document.createElement('summary');sum.textContent='Study checklist | '+mapped.size+' of 310 headings linked';box.append(sum)
  const p=document.createElement('p');p.textContent='Automated inventory only. Candidate material may be partial or outdated. No section is clinically signed off.';box.append(p)
  const labels=['Missing','Overview only','Candidate material']
  const list=document.createElement('ul')
  for(let j=0;j<coverageLabels7.length;j++){let li=document.createElement('li');li.textContent=coverageLabels7[j]+' — '+labels[row[j]];list.append(li)}
- box.append(list);$('detail').querySelector('.guard6').after(box)
+ const basic=document.createElement('details')
+ const basics=document.createElement('summary')
+ basics.textContent='Legacy inventory | '+count+' of 14 sections missing'
+ basic.append(basics,list)
+ const search=document.createElement('input')
+ search.type='search'
+ search.placeholder='Find a heading or subject'
+ search.setAttribute('aria-label',search.placeholder)
+ const note=document.createElement('p')
+ note.textContent='Unmapped headings may already have material or may not apply. Linked passages can cover only part of a heading. Section 17 uses examples from the original framework.'
+ const results=document.createElement('div')
+ box.append(note,search,results,basic)
+ function renderChecklist(){
+  results.replaceChildren()
+  const query=search.value.trim().toLowerCase()
+  for(const group of curriculum7){
+   const items=group.items.filter(x=>(group.title+' '+x.label+' '+x.detail).toLowerCase().includes(query))
+   if(!items.length)continue
+   const panel=document.createElement('details'),label=document.createElement('summary')
+   label.textContent=group.title+' ('+items.filter(x=>mapped.has(x.key)).length+'/'+items.length+' linked)'
+   panel.append(label)
+   panel.open=!!query
+   function fill(){
+    if(panel.childElementCount>1)return
+    for(const item of items){
+     const line=document.createElement('p'),name=document.createElement('strong')
+     name.textContent=item.label
+     line.append(name,' - '+item.detail)
+     panel.append(line)
+     for(const [heading,body] of mapped.get(item.key)||[]){
+      const passage=document.createElement('details'),title=document.createElement('summary'),text=document.createElement('p')
+      title.textContent=heading+' (sources in chapter)'
+      text.textContent=body
+      passage.append(title,text)
+      panel.append(passage)
+     }
+    }
+   }
+   if(query)fill()
+   panel.addEventListener('toggle',fill)
+   results.append(panel)
+  }
+  if(!results.childElementCount)results.textContent='No matching headings'
+ }
+ box.addEventListener('toggle',()=>{if(box.open&&!results.childElementCount)renderChecklist()})
+ search.addEventListener('input',renderChecklist)
+ $('detail').querySelector('.guard6').after(box)
 }
 const entityLinks=buildEntityLinks()
 /* atlas-navigation-end */

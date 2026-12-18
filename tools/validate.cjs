@@ -1,6 +1,7 @@
 'use strict'
 const fs=require('node:fs'),path=require('node:path'),{snapshot,root}=require('./catalog.cjs')
 const schema=require('../quality/schema.json')
+const {inventory,fields}=require('./framework.cjs')
 const match={
  definition:/definition|boundary|classif|phenotype|staging|chronicity|recognize a change/i,
  presentation:/presentation|history|examination|bedside|first contact|recognition|recognize|clinical features/i,
@@ -50,14 +51,14 @@ function validate(s){
    sections[id]={status:candidates.length?'candidate':overview?'overview':'missing',candidates}
   }
   if(s.altSources[k])warnings.push({where:k,problem:'Legacy alternative source; confirm original PDF and scope'})
-  coverage.push({id:k,name:t.name,expanded:!!t.chapter,sections,missing:Object.keys(sections).filter(x=>sections[x].status==='missing'),reviewStatus:'not signed off'})
+  coverage.push({curriculum:inventory(t,errors),id:k,name:t.name,expanded:!!t.chapter,sections,missing:Object.keys(sections).filter(x=>sections[x].status==='missing'),reviewStatus:'not signed off'})
  }
  for(let r of s.rx){for(let id of r[0].split(' ').map(Number))link(id,r[1]);for(let i=1;i<=5;i++)checkText(r[i],r[1]);for(let k of r[6].split(' '))if(!s.sourceCards[k])errors.push({where:r[1],problem:'Unknown medicine source',key:k})}
  for(let [id,name,kind,body,url] of s.meds){link(id,name);checkText(body,name);if(url)checkUrl(url,name);else warnings.push({where:name,problem:'Medicine uses topic-level fallback reference'})}
  for(let x of s.labs)link(x[3],x[0])
  for(let x of s.emergency){link(x[0],x[1]);if(!x[6])warnings.push({where:x[1],problem:'Emergency pathway relies on topic-level citations'});for(let k of x[6].split(' ').filter(Boolean))if(!s.sourceCards[k])errors.push({where:x[1],problem:'Unknown emergency source',key:k})}
  for(let [alias,id] of s.aliases)link(id,alias)
- return {nextTask:'Scrub typhus ID 5, then 4 and 2. See TASKS.md',structuredIds:s.topics.filter(t=>t.chapter?.sectionMeta).map(t=>t.id),summary:{topics:s.topics.length,expanded:coverage.filter(x=>x.expanded).length,short:coverage.filter(x=>!x.expanded).length,clinicianSignedOff:0,medicineRegimens:s.rx.length,medicineNotes:s.meds.length,labs:s.labs.length,emergency:s.emergency.length,referenceSyntaxChecks:refs,errors:errors.length,warnings:warnings.length,missingSections:coverage.reduce((n,x)=>n+x.missing.length,0)},errors,warnings,coverage,limits:'Static validation only; candidate tags are heuristic review queues. Does not verify URL reachability, evidence accuracy, currentness, or clinical safety. No patient data read.'}
+ return {nextTask:'Deepen fever curriculum and check emergency references. See TASKS.md',structuredIds:s.topics.filter(t=>t.chapter?.sectionMeta).map(t=>t.id),summary:{curriculumItems:fields.size,linkedItems:coverage.reduce((n,t)=>n+Object.keys(t.curriculum.linked).length,0),topics:s.topics.length,expanded:coverage.filter(x=>x.expanded).length,short:coverage.filter(x=>!x.expanded).length,clinicianSignedOff:0,medicineRegimens:s.rx.length,medicineNotes:s.meds.length,labs:s.labs.length,emergency:s.emergency.length,referenceSyntaxChecks:refs,errors:errors.length,warnings:warnings.length,missingSections:coverage.reduce((n,x)=>n+x.missing.length,0)},errors,warnings,coverage,limits:'Static validation only; candidate tags are heuristic review queues. Does not verify URL reachability, evidence accuracy, currentness, or clinical safety. No patient data read.'}
 }
 module.exports={validate}
 if(require.main===module){let r=validate(snapshot(process.argv[2]));fs.writeFileSync(path.join(root,'PROGRESS.json'),JSON.stringify(r,null,2)+'\n');console.log(r.summary);console.log(r.errors.slice(0,12));process.exitCode=r.errors.length?1:0}

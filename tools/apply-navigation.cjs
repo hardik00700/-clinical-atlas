@@ -3,7 +3,7 @@ const fs=require('node:fs'),path=require('node:path'),{root,snapshot}=require('.
 let report=validate(snapshot())
 if(report.errors.length)throw Error('Fix data validation errors first')
 let coverage=Object.fromEntries(report.coverage.map(t=>[t.id,schema.sections.map(x=>['missing','overview','candidate'].indexOf(t.sections[x.id].status))]))
-let block=fs.readFileSync(path.join(__dirname,'navigation.js'),'utf8').replace('/* atlas-navigation-start: generated coverage and navigation, no clinical content */','/* atlas-navigation-start: generated coverage and navigation, no clinical content */\nconst coverageLabels7='+JSON.stringify(schema.sections.map(x=>x.label))+'\nconst coverage7='+JSON.stringify(coverage)+'\n')
+let block=fs.readFileSync(path.join(__dirname,'navigation.js'),'utf8').replace('/* atlas-navigation-start: generated coverage and navigation, no clinical content */','/* atlas-navigation-start: generated coverage and navigation, no clinical content */\nconst curriculum7='+JSON.stringify(require('./framework.cjs').groups)+'\nconst coverageLabels7='+JSON.stringify(schema.sections.map(x=>x.label))+'\nconst coverage7='+JSON.stringify(coverage)+'\n')
 for(let f of ['index.html','standalone.html']){
  let file=path.join(root,f),h=fs.readFileSync(file,'utf8')
  let re=/\/\* atlas-navigation-start:[\s\S]*?\/\* atlas-navigation-end \*\//

@@ -6,10 +6,30 @@ async function test(browser,url,isDesktop){
  try{
  p.on('pageerror',e=>errors.push(e.message))
  await p.goto(url);await p.waitForSelector('#count')
+ if(!isDesktop){
+  const ids=require('../tools/catalog.cjs').snapshot().topics.map(x=>x.id)
+  for(let j=0;j<ids.length;j+=25)await p.evaluate(batch=>{
+   for(const i of batch){
+    go(i)
+    if(active!==i||!document.querySelector('.coverage7 > summary')?.textContent.includes('310 headings'))throw Error('Checklist absent '+i)
+   }
+  },ids.slice(j,j+25))
+ }
+ for(const id of [5,4,2,3]){
+  await p.evaluate(id=>go(id),id)
+  assert((await p.locator('.chapter6').innerText()).includes('India'))
+  await p.locator('.coverage7 > summary').click()
+  await p.locator('.coverage7 input').fill('Practice MCQs')
+  await p.locator('.coverage7 details details summary').first().click()
+  assert((await p.locator('.coverage7').innerText()).includes('Answer'))
+ }
  await p.evaluate(()=>go(0))
  assert.equal(await p.locator('h2').first().innerText(),'Dengue')
  assert(await p.locator('.chapter6').innerText().then(x=>x.includes('Dengue in India')))
- assert(await p.locator('.coverage7 summary').innerText().then(x=>x.includes('0 sections missing')))
+ await p.locator('.coverage7 > summary').click()
+ await p.locator('.coverage7 input').fill('Histology')
+ assert((await p.locator('.coverage7').innerText()).includes('Normal and abnormal microscopic appearance'))
+ await p.locator('.coverage7 > summary').click()
  const drug=p.locator('.chapter6 a.entity7[href^="#drug-"]').filter({hasText:/paracetamol/i}).first()
  await drug.click()
  assert.equal(await p.locator('#drug').inputValue(),'Paracetamol')

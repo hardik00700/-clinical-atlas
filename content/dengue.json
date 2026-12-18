@@ -52,7 +52,10 @@
         "indiaDeng"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
     },
     {
       "section": "presentation",
@@ -63,7 +66,10 @@
         "dengCDCfeatures"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "3.Incubation period"
+      ]
     },
     {
       "section": "pathophysiology",
@@ -74,7 +80,10 @@
         "dengWHO"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathophysiology"
+      ]
     },
     {
       "section": "investigations",
@@ -85,7 +94,10 @@
         "indiaDeng"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
     },
     {
       "section": "differential",
@@ -96,7 +108,10 @@
         "dengCDCtest"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Common differential diagnoses"
+      ]
     },
     {
       "section": "management",
@@ -108,7 +123,10 @@
         "dengWHOguide"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
     },
     {
       "section": "pharmacology",
@@ -119,7 +137,10 @@
         "dengCDCcare"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Supportive management"
+      ]
     },
     {
       "section": "contraindications",
@@ -130,7 +151,10 @@
         "dengCDCcare"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Contraindications"
+      ]
     },
     {
       "section": "dose_adjustments",
@@ -142,7 +166,10 @@
         "indiaDeng"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Hepatic dose adjustment"
+      ]
     },
     {
       "section": "interactions",
@@ -153,7 +180,10 @@
         "indiaDeng"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Drug history"
+      ]
     },
     {
       "section": "complications",
@@ -164,7 +194,10 @@
         "dengCDCcare"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "3.Red flags"
+      ]
     },
     {
       "section": "prognosis",
@@ -176,7 +209,10 @@
         "indiaDeng"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
     },
     {
       "section": "follow_up",
@@ -187,7 +223,10 @@
         "dengWHO"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Follow-up instructions"
+      ]
     },
     {
       "section": "references",
@@ -200,7 +239,10 @@
         "dengCDCtest"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
     }
   ]
 }
