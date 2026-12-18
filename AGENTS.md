@@ -1,0 +1,12 @@
+# Clinical Atlas India
+Read HANDOFF.md first. Inspect git status and recent history before editing. Preserve uncommitted work and the existing roadmap. Use narrow reads, deterministic Node scripts, and small tested commits. Never rebuild from the old parent-directory generators. No previous chat or parent files are required.
+
+Keep the Windows desktop loopback server, Edge UI, server token and CSP, local Ollama passage selection, standalone learning build and original design. Keep both catalogs identical. Never commit vaults, notes, model output, logs or patient data. Use only synthetic cases in tests. Do not publish or push without authorization.
+
+DISEASE_SCHEMA.md is the complete user framework. Preserve all headings, 19-subject integration, reading modes and exam requirements. quality/schema.json is a smaller validation layer only. Address applicable subheadings in depth using multiple rows per section where needed. Never fill omissions with invented material. Explicitly identify omissions, uncertainty, population limits and inapplicable fields. Distinguish conditions from procedures and presentations. Keep original examination questions separate from verified past questions.
+
+Before drafting medical content consult current primary Indian guidance, international guidance and applicable labels. Verify each decision, dose, unit, route, adjustment, contraindication, interaction and algorithm. Link exact sources per row with check dates. Explain material discrepancies by jurisdiction and population. Do not infer clinical sign-off from automated checks or model output. Avoid copying proprietary figures or textbooks. Keep the app educational pending independent medical review.
+
+Test Ollama loopback before use. Prefer scripts. Local workers may propose classification, formatting or small mechanical edits with review. No personal data, independent clinical authorship, source verification, autonomous commits or security changes. Primary agent owns architecture, evidence checks, source review, safety, design and integration. Optional worker failure must not block deterministic work.
+
+Follow HANDOFF.md tests before release. Update tracker, state, tasks and handoff when affected. Archive only tracked files. Never overwrite the last working package.
