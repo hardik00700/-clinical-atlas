@@ -9,7 +9,7 @@ let last=Date.now(),base,thinking=false
 function answer(res,status,obj){res.writeHead(status,{'Content-Type':'application/json'});res.end(JSON.stringify(obj))}
 const srv=http.createServer(async(req,res)=>{
 res.setHeader('Cache-Control','no-store');res.setHeader('Referrer-Policy','no-referrer');res.setHeader('X-Frame-Options','DENY');res.setHeader('X-Content-Type-Options','nosniff')
-res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'")
+res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self' https://en.wikipedia.org; frame-ancestors 'none'; base-uri 'none'; form-action 'none'")
 if('http://'+req.headers.host!==base)return answer(res,403,{})
 if(req.method==='GET'&&req.url==='/'+token){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});return res.end(html)}
 if(req.method!=='POST'||req.headers.origin!==base||req.headers['x-atlas']!==token||req.headers['content-type']!=='application/json')return answer(res,403,{})

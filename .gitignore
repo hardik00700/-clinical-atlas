@@ -6,3 +6,4 @@ Browser/
 *.env*
 *.csv
 *.log
+quality/local-worker*.json
