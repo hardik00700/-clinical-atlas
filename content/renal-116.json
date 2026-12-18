@@ -1,0 +1,141 @@
+{
+  "id": 116,
+  "related": [
+    114,
+    115,
+    101
+  ],
+  "refs": {
+    "icmrRenal116": [
+      "ICMR India renal workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_glomerulardiseases-updated.pdf"
+    ],
+    "renalKD": [
+      "NIDDK glomerular diseases",
+      "https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-diseases"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Start with the syndrome",
+      "text": "Glomerular disease describes injury at the renal filtration barrier. Identify the dominant presentation before naming a disease. Nephrotic syndrome features heavy protein loss and hypoalbuminaemia, often with oedema and hyperlipidaemia. Nephritic disease more often causes haematuria, hypertension, oliguria and reduced filtration. Overlap is possible.",
+      "fields": [
+        "1.Classification",
+        "1.Definition"
+      ],
+      "sources": [
+        "icmrRenal116",
+        "renalKD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Why the sediment changes",
+      "text": "Damage to the capillary wall permits erythrocytes to cross into the filtrate. Distorted red cells and red cell casts support glomerular bleeding. Predominant disruption of protein selectivity instead produces striking albumin loss. Oedema reflects renal sodium retention and changes in oncotic pressure, so oedema alone cannot distinguish these syndromes.",
+      "fields": [
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms"
+      ],
+      "sources": [
+        "icmrRenal116",
+        "renalKD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Establish tempo and systemic clues",
+      "text": "Ask when urine colour, froth, weight or urine volume changed. Review infections, medicines, joint symptoms, rash and family kidney disease. Record blood pressure, weight, oedema and respiratory findings. A previous creatinine value can distinguish longstanding dysfunction from deterioration over days.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Systemic examination"
+      ],
+      "sources": [
+        "icmrRenal116",
+        "renalKD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Quantify what a dipstick suggests",
+      "text": "Obtain urine microscopy, a quantified urine protein measurement, serum albumin, creatinine and electrolytes. The Indian workflow uses adult spot urine protein-to-creatinine ratio above 3 g/g as a nephrotic-range flag. Protein-to-creatinine and albumin-to-creatinine ratios measure different analytes. Never substitute their thresholds or confuse g/g with mg/g.",
+      "fields": [
+        "5.Laboratory interpretation",
+        "5.Initial investigation"
+      ],
+      "sources": [
+        "icmrRenal116",
+        "renalKD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "When tissue changes the decision",
+      "text": "Kidney biopsy is the diagnostic reference for many glomerular disorders. Light microscopy defines the injury pattern, immunofluorescence characterises deposits and electron microscopy resolves fine structural changes. Whether to biopsy depends on likelihood of changing treatment, procedural risk and available disease-specific tests. A syndrome alone is insufficient to select immunosuppression.",
+      "fields": [
+        "5.Gold standard investigation",
+        "5.Histopathology"
+      ],
+      "sources": [
+        "icmrRenal116",
+        "renalKD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Identify the patient who cannot wait",
+      "text": "A rapid creatinine rise over days to weeks with active urinary sediment suggests rapidly progressive disease. Haemoptysis or hypoxaemia raises concern for pulmonary haemorrhage. Arrange emergency hospital assessment for possible pulmonary-renal syndrome. Hypertensive emergency and suspected peritonitis in nephrotic syndrome also require urgent care.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria"
+      ],
+      "sources": [
+        "icmrRenal116",
+        "renalKD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Track response on more than one axis",
+      "text": "Compare protein excretion using consistent units, creatinine trend, blood pressure, weight and oedema. A fall in proteinuria alongside deteriorating filtration needs review, since it may reflect less filtration. Persistent isolated urine abnormalities deserve reassessment even in an otherwise well person.",
+      "fields": [
+        "14.Monitoring targets",
+        "5.Monitoring investigations"
+      ],
+      "sources": [
+        "icmrRenal116",
+        "renalKD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original case - dark urine",
+      "text": "A patient has cola-coloured urine, red cell casts and a rapid rise in creatinine. Is an outpatient repeat dipstick next month adequate? No. The active sediment and rapid loss of filtration require urgent nephrology assessment. Check for respiratory symptoms immediately because pulmonary involvement changes the emergency priorities.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrRenal116",
+        "renalKD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "title": "Glomerular Diseases - clinical decisions"
+}

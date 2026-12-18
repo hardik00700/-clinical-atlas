@@ -1,0 +1,143 @@
+{
+  "id": 118,
+  "related": [
+    114,
+    115,
+    119,
+    1310,
+    501
+  ],
+  "refs": {
+    "icmrRenal118": [
+      "ICMR India renal workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807343_hemodialysis-new2.pdf"
+    ],
+    "renalHD": [
+      "NIDDK kidney replacement options",
+      "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/choosing-treatment"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "What the circuit replaces",
+      "text": "Haemodialysis passes blood through an external filter and returns it to the patient. It removes some retained solutes and excess fluid. It does not replace every endocrine and metabolic function of the kidney. Chronic care still requires assessment of anaemia, mineral balance, nutrition and residual kidney function.",
+      "fields": [
+        "1.Definition",
+        "13.Procedural principles"
+      ],
+      "sources": [
+        "icmrRenal118",
+        "renalHD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Solute removal versus fluid removal",
+      "text": "Diffusion moves small solutes across a membrane down concentration gradients. Ultrafiltration removes water by a pressure gradient. These are separate prescription goals. A patient can achieve adequate solute clearance yet remain overloaded, or become symptomatic if fluid is removed faster than it can refill the vascular space.",
+      "fields": [
+        "2.Pathophysiology",
+        "16.Physiology"
+      ],
+      "sources": [
+        "icmrRenal118",
+        "renalHD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Emergency indications - AEIOU",
+      "text": "A denotes severe refractory acidosis. E denotes dangerous electrolyte disturbance such as refractory hyperkalaemia. I refers to selected dialysable intoxications. O denotes refractory overload with pulmonary oedema. U denotes major uraemic complications such as pericarditis or encephalopathy. Stabilise immediate threats while arranging urgent renal support. A creatinine value alone does not settle timing.",
+      "fields": [
+        "11.Emergency recognition",
+        "15.Mnemonics"
+      ],
+      "sources": [
+        "icmrRenal118",
+        "renalHD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Before connecting the patient",
+      "text": "Check current and previous post-dialysis weight, blood pressure, breathlessness, oedema, missed sessions and interval illness. Examine the access for pain, redness, discharge and flow. Dry weight is an estimate that needs revision with changes in body composition or recurrent symptoms.",
+      "fields": [
+        "4.Systemic examination",
+        "4.History of presenting illness"
+      ],
+      "sources": [
+        "icmrRenal118",
+        "renalHD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Protect the access",
+      "text": "Plan long-term access with the renal team. A fistula connects native vessels, a graft uses a conduit and a catheter accesses a central vein. Protect the fistula arm from unnecessary venepuncture and pressure cuffs. Teach daily palpation of the vibration called a thrill. A newly absent thrill needs urgent access assessment.",
+      "fields": [
+        "13.Procedural principles",
+        "14.Patient education"
+      ],
+      "sources": [
+        "icmrRenal118",
+        "renalHD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "A falling pressure during dialysis",
+      "text": "Dizziness, cramps and nausea with falling blood pressure may indicate an ultrafiltration problem. Alert the dialysis team immediately to reassess fluid removal, circulation and other causes. Chest pain, persistent instability, fever or a new arrhythmia should not be dismissed as routine cramps.",
+      "fields": [
+        "12.Treatment-related complications",
+        "11.Deterioration criteria"
+      ],
+      "sources": [
+        "icmrRenal118",
+        "renalHD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "After the session",
+      "text": "Compare post-treatment weight and blood pressure with the plan. Check haemostasis and access function. Review repeated hypotension, poor tolerance or persistent volume excess with the dialysis unit. Fever with a catheter, uncontrolled access bleeding or loss of thrill requires urgent care.",
+      "fields": [
+        "14.Monitoring targets",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "icmrRenal118",
+        "renalHD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original case - no thrill",
+      "text": "A patient feels well but the usual vibration over a fistula disappeared overnight. Is waiting for the next scheduled session appropriate? No. Acute loss of flow can reflect thrombosis. Prompt assessment may allow access salvage and avoids discovering a nonfunctional access during an emergency.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "icmrRenal118",
+        "renalHD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "title": "Hemodialysis - clinical decisions"
+}

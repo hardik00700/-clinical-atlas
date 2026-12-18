@@ -1,4 +1,117 @@
 /* atlas-navigation-start: generated coverage and navigation, no clinical content */
+const studyGroups=['Overview','Basic sciences','Presentation','Clinical examination','Diagnosis and differentials','Treatment','Pharmacology','Special populations','Hospital and emergency care','Complications','Prognosis and follow-up','Prevention','Exam practice','Evidence','Related topics']
+function studyGroup(m){
+ const keys=m.fields||[]
+ if(keys.some(k=>k.startsWith('15.Clinical case')||k==='15.Practice MCQs'||k==='15.Flashcards'))return 12
+ if(keys.some(k=>k.startsWith('14.Primary prevention')))return 11
+ if(m.section==='references')return 13
+ if(['pharmacology','contraindications','interactions','dose_adjustments'].includes(m.section))return 6
+ if(keys.some(k=>k.startsWith('11.Emergency')||k.startsWith('11.Immediate')))return 8
+ if(keys[0]?.startsWith('10.'))return 7
+ if(m.section==='presentation'&&keys[0]?.startsWith('4.'))return 3
+ return ({definition:0,pathophysiology:1,presentation:2,investigations:4,differential:4,management:5,complications:9,prognosis:10,follow_up:10})[m.section]??14
+}
+const studyIndex=new Map()
+function indexedStudy(i){
+ if(studyIndex.has(i))return studyIndex.get(i)
+ const ch=chapters[i],items=[]
+ const add=(label,body,target)=>items.push({label,body,target,key:norm(label+' '+body)})
+ detailsOf(i).forEach((p,j)=>add(sections[j]||'Recall',p,j<4?'overview':'recall'))
+ ch?.rows.forEach(([heading,p,refs],j)=>{
+  const m=ch.sectionMeta?.[j]
+  add(heading,p+' '+(m?[studyGroups[studyGroup(m)],...(m.fields||[]).map(x=>x.split('.').slice(1).join('.'))].join(' '):''),j)
+  refs.forEach(k=>add('Evidence',refs6[k][0],'citations'))
+ })
+ add('Source',by(i)[4],'citations')
+ for(const row of evidence[i]||[])add('Source',row.join(' '),'citations')
+ for(const row of rxFor(i))add('Dose card',row.slice(1,6).join(' '),'dose6')
+ for(const row of meds)if(row[0]===i)add('Medicine',row.slice(1,4).join(' '),{type:'drug',query:row[1].split(' · ')[0]})
+ for(const row of labs)if(row[3]===i)add('Laboratory',row.slice(0,3).join(' '),{type:'lab',query:row[0]})
+ for(const row of erCases)if(row[0]===i)add('Emergency pathway',row.slice(1,6).join(' '),'er')
+ for(const row of quiz)if(row[0]===i)add('Practice question',row[1],'quiz')
+ const index={items,body:norm([by(i)[0],by(i)[1],synonyms[i]||'',ch?.title||'',...items.map(x=>x.key)].join(' '))}
+ studyIndex.set(i,index)
+ return index
+}
+function matchesStudy(i){
+ const words=norm(query).split(' ').filter(Boolean)
+ if(!words.length)return []
+ const topicWords=norm(by(i)[1]+' '+(synonyms[i]||'')).split(' ')
+ const specific=words.filter(w=>!topicWords.includes(w))
+ if(!specific.length)return []
+ const seen=new Set()
+ return indexedStudy(i).items.filter(x=>{
+  if(seen.has(x.target)||!specific.every(w=>x.key.includes(w)))return false
+  seen.add(x.target)
+  return true
+ })
+}
+function organizeStudy(i){
+ const chapter=chapters[i],area=$('detail')
+ const toc=area.querySelector('.toc6')
+ if(toc&&chapter?.sectionMeta){
+  const groups=new Map()
+  chapter.sectionMeta.forEach((m,j)=>{
+   const g=studyGroup(m)
+   if(!groups.has(g))groups.set(g,[])
+   groups.get(g).push(j)
+  })
+  const destination=toc.parentElement
+  const contents=document.createElement('details'),summary=document.createElement('summary')
+  contents.className='study7'
+  summary.textContent='Chapter contents ('+chapter.rows.length+' passages)'
+  contents.append(summary)
+  toc.before(contents)
+  contents.append(toc)
+  for(const [g,rows] of [...groups].sort((a,b)=>a[0]-b[0])){
+   const h=document.createElement('h3')
+   h.className='studyHeading'
+   h.textContent=studyGroups[g]
+   destination.append(h)
+   for(const j of rows)destination.append($('row6'+j))
+  }
+ }
+ const hits=matchesStudy(i)
+ if(!hits.length)return
+ const box=document.createElement('div')
+ box.className='study7 studyMatches'
+ const label=document.createElement('strong')
+ label.textContent='Matches in this topic'
+ box.append(label)
+ for(const {label,body,target} of hits){
+  const button=document.createElement('button')
+  button.textContent=label+(label==='Evidence'||label==='Laboratory'||label==='Medicine'?' - '+body.slice(0,55):'')
+  button.onclick=()=>{
+   if(typeof target==='object')return visitEntity(target)
+   if(target==='quiz'){qi=quiz.findIndex(r=>r[0]===i&&r[1]===body);practise();return}
+   switch7(target==='er'?3:target==='recall'?4:0)
+   const node=typeof target==='number'?$('row6'+target):target==='overview'?area.querySelector('.base7'):target==='recall'?area.querySelector('.quiz.exam7'):target==='er'?$('special7'):$(target)
+   if(!node)return
+   if(node.tagName==='DETAILS')node.open=true
+   node.scrollIntoView({block:'center'})
+   if(node.animate)node.animate([{backgroundColor:'#ffe89b'},{backgroundColor:'transparent'}],1300)
+  }
+  box.append(button)
+ }
+ area.querySelector('h2').after(box)
+}
+function searchTools(words){
+ const box=$('studyTools')
+ box.replaceChildren()
+ if(!words.length)return
+ const entries=calcDefs.map(([name,inputs,fn,description],j)=>[name+' '+description,name,()=>{show(tabs.indexOf('Calculators'));calcDraw(j)}])
+ for(const [j,r] of erCases.entries())entries.push([r.slice(1,6).join(' '),'ER - '+r[1],()=>{show(tabs.indexOf('ER'));em(j)}])
+ for(const [name,...rest] of labs)entries.push([[name,...rest.slice(0,2)].join(' '),'Lab - '+name,()=>{show(tabs.indexOf('Labs'));$('labq').value=name;$('labq').dispatchEvent(new Event('input'))}])
+ for(const [value,label,action] of entries){
+  const s=norm(value)
+  if(!words.every(w=>s.includes(w)))continue
+  const b=document.createElement('button')
+  b.textContent=label
+  b.onclick=action
+  box.append(b)
+ }
+}
+
 function buildEntityLinks(){
  const targets=new Map()
  const add=(label,type,query)=>{let k=label.toLowerCase().trim();if(k.length>=3&&!targets.has(k))targets.set(k,{type,query})}
@@ -34,7 +147,7 @@ function studyPassages(i){
  const visible=area.querySelector('.chapter6')
  if(!visible)return
  const isSite=chapter.sectionMeta.some((m,j)=>chapter.rows[j][2].includes('icmrTB'+i))
- const focused=isSite||chapter.rows.some(r=>r[2].includes('icmrENT'+i))
+ const focused=isSite||chapter.rows.some(r=>r[2].includes('icmrENT'+i)||r[2].includes('icmrRenal'+i))
  const tag=area.querySelector('.meta6 small')
  if(tag)tag.textContent=(focused?'Focused review':'Expanded chapter')+' | '+chapter.rows.length+' passages | '+chapter.sectionMeta.map(m=>m.verifiedOn).sort().at(-1)
  if(isSite){
@@ -74,6 +187,7 @@ function studyPassages(i){
  }
 }
 function enrichEntities(i){
+ organizeStudy(i)
  studyPassages(i)
  const {targets,pattern}=entityLinks
  for(let el of $('detail').querySelectorAll('p,.soft,.chapter6 li')){

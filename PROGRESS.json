@@ -8,6 +8,10 @@
     109,
     110,
     111,
+    116,
+    117,
+    118,
+    119,
     172,
     173,
     174,
@@ -32,21 +36,21 @@
     6
   ],
   "summary": {
-    "focusedReviews": 22,
+    "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 528,
+    "linkedItems": 596,
     "topics": 565,
-    "expanded": 47,
-    "short": 518,
+    "expanded": 51,
+    "short": 514,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 992,
+    "referenceSyntaxChecks": 1001,
     "errors": 0,
     "warnings": 357,
-    "missingSections": 4766
+    "missingSections": 4753
   },
   "errors": [],
   "warnings": [
@@ -3395,36 +3399,98 @@
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Classification": [
+            0
+          ],
+          "1.Definition": [
+            0
+          ],
+          "2.Pathophysiology": [
+            1
+          ],
+          "2.Mechanism of symptoms": [
+            1
+          ],
+          "4.History of presenting illness": [
+            2
+          ],
+          "4.Systemic examination": [
+            2
+          ],
+          "5.Laboratory interpretation": [
+            3
+          ],
+          "5.Initial investigation": [
+            3
+          ],
+          "5.Gold standard investigation": [
+            4
+          ],
+          "5.Histopathology": [
+            4
+          ],
+          "11.Emergency recognition": [
+            5
+          ],
+          "11.Referral criteria": [
+            5
+          ],
+          "14.Monitoring targets": [
+            6
+          ],
+          "5.Monitoring investigations": [
+            6
+          ],
+          "15.Clinical case scenarios": [
+            7
+          ],
+          "6.Diagnostic pitfalls": [
+            7
+          ]
+        },
+        "unmapped": 294
       },
       "id": 116,
       "name": "Glomerular Diseases",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Start with the syndrome"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Establish tempo and systemic clues"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why the sediment changes"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Quantify what a dipstick suggests",
+            "When tissue changes the decision"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - dark urine"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Identify the patient who cannot wait"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -3451,69 +3517,145 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Track response on more than one axis"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Classification": [
+            0
+          ],
+          "3.Classical presentation": [
+            0
+          ],
+          "4.History of presenting illness": [
+            1
+          ],
+          "6.Clinical differentiation": [
+            1
+          ],
+          "5.Laboratory interpretation": [
+            2
+          ],
+          "5.Microbiological investigations": [
+            2
+          ],
+          "10.Elderly patients": [
+            3
+          ],
+          "10.Pregnancy": [
+            3
+          ],
+          "15.Important exceptions": [
+            3
+          ],
+          "11.Emergency recognition": [
+            4
+          ],
+          "8.Treatment escalation": [
+            4
+          ],
+          "9.Adult dosage": [
+            5
+          ],
+          "9.Duration of treatment": [
+            5
+          ],
+          "18.Guideline comparison": [
+            5
+          ],
+          "9.Contraindications": [
+            6
+          ],
+          "9.Adverse effects": [
+            6
+          ],
+          "8.Treatment failure": [
+            7
+          ],
+          "14.Return precautions": [
+            7
+          ],
+          "15.Clinical case scenarios": [
+            8
+          ],
+          "15.Common examination traps": [
+            8
+          ]
+        },
+        "unmapped": 290
       },
       "id": 117,
       "name": "Urinary Tract Infection(UTI)",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Localise before treating"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "History that changes management"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Read the sample in context"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "When a positive culture should not trigger antibiotics",
+            "Original case - a misleading susceptibility result"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "History that changes management",
+            "Suspected systemic infection"
+          ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
+            "Adult lower UTI only",
             "Nitrofurantoin · uncomplicated lower UTI"
           ]
         },
         "contraindications": {
           "status": "candidate",
           "candidates": [
+            "Review renal function and allergy",
             "Nitrofurantoin · uncomplicated lower UTI"
           ]
         },
@@ -3538,55 +3680,114 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "What to do with persistent symptoms"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "13.Procedural principles": [
+            0,
+            4
+          ],
+          "2.Pathophysiology": [
+            1
+          ],
+          "16.Physiology": [
+            1
+          ],
+          "11.Emergency recognition": [
+            2
+          ],
+          "15.Mnemonics": [
+            2
+          ],
+          "4.Systemic examination": [
+            3
+          ],
+          "4.History of presenting illness": [
+            3
+          ],
+          "14.Patient education": [
+            4
+          ],
+          "12.Treatment-related complications": [
+            5
+          ],
+          "11.Deterioration criteria": [
+            5
+          ],
+          "14.Monitoring targets": [
+            6
+          ],
+          "14.Return precautions": [
+            6
+          ],
+          "15.Clinical case scenarios": [
+            7
+          ],
+          "15.Common examination traps": [
+            7
+          ]
+        },
+        "unmapped": 295
       },
       "id": 118,
       "name": "Hemodialysis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "What the circuit replaces"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Before connecting the patient"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Solute removal versus fluid removal"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - no thrill"
+          ]
         },
         "differential": {
           "status": "missing",
           "candidates": []
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Emergency indications - AEIOU",
+            "Protect the access"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -3605,67 +3806,137 @@
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "A falling pressure during dialysis"
+          ]
         },
         "prognosis": {
           "status": "missing",
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "After the session"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
         "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "13.Procedural principles": [
+            0
+          ],
+          "2.Normal physiology": [
+            1
+          ],
+          "14.Monitoring targets": [
+            1
+          ],
+          "1.Classification": [
+            2
+          ],
+          "14.Patient education": [
+            2,
+            7
+          ],
+          "4.Systemic examination": [
+            3
+          ],
+          "4.History of presenting illness": [
+            3
+          ],
+          "11.Emergency recognition": [
+            4
+          ],
+          "5.Microbiological investigations": [
+            4
+          ],
+          "8.Empirical treatment": [
+            5
+          ],
+          "8.Treatment escalation": [
+            5
+          ],
+          "6.Dangerous differential diagnoses": [
+            6
+          ],
+          "6.Diagnostic pitfalls": [
+            6
+          ],
+          "14.Primary prevention": [
+            7
+          ],
+          "15.Clinical case scenarios": [
+            8
+          ],
+          "15.Common examination traps": [
+            8
+          ]
+        },
+        "unmapped": 293
       },
       "id": 119,
       "name": "Peritoneal Dialysis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "The peritoneum as a dialysis membrane"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "At each review"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Understand net ultrafiltration"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Antimicrobial route and reassessment",
+            "Original case - no fever"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Poor drainage and breathlessness"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Manual or automated exchanges",
+            "Antimicrobial route and reassessment"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -3684,32 +3955,35 @@
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Cloudy effluent is urgent"
+          ]
         },
         "prognosis": {
           "status": "missing",
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Antimicrobial route and reassessment",
+            "Reduce future infections"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },

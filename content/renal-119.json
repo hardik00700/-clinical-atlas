@@ -1,0 +1,156 @@
+{
+  "id": 119,
+  "related": [
+    115,
+    118,
+    387
+  ],
+  "refs": {
+    "icmrRenal119": [
+      "ICMR India renal workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807341_peritonealdialysis-new1.pdf"
+    ],
+    "renalPD": [
+      "NIDDK peritoneal dialysis",
+      "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/peritoneal-dialysis"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "The peritoneum as a dialysis membrane",
+      "text": "Dialysis solution enters the abdominal cavity through a catheter. During the dwell, small solutes move between peritoneal capillary blood and the solution. An osmotic gradient draws water into the cavity. Draining removes solutes and fluid. An exchange consists of filling, dwelling and draining.",
+      "fields": [
+        "1.Definition",
+        "13.Procedural principles"
+      ],
+      "sources": [
+        "icmrRenal119",
+        "renalPD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Understand net ultrafiltration",
+      "text": "Compare drained and instilled volumes over complete exchanges. If 2,000 mL goes in and 2,300 mL returns after a complete dwell and drain, net removal is 300 mL. Incomplete drainage distorts that calculation. Interpret the record with weight, urine volume, blood pressure and symptoms. This arithmetic example is not a prescription.",
+      "fields": [
+        "2.Normal physiology",
+        "14.Monitoring targets"
+      ],
+      "sources": [
+        "icmrRenal119",
+        "renalPD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Manual or automated exchanges",
+      "text": "Continuous ambulatory peritoneal dialysis uses manual exchanges. Automated treatment uses a cycler, often overnight. Discuss dexterity, vision, caregiver assistance, hygiene, storage and daily routine. A training programme and dependable access to the dialysis unit are central to safe home treatment.",
+      "fields": [
+        "1.Classification",
+        "14.Patient education"
+      ],
+      "sources": [
+        "icmrRenal119",
+        "renalPD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "At each review",
+      "text": "Ask about drain time, constipation, abdominal discomfort, breathlessness, missed exchanges and residual urine. Inspect the exit site and assess tunnel tenderness. Compare effluent appearance with usual clarity. Fever may be absent in peritonitis, so examine the fluid history even if the temperature is normal.",
+      "fields": [
+        "4.Systemic examination",
+        "4.History of presenting illness"
+      ],
+      "sources": [
+        "icmrRenal119",
+        "renalPD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Cloudy effluent is urgent",
+      "text": "Cloudy drainage or new abdominal pain requires immediate contact with the dialysis unit for suspected peritonitis. Obtain effluent for cell count, differential and culture promptly. Inspect the catheter exit and tunnel. Do not delay indicated empirical treatment for final culture results. Severe sepsis requires hospital emergency care.",
+      "fields": [
+        "11.Emergency recognition",
+        "5.Microbiological investigations"
+      ],
+      "sources": [
+        "icmrRenal119",
+        "renalPD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Antimicrobial route and reassessment",
+      "text": "The Indian workflow favours intraperitoneal treatment for PD-associated peritonitis under the dialysis service protocol and IV treatment in severe sepsis. Review microbiology and response. Persistent inflammation, relapses or concurrent tunnel infection need specialist reassessment of source control and catheter management.",
+      "fields": [
+        "8.Empirical treatment",
+        "8.Treatment escalation"
+      ],
+      "sources": [
+        "icmrRenal119",
+        "renalPD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Poor drainage and breathlessness",
+      "text": "Constipation can impair drainage. Check for mechanical problems with the unit rather than escalating solution strength independently. Poor ultrafiltration with a new pleural effusion raises concern for a leak into the chest. New breathlessness requires urgent evaluation for this and other cardiopulmonary causes.",
+      "fields": [
+        "6.Dangerous differential diagnoses",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrRenal119",
+        "renalPD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Reduce future infections",
+      "text": "Review hand hygiene and clean connection technique by observing an exchange. Inspect the exit site daily. Keep a record of fluid balance and weight. Report redness, discharge, tunnel pain or cloudy bags promptly. After infection, review the technique and circumstances with the dialysis team to prevent recurrence.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Patient education"
+      ],
+      "sources": [
+        "icmrRenal119",
+        "renalPD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original case - no fever",
+      "text": "A patient notices a cloudy bag with mild abdominal discomfort but has no fever. Should the patient finish another day of exchanges before calling? No. Peritonitis can present without fever. Prompt effluent studies and assessment are needed now.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "icmrRenal119",
+        "renalPD"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "title": "Peritoneal Dialysis - clinical decisions"
+}

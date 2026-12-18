@@ -1,0 +1,162 @@
+{
+  "id": 117,
+  "related": [
+    114,
+    1095,
+    1309
+  ],
+  "refs": {
+    "icmrRenal117": [
+      "ICMR India renal workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807340_uti.pdf"
+    ],
+    "renalASB": [
+      "IDSA asymptomatic bacteriuria 2019",
+      "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/"
+    ],
+    "renalNitro": [
+      "DailyMed Macrobid prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f270a9f-12a1-44d4-bc7e-873613555801"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Localise before treating",
+      "text": "Dysuria, urgency, frequency and suprapubic discomfort without fever suggest bladder infection. Fever, rigors, flank pain or costovertebral tenderness suggest an upper or systemic infection. A positive urine culture without attributable symptoms is a different clinical state. Localisation determines both urgency and the tissue a drug must reach.",
+      "fields": [
+        "1.Classification",
+        "3.Classical presentation"
+      ],
+      "sources": [
+        "icmrRenal117",
+        "renalASB"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "History that changes management",
+      "text": "Ask about pregnancy, recent antibiotics, previous resistant isolates, stones, obstruction, incomplete emptying and instrumentation. Ask about discharge and genital symptoms that suggest an alternative diagnosis. Check vital signs, hydration and flank tenderness. In men, pelvic pain with fever raises concern for prostatitis.",
+      "fields": [
+        "4.History of presenting illness",
+        "6.Clinical differentiation"
+      ],
+      "sources": [
+        "icmrRenal117",
+        "renalASB"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Read the sample in context",
+      "text": "Leukocyte esterase and pyuria reflect inflammation. Nitrite supports certain bacterial causes, but a negative result cannot exclude infection. A culture supports identification and susceptibility testing. Obtain an appropriate specimen before treatment in suspected upper infection, recurrence or pregnancy when feasible without delaying urgent care. Reconsider collection quality when results and symptoms disagree.",
+      "fields": [
+        "5.Laboratory interpretation",
+        "5.Microbiological investigations"
+      ],
+      "sources": [
+        "icmrRenal117",
+        "renalASB"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "When a positive culture should not trigger antibiotics",
+      "text": "IDSA recommends against treating asymptomatic bacteriuria in most nonpregnant adults, including people with diabetes. In an older patient with delirium alone, no urinary symptoms and no systemic instability, assess other causes. Pregnancy and endoscopic urological procedures with expected mucosal trauma are important exceptions requiring screening and targeted management.",
+      "fields": [
+        "10.Elderly patients",
+        "10.Pregnancy",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "icmrRenal117",
+        "renalASB"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Suspected systemic infection",
+      "text": "Hypotension, tachypnoea or reduced alertness requires emergency assessment for sepsis. Assess for urinary obstruction and obtain urgent specialist review if an infected obstructed system is suspected. Antibiotics alone cannot correct obstruction. Culture results, renal function, severity and the local antibiogram guide antimicrobial selection and narrowing.",
+      "fields": [
+        "11.Emergency recognition",
+        "8.Treatment escalation"
+      ],
+      "sources": [
+        "icmrRenal117",
+        "renalASB"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Adult lower UTI only",
+      "text": "For uncomplicated cystitis in an eligible nonpregnant adult woman with normal renal function, the ICMR workflow lists oral nitrofurantoin 100 mg twice daily for 5 to 7 days. The cited US monohydrate/macrocrystals formulation specifies 100 mg every 12 hours with food for seven days. Verify the local formulation. Urinary activity does not provide dependable renal tissue treatment for pyelonephritis.",
+      "fields": [
+        "9.Adult dosage",
+        "9.Duration of treatment",
+        "18.Guideline comparison"
+      ],
+      "sources": [
+        "icmrRenal117",
+        "renalNitro"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Review renal function and allergy",
+      "text": "The cited US product label contraindicates use with anuria, oliguria or significant renal impairment, including creatinine clearance below 60 mL/min. That is a product-specific label threshold. Check the locally applicable guidance. Avoid prior nitrofurantoin-associated hepatic injury, hypersensitivity and use at term or during labour. New dyspnoea, jaundice or neuropathic symptoms need prompt evaluation.",
+      "fields": [
+        "9.Contraindications",
+        "9.Adverse effects"
+      ],
+      "sources": [
+        "icmrRenal117",
+        "renalNitro"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "What to do with persistent symptoms",
+      "text": "Review the culture, actual doses and symptom trajectory. New fever, flank pain, vomiting or instability warrants urgent reassessment for upper infection or complications. Repeated symptoms may require evaluation for stones, retention or a different cause. Avoid routine surveillance cultures in well nonpregnant adults without an indication.",
+      "fields": [
+        "8.Treatment failure",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "icmrRenal117",
+        "renalASB"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original case - a misleading susceptibility result",
+      "text": "A patient taking nitrofurantoin develops rigors and flank pain. The organism was reported susceptible. Is that enough to continue the same regimen? No. Susceptibility in the laboratory cannot overcome inadequate drug exposure at the renal tissue site. Reassess urgently for pyelonephritis, obstruction and sepsis.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "icmrRenal117",
+        "renalNitro"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "title": "Urinary Tract Infection(UTI) - clinical decisions"
+}

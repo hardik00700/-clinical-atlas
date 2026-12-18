@@ -15,6 +15,15 @@ async function test(browser,url,isDesktop){
    }
   },ids.slice(j,j+25))
  }
+ await p.locator('#find').fill('monohydrate')
+ await p.locator('.studyMatches button').filter({hasText:'Adult lower UTI'}).first().click()
+ assert.equal(await p.evaluate(()=>active),117)
+ await p.locator('#find').fill('rifapentine noninferiority')
+ await p.locator('.studyMatches button').filter({hasText:'Landmark'}).first().click()
+ assert(await p.locator('.chapter6 .studyHeading').count()>=8)
+ await p.locator('#find').fill('CRB-65')
+ await p.locator('#studyTools button').filter({hasText:'CRB-65'}).first().click()
+ assert((await p.locator('#cc').innerText()).includes('CRB-65'))
  await p.evaluate(()=>go(111))
  assert((await p.locator('.chapter6').innerText()).includes('500 mg twice daily'))
  await p.locator('.switch7 button').nth(4).click()
