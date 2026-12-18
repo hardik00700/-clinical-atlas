@@ -34,8 +34,9 @@ function studyPassages(i){
  const visible=area.querySelector('.chapter6')
  if(!visible)return
  const isSite=chapter.sectionMeta.some((m,j)=>chapter.rows[j][2].includes('icmrTB'+i))
+ const focused=isSite||chapter.rows.some(r=>r[2].includes('icmrENT'+i))
  const tag=area.querySelector('.meta6 small')
- if(tag)tag.textContent=(isSite?'Focused review':'Expanded chapter')+' | '+chapter.rows.length+' passages | '+chapter.sectionMeta.map(m=>m.verifiedOn).sort().at(-1)
+ if(tag)tag.textContent=(focused?'Focused review':'Expanded chapter')+' | '+chapter.rows.length+' passages | '+chapter.sectionMeta.map(m=>m.verifiedOn).sort().at(-1)
  if(isSite){
   const box=document.createElement('div')
   box.className='study7'

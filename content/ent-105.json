@@ -1,0 +1,159 @@
+{
+  "id": 105,
+  "related": [
+    106,
+    107
+  ],
+  "refs": {
+    "icmrENT105": [
+      "ICMR India ENT workflow 105",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952292_ent_acute_rhinosinusitis.pdf"
+    ],
+    "sinus25": [
+      "AAO-HNSF adult sinusitis guideline 2025",
+      "https://www.entnet.org/wp-content/uploads/2025/07/CPG_ASU_SummaryGuide_V3.pdf#page=1"
+    ],
+    "rinse": [
+      "CDC safe nasal irrigation",
+      "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "What makes the illness acute?",
+      "text": "Inflammation of the nasal and sinus lining causes discharge, obstruction and facial pressure. Mucosal swelling restricts drainage, so a viral upper respiratory infection can cause sinus symptoms without bacterial invasion. Determine the day of onset and the direction of change. Repeated episodes separated by complete recovery differ from continuous obstruction.",
+      "sources": [
+        "icmrENT105",
+        "sinus25"
+      ],
+      "fields": [
+        "1.Definition",
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Ask for two points on the timeline",
+      "text": "Establish when symptoms began and whether there was an interval of improvement. Ask about smell, laterality, facial or dental pain, nasal obstruction and discharge. Inspect for facial swelling and test vision and eye movements when orbital symptoms are reported. Persistent unilateral bleeding, crusting or a foul smell calls for a search for another cause.",
+      "sources": [
+        "icmrENT105",
+        "sinus25"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "When does bacterial disease become likely?",
+      "text": "In adults, AAO-HNSF 2025 requires purulent drainage accompanied by obstruction or facial pressure or both, plus a compatible time course. Persistence without improvement for at least 10 days or renewed deterioration within 10 days after initial improvement supports acute bacterial rhinosinusitis. Discoloured mucus in isolation does not meet this definition.",
+      "sources": [
+        "icmrENT105",
+        "sinus25"
+      ],
+      "fields": [
+        "5.Diagnostic criteria",
+        "3.Disease progression"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Why routine CT is unhelpful",
+      "text": "Imaging abnormalities during a cold do not reliably determine the pathogen. Avoid routine imaging in uncomplicated illness. Suspected orbital involvement, an intracranial complication or an alternative structural diagnosis changes that decision. Facial pain in isolation should prompt review of dental and other facial pain causes.",
+      "sources": [
+        "icmrENT105",
+        "sinus25"
+      ],
+      "fields": [
+        "5.Investigations to avoid",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Relief while observing",
+      "text": "In uncomplicated adults with reliable follow-up, the American guideline recommends offering initial observation without antibiotics. Discuss analgesia, intranasal corticosteroids and saline irrigation where appropriate. Use sterile, distilled or previously boiled and cooled water for rinsing. Agree on a review plan and explain what deterioration requires earlier care.",
+      "sources": [
+        "icmrENT105",
+        "sinus25",
+        "rinse"
+      ],
+      "fields": [
+        "8.Supportive management",
+        "8.Non-pharmacological treatment"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Compare antibiotic recommendations",
+      "text": "The ICMR workflow lists amoxicillin or co-amoxiclav for 7 to 10 days. AAO-HNSF 2025 recommends amoxicillin with or without clavulanate for 5 to 7 days for most adults when antibiotics are selected. These are different protocols. Check current local stewardship policy, allergy history, renal function and severity before prescribing. Neither interval covers orbital complications.",
+      "sources": [
+        "icmrENT105",
+        "sinus25"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "9.Duration of treatment"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "An eye symptom changes the pathway",
+      "text": "Painful or restricted eye movement, double vision, impaired vision, proptosis or new neurological signs require emergency hospital assessment. Seek urgent ENT and ophthalmology involvement for suspected orbital spread. In diabetes or immunosuppression, tissue necrosis or rapidly progressive facial symptoms also raise concern for invasive fungal disease.",
+      "sources": [
+        "icmrENT105"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "12.Life-threatening complications"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Define failure before changing therapy",
+      "text": "If an adult deteriorates or fails to improve after 3 to 5 days of an appropriate antibiotic, revisit the diagnosis, adherence and complications. If bacterial sinusitis is still supported, select revised therapy according to the local protocol. Repeated blind courses may delay recognition of a noninfectious cause.",
+      "sources": [
+        "icmrENT105",
+        "sinus25"
+      ],
+      "fields": [
+        "8.Treatment failure",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original case - a second peak",
+      "text": "A cold improves on day five. On day eight nasal obstruction, purulent drainage and facial pain worsen again. Must the clinician wait for day ten before considering bacterial sinusitis? No. Deterioration after improvement is an independent clinical pattern. This distinction does not automatically mandate antibiotics in a stable uncomplicated adult.",
+      "sources": [
+        "icmrENT105",
+        "sinus25"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "title": "Acute Rhinosinusitis - clinical assessment and management"
+}

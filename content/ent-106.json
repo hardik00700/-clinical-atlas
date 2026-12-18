@@ -1,0 +1,166 @@
+{
+  "id": 106,
+  "related": [
+    105,
+    107,
+    158,
+    1246
+  ],
+  "refs": {
+    "icmrENT106": [
+      "ICMR India ENT workflow 106",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf"
+    ],
+    "sinus25": [
+      "AAO-HNSF adult sinusitis guideline 2025",
+      "https://www.entnet.org/wp-content/uploads/2025/07/CPG_ASU_SummaryGuide_V3.pdf#page=1"
+    ],
+    "rinse": [
+      "CDC safe nasal irrigation",
+      "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html"
+    ],
+    "fluti": [
+      "DailyMed fluticasone propionate nasal spray",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=professional&setid=db857d81-4b1e-42b8-972a-5bb8735d60f8"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Chronic inflammation and phenotypes",
+      "text": "Chronic rhinosinusitis involves persistent sinonasal inflammation. Distinguish disease with nasal polyps from disease without polyps. Document whether symptoms are continuous for at least 12 weeks. Symptom-free intervals between attacks instead suggest recurrent acute episodes. Prolonged symptoms do not by themselves prove persistent bacterial infection.",
+      "sources": [
+        "icmrENT106",
+        "sinus25"
+      ],
+      "fields": [
+        "1.Classification",
+        "1.Definition"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "History beyond a blocked nose",
+      "text": "Look for at least two symptoms, including obstruction or discharge, with possible facial pressure and impaired smell. Establish effects on sleep and daily function. Ask about asthma, reactions to aspirin or other NSAIDs, previous surgery, allergy and frequent topical decongestant use. A spray that temporarily opens the nose can itself sustain congestion when overused.",
+      "sources": [
+        "icmrENT106",
+        "sinus25"
+      ],
+      "fields": [
+        "4.Drug history",
+        "4.History of presenting illness"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Document objective inflammation",
+      "text": "Anterior rhinoscopy may show polyps or secretions. Endoscopy can localise inflammation near the middle meatus. CT helps define extent and anatomy when indicated. AAO-HNSF requires objective inflammatory evidence in addition to the clinical history. Document polyp status and review modifying diseases, including asthma or immune dysfunction.",
+      "sources": [
+        "icmrENT106",
+        "sinus25"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Imaging"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Inflammation or obstruction?",
+      "text": "Sneezing, itching and watery discharge favour rhinitis. Persistent asymmetric blockage may reflect a structural narrowing. A unilateral mass, recurrent bleeding or disproportionate facial pain needs direct assessment to exclude other pathology. A septal deviation may coexist with inflammation. Finding one does not establish the other.",
+      "sources": [
+        "icmrENT106",
+        "sinus25"
+      ],
+      "fields": [
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Build a sustainable daily plan",
+      "text": "Saline irrigation and an intranasal corticosteroid are recommended options for symptom control. Use safe water for rinses and demonstrate correct spray use. Set expectations that inflammatory symptoms improve over time. Check technique and regular use before describing treatment as ineffective.",
+      "sources": [
+        "icmrENT106",
+        "sinus25",
+        "rinse"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "9.Patient counselling"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Intranasal does not mean interaction-free",
+      "text": "Fluticasone propionate is a local glucocorticoid. Nasal irritation and epistaxis warrant assessment of technique and the septum. Strong CYP3A4 inhibitors such as ritonavir can markedly increase systemic steroid exposure, causing adrenal suppression or Cushing features. The cited product label advises against that combination. Review the actual preparation and concurrent medicines.",
+      "sources": [
+        "icmrENT106",
+        "fluti"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Adverse effects"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "When to escalate",
+      "text": "Avoid routine antibacterial treatment for stable chronic inflammation without an acute exacerbation. If symptoms remain disabling despite appropriate care, confirm the diagnosis, check adherence, reassess polyps and discuss specialist options including endoscopic surgery. Surgery can improve access and drainage but continuing inflammatory care may still be necessary.",
+      "sources": [
+        "icmrENT106",
+        "sinus25"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "8.Surgical management"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Measure what matters",
+      "text": "Record smell, obstruction, discharge, sleep and daily impairment before treatment. At review compare the same measures and check bleeding or steroid intolerance. Persistent smell loss or recurrent polyps warrants ENT assessment. New visual symptoms or rapidly spreading facial swelling require urgent care.",
+      "sources": [
+        "icmrENT106",
+        "sinus25"
+      ],
+      "fields": [
+        "14.Monitoring targets",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original case - twelve weeks is not enough",
+      "text": "Someone has four months of isolated nasal blockage and normal endoscopy. Is the duration sufficient to diagnose chronic rhinosinusitis? No. The symptom combination and objective inflammatory evidence are still required. Reassess for rhinitis, anatomical obstruction and decongestant overuse before labelling treatment failure.",
+      "sources": [
+        "icmrENT106",
+        "sinus25"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "title": "Chronic Rhinosinusitis - clinical assessment and management"
+}

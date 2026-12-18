@@ -15,6 +15,12 @@ async function test(browser,url,isDesktop){
    }
   },ids.slice(j,j+25))
  }
+ await p.evaluate(()=>go(111))
+ assert((await p.locator('.chapter6').innerText()).includes('500 mg twice daily'))
+ await p.locator('.switch7 button').nth(4).click()
+ await p.locator('.practiceCases7 summary').click()
+ assert((await p.locator('.practiceCases7').innerText()).includes('Arrange a throat culture'))
+ await p.locator('.switch7 button').nth(0).click()
  await p.evaluate(()=>go(176))
  assert((await p.locator('.chapter6').innerText()).includes('74.0%'))
  await p.getByRole('button',{name:'Read the main tuberculosis chapter'}).click()

@@ -1,0 +1,168 @@
+{
+  "id": 111,
+  "related": [
+    109,
+    447
+  ],
+  "refs": {
+    "icmrENT111": [
+      "ICMR India ENT workflow 111",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952349_ent_pharyngitis_and_sore_throat.pdf"
+    ],
+    "strep": [
+      "CDC streptococcal pharyngitis",
+      "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+    ],
+    "neckReview": [
+      "Pharyngitis and pharyngeal space infections",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7153042/"
+    ],
+    "penV": [
+      "DailyMed penicillin V potassium",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0744674-ddf7-4022-be2f-2a22bef0d379"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "First separate the dangerous sore throat",
+      "text": "Most acute pharyngitis is viral. Group A Streptococcus is an important treatable bacterial cause, especially in school-age children. Before scoring, look for drooling, stridor, inability to handle secretions, marked trismus, toxic appearance or a rapidly increasing neck swelling. These findings require urgent evaluation for airway disease or deep infection.",
+      "sources": [
+        "icmrENT111",
+        "strep",
+        "neckReview"
+      ],
+      "fields": [
+        "1.Etiology",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Use associated symptoms",
+      "text": "Cough, rhinorrhoea, hoarseness, oral ulcers or conjunctivitis strongly support viral disease. Abrupt sore throat, fever, tender anterior cervical nodes and tonsillar inflammation increase suspicion for group A strep. Exudate also occurs with other infections. Clinical examination alone cannot reliably confirm streptococcal disease when viral features are absent.",
+      "sources": [
+        "icmrENT111",
+        "strep"
+      ],
+      "fields": [
+        "6.Clinical differentiation",
+        "4.Positive findings"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original Centor score",
+      "text": "Give one point each for fever above 38 degrees C, tonsillar exudate, tender anterior cervical adenopathy and absence of cough. The original total runs from zero to four. Age adjustments belong to a modified rule. Use the score to estimate probability in appropriate patients. It neither detects an abscess nor identifies an organism.",
+      "sources": [
+        "icmrENT111",
+        "neckReview"
+      ],
+      "fields": [
+        "7.Score calculation",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "When the guidelines differ",
+      "text": "The ICMR workflow allows empirical treatment at all four original Centor criteria and advises microbiological confirmation at scores two or three. CDC guidance favours testing when clear viral features are absent and treatment of confirmed infection. Select the applicable local pathway. A high score remains a clinical estimate even when a protocol permits empirical therapy.",
+      "sources": [
+        "icmrENT111",
+        "strep"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Interpret a negative rapid test by age",
+      "text": "A positive rapid antigen test or throat culture confirms group A streptococcal pharyngitis in a compatible case. Culture is the reference test. CDC advises a back-up culture after a negative rapid antigen test in symptomatic children older than three years, with arrangements to contact the family. Routine back-up is usually unnecessary in adults.",
+      "sources": [
+        "icmrENT111",
+        "strep"
+      ],
+      "fields": [
+        "5.Gold standard investigation",
+        "5.False-negative results",
+        "10.Pediatric patients"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "A confirmed adult case",
+      "text": "For an adult with confirmed group A strep, normal organ function and no penicillin allergy, CDC lists oral penicillin V 500 mg twice daily for 10 days. ICMR also describes amoxicillin as a first-line option. Penicillin V is contraindicated after prior penicillin hypersensitivity. Verify the nature of any allergy and choose alternatives using local susceptibility and guidance.",
+      "sources": [
+        "icmrENT111",
+        "strep",
+        "penV"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Duration of treatment",
+        "9.Contraindications"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Suppuration versus immune complications",
+      "text": "Progressive unilateral pain, muffled voice and limited jaw opening suggest peritonsillar abscess. Neck swelling or breathing difficulty can signal deeper extension. Acute rheumatic fever is a delayed immune-mediated complication of streptococcal infection. Appropriate antibiotic treatment of confirmed infection reduces this risk in children.",
+      "sources": [
+        "icmrENT111",
+        "strep",
+        "neckReview"
+      ],
+      "fields": [
+        "12.Local complications",
+        "12.Systemic complications"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Prevent transmission and reassess",
+      "text": "Discuss hydration, completion of indicated antibiotics and hand hygiene. CDC advises staying home until afebrile and at least 12 to 24 hours after starting appropriate antibiotics for group A strep. Reassess worsening swallowing, persistent systemic illness or new asymmetry promptly instead of assuming simple treatment failure.",
+      "sources": [
+        "icmrENT111",
+        "strep"
+      ],
+      "fields": [
+        "14.Patient education",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original case - a negative rapid antigen test",
+      "text": "A seven-year-old with fever, tender anterior cervical nodes and no cough has a negative rapid antigen test. Under CDC guidance what follows? Arrange a throat culture and a way to act on the result. A negative rapid test can miss infection, and preventing rheumatic fever matters in this age group.",
+      "sources": [
+        "icmrENT111",
+        "strep"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "title": "Pharyngitis and Sore Throat - clinical assessment and management"
+}

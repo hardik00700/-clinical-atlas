@@ -1,6 +1,13 @@
 {
   "nextTask": "Complete the 15-part monograph plan in DISEASE_SCHEMA.md. See TASKS.md",
   "structuredIds": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
     172,
     173,
     174,
@@ -25,21 +32,21 @@
     6
   ],
   "summary": {
-    "focusedReviews": 15,
+    "focusedReviews": 22,
     "curriculumItems": 310,
-    "linkedItems": 405,
+    "linkedItems": 528,
     "topics": 565,
-    "expanded": 40,
-    "short": 525,
+    "expanded": 47,
+    "short": 518,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 975,
+    "referenceSyntaxChecks": 992,
     "errors": 0,
     "warnings": 357,
-    "missingSections": 4790
+    "missingSections": 4766
   },
   "errors": [],
   "warnings": [
@@ -2158,40 +2165,110 @@
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "2.Pathophysiology": [
+            0
+          ],
+          "4.History of presenting illness": [
+            1
+          ],
+          "3.Red flags": [
+            1
+          ],
+          "5.Diagnostic criteria": [
+            2
+          ],
+          "3.Disease progression": [
+            2
+          ],
+          "5.Investigations to avoid": [
+            3
+          ],
+          "6.Diagnostic pitfalls": [
+            3
+          ],
+          "8.Supportive management": [
+            4
+          ],
+          "8.Non-pharmacological treatment": [
+            4
+          ],
+          "18.Guideline comparison": [
+            5
+          ],
+          "9.Duration of treatment": [
+            5
+          ],
+          "11.Emergency recognition": [
+            6
+          ],
+          "12.Life-threatening complications": [
+            6
+          ],
+          "8.Treatment failure": [
+            7
+          ],
+          "14.Return precautions": [
+            7
+          ],
+          "15.Clinical case scenarios": [
+            8
+          ],
+          "15.Common examination traps": [
+            8
+          ]
+        },
+        "unmapped": 292
       },
       "id": 105,
       "name": "Acute Rhinosinusitis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "What makes the illness acute?"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Ask for two points on the timeline"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why routine CT is unhelpful"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "When does bacterial disease become likely?",
+            "Original case - a second peak"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why routine CT is unhelpful"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Define failure before changing therapy",
+            "Relief while observing"
+          ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
+            "Compare antibiotic recommendations",
             "Paracetamol · short-term pain"
           ]
         },
@@ -2214,63 +2291,132 @@
           ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "An eye symptom changes the pathway"
+          ]
         },
         "prognosis": {
           "status": "missing",
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Define failure before changing therapy"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Classification": [
+            0
+          ],
+          "1.Definition": [
+            0
+          ],
+          "4.Drug history": [
+            1
+          ],
+          "4.History of presenting illness": [
+            1
+          ],
+          "5.Diagnostic approach": [
+            2
+          ],
+          "5.Imaging": [
+            2
+          ],
+          "6.Clinical differentiation": [
+            3
+          ],
+          "6.Diagnostic pitfalls": [
+            3
+          ],
+          "8.First-line treatment": [
+            4
+          ],
+          "9.Patient counselling": [
+            4
+          ],
+          "9.Drug interactions": [
+            5
+          ],
+          "9.Adverse effects": [
+            5
+          ],
+          "8.Treatment escalation": [
+            6
+          ],
+          "8.Surgical management": [
+            6
+          ],
+          "14.Monitoring targets": [
+            7
+          ],
+          "14.Return precautions": [
+            7
+          ],
+          "15.Clinical case scenarios": [
+            8
+          ],
+          "15.Common examination traps": [
+            8
+          ]
+        },
+        "unmapped": 292
       },
       "id": 106,
       "name": "Chronic Rhinosinusitis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chronic inflammation and phenotypes"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "History beyond a blocked nose"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Document objective inflammation",
+            "Original case - twelve weeks is not enough"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Inflammation or obstruction?"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Build a sustainable daily plan",
+            "When to escalate"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -2285,8 +2431,10 @@
           "candidates": []
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Intranasal does not mean interaction-free"
+          ]
         },
         "complications": {
           "status": "missing",
@@ -2297,59 +2445,118 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Measure what matters"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
-        "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "2.Relevant anatomy": [
+            0
+          ],
+          "11.Immediate interventions": [
+            1
+          ],
+          "18.Guideline comparison": [
+            1
+          ],
+          "3.Red flags": [
+            2
+          ],
+          "11.Emergency recognition": [
+            2
+          ],
+          "4.History of presenting illness": [
+            3
+          ],
+          "4.Drug history": [
+            3
+          ],
+          "5.Initial investigation": [
+            4
+          ],
+          "5.Laboratory investigations": [
+            4
+          ],
+          "8.Treatment escalation": [
+            5
+          ],
+          "13.Surgical options": [
+            5
+          ],
+          "14.Patient education": [
+            6
+          ],
+          "11.Follow-up instructions": [
+            6
+          ],
+          "15.Clinical case scenarios": [
+            7
+          ],
+          "15.Common examination traps": [
+            7
+          ]
+        },
+        "unmapped": 294
       },
       "id": 107,
       "name": "Epistaxis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Localise the bleeding"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Find the precipitant"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Investigate selectively",
+            "Original case - failed pressure"
+          ]
         },
         "differential": {
           "status": "missing",
           "candidates": []
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "First aid for an alert person",
+            "Escalation in a clinical setting"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -2368,67 +2575,135 @@
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Recognise a dangerous bleed"
+          ]
         },
         "prognosis": {
           "status": "missing",
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Prevent early recurrence"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
         "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Classification": [
+            0
+          ],
+          "2.Relevant anatomy": [
+            0
+          ],
+          "2.Normal physiology": [
+            1
+          ],
+          "5.Laboratory interpretation": [
+            1
+          ],
+          "16.Physiology": [
+            1
+          ],
+          "4.History of presenting illness": [
+            2
+          ],
+          "4.Systemic examination": [
+            2
+          ],
+          "5.Functional testing": [
+            3
+          ],
+          "6.Diagnostic pitfalls": [
+            3
+          ],
+          "11.Referral criteria": [
+            4
+          ],
+          "3.Red flags": [
+            4
+          ],
+          "10.Pediatric patients": [
+            5
+          ],
+          "4.Family history": [
+            5
+          ],
+          "14.Rehabilitation": [
+            6
+          ],
+          "14.Monitoring targets": [
+            6
+          ],
+          "15.Clinical case scenarios": [
+            7
+          ],
+          "15.Common examination traps": [
+            7
+          ]
+        },
+        "unmapped": 293
       },
       "id": 108,
       "name": "Hearing Impairment",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Classify by the affected pathway"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "History and otoscopy",
+            "The time-critical adult presentation",
+            "Children may not report a deficit"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "How the audiogram localises a lesion"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Match the test to the question",
+            "Original case - the apparently blocked ear"
+          ]
         },
         "differential": {
           "status": "missing",
           "candidates": []
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "The time-critical adult presentation"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -2455,59 +2730,127 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Rehabilitation is an outcome, not a device"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
         "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "2.Relevant anatomy": [
+            0
+          ],
+          "2.Pathogenesis": [
+            0
+          ],
+          "2.Mechanism of complications": [
+            1
+          ],
+          "15.Eponyms": [
+            1
+          ],
+          "11.Emergency recognition": [
+            2
+          ],
+          "11.Immediate interventions": [
+            2
+          ],
+          "16.Anesthesiology": [
+            2
+          ],
+          "4.Systemic examination": [
+            3
+          ],
+          "4.History of presenting illness": [
+            3
+          ],
+          "5.Imaging": [
+            4
+          ],
+          "5.Microbiological investigations": [
+            4
+          ],
+          "8.Empirical treatment": [
+            5
+          ],
+          "8.Surgical management": [
+            5
+          ],
+          "12.Life-threatening complications": [
+            6
+          ],
+          "11.ICU admission criteria": [
+            6
+          ],
+          "15.Clinical case scenarios": [
+            7
+          ],
+          "15.Common examination traps": [
+            7
+          ]
+        },
+        "unmapped": 293
       },
       "id": 109,
       "name": "Neck Space Infection",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "An infection that follows tissue planes"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Localise only when safe"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why Ludwig angina threatens breathing"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Define the extent after stabilisation",
+            "Original case - choose the priority"
+          ]
         },
         "differential": {
           "status": "missing",
           "candidates": []
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Define the extent after stabilisation",
+            "Antibiotics and source control",
+            "Original case - choose the priority",
+            "Airway before imaging"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -2526,8 +2869,10 @@
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Watch beyond the neck"
+          ]
         },
         "prognosis": {
           "status": "missing",
@@ -2538,18 +2883,18 @@
           "candidates": []
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
         "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
-        "complications",
         "prognosis",
         "follow_up"
       ],
@@ -2557,44 +2902,110 @@
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "4.History of presenting illness": [
+            0
+          ],
+          "6.Clinical differentiation": [
+            1
+          ],
+          "4.Positive findings": [
+            1
+          ],
+          "4.Systemic examination": [
+            2
+          ],
+          "5.Diagnostic approach": [
+            2
+          ],
+          "8.First-line treatment": [
+            3
+          ],
+          "8.Treatment escalation": [
+            3
+          ],
+          "9.Patient counselling": [
+            4
+          ],
+          "9.Adverse effects": [
+            4
+          ],
+          "3.Red flags": [
+            5
+          ],
+          "10.Diabetes mellitus": [
+            5
+          ],
+          "12.Life-threatening complications": [
+            5
+          ],
+          "8.Treatment failure": [
+            6
+          ],
+          "14.Follow-up schedule": [
+            6
+          ],
+          "15.Clinical case scenarios": [
+            7
+          ],
+          "15.Common examination traps": [
+            7
+          ]
+        },
+        "unmapped": 293
       },
       "id": 110,
       "name": "Otorrhoea",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Localise discharge before naming a disease"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "A focused examination"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "When to reopen the diagnosis",
+            "A focused examination",
+            "Original case - missing membrane view"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Canal or middle ear?"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Uncomplicated diffuse otitis externa"
+          ]
         },
         "pharmacology": {
           "status": "missing",
           "candidates": []
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "The eardrum changes drug safety"
+          ]
         },
         "dose_adjustments": {
           "status": "missing",
@@ -2605,59 +3016,133 @@
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Danger patterns"
+          ]
         },
         "prognosis": {
           "status": "missing",
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Localise discharge before naming a disease",
+            "When to reopen the diagnosis"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
         "pharmacology",
-        "contraindications",
         "dose_adjustments",
         "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Etiology": [
+            0
+          ],
+          "3.Red flags": [
+            0
+          ],
+          "6.Clinical differentiation": [
+            1
+          ],
+          "4.Positive findings": [
+            1
+          ],
+          "7.Score calculation": [
+            2
+          ],
+          "7.Limitations": [
+            2
+          ],
+          "18.Guideline comparison": [
+            3
+          ],
+          "7.Management implications": [
+            3
+          ],
+          "5.Gold standard investigation": [
+            4
+          ],
+          "5.False-negative results": [
+            4
+          ],
+          "10.Pediatric patients": [
+            4
+          ],
+          "9.Adult dosage": [
+            5
+          ],
+          "9.Duration of treatment": [
+            5
+          ],
+          "9.Contraindications": [
+            5
+          ],
+          "12.Local complications": [
+            6
+          ],
+          "12.Systemic complications": [
+            6
+          ],
+          "14.Patient education": [
+            7
+          ],
+          "14.Return precautions": [
+            7
+          ],
+          "15.Clinical case scenarios": [
+            8
+          ],
+          "15.Common examination traps": [
+            8
+          ]
+        },
+        "unmapped": 290
       },
       "id": 111,
       "name": "Pharyngitis and Sore Throat",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "First separate the dangerous sore throat"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Use associated symptoms"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Interpret a negative rapid test by age",
+            "A confirmed adult case",
+            "Prevent transmission and reassess",
+            "Original case - a negative rapid antigen test",
+            "Original Centor score",
+            "When the guidelines differ"
+          ]
         },
         "differential": {
           "status": "missing",
@@ -2668,8 +3153,10 @@
           "candidates": []
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "A confirmed adult case"
+          ]
         },
         "contraindications": {
           "status": "missing",
@@ -2684,32 +3171,34 @@
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Suppuration versus immune complications"
+          ]
         },
         "prognosis": {
           "status": "missing",
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Prevent transmission and reassess"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
         "differential",
-        "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },

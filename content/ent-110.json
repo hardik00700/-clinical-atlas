@@ -1,0 +1,140 @@
+{
+  "id": 110,
+  "related": [
+    108,
+    646,
+    1248
+  ],
+  "refs": {
+    "icmrENT110": [
+      "ICMR India ENT workflow 110",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_otorrhoea.pdf"
+    ],
+    "extEar": [
+      "AAFP acute otitis externa guidance",
+      "https://www.aafp.org/clinical-insights/acute-care-office-procedures/common-infections"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Localise discharge before naming a disease",
+      "text": "Otorrhoea describes fluid leaving the ear. It may arise in an inflamed canal, pass through a perforated tympanic membrane from the middle ear or follow trauma. Ask about discharge colour and smell, duration, preceding pain, water exposure, instrumentation, previous surgery, hearing loss and vertigo.",
+      "sources": [
+        "icmrENT110",
+        "extEar"
+      ],
+      "fields": [
+        "1.Definition",
+        "4.History of presenting illness"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Canal or middle ear?",
+      "text": "Pain when manipulating the tragus or pinna with a swollen tender canal favours otitis externa. Pain that improves as discharge begins can accompany middle-ear perforation. Recurrent foul discharge with an attic or marginal abnormality raises concern for cholesteatoma. Establish membrane status before choosing drops.",
+      "sources": [
+        "icmrENT110",
+        "extEar"
+      ],
+      "fields": [
+        "6.Clinical differentiation",
+        "4.Positive findings"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "A focused examination",
+      "text": "Inspect the pinna and mastoid, assess facial movement and use otoscopy to locate debris, swelling, granulation or perforation. Arrange trained clearance when discharge obscures the view. Consider microbiology in refractory infection and audiometry for persistent loss. Suspected bone or intracranial complications require urgent specialist imaging.",
+      "sources": [
+        "icmrENT110"
+      ],
+      "fields": [
+        "4.Systemic examination",
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Uncomplicated diffuse otitis externa",
+      "text": "Provide analgesia and topical therapy. Assess whether canal swelling prevents delivery. Trained cleaning or a wick may help medication reach the affected skin. Systemic antibiotics are generally unnecessary unless infection extends beyond the canal or important host factors change the risk. These recommendations do not cover mastoiditis.",
+      "sources": [
+        "icmrENT110",
+        "extEar"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "The eardrum changes drug safety",
+      "text": "With known or suspected perforation or a ventilation tube, select a non-ototoxic preparation. A disrupted barrier allows medication into the middle ear. Review the specific formulation before using previously supplied drops. Avoid unsupervised instrumentation and keep the ear dry during healing.",
+      "sources": [
+        "icmrENT110",
+        "extEar"
+      ],
+      "fields": [
+        "9.Patient counselling",
+        "9.Adverse effects"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Danger patterns",
+      "text": "Severe deep pain in a patient with diabetes, particularly with granulation or cranial nerve findings, raises concern for invasive external ear infection. Postauricular swelling, new facial weakness, severe vertigo, meningism or severe headache require urgent evaluation. Bloody or watery discharge after major head injury needs emergency trauma assessment.",
+      "sources": [
+        "icmrENT110"
+      ],
+      "fields": [
+        "3.Red flags",
+        "10.Diabetes mellitus",
+        "12.Life-threatening complications"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "When to reopen the diagnosis",
+      "text": "Failure of presumed uncomplicated otitis externa to improve within 48 to 72 hours merits reassessment. Check delivery, membrane integrity, fungal disease and extension. Chronic or recurrent middle-ear discharge requires ENT review for structural disease, hearing assessment and possible surgery rather than repeated unsupervised drops.",
+      "sources": [
+        "icmrENT110",
+        "extEar"
+      ],
+      "fields": [
+        "8.Treatment failure",
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original case - missing membrane view",
+      "text": "Can a previously used ear drop be assumed safe in a draining ear when the drum cannot be seen and a perforation is suspected? No. Check for a non-ototoxic formulation and arrange examination. The uncertainty changes selection before the organism is known.",
+      "sources": [
+        "icmrENT110",
+        "extEar"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "title": "Otorrhoea - clinical assessment and management"
+}

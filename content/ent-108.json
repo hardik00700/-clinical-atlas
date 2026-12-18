@@ -1,0 +1,144 @@
+{
+  "id": 108,
+  "related": [
+    110
+  ],
+  "refs": {
+    "icmrENT108": [
+      "ICMR India ENT workflow 108",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_hearing_impairment.pdf"
+    ],
+    "asha": [
+      "ASHA hearing assessment",
+      "https://www.asha.org/practice-portal/clinical-topics/hearing-loss"
+    ],
+    "earNICE": [
+      "NICE QS185 sudden hearing loss",
+      "https://www.nice.org.uk/guidance/qs185/chapter/quality-statement-2-sudden-onset-of-hearing-loss"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Classify by the affected pathway",
+      "text": "Conductive loss impairs sound transfer through the external or middle ear. Sensorineural loss involves the cochlea or auditory nerve. Mixed loss combines these mechanisms. Also describe laterality, speed of onset, fluctuation and communication impact. A recent unilateral change is a different clinical problem from stable bilateral loss over years.",
+      "sources": [
+        "icmrENT108",
+        "asha"
+      ],
+      "fields": [
+        "1.Classification",
+        "2.Relevant anatomy"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "How the audiogram localises a lesion",
+      "text": "Air conduction tests the whole auditory pathway. Bone vibration bypasses much of the conductive apparatus and stimulates the cochlea. Worse air thresholds with preserved bone thresholds suggest a conductive component. Elevated air and bone thresholds without an appreciable gap suggest sensorineural loss. Elevated bone thresholds plus a meaningful gap suggest mixed loss. Confirm with appropriate masking.",
+      "sources": [
+        "icmrENT108",
+        "asha"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "5.Laboratory interpretation",
+        "16.Physiology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "History and otoscopy",
+      "text": "Ask about hearing speech in noise, tinnitus, ear fullness, vertigo, pain, discharge, trauma, occupational noise and ototoxic exposure. Establish the last time hearing was normal in each ear. Inspect the canal and membrane for wax, fluid, perforation or inflammation. Normal otoscopy does not rule out sudden inner-ear loss.",
+      "sources": [
+        "icmrENT108",
+        "asha",
+        "earNICE"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Match the test to the question",
+      "text": "Pure-tone testing estimates frequency-specific thresholds. Speech testing assesses functional recognition. Tympanometry assesses middle-ear mechanics. Otoacoustic emissions reflect outer hair cell function but also depend on adequate sound transmission. An absent emission can result from canal or middle-ear obstruction. Auditory brainstem testing contributes when behavioural responses are unreliable.",
+      "sources": [
+        "icmrENT108",
+        "asha"
+      ],
+      "fields": [
+        "5.Functional testing",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "The time-critical adult presentation",
+      "text": "NICE advises immediate referral for specialist assessment within 24 hours when otherwise unexplained hearing loss develops over 3 days or less and began within the last 30 days, without an external or middle-ear cause. Do not delay referral for a routine audiology slot. Sudden neurological deficits require an emergency neurological pathway.",
+      "sources": [
+        "icmrENT108",
+        "earNICE"
+      ],
+      "fields": [
+        "11.Referral criteria",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Children may not report a deficit",
+      "text": "Ask caregivers about response to sound and acquisition of speech. Review neonatal intensive care, severe jaundice requiring exchange transfusion, meningitis and family history. Language delay or inconsistent response merits prompt age-appropriate audiology. Test each ear rather than relying on apparent response to loud sound.",
+      "sources": [
+        "icmrENT108"
+      ],
+      "fields": [
+        "10.Pediatric patients",
+        "4.Family history"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Rehabilitation is an outcome, not a device",
+      "text": "Correct treatable conductive causes. For persistent impairment, match hearing devices and rehabilitation to audiological findings, communication goals and daily environments. In children involve speech and language services and educators early. At follow-up ask about actual use, speech understanding, participation and barriers to wearing the device.",
+      "sources": [
+        "icmrENT108",
+        "asha"
+      ],
+      "fields": [
+        "14.Rehabilitation",
+        "14.Monitoring targets"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original case - the apparently blocked ear",
+      "text": "An adult wakes with new unilateral hearing loss and tinnitus. The canal is clear and the drum looks normal. Is a routine review in two weeks adequate? No. A normal conductive examination leaves sudden sensorineural loss possible. Urgent ENT assessment is time-sensitive even when the patient describes simple fullness.",
+      "sources": [
+        "icmrENT108",
+        "earNICE"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "title": "Hearing Impairment - clinical assessment and management"
+}

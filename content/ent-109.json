@@ -1,0 +1,142 @@
+{
+  "id": 109,
+  "related": [
+    111,
+    1309,
+    1226
+  ],
+  "refs": {
+    "icmrENT109": [
+      "ICMR India ENT workflow 109",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_neck_space_infection.pdf"
+    ],
+    "neckReview": [
+      "Pharyngitis and pharyngeal space infections",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7153042/"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "An infection that follows tissue planes",
+      "text": "Deep neck infections involve potential spaces bounded by cervical fascia. Dental infection can spread into the submandibular and sublingual region. Tonsillar infection can extend around the tonsil or laterally. Retropharyngeal spread can descend toward the chest. A relatively small oral lesion may therefore coexist with major deep swelling.",
+      "sources": [
+        "icmrENT109",
+        "neckReview"
+      ],
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Why Ludwig angina threatens breathing",
+      "text": "Diffuse inflammation across the floor of the mouth elevates and displaces the tongue. Airway narrowing can occur before a clearly fluctuant collection develops. Firm bilateral swelling, dysphagia, drooling and voice change after dental infection are more concerning than isolated tooth pain. Absence of pus on superficial examination is not reassuring.",
+      "sources": [
+        "icmrENT109",
+        "neckReview"
+      ],
+      "fields": [
+        "2.Mechanism of complications",
+        "15.Eponyms"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Airway before imaging",
+      "text": "Listen for stridor or muffled speech, assess work of breathing and ability to swallow secretions and look for exhaustion. In threatened obstruction summon emergency airway, anaesthesia and ENT support promptly. Maintain monitored care and prepare for a difficult airway. Transport to CT must not postpone securing an unstable airway.",
+      "sources": [
+        "icmrENT109",
+        "neckReview"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Immediate interventions",
+        "16.Anesthesiology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Localise only when safe",
+      "text": "Ask about recent dental procedures, tonsillitis, diabetes and immune suppression. Assess jaw opening, dental source, floor-of-mouth swelling, pharyngeal asymmetry, neck movement and crepitus. Record perfusion, temperature and hydration. Unilateral palatal swelling, trismus and uvular displacement support a peritonsillar focus.",
+      "sources": [
+        "icmrENT109",
+        "neckReview"
+      ],
+      "fields": [
+        "4.Systemic examination",
+        "4.History of presenting illness"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Define the extent after stabilisation",
+      "text": "Contrast-enhanced neck CT helps map affected spaces and identify a drainable collection or complications. Clinical urgency comes first. Check blood count, renal function and glucose and investigate suspected sepsis. Where feasible obtain material from drainage for microbiology to refine therapy. A superficial throat swab may not represent the deep infection.",
+      "sources": [
+        "icmrENT109",
+        "neckReview"
+      ],
+      "fields": [
+        "5.Imaging",
+        "5.Microbiological investigations"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Antibiotics and source control",
+      "text": "Hospital treatment generally requires IV therapy covering oral aerobes and anaerobes, adapted to host risk, allergy and local resistance. Treat dehydration and address the dental or tonsillar source. ENT or maxillofacial review is needed for a collection, progression or failure to improve. Drainage route depends on anatomy and extent. Antibiotics cannot relieve an obstructed airway immediately.",
+      "sources": [
+        "icmrENT109",
+        "neckReview"
+      ],
+      "fields": [
+        "8.Empirical treatment",
+        "8.Surgical management"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Watch beyond the neck",
+      "text": "New chest pain or deterioration can indicate mediastinal spread. Persistent fever with unilateral neck pain after pharyngitis raises concern for septic jugular thrombophlebitis. Reassess airway, haemodynamics and the need for further imaging and source control. Progressive organ dysfunction requires critical care assessment.",
+      "sources": [
+        "icmrENT109",
+        "neckReview"
+      ],
+      "fields": [
+        "12.Life-threatening complications",
+        "11.ICU admission criteria"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original case - choose the priority",
+      "text": "A patient with a dental abscess has a raised tongue, drooling and noisy breathing. Should contrast CT come first? No. Call the airway team and stabilise breathing. Once safe, imaging defines the spread and helps plan source control. Lack of an obvious superficial abscess cannot exclude dangerous cellulitis.",
+      "sources": [
+        "icmrENT109",
+        "neckReview"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "title": "Neck Space Infection - clinical assessment and management"
+}

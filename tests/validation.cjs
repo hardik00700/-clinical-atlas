@@ -3,7 +3,7 @@ const assert=require('node:assert/strict'),path=require('node:path'),{snapshot,r
 const s=snapshot(),t=snapshot(path.join(root,'standalone.html'))
 assert.deepEqual(s,t,'Both builds must expose identical medical content')
 const r=validate(s);assert.equal(r.errors.length,0)
-assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,40)
+assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,47)
 assert.equal(r.coverage.find(t=>t.id===0).missing.length,0,'Structured metadata should cover each field')
 assert.equal(s.topics.find(t=>t.id===0).chapter.rows.length,14)
 assert.equal(r.coverage.find(t=>t.id===1).missing.length,0)
@@ -15,6 +15,14 @@ for(const name of ['dengue','malaria','enteric-fever','scrub-typhus','leptospiro
  assert.deepEqual(t.chapter.rows,record.rows.map(x=>[x.heading,x.text,x.sources]))
  assert.deepEqual(t.chapter.sectionMeta.map(x=>x.fields),record.rows.map(x=>x.fields))
  assert.equal(r.coverage.find(x=>x.id===t.id).missing.length,0)
+}
+assert.equal(r.summary.focusedReviews,22)
+for(let id=105;id<=111;id++){
+ const entry=s.topics.find(x=>x.id===id), record=require('../content/ent-'+id+'.json')
+ assert.deepEqual(entry.chapter.rows,record.rows.map(x=>[x.heading,x.text,x.sources]))
+ assert(record.rows.length>=8)
+ assert(record.rows.some(x=>x.fields.includes('15.Clinical case scenarios')))
+ assert.equal(record.refs['icmrENT'+id][1],entry.url)
 }
 const tb=require('../content/tuberculosis.json')
 for(const id of [6,...tb.related.filter(i=>i>=172&&i<=193)]){
@@ -36,5 +44,5 @@ for(let [problem,mutate] of [
  ['Unknown citation',v=>v.topics.find(x=>x.chapter).chapter.rows[0][2].push('nonexistent')],
  ['Missing content',v=>v.topics[0].summary[0]='']
 ]){const v=structuredClone(s);mutate(v);assert(validate(v).errors.some(e=>e.problem===problem),problem)}
-console.log('PASS: same catalog, 40 chapters, link/ID/title/missing content/citation negative controls')
+console.log('PASS: same catalog, 47 chapters, link/ID/title/missing content/citation negative controls')
 

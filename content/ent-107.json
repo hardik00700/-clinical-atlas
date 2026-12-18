@@ -1,0 +1,137 @@
+{
+  "id": 107,
+  "related": [
+    105,
+    106
+  ],
+  "refs": {
+    "icmrENT107": [
+      "ICMR India ENT workflow 107",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_epistaxis.pdf"
+    ],
+    "noseNHS": [
+      "NHS nosebleed first aid",
+      "https://www.nhs.uk/conditions/nosebleed/"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Localise the bleeding",
+      "text": "Epistaxis means bleeding from the nose. An anterior septal source is often accessible to pressure and direct examination. A deeper source can discharge into the pharynx and be hard to see. Swallowed blood can obscure the amount lost. Airway and circulation take precedence over precise localisation.",
+      "sources": [
+        "icmrENT107",
+        "noseNHS"
+      ],
+      "fields": [
+        "1.Definition",
+        "2.Relevant anatomy"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "First aid for an alert person",
+      "text": "Sit upright, lean forward with the mouth open and compress the soft lower nose firmly on both sides without releasing to check. Breathe through the mouth and spit out blood. ICMR describes 10 minutes of compression and NHS advice uses 10 to 15 minutes. Pinching the bony bridge or tipping the head back defeats the purpose.",
+      "sources": [
+        "icmrENT107",
+        "noseNHS"
+      ],
+      "fields": [
+        "11.Immediate interventions",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Recognise a dangerous bleed",
+      "text": "Emergency assessment is needed if bleeding persists despite correct compression, is heavy, follows significant head injury or causes breathing difficulty, weakness or dizziness. A patient unable to protect the airway needs resuscitation support. Check vital signs, assess blood loss and obtain venous access in significant bleeding.",
+      "sources": [
+        "icmrENT107",
+        "noseNHS"
+      ],
+      "fields": [
+        "3.Red flags",
+        "11.Emergency recognition"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Find the precipitant",
+      "text": "Ask about digital trauma, dryness, recent nasal surgery or injury, sprays, anticoagulants and antiplatelets. Record previous episodes, bleeding elsewhere and family history. Repeated unilateral bleeding with obstruction needs direct ENT investigation. Do not attribute all bleeding to a high blood pressure reading taken during distress.",
+      "sources": [
+        "icmrENT107"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Investigate selectively",
+      "text": "After stabilisation clear obstructing clot under appropriate conditions and inspect the anterior nose. Persistent bleeding without an identifiable source may need endoscopy. Select blood count, coagulation tests and blood grouping according to severity, recurrent bleeding, anticoagulant use and suspected coagulopathy.",
+      "sources": [
+        "icmrENT107"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.Laboratory investigations"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Escalation in a clinical setting",
+      "text": "A visible focal source can be treated by a trained clinician with local measures or targeted cautery. Ongoing bleeding despite compression may require packing. A suspected posterior source needs monitored specialist care. Persistent bleeding despite appropriate packing prompts assessment for arterial ligation or embolisation.",
+      "sources": [
+        "icmrENT107"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "13.Surgical options"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Prevent early recurrence",
+      "text": "For the first 24 hours after control avoid nose blowing, picking, strenuous exertion, hot drinks and alcohol. Arrange review for recurrent episodes. If packed, ensure documentation of pack type, location, removal arrangements and where to seek urgent help for renewed bleeding or breathing difficulty.",
+      "sources": [
+        "icmrENT107",
+        "noseNHS"
+      ],
+      "fields": [
+        "14.Patient education",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original case - failed pressure",
+      "text": "A patient has squeezed the bridge intermittently for five minutes and is still bleeding. Has standard compression failed? No. If stable, correct the site and apply uninterrupted pressure to the soft nose while leaning forward. Active heavy bleeding or instability still warrants immediate emergency care.",
+      "sources": [
+        "icmrENT107",
+        "noseNHS"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "title": "Epistaxis - clinical assessment and management"
+}
