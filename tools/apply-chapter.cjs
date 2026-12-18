@@ -7,11 +7,12 @@ if(!ids.has(record.id)||!record.title||!record.related.every(i=>ids.has(i)))thro
 const used=new Set()
 for(let row of record.rows){
  if(!keys.has(row.section)||!row.heading||!row.text||!row.sources?.length||!row.sources.every(k=>record.refs[k]||s.refs[k])||!/^\d{4}-\d{2}-\d{2}$/.test(row.verifiedOn)||!['draft','source-reviewed','clinician-reviewed'].includes(row.reviewStatus))throw Error('Incomplete row '+row.heading)
+ if(row.group!==undefined&&(!Number.isInteger(row.group)||row.group<1||row.group>15))throw Error('Invalid reading section '+row.heading)
  used.add(row.section)
 }
 if(used.size!==keys.size)console.warn('Partial chapter; unresolved sections remain visible in validation')
 for(let [k,r] of Object.entries(record.refs)){if(!r[0]||new URL(r[1]).protocol!=='https:')throw Error('Invalid source '+k);if(s.refs[k]&&JSON.stringify(s.refs[k])!==JSON.stringify(r))throw Error('Source key collision '+k)}
-const chapter={title:record.title,related:record.related,rows:record.rows.map(r=>[r.heading,r.text,r.sources]),sectionMeta:record.rows.map(({section,verifiedOn,reviewStatus,fields})=>({section,verifiedOn,reviewStatus,fields}))}
+const chapter={title:record.title,related:record.related,rows:record.rows.map(r=>[r.heading,r.text,r.sources]),sectionMeta:record.rows.map(({section,verifiedOn,reviewStatus,fields,group})=>({section,verifiedOn,reviewStatus,fields,group}))}
 const start='/* atlas-content-'+record.id+'-start */',end='/* atlas-content-'+record.id+'-end */'
 const block=start+'\nObject.assign(refs6,'+JSON.stringify(record.refs)+')\nchapters['+record.id+']='+JSON.stringify(chapter)+'\n'+end
 for(let f of ['index.html','standalone.html']){

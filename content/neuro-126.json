@@ -1,0 +1,641 @@
+{
+  "id": 126,
+  "title": "Neuro-infections — recognise meningitis, encephalitis and focal CNS infection",
+  "related": [
+    646,
+    1142,
+    1141,
+    177,
+    193,
+    138,
+    1012,
+    1,
+    124
+  ],
+  "refs": {
+    "icmrNeuro126": [
+      "ICMR India • neurology STW (October 2019)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf"
+    ],
+    "nFact": [
+      "WHO meningitis fact sheet",
+      "https://www.who.int/news-room/fact-sheets/detail/meningitis"
+    ],
+    "nWHOFull": [
+      "WHO 2025 meningitis diagnosis, treatment and care",
+      "https://www.who.int/publications/i/item/9789240108042"
+    ],
+    "nHSV": [
+      "EAN/ESCMID adult infectious encephalitis guideline (2026)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13650609/"
+    ],
+    "nWHO": [
+      "WHO 2025 meningitis guidance, executive recommendations",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK614846/"
+    ],
+    "nDuration": [
+      "WHO 2025 Table 3.2 organism-specific therapy",
+      "https://www.ncbi.nlm.nih.gov/books/NBK614844/table/ch3.tab2/"
+    ],
+    "nBact": [
+      "Acute community-acquired bacterial meningitis in adults (2026)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819621/"
+    ],
+    "nCSF": [
+      "WHO 2025 Table 3.1 typical CSF changes",
+      "https://www.ncbi.nlm.nih.gov/books/NBK614844/table/ch3.tab1/"
+    ],
+    "nContact": [
+      "CDC meningococcal surveillance and contacts",
+      "https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-8-meningococcal-disease.html"
+    ],
+    "nCTRX": [
+      "DailyMed ceftriaxone injection",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c5c2d3f-5038-41a1-a2fe-4dcd048dbac1"
+    ],
+    "nCTRX2": [
+      "DailyMed ceftriaxone powder renal/hepatic precautions",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8351aa37-552d-471d-b293-c564dcb6ec29"
+    ],
+    "nACY": [
+      "DailyMed IV acyclovir",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1bb347d-74f4-4976-8450-a375a271718f"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Distinguish the anatomical syndromes",
+      "text": "Neuro-infections involve the central or peripheral nervous system; this chapter focuses on acute and subacute CNS infection. Meningitis affects membranes and cerebrospinal fluid (CSF), encephalitis involves brain parenchyma, meningoencephalitis combines both components, and brain abscess is a focal collection. Infectious encephalitis must be distinguished from encephalopathy caused by metabolic derangement, toxins, sepsis or other systemic causes without primary brain infection. The syndromes can overlap and their diagnostic sampling and treatment differ.",
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Etiology"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nFact",
+        "nWHOFull",
+        "nHSV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Epidemiology and context-specific pathogens",
+      "text": "Bacterial meningitis can occur at any age. Important community-acquired pathogens include pneumococcus, meningococcus, Haemophilus influenzae, group B streptococcus and Listeria in particular risk groups. In India consider herpes encephalitis, tuberculous meningitis, Japanese encephalitis in relevant regions/seasons, cerebral malaria with exposure and focal infection such as abscess; immunosuppression raises opportunistic causes. Incidence and mortality differ markedly by pathogen, vaccination, age and geography. The umbrella category does not have one trustworthy prevalence or a single drug of choice.",
+      "fields": [
+        "1.Indian epidemiology",
+        "1.Associated conditions",
+        "1.Predisposing factors"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nDuration",
+        "nHSV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Barriers, entry routes and inflammation",
+      "text": "Blood–brain and blood–CSF interfaces restrict organisms and pharmacological exposure to the CNS. Infection may reach the meninges via bloodstream, from adjacent structures or after direct introduction through injury or procedures. The resulting immune response can increase permeability, oedema and intracranial pressure, impair cerebral perfusion and damage vessels. Encephalitis directly disrupts neuronal networks and can cause seizures or focal deficits. An abscess has local inflammatory mass effect; puncturing the lumbar CSF space may be dangerous when a pressure gradient is present.",
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of complications"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHOFull",
+        "nHSV",
+        "nBact"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Pathology and microbiology in context",
+      "text": "Acute bacterial meningeal infection commonly elicits neutrophilic inflammation. Viral infection frequently produces a lymphocytic response, although early findings can overlap. HSV encephalitis can involve temporal and limbic regions with inflammatory/necrotic injury. Tuberculous inflammation may involve basal meninges, cranial nerves and CSF circulation. Histology is not routinely required for acute meningitis; focal lesions may instead need image-guided tissue or abscess sampling. Identify the organism where possible because susceptibility, CNS penetration and treatment duration differ.",
+      "fields": [
+        "2.Microbiology",
+        "2.Microscopic pathology",
+        "5.Histopathology"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nCSF",
+        "nHSV",
+        "nWHOFull"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Typical and atypical presentations",
+      "text": "Fever, severe headache, photophobia, vomiting, neck stiffness and altered alertness raise concern for meningitis. The classic triad of fever, neck stiffness and impaired mental state is often incomplete. New behavioural change, disorientation, memory disturbance, focal signs or seizures increase concern for encephalitis. Brain abscess may present with focal deficit, seizure or progressive headache without marked meningism. Older, immunocompromised and very young patients may lack the typical fever or stiffness pattern. Do not delay urgent assessment while waiting for all textbook signs.",
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Classical triads",
+        "3.Systemic manifestations"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nFact",
+        "nWHOFull",
+        "nHSV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Red flags requiring immediate stabilisation",
+      "text": "Reduced consciousness, shock, ongoing seizures, respiratory compromise, papilloedema or new focal neurological deficits require emergency hospital care. A rapidly progressive petechial or purpuric rash with systemic illness raises concern for invasive meningococcal disease, but absence of rash does not exclude it. Consider severe malaria where exposure fits. Document the timing of the first symptoms and the onset of altered behaviour or seizures separately; fluctuations do not imply that the infection is resolving.",
+      "fields": [
+        "3.Red flags",
+        "11.Emergency recognition"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nFact",
+        "nWHO",
+        "nHSV",
+        "nContact"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "History and examination",
+      "text": "Ask about illness time course, recent antibiotics, travel, animal or vector exposure, vaccination, contacts, ear/sinus/dental symptoms, trauma, neurosurgery, immunosuppression and known HIV or TB risk. Assess airway, breathing, perfusion, hydration, temperature and bedside glucose. Assess consciousness (GCS when appropriate), pupils, cranial nerves, focal motor and sensory deficits and meningeal signs. Check for rash, safe fundus examination when feasible, and other infective foci. Absence of any single meningism sign cannot rule out infection.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Travel and exposure history",
+        "4.Systemic examination",
+        "4.Relevant negative findings"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHOFull",
+        "nFact",
+        "nHSV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Distinguish delirium, seizure and focal brain disease",
+      "text": "Obtain collateral information on baseline cognition, timing of behavioural changes, focal symptoms and witnessed seizures. Persistent confusion following an apparent seizure may represent ongoing nonconvulsive seizure activity, encephalitis or metabolic or structural illness. Assess glucose, electrolytes, medications and perfusion as well as infection. New lateralising findings or cranial nerve abnormalities alter imaging and LP safety. Use serial examinations to detect deterioration, and document findings during referral rather than relying on one normal test.",
+      "fields": [
+        "4.Clinical assessment",
+        "4.Positive findings",
+        "7.Risk stratification"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nHSV",
+        "nWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Initial investigations without harmful treatment delay",
+      "text": "Stabilise immediate threats and obtain blood cultures before antibiotics when feasible. Request blood count, glucose, electrolytes, renal/liver function and appropriate tests for sepsis or malaria when indicated. CSF is central for diagnosing suspected meningitis when lumbar puncture can safely be performed. Arrange cell count and differential, protein, glucose with paired blood glucose, Gram stain and culture, and appropriate molecular tests. Collect specimens promptly, but never withhold indicated empirical therapy because testing or transfer is delayed.",
+      "fields": [
+        "5.Initial investigation",
+        "5.Laboratory investigations",
+        "5.Microbiological investigations",
+        "5.Diagnostic approach"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nFact"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Imaging before lumbar puncture: who needs it?",
+      "text": "WHO 2025 recommends against routine cranial imaging before every LP. Imaging before LP is indicated in selected high-risk patients, including GCS below 10, focal neurological signs, cranial nerve deficits, papilloedema, new-onset seizures in adults or severe immunocompromise. If imaging is not available, defer LP in those high-risk circumstances and continue appropriate emergency care and treatment. Check other procedural contraindications, including instability and bleeding risk. A normal scan alone does not override clinical assessment. The Indian 2019 workflow should be interpreted alongside this more specific updated pathway.",
+      "fields": [
+        "5.Imaging",
+        "13.Contraindications",
+        "18.Guideline comparison"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nWHOFull"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "CSF comparison with interpretation",
+      "text": "Use integrated patterns, not a single result.\n - Typical acute bacterial meningitis: often raised opening pressure, neutrophil-predominant leukocytes, high protein and low CSF-to-blood glucose.\n - Typical viral meningitis: often lymphocytic leukocytes, relatively preserved glucose ratio and normal or modestly elevated protein.\n - TB/fungal disease: often subacute disease, lymphocytic inflammation and low glucose, with variable findings in immune compromise.\n Prior antibiotics, sampling time, immune status and organism can change patterns. Negative Gram stain, PCR or culture does not by itself exclude disease. Interpret opening pressure with technique and the units used.",
+      "fields": [
+        "5.Laboratory interpretation",
+        "5.False-negative results",
+        "6.Laboratory differentiation"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nCSF",
+        "nWHO",
+        "nHSV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Targeted investigations for encephalitis and focal infection",
+      "text": "In suspected encephalitis, MRI can identify patterns such as temporal involvement, and EEG can detect seizures or diffuse abnormalities. Request CSF HSV PCR when safe. An early negative test in a highly suspicious case may require continued treatment, repeat CSF and MRI review with infection or neurology specialists. Suspected brain abscess requires urgent contrast imaging and neurosurgical consultation for appropriate sampling and source control; do not perform routine lumbar puncture for a suspected intracranial space-occupying lesion. Expand testing for TB, fungi and local pathogens according to risk.",
+      "fields": [
+        "5.Confirmatory test",
+        "5.Imaging",
+        "5.Functional testing"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nHSV",
+        "nWHOFull"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Time-critical empirical bacterial meningitis care",
+      "text": "WHO 2025 recommends IV ceftriaxone or cefotaxime for suspected community-acquired acute bacterial meningitis. Add IV ampicillin or amoxicillin when Listeria risks exist, such as age over 60, pregnancy or immunocompromise. Consider IV vancomycin in settings with important pneumococcal resistance to penicillin or third-generation cephalosporins. The ICMR 2019 chart uses a lower age threshold for Listeria coverage and lists vancomycin; reconcile with current local antimicrobial guidance and patient risk rather than treating a historic fixed combination as universal. Healthcare-associated CNS infection and neonatal infection require separate protocols.",
+      "fields": [
+        "8.Empirical treatment",
+        "8.First-line treatment",
+        "18.Guideline comparison"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nBact"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Definitive treatment, steroid decision and durations",
+      "text": "Adjust therapy using organism, susceptibility, site, course and local policy. WHO 2025 Table 3.2 lists usual durations by confirmed uncomplicated organism: meningococcus 5–7 days, pneumococcus 10–14, H. influenzae 7–10, group B streptococcus 14–21 and Listeria 21 days. Complicated disease may differ. In non-epidemic settings where LP can be performed, WHO recommends IV corticosteroids with the first antibiotic dose in suspected bacterial meningitis and discontinuation when CSF does not support that diagnosis. If LP is unavailable, steroid use is conditional on strong suspicion and individualized assessment. This recommendation does not automatically apply to all encephalitis or TB regimens.",
+      "fields": [
+        "8.Targeted treatment",
+        "8.Treatment de-escalation",
+        "9.Duration of treatment",
+        "9.Discontinuation criteria"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nDuration"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Suspected herpes encephalitis and focal suppuration",
+      "text": "The 2026 EAN/ESCMID adult guideline advises early IV aciclovir (acyclovir) when infectious encephalitis is suspected, ideally within six hours of hospital presentation. Do not delay clinically indicated antibiotics if bacterial meningitis is also plausible. Proven HSV encephalitis requires at least 14 days of IV treatment under this guidance, with reassessment and potentially longer therapy for poor response or immunocompromise. A focal abscess may require urgent aspiration/drainage and antimicrobial treatment tailored to source and microbiology. Poor response warrants repeat imaging, assessment for complications, alternative diagnoses and consultation.",
+      "fields": [
+        "8.Treatment escalation",
+        "8.Surgical management",
+        "8.Treatment failure"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nHSV",
+        "nWHOFull"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Ceftriaxone: adult hospital dose example",
+      "text": "Ceftriaxone is a third-generation cephalosporin inhibiting bacterial cell wall synthesis. For suspected community-acquired bacterial meningitis in an adult with appropriate organ function and no contraindication, a commonly used meningitis regimen is 2 g IV every 12 hours (total 4 g/day), as described in the cited adult clinical review. This is a high CNS-infection dose, distinct from lower doses for other indications. Use a specific product's dilution instructions; the cited injection label specifies IV infusion over 30 minutes. Adjust when microbiological results and clinical context permit.",
+      "fields": [
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Maximum dose",
+        "9.Infusion rate"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nBact",
+        "nCTRX"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Ceftriaxone and associated antimicrobial safety",
+      "text": "Review previous immediate/severe beta-lactam allergy. Do not mix or co-infuse ceftriaxone with calcium-containing IV solutions; in non-neonates, sequential use requires compatible flushing. Neonates requiring IV calcium and hyperbilirubinaemic neonates have formulation-specific contraindications. Combined substantial renal and hepatic dysfunction requires caution and the cited label limits ceftriaxone to 2 g/day; that restriction requires a specialist alternative when standard meningitis exposure is needed. Monitor for allergy, diarrhoea and organ-specific toxicity. Vancomycin and ampicillin have separate weight-based, renal and monitoring requirements; do not reuse ceftriaxone doses for them.",
+      "fields": [
+        "9.Contraindications",
+        "9.Drug interactions",
+        "9.Renal dose adjustment",
+        "9.Hepatic dose adjustment"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nCTRX",
+        "nCTRX2",
+        "nWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "IV acyclovir: mechanism, calculation and duration",
+      "text": "Acyclovir inhibits viral DNA polymerase after activation in infected cells. For adult/adolescent HSV encephalitis with normal renal function, the cited injection label gives 10 mg/kg IV every eight hours. For a non-obese 60 kg adult this equals 600 mg per dose. Infuse over at least one hour, dilute according to product instructions and maintain appropriate hydration; never give rapid IV bolus. The label's historic usual 10-day course differs from the newer adult encephalitis recommendation of at least 14 days. Use a clinician-selected weight and current disease-specific duration, not a fixed 500 mg dose for all adults.",
+      "fields": [
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Infusion rate",
+        "9.Duration of treatment"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nACY",
+        "nHSV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "dose_adjustments",
+      "heading": "Acyclovir: renal interval and toxicity",
+      "text": "The cited IV label uses adjusted creatinine clearance in mL/min/1.73 m²: above 50, the full prescribed dose every 8 hours; above 25 through 50, every 12 hours; above 10 through 25, every 24 hours; at or below 10, half the prescribed dose every 24 hours. Dialysis requires additional product-specific scheduling. Crystal-associated renal injury is a risk with dehydration or rapid infusion. Accumulation can also cause neurotoxicity, including confusion; worsening mentation during treatment requires reassessment of infection, seizures, renal function and drug toxicity. Review nephrotoxic co-medications.",
+      "fields": [
+        "9.Renal dose adjustment",
+        "9.Adverse effects",
+        "9.Monitoring parameters",
+        "9.Drug interactions"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nACY",
+        "nHSV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Neonates, older adults, pregnancy and immune compromise",
+      "text": "Infants and neonates may have nonspecific poor feeding, irritability, temperature instability or seizures. Their pathogen spectrum, safe antibiotics and dose intervals differ from adult regimens. In pregnancy, older age and immune suppression, include Listeria risk when making empirical meningitis decisions and assess opportunistic pathogens with specialists. Immunocompromised patients may have attenuated CSF inflammatory findings and need expanded diagnostic testing and longer selected treatment. Renal impairment alters acyclovir and many antibiotics; reassess function during acute illness. HIV-associated cryptococcal meningitis and TB require separate disease-specific pathways.",
+      "fields": [
+        "10.Neonates",
+        "10.Pediatric patients",
+        "10.Pregnancy",
+        "10.Elderly patients",
+        "10.Immunocompromised patients"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nHSV",
+        "nACY"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Emergency and inpatient management",
+      "text": "Assess airway reflexes, breathing, circulation, glucose and ongoing seizures immediately. Treat shock and seizures using appropriate emergency protocols. Obtain cultures/CSF when safe but prioritise prompt indicated antimicrobial therapy. Consider appropriate isolation precautions when a transmissible invasive bacterial infection is suspected. Admission is generally needed for suspected bacterial meningitis or encephalitis. Critical care evaluation is warranted for airway compromise, shock, refractory seizures, deteriorating consciousness or signs of raised pressure. Frequent neurological, haemodynamic, fluid and electrolyte assessment guides further intervention.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.Admission criteria",
+        "11.ICU admission criteria",
+        "11.Ward management"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nHSV",
+        "nContact"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Monitoring, escalation and discharge planning",
+      "text": "Track mental state, seizures, focal findings, temperature, perfusion, sodium, renal function and treatment toxicities. New neurological decline prompts assessment for cerebral oedema, hydrocephalus, infarction, abscess, seizures or treatment-related problems. Determine whether repeat imaging or CSF is needed with specialists. Before discharge confirm clinical stability, ability to safely complete treatment, a follow-up plan and assessment of neurological, hearing and developmental consequences. ICMR includes haemodynamic stability and controlled seizures in disposition planning; no fixed observation window replaces individualized review.",
+      "fields": [
+        "11.Monitoring frequency",
+        "11.Deterioration criteria",
+        "11.Discharge criteria",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nHSV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Local and systemic injury",
+      "text": "Acute complications include intracranial pressure elevation, cerebral oedema, seizures, vascular infarction, hydrocephalus and shock. Hyponatraemia and fluid disturbance may arise from several mechanisms; do not assume SIADH without evaluating the cause. Survivors may have hearing loss, epilepsy, weakness, cognitive and behavioural changes or impairment of language/development. Treatment can cause nephrotoxicity, allergy or other organ toxicity. Recognition requires serial examination and monitoring; do not regard loss of fever alone as resolution of intracranial disease.",
+      "fields": [
+        "12.Acute complications",
+        "12.Systemic complications",
+        "12.Long-term sequelae",
+        "12.Treatment-related complications"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nHSV",
+        "nACY"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Prognosis and rehabilitation",
+      "text": "Outcome varies by pathogen, age, initial severity, delay to appropriate therapy and complications. WHO 2025 recommends formal audiological screening for children and adults with acute meningitis before discharge when feasible, and early rehabilitation for sequelae. Assess hearing, speech, swallowing, cognition, movement, seizures, psychological and developmental needs. Arrange clinical follow-up to review completion of the antimicrobial course and functional recovery. Caregivers should know to seek urgent help for recurrent fever, worsening headache, new seizures, weakness or altered alertness.",
+      "fields": [
+        "14.Prognosis",
+        "14.Poor prognostic factors",
+        "14.Rehabilitation",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nFact",
+        "nHSV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prevention and public health decisions",
+      "text": "Vaccination against relevant pathogens, including pneumococcus, Hib and meningococcus where indicated, helps prevent bacterial meningitis. Follow the applicable Indian immunisation schedule, including age and region-specific vaccine recommendations. Suspected meningococcal disease requires timely local public health coordination and assessment of close contacts for antimicrobial prophylaxis irrespective of vaccination history. Household and direct oral secretion exposures are distinct from merely being in the same building. Malaria/vector prevention and TB control address other CNS infection causes. Exact prophylactic doses and reporting requirements depend on organism and local guidance.",
+      "fields": [
+        "14.Vaccination",
+        "14.Chemoprophylaxis",
+        "16.PSM"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nContact",
+        "nFact"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — LP delay",
+      "text": "An adult has suspected acute bacterial meningitis with fever, reduced consciousness and a new focal deficit. CT cannot be obtained immediately. What is the priority? A Wait without treatment for imaging and CSF. B Stabilise, obtain blood cultures if feasible and begin indicated empirical therapy while arranging safe assessment. C Perform LP despite warning signs. D Give only analgesia. Answer B. The focal deficit changes LP safety; test delays must not delay appropriate emergency treatment.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — acyclovir renal dosing",
+      "text": "A non-obese 60 kg adult with suspected HSV encephalitis has adjusted creatinine clearance of 35 mL/min/1.73 m². What changes in the referenced IV acyclovir label? A The infusion becomes a bolus. B The standard prescribed dose interval becomes 12 hours. C Use oral therapy instead without evaluation. D Double the IV dose. Answer B. The 25–50 interval is every 12 hours at the selected dose. Actual clinical orders require weight, renal assessment, hydration, preparation and specialist monitoring.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Integrated questions"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nACY"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Rapid revision and differential recall",
+      "text": "Meningitis: meningeal irritation and CSF inflammation. Encephalitis: parenchymal dysfunction, behaviour change or seizures. Abscess: focal collection and mass-effect concern. Bacterial CSF often neutrophilic with low glucose ratio; viral CSF often lymphocytic with relatively preserved glucose. Clinical instability or pressure-risk signs change sampling order; indicated empirical therapy cannot await test completion. In suspected HSV, an early negative PCR may not settle the diagnosis. These are original recall items rather than verified previous-year questions.",
+      "fields": [
+        "15.Flashcards",
+        "15.Rapid revision notes",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nCSF",
+        "nWHO",
+        "nHSV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Evidence and key discrepancies",
+      "text": "ICMR 2019 provides Indian referral and initial syndrome context. WHO 2025 updates LP/imaging selection, antibiotic structure, adjunctive steroid selection, durations and follow-up. The 2026 EAN/ESCMID adult encephalitis guidance uses at least 14 days of IV acyclovir for proven HSV, unlike the older ten-day example. The adult clinical review and product labels support individual drug examples. Unresolved areas include full neonatal and pregnancy treatment, local resistance, vancomycin and ampicillin dosing/monitoring, CNS TB/HIV-specific regimens, procedural details and authenticated exam images. Evidence checked 18 December 2026.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Clinical limitations",
+        "18.Last reviewed date"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nHSV",
+        "nCTRX",
+        "nACY"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Integrated knowledge links",
+      "text": "Use bacterial meningitis to deepen organism-specific management, herpes encephalitis for imaging, PCR and antiviral decisions, and brain abscess for imaging and source control. TB meningitis and Japanese encephalitis link infectious disease and regional epidemiology; cerebral malaria may mimic meningoencephalitis. Microbiology selects specimens and resistance testing, physiology explains CSF flow and perfusion, pathology explains inflammation, radiology guides safe investigations, pharmacology explains antimicrobial exposure and toxicity, anaesthesia and medicine stabilise the airway, paediatrics and obstetrics adjust care, and preventive medicine links immunisation and contact management. Neurological rehabilitation connects additional specialties as indicated.",
+      "fields": [
+        "17.Related diseases",
+        "17.Relevant investigations",
+        "16.Microbiology",
+        "16.Radiology",
+        "16.Anesthesiology",
+        "16.PSM"
+      ],
+      "sources": [
+        "icmrNeuro126",
+        "nWHO",
+        "nHSV",
+        "nFact"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

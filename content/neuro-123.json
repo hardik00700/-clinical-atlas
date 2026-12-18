@@ -1,0 +1,559 @@
+{
+  "id": 123,
+  "title": "Dementia — recognise the syndrome, establish the cause and preserve function",
+  "related": [
+    1154,
+    1155,
+    1156,
+    1158,
+    642,
+    127
+  ],
+  "refs": {
+    "icmrNeuro123": [
+      "ICMR India • neurology STW (October 2019)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf"
+    ],
+    "dWHO": [
+      "WHO dementia fact sheet",
+      "https://www.who.int/News-Room/Fact-Sheets/Detail/Dementia"
+    ],
+    "dNIA": [
+      "NIA dementia clinical overview",
+      "https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis"
+    ],
+    "dNICE": [
+      "NICE NG97 dementia recommendations",
+      "https://www.nice.org.uk/guidance/NG97/chapter/recommendations"
+    ],
+    "dIndia": [
+      "LASI-DAD dementia prevalence study (2018-2020 sampling)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10338640/"
+    ],
+    "dLewy": [
+      "Lewy body dementia clinicopathological review",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10209855/"
+    ],
+    "dDone": [
+      "DailyMed Aricept",
+      "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975&type=display"
+    ],
+    "dMem": [
+      "DailyMed Namenda immediate release",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9f27baf-aa2a-443a-9ef5-e002d23407ba"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "What dementia means in clinical practice",
+      "text": "Dementia is a syndrome of acquired cognitive decline sufficient to interfere with independent everyday functioning. It can involve memory, executive ability, language, attention, visuospatial skills or social cognition. Compare the person against their previous functioning and account for education, language and sensory disability. Mild cognitive impairment describes objective decline with comparatively preserved independence. An acute fluctuating disturbance of attention suggests delirium and requires timely investigation; it can occur in someone who already has dementia.",
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "5.Diagnostic criteria"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dWHO",
+        "dNIA",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Epidemiology and care in India",
+      "text": "Alzheimer disease is the leading dementia cause worldwide; WHO attributes about 60–70% of cases to it. The LASI-DAD study, using an India-wide sample of adults aged 60 or older assessed in 2018–2020, estimated dementia prevalence at 7.4% in that age group. This is a population estimate from a defined sampling period, not a prevalence among all ages in 2026. Older age, vascular risks, hearing or visual loss, inactivity and diabetes are relevant, but dementia is not an unavoidable consequence of normal ageing.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "1.Risk factors",
+        "1.Demographics"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dWHO",
+        "dIndia"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Anatomy, memory and cognitive networks",
+      "text": "The medial temporal structures, including the hippocampus, participate in formation of episodic memories. Frontal networks support planning, social behaviour and executive function, while parietal networks help spatial processing and learned tasks. Injury to several networks can therefore produce different first complaints. In typical Alzheimer disease early episodic-memory impairment reflects dysfunction of memory-related networks, whereas prominent executive and behavioural change may point to frontal network disease.",
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Normal physiology",
+        "2.Mechanism of symptoms",
+        "16.Anatomy"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNIA",
+        "dLewy"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Pathology and protein aggregates",
+      "text": "Alzheimer pathology includes extracellular amyloid plaques, intracellular tau tangles and progressive neuronal/synaptic loss. Lewy body disorders involve abnormal alpha-synuclein accumulation. Vascular cognitive impairment results from cerebrovascular damage, including infarcts and small-vessel injury; mixed pathological processes are common. Frontotemporal degeneration includes several molecular pathologies rather than one specific protein in every patient. A syndrome, imaging pattern and disease-specific biomarker are distinct kinds of evidence; they are interpreted together.",
+      "fields": [
+        "2.Pathogenesis",
+        "2.Microscopic pathology",
+        "2.Molecular mechanisms",
+        "16.Pathology"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNIA",
+        "dLewy"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Presenting complaints and progression",
+      "text": "Early difficulty may involve repeated questions, missed appointments, getting lost, problems handling money or medicines, or word-finding difficulty. Later decline can affect cooking, hygiene, mobility, continence and feeding. Apathy, anxiety, hallucinations, sleep disruption and agitation can accompany the cognitive syndrome. Document functional severity and the actual supports needed rather than substituting an isolated cognitive score for staging. The pattern and pace vary with cause; sudden or very rapid deterioration is atypical of uncomplicated slowly progressive Alzheimer disease.",
+      "fields": [
+        "3.Early manifestations",
+        "3.Late manifestations",
+        "3.Systemic manifestations",
+        "1.Disease staging"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNIA",
+        "dWHO",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Compare patterns of the principal subtypes",
+      "text": "Typical Alzheimer disease: gradual progressive difficulty learning and recalling new information. Vascular dementia: executive slowing, focal findings or relation to cerebrovascular events, sometimes with stepwise decline. Dementia with Lewy bodies: attention fluctuations, recurrent well-formed visual hallucinations, parkinsonism and possible REM sleep behaviour disorder. Frontotemporal disorders: early behavioural disinhibition, loss of empathy, apathy or progressive language change. These clues guide investigation; overlap and mixed pathology are possible and no single feature proves the subtype.",
+      "fields": [
+        "6.Clinical differentiation",
+        "1.Classification",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNIA",
+        "dLewy",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Take an informant history and assess independence",
+      "text": "Ask both the patient and, with appropriate consent, someone familiar with their prior abilities. Clarify onset, progression, specific examples and the effects on medicines, finances, shopping, cooking, appointments, navigation and self-care. Ask about fluctuations, recent infection, falls, head injury, mood, sleep, hallucinations, alcohol, sedative or anticholinergic exposure, and hearing or vision. Compare cognitive change with physical limitations, education and linguistic background; some people have never carried out a task independently for nonmedical reasons.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Personal history",
+        "4.Clinical assessment"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNICE",
+        "dNIA"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Clinical examination and tests at the bedside",
+      "text": "Assess vital signs, hydration, nutrition, hearing and vision. Perform a focused neurological examination including gait, eye movements, rigidity, tremor, focal weakness and reflexes. Evaluate mood and attention before cognitive testing. Use a validated assessment appropriate to language, literacy and education, for example a locally appropriate instrument with its own scoring guidance. Assess activities of daily living separately. A low score is not by itself a diagnosis and a normal score does not exclude a meaningful decline reported by family.",
+      "fields": [
+        "4.General physical examination",
+        "4.Systemic examination",
+        "4.Special clinical tests",
+        "7.Limitations"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNIA",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Initial evaluation and treatable contributors",
+      "text": "Review the medication burden before extensive testing. Assess for delirium and depression, check glucose, blood counts, electrolytes, renal/liver indices, thyroid function and vitamin B12 as clinically appropriate. ICMR also considers infection testing according to suspicion and circumstances. Treat identified deficiencies or medical illness, but do not promise that long-established neurodegeneration will reverse after correction. Structural imaging can identify subdural collections, tumours, hydrocephalus and vascular injury. Reassess after acute reversible contributors resolve.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Initial investigation",
+        "5.Laboratory investigations"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNIA",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Subtype-directed diagnostics and limits of screening",
+      "text": "Brain MRI is helpful for patterns of atrophy, vascular injury and other structural causes; CT may be suitable when MRI is unavailable or contraindicated. Neuropsychological assessment can refine cognitive profiles. Disease-specific CSF, molecular imaging or other biomarker tests may be appropriate under specialists if clarifying the subtype would change management. Routine genetic testing is not warranted in every older patient; consider specialist counselling for suggestive early-onset or strongly familial disease. No single bedside screening score is a universal reference standard for all dementia aetiologies.",
+      "fields": [
+        "5.Imaging",
+        "5.Biomarkers",
+        "5.Genetic testing",
+        "5.Gold standard investigation"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNIA",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Delirium, depression and normal pressure hydrocephalus",
+      "text": "Acute or fluctuating inattention and altered arousal point toward delirium; look for infection, medication changes, metabolic disturbance or other precipitant. Depression may impair concentration and recall and can coexist with dementia. Gait impairment with cognitive and urinary symptoms raises the possibility of normal pressure hydrocephalus, but the symptom combination does not establish the diagnosis; imaging and specialist assessment determine suitability for intervention. Rapid progression, focal deficits, seizures, fever or recent head trauma require expedited assessment for alternative causes.",
+      "fields": [
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "3.Red flags"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNIA",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Treatment goals and care planning",
+      "text": "Establish the likely subtype and treatable contributors, then agree goals with the person and caregiver. Priorities include maintaining independence, reducing distress, preventing injury, supporting meaningful activity, treating coexisting illness and planning for future needs. Keep routines predictable, simplify instructions and provide environmental memory aids. Hearing aids, adequate lighting, mobility support and medication simplification can be important. Use adapted cognitive stimulation, occupational intervention and caregiver training as appropriate. Care planning should respect the person's participation and preferences.",
+      "fields": [
+        "8.Goals of treatment",
+        "8.Non-pharmacological treatment",
+        "8.Supportive management"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dWHO",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Who may benefit from cognition-directed medication?",
+      "text": "NICE and ICMR support acetylcholinesterase inhibitors for appropriately assessed Alzheimer disease. NICE recommends donepezil, galantamine or rivastigmine as options in mild-to-moderate disease, with memantine suitable in certain moderate cases when AChE inhibitors cannot be used and in severe disease; specialist criteria also permit combination therapy. This is symptomatic therapy and does not restore lost neuronal networks. In Lewy body dementia cholinesterase inhibitors can be appropriate, but they are not generally offered for isolated vascular dementia without suspected relevant comorbid pathology and are not recommended for frontotemporal dementia. Confirm subtype before choosing a drug.",
+      "fields": [
+        "8.First-line treatment",
+        "8.Second-line treatment",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNICE",
+        "dDone",
+        "dMem"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Agitation and hallucinations: assess before medicating",
+      "text": "Look for pain, constipation, urinary retention, infection, medication toxicity, overstimulation, isolation or sleep disruption. Adapt communication and environment and address precipitants. Antipsychotics should be reserved for appropriately assessed severe distress or risk of harm, with discussion of risks and close specialist review; some people with Lewy body dementia may have severe antipsychotic sensitivity. Do not use sedatives simply for caregiver convenience. Review ongoing need after the triggering problem improves.",
+      "fields": [
+        "8.Supportive management",
+        "8.Treatment escalation",
+        "12.Iatrogenic complications"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNICE",
+        "dLewy"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Donepezil: mechanism and adult initiation",
+      "text": "Donepezil inhibits acetylcholinesterase, increasing availability of acetylcholine at synapses. The cited immediate-release oral label starts Alzheimer treatment at 5 mg once daily, increasing to 10 mg only after four to six weeks if appropriate and tolerated. The ICMR 2019 chart advises administration after breakfast; the cited US label advises evening dosing. Follow the locally prescribed product and manage tolerability rather than giving both. The 10 mg daily amount is the labelled maximum in mild-to-moderate disease; a separate 23 mg formulation is used only in selected moderate-to-severe cases after at least three months on 10 mg, not a routine escalation.",
+      "fields": [
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Maximum dose",
+        "9.Frequency"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dDone",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Donepezil: monitor cardiovascular and gastrointestinal effects",
+      "text": "Nausea, diarrhoea and appetite reduction can worsen frailty and weight loss. Vagotonic action can cause bradycardia, conduction block or syncope even without known conduction disease. Review resting pulse, falls, syncope history and medicines affecting heart rate before starting; obtain ECG when clinically indicated. Watch for gastrointestinal bleeding, especially with ulcer history or concurrent anti-inflammatory medicines. Known hypersensitivity to donepezil or piperidine derivatives is a contraindication. Document tolerability and perceived function at reassessment rather than escalating solely because a calendar interval has passed.",
+      "fields": [
+        "9.Adverse effects",
+        "9.Contraindications",
+        "9.Monitoring parameters",
+        "9.Drug interactions"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dDone"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Memantine: gradual titration and organ function",
+      "text": "Memantine is an NMDA receptor antagonist indicated by the cited label for moderate-to-severe Alzheimer-type dementia. Start at 5 mg orally once daily, then increase by 5 mg/day at intervals of at least one week to 10 mg twice daily if appropriate. This immediate-release formulation is distinct from extended-release preparations. When Cockcroft–Gault creatinine clearance is 5–29 mL/min the label's target is 5 mg twice daily. Use caution in severe hepatic impairment. Dizziness, confusion and constipation deserve monitoring. Sodium bicarbonate and other factors alkalinising urine can reduce clearance; review other NMDA antagonists such as amantadine, ketamine and dextromethorphan.",
+      "fields": [
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Renal dose adjustment",
+        "9.Hepatic dose adjustment",
+        "9.Drug interactions",
+        "9.Adverse effects"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dMem"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Frail older adults and other special populations",
+      "text": "Older people often have several causes of functional decline at once. Assess swallowing, nutrition, falls, hearing, renal function and drug burden; minimise anticholinergic medicines where possible. A younger person with progressive cognitive decline requires a broader cause-directed assessment, including potential genetic, inflammatory, metabolic or infectious conditions. Childhood neurodevelopmental disorders and dementia arising in adulthood are different diagnostic settings. Pregnancy, lactation and severe organ failure require individualized specialist medication review; the standard Alzheimer adult dose examples do not establish prescribing in these populations.",
+      "fields": [
+        "10.Elderly patients",
+        "10.Renal impairment",
+        "10.Patients with drug allergies",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNICE",
+        "dNIA",
+        "dMem"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Safety, referral, hospital care and discharge",
+      "text": "New delirium, dehydration, falls with trauma, seizures, focal deficits, acute inability to eat or drink or a severe behavioural crisis require prompt medical evaluation. In hospital reduce disorientation with familiar routines and sensory aids; assess pain, hydration, mobility, medication safety and the precipitating illness. For discharge reconcile medications and confirm a safe environment, supervision as needed, access to follow-up and caregiver understanding. Assess decision-specific capacity and support communication; use the applicable local legal processes and clinical teams for complex decisions.",
+      "fields": [
+        "11.Admission criteria",
+        "11.Referral criteria",
+        "11.Discharge criteria",
+        "11.Clinical documentation"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNICE",
+        "dNIA"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Recognise consequential loss of function",
+      "text": "Medication errors, falls, malnutrition, wandering, depression, caregiver burnout and vulnerability to neglect can emerge early. Later immobility and swallowing difficulty can lead to pressure injury and aspiration. Prevent avoidable deterioration with adapted environments, mobility and nutritional assessment, review of sedatives and safe swallowing plans. An abrupt loss of an established skill warrants evaluation for acute illness even in advanced disease; never assume all deterioration is inevitable progression.",
+      "fields": [
+        "12.Chronic complications",
+        "12.Treatment-related complications",
+        "12.Prevention",
+        "12.Long-term sequelae"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dWHO",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Longitudinal monitoring and prognosis",
+      "text": "At follow-up compare cognitive function, daily activities, behaviour and safety with previous assessments; review treatment adverse effects, weight, falls, mood and caregiver strain. Dementia-related disability and prognosis differ with aetiology, baseline severity, frailty and comorbid illness. Review goals as abilities change and offer palliative care when needs warrant it. A declining score alone should not decide continuation or withdrawal of medication; assess benefit, burden, subtype, patient wishes and specialist advice.",
+      "fields": [
+        "14.Prognosis",
+        "14.Monitoring targets",
+        "14.Rehabilitation",
+        "14.Follow-up schedule"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dWHO",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prevention, public health and autonomy",
+      "text": "Promote vascular risk control, regular physical activity suited to ability, treatment of hearing or vision loss, healthy sleep, social engagement and avoiding tobacco or harmful alcohol use. These measures may reduce risk or disability but do not guarantee prevention. In Indian primary care, ICMR recommends a pathway involving community, primary and specialist services and caregiver support. Document respect for confidentiality and decision-specific capacity; family involvement should follow consent and appropriate legal arrangements rather than assuming that a dementia diagnosis removes all autonomy.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "16.PSM",
+        "16.Forensic Medicine"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dWHO",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — new inattention",
+      "text": "An older adult with gradually progressive memory impairment becomes confused over two days with marked fluctuation and inability to sustain attention. Which is the priority? A Increase donepezil immediately. B Assess for superimposed delirium and its precipitant. C Diagnose irreversible progression. D Reassure because cognitive impairment was known. Answer B. A new acute change needs medical evaluation for a reversible or dangerous cause. Baseline dementia is a risk factor for delirium and does not explain away the new illness.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNICE",
+        "dNIA"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — visual hallucinations and parkinsonism",
+      "text": "A patient has progressive cognitive fluctuations, detailed visual hallucinations and spontaneous parkinsonism. Which diagnosis is particularly suggested? A Pure typical amnestic Alzheimer pattern. B Dementia with Lewy bodies. C Acute bacterial meningitis. D Ordinary ageing. Answer B. These are suggestive core clinical features. Brain pathology may be mixed; antipsychotic sensitivity is an important treatment concern.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Classical associations"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dLewy",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Quick revision cards",
+      "text": "Dementia: acquired decline with functional impact. Mild cognitive impairment: relative preservation of independence. Delirium: acute disturbance of attention and awareness. Alzheimer pathology: amyloid and tau. Lewy body pathology: alpha-synuclein. Vascular dementia: vascular injury. Before escalating treatment for behaviour, assess pain, infection and environment. These are study prompts; diagnostic criteria and caveats are in the preceding sections.",
+      "fields": [
+        "15.Flashcards",
+        "15.Rapid revision notes"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNIA",
+        "dLewy",
+        "dNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Evidence boundaries and dates",
+      "text": "The India prevalence estimate comes from LASI-DAD, with sampling in 2018–2020. The 2019 ICMR STW supports referral, review of reversible causes and caregiver support. NICE NG97 gives subtype-specific medication decisions; cited formulation labels supply exact adult titration and safety details. This review does not establish eligibility or current Indian access for newer biomarker-directed disease-modifying treatments, full antipsychotic dosing protocols or a legal capacity standard. Those gaps require specific review; no verified past questions or licensed pathology images are included yet. Evidence checked 18 December 2026.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Clinical limitations",
+        "18.Last reviewed date"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dIndia",
+        "dNICE",
+        "dDone",
+        "dMem"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Integrated revision and related reading",
+      "text": "Compare Alzheimer disease, vascular dementia and Lewy body dementia for pathology, cognitive patterns and therapy. Delirium shares some symptoms but changes the urgency and diagnostic approach. Parkinson disease and stroke provide relevant movement and vascular associations. Link neuroanatomy and physiology to localisation, pathology to protein deposits, pharmacology to enzyme inhibition and renal handling, psychiatry to mood and behavioural symptoms, ophthalmology and ENT to sensory loss, radiology to structural assessment, and community medicine to risk reduction and caregiver care. Review other subjects as their relevance is established.",
+      "fields": [
+        "17.Related diseases",
+        "16.Psychiatry",
+        "16.Radiology",
+        "16.ENT",
+        "16.Ophthalmology",
+        "16.Pathology"
+      ],
+      "sources": [
+        "icmrNeuro123",
+        "dNIA",
+        "dNICE",
+        "dLewy"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

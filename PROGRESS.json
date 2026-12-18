@@ -12,6 +12,11 @@
     117,
     118,
     119,
+    122,
+    123,
+    124,
+    125,
+    126,
     172,
     173,
     174,
@@ -36,21 +41,22 @@
     6
   ],
   "summary": {
+    "allReadingSections": 5,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 596,
+    "linkedItems": 1043,
     "topics": 565,
-    "expanded": 51,
-    "short": 514,
+    "expanded": 56,
+    "short": 509,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1001,
+    "referenceSyntaxChecks": 1057,
     "errors": 0,
     "warnings": 357,
-    "missingSections": 4753
+    "missingSections": 4715
   },
   "errors": [],
   "warnings": [
@@ -1485,6 +1491,7 @@
   ],
   "coverage": [
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -1579,6 +1586,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -1671,6 +1679,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -1777,6 +1786,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -1871,6 +1881,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -1969,6 +1980,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -2067,6 +2079,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -2168,6 +2181,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -2323,6 +2337,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Classification": [
@@ -2471,6 +2486,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -2612,6 +2628,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Classification": [
@@ -2758,6 +2775,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "2.Relevant anatomy": [
@@ -2905,6 +2923,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -3052,6 +3071,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Etiology": [
@@ -3207,6 +3227,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -3299,6 +3320,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -3398,6 +3420,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Classification": [
@@ -3540,6 +3563,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Classification": [
@@ -3699,6 +3723,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -3839,6 +3864,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -3988,124 +4014,783 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "3.Disease progression": [
+            0
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "2.Relevant anatomy": [
+            2
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "16.Anatomy": [
+            2
+          ],
+          "2.Pathogenesis": [
+            3
+          ],
+          "2.Immunology": [
+            3
+          ],
+          "2.Mechanism of symptoms": [
+            3
+          ],
+          "3.Classical presentation": [
+            4
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "3.Systemic manifestations": [
+            4
+          ],
+          "3.Red flags": [
+            5
+          ],
+          "12.Life-threatening complications": [
+            5
+          ],
+          "4.History of presenting illness": [
+            6
+          ],
+          "4.Drug history": [
+            6
+          ],
+          "4.Family history": [
+            6
+          ],
+          "4.Travel and exposure history": [
+            6
+          ],
+          "4.Systemic examination": [
+            7
+          ],
+          "4.Positive findings": [
+            7
+          ],
+          "4.Relevant negative findings": [
+            7
+          ],
+          "7.Score calculation": [
+            8
+          ],
+          "7.Score interpretation": [
+            8
+          ],
+          "7.Limitations": [
+            8
+          ],
+          "5.Initial investigation": [
+            9
+          ],
+          "5.Diagnostic approach": [
+            9
+          ],
+          "5.Imaging": [
+            9
+          ],
+          "5.Functional testing": [
+            10
+          ],
+          "5.Serology": [
+            10
+          ],
+          "5.False-negative results": [
+            10
+          ],
+          "5.Gold standard investigation": [
+            10
+          ],
+          "6.Clinical differentiation": [
+            11
+          ],
+          "6.Laboratory differentiation": [
+            11
+          ],
+          "6.Diagnostic pitfalls": [
+            11
+          ],
+          "8.Management algorithm": [
+            12
+          ],
+          "8.Initial stabilization": [
+            12
+          ],
+          "8.Definitive management": [
+            12
+          ],
+          "8.First-line treatment": [
+            13
+          ],
+          "8.Treatment escalation": [
+            13
+          ],
+          "8.Refractory disease": [
+            13
+          ],
+          "9.Drug class": [
+            14
+          ],
+          "9.Adult dosage": [
+            14
+          ],
+          "9.Duration of treatment": [
+            14
+          ],
+          "9.Route of administration": [
+            14
+          ],
+          "9.Adverse effects": [
+            15
+          ],
+          "9.Monitoring parameters": [
+            15,
+            16
+          ],
+          "9.Contraindications": [
+            15
+          ],
+          "9.Renal dose adjustment": [
+            15
+          ],
+          "18.Clinical limitations": [
+            16,
+            26
+          ],
+          "10.Pediatric patients": [
+            17
+          ],
+          "10.Pregnancy": [
+            17
+          ],
+          "10.Elderly patients": [
+            17
+          ],
+          "16.Pediatrics": [
+            17
+          ],
+          "11.Admission criteria": [
+            18
+          ],
+          "11.ICU admission criteria": [
+            18
+          ],
+          "11.Monitoring frequency": [
+            18
+          ],
+          "7.Risk stratification": [
+            18
+          ],
+          "11.Ward management": [
+            19
+          ],
+          "11.Referral criteria": [
+            19
+          ],
+          "11.Discharge criteria": [
+            19
+          ],
+          "11.Follow-up instructions": [
+            19
+          ],
+          "12.Acute complications": [
+            20
+          ],
+          "12.Systemic complications": [
+            20
+          ],
+          "12.Prevention": [
+            20
+          ],
+          "12.Long-term sequelae": [
+            20
+          ],
+          "14.Prognosis": [
+            21
+          ],
+          "14.Monitoring targets": [
+            21
+          ],
+          "14.Rehabilitation": [
+            21
+          ],
+          "14.Return precautions": [
+            21
+          ],
+          "14.Primary prevention": [
+            22
+          ],
+          "14.Vaccination": [
+            22
+          ],
+          "16.PSM": [
+            22,
+            27
+          ],
+          "15.Practice MCQs": [
+            23,
+            24
+          ],
+          "15.Clinical case scenarios": [
+            23
+          ],
+          "15.Common examination traps": [
+            24
+          ],
+          "15.Flashcards": [
+            25
+          ],
+          "15.Rapid revision notes": [
+            25
+          ],
+          "18.Indian guidelines": [
+            26
+          ],
+          "18.International guidelines": [
+            26
+          ],
+          "18.Last reviewed date": [
+            26
+          ],
+          "17.Related diseases": [
+            27
+          ],
+          "17.Relevant anatomy": [
+            27
+          ],
+          "16.Anesthesiology": [
+            27
+          ],
+          "16.Orthopedics": [
+            27
+          ],
+          "16.Radiology": [
+            27
+          ]
+        },
+        "unmapped": 221
       },
       "id": 122,
       "name": "Acute paralysis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and scope of the presentation",
+            "Indian context and causes that must be considered"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and scope of the presentation",
+            "History that establishes time and level",
+            "Systematic motor and sensory examination",
+            "Compare bedside localisation clues",
+            "Paediatric, obstetric and comorbid presentations",
+            "Recognise the pattern without delaying care",
+            "Respiratory and autonomic warning signs",
+            "Record muscle strength in a reproducible way"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Mechanisms of flaccid and spastic patterns",
+            "Anatomical localisation from cortex to muscle"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Emergency tests targeted to localisation",
+            "Neurophysiology, CSF and targeted confirmatory tests",
+            "IVIG infusion risks and safety assessment",
+            "Original MCQ — normal oxygen saturation",
+            "Original MCQ — a lesion above the roots",
+            "Flashcard distinctions"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Compare bedside localisation clues"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Cause-directed management algorithm",
+            "GBS: selection of disease-modifying treatment",
+            "Paediatric, obstetric and comorbid presentations",
+            "Admission versus intensive care",
+            "Ward care, transfer and discharge"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "IV immunoglobulin dose calculation in GBS"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "IVIG infusion risks and safety assessment"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Medication review across causes"
+          ]
         },
         "interactions": {
           "status": "missing",
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Anticipate secondary disability"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Prognosis and recovery measures"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Ward care, transfer and discharge",
+            "Community medicine: acute flaccid paralysis surveillance",
+            "Prognosis and recovery measures"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Evidence hierarchy and limitations",
+            "Integrated neurological cross-links",
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "interactions"
       ],
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0,
+            5
+          ],
+          "5.Diagnostic criteria": [
+            0
+          ],
+          "1.Epidemiology": [
+            1
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Demographics": [
+            1
+          ],
+          "2.Relevant anatomy": [
+            2
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Mechanism of symptoms": [
+            2
+          ],
+          "16.Anatomy": [
+            2
+          ],
+          "2.Pathogenesis": [
+            3
+          ],
+          "2.Microscopic pathology": [
+            3
+          ],
+          "2.Molecular mechanisms": [
+            3
+          ],
+          "16.Pathology": [
+            3,
+            26
+          ],
+          "3.Early manifestations": [
+            4
+          ],
+          "3.Late manifestations": [
+            4
+          ],
+          "3.Systemic manifestations": [
+            4
+          ],
+          "1.Disease staging": [
+            4
+          ],
+          "6.Clinical differentiation": [
+            5,
+            10
+          ],
+          "15.Common examination traps": [
+            5
+          ],
+          "4.History of presenting illness": [
+            6
+          ],
+          "4.Drug history": [
+            6
+          ],
+          "4.Personal history": [
+            6
+          ],
+          "4.Clinical assessment": [
+            6
+          ],
+          "4.General physical examination": [
+            7
+          ],
+          "4.Systemic examination": [
+            7
+          ],
+          "4.Special clinical tests": [
+            7
+          ],
+          "7.Limitations": [
+            7
+          ],
+          "5.Diagnostic approach": [
+            8
+          ],
+          "5.Initial investigation": [
+            8
+          ],
+          "5.Laboratory investigations": [
+            8
+          ],
+          "5.Imaging": [
+            9
+          ],
+          "5.Biomarkers": [
+            9
+          ],
+          "5.Genetic testing": [
+            9
+          ],
+          "5.Gold standard investigation": [
+            9
+          ],
+          "6.Dangerous differential diagnoses": [
+            10
+          ],
+          "3.Red flags": [
+            10
+          ],
+          "8.Goals of treatment": [
+            11
+          ],
+          "8.Non-pharmacological treatment": [
+            11
+          ],
+          "8.Supportive management": [
+            11,
+            13
+          ],
+          "8.First-line treatment": [
+            12
+          ],
+          "8.Second-line treatment": [
+            12
+          ],
+          "15.Important exceptions": [
+            12
+          ],
+          "8.Treatment escalation": [
+            13
+          ],
+          "12.Iatrogenic complications": [
+            13
+          ],
+          "9.Mechanism of action": [
+            14,
+            16
+          ],
+          "9.Adult dosage": [
+            14,
+            16
+          ],
+          "9.Maximum dose": [
+            14
+          ],
+          "9.Frequency": [
+            14
+          ],
+          "9.Adverse effects": [
+            15,
+            16
+          ],
+          "9.Contraindications": [
+            15
+          ],
+          "9.Monitoring parameters": [
+            15
+          ],
+          "9.Drug interactions": [
+            15,
+            16
+          ],
+          "9.Renal dose adjustment": [
+            16
+          ],
+          "9.Hepatic dose adjustment": [
+            16
+          ],
+          "10.Elderly patients": [
+            17
+          ],
+          "10.Renal impairment": [
+            17
+          ],
+          "10.Patients with drug allergies": [
+            17
+          ],
+          "18.Clinical limitations": [
+            17,
+            25
+          ],
+          "11.Admission criteria": [
+            18
+          ],
+          "11.Referral criteria": [
+            18
+          ],
+          "11.Discharge criteria": [
+            18
+          ],
+          "11.Clinical documentation": [
+            18
+          ],
+          "12.Chronic complications": [
+            19
+          ],
+          "12.Treatment-related complications": [
+            19
+          ],
+          "12.Prevention": [
+            19
+          ],
+          "12.Long-term sequelae": [
+            19
+          ],
+          "14.Prognosis": [
+            20
+          ],
+          "14.Monitoring targets": [
+            20
+          ],
+          "14.Rehabilitation": [
+            20
+          ],
+          "14.Follow-up schedule": [
+            20
+          ],
+          "14.Primary prevention": [
+            21
+          ],
+          "14.Secondary prevention": [
+            21
+          ],
+          "16.PSM": [
+            21
+          ],
+          "16.Forensic Medicine": [
+            21
+          ],
+          "15.Practice MCQs": [
+            22,
+            23
+          ],
+          "15.Clinical case scenarios": [
+            22
+          ],
+          "15.Classical associations": [
+            23
+          ],
+          "15.Flashcards": [
+            24
+          ],
+          "15.Rapid revision notes": [
+            24
+          ],
+          "18.Indian guidelines": [
+            25
+          ],
+          "18.International guidelines": [
+            25
+          ],
+          "18.Last reviewed date": [
+            25
+          ],
+          "17.Related diseases": [
+            26
+          ],
+          "16.Psychiatry": [
+            26
+          ],
+          "16.Radiology": [
+            26
+          ],
+          "16.ENT": [
+            26
+          ],
+          "16.Ophthalmology": [
+            26
+          ]
+        },
+        "unmapped": 221
       },
       "id": 123,
       "name": "Dementia",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "What dementia means in clinical practice",
+            "Epidemiology and care in India"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Take an informant history and assess independence",
+            "Clinical examination and tests at the bedside",
+            "Presenting complaints and progression",
+            "Compare patterns of the principal subtypes"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Donepezil: mechanism and adult initiation",
+            "Anatomy, memory and cognitive networks",
+            "Pathology and protein aggregates"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Take an informant history and assess independence",
+            "Clinical examination and tests at the bedside",
+            "Subtype-directed diagnostics and limits of screening",
+            "Agitation and hallucinations: assess before medicating",
+            "Donepezil: monitor cardiovascular and gastrointestinal effects",
+            "Initial evaluation and treatable contributors",
+            "Original MCQ — new inattention",
+            "Original MCQ — visual hallucinations and parkinsonism",
+            "Quick revision cards"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Delirium, depression and normal pressure hydrocephalus"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Treatment goals and care planning",
+            "Who may benefit from cognition-directed medication?",
+            "Agitation and hallucinations: assess before medicating",
+            "Frail older adults and other special populations",
+            "Safety, referral, hospital care and discharge"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Donepezil: mechanism and adult initiation",
+            "Memantine: gradual titration and organ function"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Donepezil: monitor cardiovascular and gastrointestinal effects"
+          ]
         },
         "dose_adjustments": {
           "status": "missing",
@@ -4116,154 +4801,805 @@
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Recognise consequential loss of function"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Presenting complaints and progression",
+            "Longitudinal monitoring and prognosis"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Donepezil: monitor cardiovascular and gastrointestinal effects",
+            "Safety, referral, hospital care and discharge",
+            "Longitudinal monitoring and prognosis",
+            "Prevention, public health and autonomy"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Evidence boundaries and dates",
+            "Integrated revision and related reading",
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
         "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "interactions"
       ],
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "5.Diagnostic criteria": [
+            0
+          ],
+          "1.Epidemiology": [
+            1
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "1.Classification": [
+            1,
+            5
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "2.Pathogenesis": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "16.Physiology": [
+            2
+          ],
+          "2.Genetics": [
+            3
+          ],
+          "2.Gross pathology": [
+            3
+          ],
+          "5.Histopathology": [
+            3
+          ],
+          "3.Symptoms": [
+            4
+          ],
+          "3.Classical presentation": [
+            4
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "15.Important exceptions": [
+            5
+          ],
+          "15.Common examination traps": [
+            5,
+            25
+          ],
+          "4.History of presenting illness": [
+            6
+          ],
+          "4.Drug history": [
+            6
+          ],
+          "4.Past medical history": [
+            6
+          ],
+          "4.General physical examination": [
+            7
+          ],
+          "4.Systemic examination": [
+            7
+          ],
+          "3.Red flags": [
+            7
+          ],
+          "5.Diagnostic approach": [
+            8
+          ],
+          "5.Initial investigation": [
+            8
+          ],
+          "5.ECG findings": [
+            8
+          ],
+          "5.Investigation of choice": [
+            9
+          ],
+          "5.False-negative results": [
+            9
+          ],
+          "5.Imaging": [
+            9
+          ],
+          "5.Functional testing": [
+            9
+          ],
+          "6.Common differential diagnoses": [
+            10
+          ],
+          "6.Clinical differentiation": [
+            10
+          ],
+          "6.Diagnostic pitfalls": [
+            10
+          ],
+          "8.Goals of treatment": [
+            11
+          ],
+          "8.First-line treatment": [
+            11
+          ],
+          "8.Definitive management": [
+            11
+          ],
+          "8.Refractory disease": [
+            12
+          ],
+          "8.Treatment escalation": [
+            12
+          ],
+          "13.Indications": [
+            12
+          ],
+          "9.Generic name": [
+            13
+          ],
+          "9.Mechanism of action": [
+            13,
+            15
+          ],
+          "9.Adult dosage": [
+            13
+          ],
+          "9.Frequency": [
+            13
+          ],
+          "9.Maximum dose": [
+            13
+          ],
+          "9.Adverse effects": [
+            13,
+            16
+          ],
+          "9.Renal dose adjustment": [
+            14
+          ],
+          "10.Renal impairment": [
+            14
+          ],
+          "9.Drug interactions": [
+            15,
+            16
+          ],
+          "9.Discontinuation criteria": [
+            15
+          ],
+          "9.Toxicity": [
+            15
+          ],
+          "9.Loading dose": [
+            16
+          ],
+          "9.Infusion rate": [
+            16
+          ],
+          "10.Pregnancy": [
+            17
+          ],
+          "10.Pediatric patients": [
+            17
+          ],
+          "10.Elderly patients": [
+            17
+          ],
+          "9.Pregnancy considerations": [
+            17
+          ],
+          "11.Emergency recognition": [
+            18
+          ],
+          "11.Immediate interventions": [
+            18
+          ],
+          "11.ICU admission criteria": [
+            18
+          ],
+          "11.Admission criteria": [
+            19
+          ],
+          "11.Discharge criteria": [
+            19
+          ],
+          "11.Discharge medications": [
+            19
+          ],
+          "11.Follow-up instructions": [
+            19
+          ],
+          "12.Acute complications": [
+            20
+          ],
+          "12.Life-threatening complications": [
+            20
+          ],
+          "12.Treatment-related complications": [
+            20
+          ],
+          "12.Prevention": [
+            20
+          ],
+          "14.Prognosis": [
+            21
+          ],
+          "14.Recurrence risk": [
+            21
+          ],
+          "14.Follow-up schedule": [
+            21
+          ],
+          "9.Tapering schedule": [
+            21
+          ],
+          "14.Primary prevention": [
+            22
+          ],
+          "14.Patient education": [
+            22
+          ],
+          "16.PSM": [
+            22,
+            27
+          ],
+          "15.Practice MCQs": [
+            23,
+            24
+          ],
+          "15.Clinical case scenarios": [
+            23
+          ],
+          "15.Integrated questions": [
+            24
+          ],
+          "15.Flashcards": [
+            25
+          ],
+          "15.Rapid revision notes": [
+            25
+          ],
+          "18.Indian guidelines": [
+            26
+          ],
+          "18.International guidelines": [
+            26
+          ],
+          "18.Landmark clinical trials": [
+            26
+          ],
+          "18.Clinical limitations": [
+            26
+          ],
+          "18.Last reviewed date": [
+            26
+          ],
+          "17.Related diseases": [
+            27
+          ],
+          "17.Associated medications": [
+            27
+          ],
+          "17.Relevant investigations": [
+            27
+          ],
+          "16.Pharmacology": [
+            27
+          ],
+          "16.Radiology": [
+            27
+          ],
+          "16.Pediatrics": [
+            27
+          ],
+          "16.Obstetrics and Gynaecology": [
+            27
+          ]
+        },
+        "unmapped": 218
       },
       "id": 124,
       "name": "Epilepsy",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and diagnostic boundaries",
+            "Burden, causes and classifications",
+            "Describe the event before classifying it"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "The 2025 ILAE terminology and examination traps",
+            "Structured seizure history",
+            "Examination between events and during recovery",
+            "Natural history, follow-up and withdrawal",
+            "Describe the event before classifying it"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why the underlying lesion matters",
+            "Neuronal excitability and seizure spread"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and diagnostic boundaries",
+            "The diagnostic sequence after a first suspected unprovoked seizure",
+            "EEG and structural imaging",
+            "Original MCQ — the first event",
+            "Original MCQ — renal adjustment",
+            "Rapid revision and flashcards"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Comparison of seizure mimics"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Select maintenance treatment by seizure type and patient",
+            "Breakthrough events and drug-resistant epilepsy",
+            "Pregnancy, childhood and comorbid disease",
+            "First aid and convulsive status epilepticus",
+            "Admission and discharge after the event"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Levetiracetam: adult immediate-release maintenance example"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Lorazepam injection: monitored adult emergency example"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Levetiracetam: kidney function and dosing units"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Lamotrigine and valproate: a titration safety lesson"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Complications beyond the seizure itself"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Examination between events and during recovery",
+            "Natural history, follow-up and withdrawal"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Lorazepam injection: monitored adult emergency example",
+            "Admission and discharge after the event",
+            "Natural history, follow-up and withdrawal",
+            "Community prevention and patient counselling"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Evidence comparison and remaining gaps",
+            "Connect neuroanatomy, pharmacology and related topics",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Etiology": [
+            0
+          ],
+          "1.Epidemiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Associated conditions": [
+            1
+          ],
+          "2.Relevant anatomy": [
+            2
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "2.Mechanism of symptoms": [
+            2
+          ],
+          "2.Pathogenesis": [
+            3
+          ],
+          "5.Histopathology": [
+            3
+          ],
+          "3.Systemic manifestations": [
+            3
+          ],
+          "3.Classical presentation": [
+            4,
+            5
+          ],
+          "5.Diagnostic criteria": [
+            4,
+            11
+          ],
+          "15.Important exceptions": [
+            4
+          ],
+          "3.Atypical presentation": [
+            5
+          ],
+          "6.Clinical differentiation": [
+            5,
+            10
+          ],
+          "3.Red flags": [
+            6
+          ],
+          "6.Dangerous differential diagnoses": [
+            6,
+            10
+          ],
+          "4.History of presenting illness": [
+            7
+          ],
+          "4.Drug history": [
+            7
+          ],
+          "4.Personal history": [
+            7
+          ],
+          "4.General physical examination": [
+            8
+          ],
+          "4.Systemic examination": [
+            8
+          ],
+          "4.Relevant negative findings": [
+            8
+          ],
+          "5.Diagnostic approach": [
+            9
+          ],
+          "5.Imaging": [
+            9
+          ],
+          "5.Investigations to avoid": [
+            9
+          ],
+          "5.Investigation of choice": [
+            10
+          ],
+          "15.Common examination traps": [
+            11,
+            25
+          ],
+          "8.Management algorithm": [
+            12
+          ],
+          "8.First-line treatment": [
+            12
+          ],
+          "8.Supportive management": [
+            12
+          ],
+          "8.Chronic disease management": [
+            13
+          ],
+          "8.Treatment escalation": [
+            13
+          ],
+          "9.Withholding criteria": [
+            13
+          ],
+          "8.Definitive management": [
+            14
+          ],
+          "8.Emergency management": [
+            14
+          ],
+          "11.Oxygen therapy": [
+            14
+          ],
+          "9.Mechanism of action": [
+            15
+          ],
+          "9.Adult dosage": [
+            15
+          ],
+          "9.Frequency": [
+            15
+          ],
+          "9.Maximum dose": [
+            15
+          ],
+          "9.Contraindications": [
+            16
+          ],
+          "9.Drug interactions": [
+            16
+          ],
+          "9.Hepatic dose adjustment": [
+            16
+          ],
+          "9.Adverse effects": [
+            17
+          ],
+          "9.Monitoring parameters": [
+            17
+          ],
+          "18.Clinical limitations": [
+            17,
+            26
+          ],
+          "10.Pregnancy": [
+            18
+          ],
+          "10.Pediatric patients": [
+            18
+          ],
+          "10.Elderly patients": [
+            18
+          ],
+          "10.Cardiovascular disease": [
+            18
+          ],
+          "11.Emergency recognition": [
+            19
+          ],
+          "11.Admission criteria": [
+            19
+          ],
+          "11.Referral criteria": [
+            19
+          ],
+          "11.Discharge criteria": [
+            19
+          ],
+          "12.Chronic complications": [
+            20
+          ],
+          "12.Treatment-related complications": [
+            20
+          ],
+          "12.Life-threatening complications": [
+            20
+          ],
+          "14.Follow-up schedule": [
+            21
+          ],
+          "14.Monitoring targets": [
+            21
+          ],
+          "14.Return precautions": [
+            21
+          ],
+          "14.Lifestyle modifications": [
+            22
+          ],
+          "14.Patient education": [
+            22
+          ],
+          "16.PSM": [
+            22
+          ],
+          "15.Practice MCQs": [
+            23,
+            24
+          ],
+          "15.Clinical case scenarios": [
+            23
+          ],
+          "15.Integrated questions": [
+            24
+          ],
+          "15.Flashcards": [
+            25
+          ],
+          "15.Rapid revision notes": [
+            25
+          ],
+          "18.Indian guidelines": [
+            26
+          ],
+          "18.International guidelines": [
+            26
+          ],
+          "18.Last reviewed date": [
+            26
+          ],
+          "17.Related diseases": [
+            27
+          ],
+          "17.Relevant investigations": [
+            27
+          ],
+          "16.Anatomy": [
+            27
+          ],
+          "16.Radiology": [
+            27
+          ],
+          "16.Ophthalmology": [
+            27
+          ],
+          "16.Obstetrics and Gynaecology": [
+            27
+          ]
+        },
+        "unmapped": 229
       },
       "id": 125,
       "name": "Headache",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and classification",
+            "Burden and risk context"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "A history that distinguishes syndromes",
+            "General and neurological examination",
+            "Migraine without aura: ICHD-3 clinical pattern",
+            "Aura, tension-type and cluster patterns",
+            "Red flags and dangerous changes"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Clinical manifestations explained by mechanism",
+            "Sumatriptan: adult oral example and mechanism",
+            "Pain-sensitive structures and pathways"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Testing is selected by clinical risk",
+            "Comparative diagnostic decisions",
+            "Medication-overuse diagnostic boundaries",
+            "Original MCQ — a dangerous new pattern",
+            "Original MCQ — count medication days",
+            "Rapid comparison cards"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "A history that distinguishes syndromes",
+            "Comparative diagnostic decisions"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Separate acute treatment from prevention",
+            "Prevention and chronic management",
+            "Cluster headache and definitive secondary treatment",
+            "Complications of disease and treatment",
+            "Pregnancy, adolescents, older adults and comorbidity",
+            "Emergency triage, admission and discharge"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Sumatriptan: adult oral example and mechanism",
+            "Analgesic and preventive safety"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Sumatriptan: cardiovascular exclusions and interactions"
+          ]
         },
         "dose_adjustments": {
           "status": "missing",
@@ -4274,115 +5610,483 @@
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Complications of disease and treatment"
+          ]
         },
         "prognosis": {
           "status": "missing",
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Separate acute treatment from prevention",
+            "Prevention and chronic management",
+            "Emergency triage, admission and discharge",
+            "Prevention and practical counselling",
+            "Measure longitudinal response"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Guidelines and evidence boundaries",
+            "Connect the relevant topics and subjects",
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
         "dose_adjustments",
         "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Etiology": [
+            0
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Associated conditions": [
+            1
+          ],
+          "1.Predisposing factors": [
+            1
+          ],
+          "2.Relevant anatomy": [
+            2
+          ],
+          "2.Pathogenesis": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "2.Mechanism of complications": [
+            2
+          ],
+          "2.Microbiology": [
+            3
+          ],
+          "2.Microscopic pathology": [
+            3
+          ],
+          "5.Histopathology": [
+            3
+          ],
+          "3.Classical presentation": [
+            4
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "3.Classical triads": [
+            4
+          ],
+          "3.Systemic manifestations": [
+            4
+          ],
+          "3.Red flags": [
+            5
+          ],
+          "11.Emergency recognition": [
+            5,
+            20
+          ],
+          "4.History of presenting illness": [
+            6
+          ],
+          "4.Travel and exposure history": [
+            6
+          ],
+          "4.Systemic examination": [
+            6
+          ],
+          "4.Relevant negative findings": [
+            6
+          ],
+          "4.Clinical assessment": [
+            7
+          ],
+          "4.Positive findings": [
+            7
+          ],
+          "7.Risk stratification": [
+            7
+          ],
+          "5.Initial investigation": [
+            8
+          ],
+          "5.Laboratory investigations": [
+            8
+          ],
+          "5.Microbiological investigations": [
+            8
+          ],
+          "5.Diagnostic approach": [
+            8
+          ],
+          "5.Imaging": [
+            9,
+            11
+          ],
+          "13.Contraindications": [
+            9
+          ],
+          "18.Guideline comparison": [
+            9,
+            12
+          ],
+          "5.Laboratory interpretation": [
+            10
+          ],
+          "5.False-negative results": [
+            10
+          ],
+          "6.Laboratory differentiation": [
+            10
+          ],
+          "5.Confirmatory test": [
+            11
+          ],
+          "5.Functional testing": [
+            11
+          ],
+          "8.Empirical treatment": [
+            12
+          ],
+          "8.First-line treatment": [
+            12
+          ],
+          "8.Targeted treatment": [
+            13
+          ],
+          "8.Treatment de-escalation": [
+            13
+          ],
+          "9.Duration of treatment": [
+            13,
+            17
+          ],
+          "9.Discontinuation criteria": [
+            13
+          ],
+          "8.Treatment escalation": [
+            14
+          ],
+          "8.Surgical management": [
+            14
+          ],
+          "8.Treatment failure": [
+            14
+          ],
+          "9.Mechanism of action": [
+            15,
+            17
+          ],
+          "9.Adult dosage": [
+            15,
+            17
+          ],
+          "9.Maximum dose": [
+            15
+          ],
+          "9.Infusion rate": [
+            15,
+            17
+          ],
+          "9.Contraindications": [
+            16
+          ],
+          "9.Drug interactions": [
+            16,
+            18
+          ],
+          "9.Renal dose adjustment": [
+            16,
+            18
+          ],
+          "9.Hepatic dose adjustment": [
+            16
+          ],
+          "9.Route of administration": [
+            17
+          ],
+          "9.Adverse effects": [
+            18
+          ],
+          "9.Monitoring parameters": [
+            18
+          ],
+          "10.Neonates": [
+            19
+          ],
+          "10.Pediatric patients": [
+            19
+          ],
+          "10.Pregnancy": [
+            19
+          ],
+          "10.Elderly patients": [
+            19
+          ],
+          "10.Immunocompromised patients": [
+            19
+          ],
+          "11.Admission criteria": [
+            20
+          ],
+          "11.ICU admission criteria": [
+            20
+          ],
+          "11.Ward management": [
+            20
+          ],
+          "11.Monitoring frequency": [
+            21
+          ],
+          "11.Deterioration criteria": [
+            21
+          ],
+          "11.Discharge criteria": [
+            21
+          ],
+          "11.Follow-up instructions": [
+            21
+          ],
+          "12.Acute complications": [
+            22
+          ],
+          "12.Systemic complications": [
+            22
+          ],
+          "12.Long-term sequelae": [
+            22
+          ],
+          "12.Treatment-related complications": [
+            22
+          ],
+          "14.Prognosis": [
+            23
+          ],
+          "14.Poor prognostic factors": [
+            23
+          ],
+          "14.Rehabilitation": [
+            23
+          ],
+          "14.Return precautions": [
+            23
+          ],
+          "14.Vaccination": [
+            24
+          ],
+          "14.Chemoprophylaxis": [
+            24
+          ],
+          "16.PSM": [
+            24,
+            29
+          ],
+          "15.Practice MCQs": [
+            25,
+            26
+          ],
+          "15.Clinical case scenarios": [
+            25
+          ],
+          "15.Integrated questions": [
+            26
+          ],
+          "15.Flashcards": [
+            27
+          ],
+          "15.Rapid revision notes": [
+            27
+          ],
+          "15.Common examination traps": [
+            27
+          ],
+          "18.Indian guidelines": [
+            28
+          ],
+          "18.International guidelines": [
+            28
+          ],
+          "18.Clinical limitations": [
+            28
+          ],
+          "18.Last reviewed date": [
+            28
+          ],
+          "17.Related diseases": [
+            29
+          ],
+          "17.Relevant investigations": [
+            29
+          ],
+          "16.Microbiology": [
+            29
+          ],
+          "16.Radiology": [
+            29
+          ],
+          "16.Anesthesiology": [
+            29
+          ]
+        },
+        "unmapped": 214
       },
       "id": 126,
       "name": "Neuro-infections",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Distinguish the anatomical syndromes",
+            "Epidemiology and context-specific pathogens"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Typical and atypical presentations",
+            "History and examination",
+            "Red flags requiring immediate stabilisation",
+            "Distinguish delirium, seizure and focal brain disease"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "IV acyclovir: mechanism, calculation and duration",
+            "Barriers, entry routes and inflammation",
+            "Pathology and microbiology in context"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Initial investigations without harmful treatment delay",
+            "Targeted investigations for encephalitis and focal infection",
+            "Imaging before lumbar puncture: who needs it?",
+            "CSF comparison with interpretation",
+            "Original MCQ — LP delay",
+            "Original MCQ — acyclovir renal dosing",
+            "Rapid revision and differential recall"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Distinguish the anatomical syndromes",
+            "Distinguish delirium, seizure and focal brain disease",
+            "Rapid revision and differential recall"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Red flags requiring immediate stabilisation",
+            "Initial investigations without harmful treatment delay",
+            "Definitive treatment, steroid decision and durations",
+            "Emergency and inpatient management",
+            "Time-critical empirical bacterial meningitis care",
+            "Suspected herpes encephalitis and focal suppuration",
+            "Neonates, older adults, pregnancy and immune compromise",
+            "Monitoring, escalation and discharge planning"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Ceftriaxone: adult hospital dose example",
+            "IV acyclovir: mechanism, calculation and duration"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Ceftriaxone and associated antimicrobial safety"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Acyclovir: renal interval and toxicity"
+          ]
         },
         "interactions": {
           "status": "missing",
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Local and systemic injury"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Prognosis and rehabilitation"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Monitoring, escalation and discharge planning",
+            "Prevention and public health decisions",
+            "Prognosis and rehabilitation"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Evidence and key discrepancies",
+            "Integrated knowledge links",
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "interactions"
       ],
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -4465,6 +6169,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -4544,6 +6249,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -4623,6 +6329,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -4702,6 +6409,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -4781,6 +6489,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -4860,6 +6569,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -4942,6 +6652,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5021,6 +6732,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5100,6 +6812,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5179,6 +6892,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5258,6 +6972,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5337,6 +7052,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5416,6 +7132,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5495,6 +7212,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5574,6 +7292,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5653,6 +7372,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5732,6 +7452,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5811,6 +7532,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5890,6 +7612,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -5969,6 +7692,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -6048,6 +7772,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -6127,6 +7852,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -6206,6 +7932,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -6289,6 +8016,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -6368,6 +8096,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -6447,6 +8176,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -6526,6 +8256,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -6605,6 +8336,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -6684,6 +8416,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -6763,6 +8496,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -6842,6 +8576,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -6957,6 +8692,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -7072,6 +8808,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -7187,6 +8924,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -7302,6 +9040,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -7423,6 +9162,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -7538,6 +9278,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -7653,6 +9394,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -7768,6 +9510,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -7883,6 +9626,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -7998,6 +9742,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -8077,6 +9822,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -8156,6 +9902,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -8235,6 +9982,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -8350,6 +10098,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -8465,6 +10214,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -8580,6 +10330,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -8695,6 +10446,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "4.History of presenting illness": [
@@ -8810,6 +10562,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -8889,6 +10642,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -8968,6 +10722,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9047,6 +10802,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9126,6 +10882,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9205,6 +10962,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9284,6 +11042,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9363,6 +11122,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9442,6 +11202,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9521,6 +11282,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9600,6 +11362,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9679,6 +11442,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9762,6 +11526,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9841,6 +11606,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -9920,6 +11686,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10018,6 +11785,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10127,6 +11895,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10220,6 +11989,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10299,6 +12069,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10378,6 +12149,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10461,6 +12233,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10540,6 +12313,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10619,6 +12393,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10698,6 +12473,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10777,6 +12553,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10856,6 +12633,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -10935,6 +12713,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11022,6 +12801,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11101,6 +12881,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11180,6 +12961,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11259,6 +13041,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11338,6 +13121,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11417,6 +13201,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11496,6 +13281,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11575,6 +13361,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11654,6 +13441,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11733,6 +13521,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11812,6 +13601,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11891,6 +13681,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -11970,6 +13761,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12049,6 +13841,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12128,6 +13921,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12207,6 +14001,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12286,6 +14081,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12365,6 +14161,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12444,6 +14241,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12533,6 +14331,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12612,6 +14411,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12691,6 +14491,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12770,6 +14571,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12849,6 +14651,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -12928,6 +14731,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13007,6 +14811,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13086,6 +14891,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13165,6 +14971,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13244,6 +15051,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13323,6 +15131,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13402,6 +15211,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13488,6 +15298,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13567,6 +15378,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13646,6 +15458,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13725,6 +15538,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13804,6 +15618,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13883,6 +15698,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -13962,6 +15778,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14041,6 +15858,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14120,6 +15938,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14199,6 +16018,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14278,6 +16098,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14357,6 +16178,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14436,6 +16258,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14515,6 +16338,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14594,6 +16418,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14673,6 +16498,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14756,6 +16582,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14835,6 +16662,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14914,6 +16742,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -14993,6 +16822,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15072,6 +16902,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15155,6 +16986,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15234,6 +17066,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15313,6 +17146,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15392,6 +17226,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15471,6 +17306,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15550,6 +17386,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15629,6 +17466,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15708,6 +17546,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15787,6 +17626,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15866,6 +17706,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -15945,6 +17786,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16024,6 +17866,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16103,6 +17946,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16182,6 +18026,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16265,6 +18110,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16344,6 +18190,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16423,6 +18270,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16502,6 +18350,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16581,6 +18430,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16660,6 +18510,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16739,6 +18590,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16818,6 +18670,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16897,6 +18750,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -16976,6 +18830,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17055,6 +18910,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17134,6 +18990,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17213,6 +19070,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17292,6 +19150,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17371,6 +19230,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17450,6 +19310,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17529,6 +19390,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17608,6 +19470,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17687,6 +19550,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17770,6 +19634,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17849,6 +19714,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -17928,6 +19794,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18007,6 +19874,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18086,6 +19954,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18168,6 +20037,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18247,6 +20117,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18326,6 +20197,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18405,6 +20277,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18484,6 +20357,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18563,6 +20437,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18642,6 +20517,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18721,6 +20597,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18800,6 +20677,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18879,6 +20757,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -18958,6 +20837,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19037,6 +20917,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19116,6 +20997,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19199,6 +21081,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19278,6 +21161,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19357,6 +21241,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19436,6 +21321,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19515,6 +21401,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19594,6 +21481,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19673,6 +21561,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19752,6 +21641,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19831,6 +21721,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19910,6 +21801,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -19989,6 +21881,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20068,6 +21961,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20151,6 +22045,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20230,6 +22125,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20312,6 +22208,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20391,6 +22288,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20470,6 +22368,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20549,6 +22448,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20628,6 +22528,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20707,6 +22608,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20786,6 +22688,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20865,6 +22768,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -20944,6 +22848,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21023,6 +22928,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21102,6 +23008,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21181,6 +23088,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21260,6 +23168,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21339,6 +23248,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21418,6 +23328,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21497,6 +23408,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21576,6 +23488,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21655,6 +23568,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21734,6 +23648,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21813,6 +23728,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21892,6 +23808,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -21971,6 +23888,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -22050,6 +23968,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -22129,6 +24048,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -22208,6 +24128,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -22287,6 +24208,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -22431,6 +24353,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -22573,6 +24496,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -22815,6 +24739,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -22987,6 +24912,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -23223,6 +25149,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -23480,6 +25407,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -23888,6 +25816,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -23967,6 +25896,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24046,6 +25976,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24125,6 +26056,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24204,6 +26136,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24283,6 +26216,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24362,6 +26296,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24441,6 +26376,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24520,6 +26456,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24599,6 +26536,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24678,6 +26616,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24757,6 +26696,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24836,6 +26776,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24915,6 +26856,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -24994,6 +26936,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25073,6 +27016,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25152,6 +27096,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25231,6 +27176,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25310,6 +27256,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25389,6 +27336,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25468,6 +27416,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25547,6 +27496,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25626,6 +27576,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25705,6 +27656,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25784,6 +27736,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25863,6 +27816,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -25942,6 +27896,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26021,6 +27976,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26100,6 +28056,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26179,6 +28136,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26258,6 +28216,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26337,6 +28296,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26416,6 +28376,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26495,6 +28456,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26574,6 +28536,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26653,6 +28616,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26732,6 +28696,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26811,6 +28776,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26890,6 +28856,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -26969,6 +28936,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27048,6 +29016,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27127,6 +29096,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27206,6 +29176,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27285,6 +29256,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27364,6 +29336,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27446,6 +29419,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27525,6 +29499,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27604,6 +29579,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27686,6 +29662,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27768,6 +29745,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27847,6 +29825,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -27926,6 +29905,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28005,6 +29985,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28084,6 +30065,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28163,6 +30145,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28242,6 +30225,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28321,6 +30305,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28400,6 +30385,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28479,6 +30465,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28558,6 +30545,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28637,6 +30625,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28716,6 +30705,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28795,6 +30785,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28874,6 +30865,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -28953,6 +30945,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29032,6 +31025,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29111,6 +31105,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29193,6 +31188,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29272,6 +31268,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29351,6 +31348,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29430,6 +31428,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29509,6 +31508,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29588,6 +31588,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29667,6 +31668,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29746,6 +31748,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29825,6 +31828,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29904,6 +31908,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -29983,6 +31988,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30062,6 +32068,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30141,6 +32148,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30220,6 +32228,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30299,6 +32308,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30378,6 +32388,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30457,6 +32468,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30536,6 +32548,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30615,6 +32628,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30694,6 +32708,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30773,6 +32788,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30852,6 +32868,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -30931,6 +32948,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31010,6 +33028,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31089,6 +33108,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31168,6 +33188,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31247,6 +33268,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31326,6 +33348,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31405,6 +33428,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31484,6 +33508,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31567,6 +33592,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31646,6 +33672,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31729,6 +33756,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31808,6 +33836,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31887,6 +33916,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -31966,6 +33996,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32045,6 +34076,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32124,6 +34156,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32203,6 +34236,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32282,6 +34316,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32361,6 +34396,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32440,6 +34476,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32519,6 +34556,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32598,6 +34636,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32677,6 +34716,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32756,6 +34796,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32835,6 +34876,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -32945,6 +34987,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33024,6 +35067,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33112,6 +35156,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33204,6 +35249,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33295,6 +35341,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33374,6 +35421,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33457,6 +35505,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33540,6 +35589,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33619,6 +35669,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33698,6 +35749,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33781,6 +35833,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33860,6 +35913,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -33939,6 +35993,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34018,6 +36073,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34097,6 +36153,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34176,6 +36233,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34255,6 +36313,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34334,6 +36393,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34413,6 +36473,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34492,6 +36553,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34571,6 +36633,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34650,6 +36713,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34729,6 +36793,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34808,6 +36873,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34887,6 +36953,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -34966,6 +37033,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35045,6 +37113,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35124,6 +37193,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35203,6 +37273,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35282,6 +37353,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35361,6 +37433,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35440,6 +37513,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35519,6 +37593,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35598,6 +37673,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35677,6 +37753,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35756,6 +37833,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35835,6 +37913,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35914,6 +37993,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -35993,6 +38073,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36072,6 +38153,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36151,6 +38233,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36230,6 +38313,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36309,6 +38393,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36388,6 +38473,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36467,6 +38553,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36546,6 +38633,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36625,6 +38713,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36704,6 +38793,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36783,6 +38873,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36862,6 +38953,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -36941,6 +39033,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37020,6 +39113,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37099,6 +39193,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37178,6 +39273,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37257,6 +39353,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37336,6 +39433,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37415,6 +39513,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37494,6 +39593,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37573,6 +39673,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37652,6 +39753,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37731,6 +39833,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37810,6 +39913,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37889,6 +39993,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -37968,6 +40073,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38047,6 +40153,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38126,6 +40233,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38205,6 +40313,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38284,6 +40393,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38363,6 +40473,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38442,6 +40553,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38521,6 +40633,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38600,6 +40713,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38679,6 +40793,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38758,6 +40873,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38837,6 +40953,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38916,6 +41033,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -38995,6 +41113,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39074,6 +41193,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39153,6 +41273,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39232,6 +41353,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39311,6 +41433,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39390,6 +41513,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39469,6 +41593,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39548,6 +41673,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39627,6 +41753,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39706,6 +41833,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39785,6 +41913,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39864,6 +41993,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -39943,6 +42073,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40022,6 +42153,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40101,6 +42233,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40180,6 +42313,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40263,6 +42397,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40342,6 +42477,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40421,6 +42557,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40500,6 +42637,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40579,6 +42717,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40658,6 +42797,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40737,6 +42877,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40816,6 +42957,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40895,6 +43037,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -40974,6 +43117,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41053,6 +43197,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41136,6 +43281,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41215,6 +43361,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41294,6 +43441,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41373,6 +43521,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41452,6 +43601,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41531,6 +43681,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41610,6 +43761,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41689,6 +43841,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41768,6 +43921,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41847,6 +44001,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -41926,6 +44081,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42005,6 +44161,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42084,6 +44241,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42163,6 +44321,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42242,6 +44401,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42321,6 +44481,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42400,6 +44561,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42479,6 +44641,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42558,6 +44721,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42637,6 +44801,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42716,6 +44881,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42795,6 +44961,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42874,6 +45041,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -42953,6 +45121,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43032,6 +45201,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43111,6 +45281,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43190,6 +45361,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43269,6 +45441,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43348,6 +45521,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43431,6 +45605,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43510,6 +45685,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43589,6 +45765,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43668,6 +45845,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43747,6 +45925,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43826,6 +46005,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43905,6 +46085,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -43984,6 +46165,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44063,6 +46245,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44142,6 +46325,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44221,6 +46405,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44300,6 +46485,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44379,6 +46565,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44458,6 +46645,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44537,6 +46725,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44616,6 +46805,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44695,6 +46885,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44774,6 +46965,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44853,6 +47045,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -44932,6 +47125,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45011,6 +47205,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45090,6 +47285,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45169,6 +47365,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45248,6 +47445,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45327,6 +47525,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45406,6 +47605,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45485,6 +47685,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45564,6 +47765,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45643,6 +47845,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45722,6 +47925,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45801,6 +48005,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45880,6 +48085,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -45959,6 +48165,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46042,6 +48249,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46121,6 +48329,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46200,6 +48409,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46279,6 +48489,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46358,6 +48569,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46437,6 +48649,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46516,6 +48729,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46595,6 +48809,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46674,6 +48889,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46753,6 +48969,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46832,6 +49049,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46911,6 +49129,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -46990,6 +49209,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47069,6 +49289,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47148,6 +49369,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47227,6 +49449,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47306,6 +49529,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47385,6 +49609,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47464,6 +49689,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47543,6 +49769,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47622,6 +49849,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47701,6 +49929,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47780,6 +50009,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47859,6 +50089,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -47938,6 +50169,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -48017,6 +50249,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -48096,6 +50329,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -48175,6 +50409,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -48254,6 +50489,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -48333,6 +50569,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -48412,6 +50649,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -48491,6 +50729,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -48570,6 +50809,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -48649,6 +50889,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -48728,6 +50969,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310
@@ -48807,6 +51049,7 @@
       "reviewStatus": "not signed off"
     },
     {
+      "readingGroups": [],
       "curriculum": {
         "linked": {},
         "unmapped": 310

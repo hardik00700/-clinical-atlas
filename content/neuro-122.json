@@ -1,0 +1,580 @@
+{
+  "id": 122,
+  "title": "Acute paralysis — localise the lesion and protect respiratory function",
+  "related": [
+    127,
+    640,
+    639,
+    1311,
+    174,
+    193,
+    114
+  ],
+  "refs": {
+    "icmrNeuro122": [
+      "ICMR India • neurology STW (October 2019)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf"
+    ],
+    "pNICE": [
+      "NICE NG127 neurologic referral",
+      "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16"
+    ],
+    "pExam": [
+      "NCBI Bookshelf clinical assessment of brain disorders",
+      "https://www.ncbi.nlm.nih.gov/books/NBK597487/"
+    ],
+    "pAFP": [
+      "WHO AFP surveillance guidance",
+      "https://iris.who.int/bitstream/handle/10665/376603/9789240089662-eng.pdf#page=15"
+    ],
+    "pIndia": [
+      "WHO South-East Asia wild polio milestone, Jan 2026",
+      "https://www.who.int/southeastasia/news/detail/13-01-2026-south-east-asia-marks-15-years-since-the-last-case-of-wild-poliovirus-polio-legacy-continues-to-drive-broader-public-health-gains"
+    ],
+    "pTract": [
+      "Corticospinal cord tract, NCBI Bookshelf",
+      "https://www.ncbi.nlm.nih.gov/books/NBK535423/"
+    ],
+    "pStroke": [
+      "AHA 2026 acute ischaemic stroke guideline",
+      "https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke"
+    ],
+    "pEAN": [
+      "EAN/PNS GBS guideline (2023)",
+      "https://pubmed.ncbi.nlm.nih.gov/37814551/"
+    ],
+    "pIVIG": [
+      "DailyMed Bivigam (product-specific safety; not GBS indication)",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2244aa0-a6d0-11df-b385-0002a5d5c51b"
+    ],
+    "pGBSCanonical": [
+      "Leonhard et al. GBS management in ten steps (2019)",
+      "https://pubmed.ncbi.nlm.nih.gov/31541214/"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and scope of the presentation",
+      "text": "Paresis means impaired voluntary muscle strength; paralysis generally indicates severe or complete loss of voluntary movement. Acute weakness developing within hours to days is a presenting syndrome, not a single disease. Classify distribution as a single limb, one side of the body, both legs, all four limbs or a more selective pattern. Distinguish focal brain events, spinal disorders, peripheral neuropathies, neuromuscular junction disease and myopathy. Onset, progression and involvement of breathing or swallowing determine urgency. Cause-specific epidemiology and staging belong to each underlying diagnosis.",
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "3.Disease progression"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pNICE",
+        "pExam"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Indian context and causes that must be considered",
+      "text": "Stroke, spinal compression including tuberculosis or abscess, acute inflammatory polyradiculoneuropathy, metabolic paralysis and junctional disease are important diagnostic branches in the Indian ICMR pathway. A history of snake exposure or recent medications can also be relevant. There is no single meaningful incidence or mortality rate for this diverse presentation; estimates depend on the cause, population and ascertainment method. In children, acute flaccid paralysis is also a priority surveillance syndrome for poliomyelitis even when another cause appears likely.",
+      "fields": [
+        "1.Etiology",
+        "1.Indian epidemiology",
+        "1.Risk factors"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pAFP",
+        "pIndia",
+        "pNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Anatomical localisation from cortex to muscle",
+      "text": "The motor pathway begins in cortical motor networks and descends through the internal capsule and brainstem. Most corticospinal fibres cross at the caudal medulla, then descend in the spinal cord to influence lower motor neurons. An anterior horn cell sends its axon through ventral roots and peripheral nerves to the neuromuscular junction and muscle. Injury above a motor neuron can produce an upper motor neuron pattern; injury to the motor neuron or axon produces a lower motor neuron pattern. Junctional transmission and muscle contraction can fail even when the central motor pathways are intact.",
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Normal physiology",
+        "2.Pathophysiology",
+        "16.Anatomy"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pTract",
+        "pExam"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Mechanisms of flaccid and spastic patterns",
+      "text": "Loss of descending motor control eventually produces increased tendon reflexes and velocity-dependent spasticity in many central lesions. A fresh spinal cord injury may initially suppress reflexes through spinal shock, so sudden flaccidity is not sufficient to diagnose a peripheral lesion. GBS involves immune injury to peripheral nerve roots and nerves after an infection in many patients, with demyelinating or axonal patterns. Failure of neuromuscular transmission can be fatigable. Electrolyte disturbance can disrupt muscle membrane excitability without structural destruction. Histology and genetics are relevant only when the suspected cause justifies them.",
+      "fields": [
+        "2.Pathogenesis",
+        "2.Immunology",
+        "2.Mechanism of symptoms"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pExam",
+        "pTract",
+        "pGBSCanonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Recognise the pattern without delaying care",
+      "text": "Sudden asymmetry of face or limb with speech, visual or coordination disturbance raises stroke concern. Bilateral weakness with a sensory level, spinal pain or bladder symptoms suggests a spinal process. Symmetric spreading weakness with reduced reflexes and preceding infection raises GBS concern; variants can have atypical distribution or retained reflexes. Fatigable ptosis, diplopia, dysarthria or dysphagia with intact sensation suggests junctional disease. Predominantly proximal weakness without clear sensory involvement may arise from muscle or metabolic disease.",
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Systemic manifestations"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pNICE",
+        "pGBSCanonical",
+        "pExam"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Respiratory and autonomic warning signs",
+      "text": "Ask about orthopnoea, difficulty clearing secretions, changes in voice, failure to speak full phrases, choking and rapid progression. Examine neck flexion and respiratory effort. GBS can cause dangerous variation in blood pressure or heart rate, ileus or urinary retention. Respiratory failure may develop before a fall in pulse oximetry because oxygenation does not directly measure ventilation. Serial assessment of cough, bulbar function, respiratory mechanics and trajectory is essential in progressive neuromuscular weakness.",
+      "fields": [
+        "3.Red flags",
+        "12.Life-threatening complications"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pGBSCanonical",
+        "pNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "History that establishes time and level",
+      "text": "Determine exact onset and last-known-well for a sudden deficit; do not wait for a detailed history before stroke activation. Ask what the patient first could not do: grasp, climb, rise, walk or swallow. Distinguish true weakness from fatigue, pain-limited movement and altered coordination. Ask about recent infection, trauma, neck/back pain, sensory symptoms, bowel/bladder change, toxins, diabetes, medication exposure and episodic attacks. Prior patterns, triggers and family history may be useful in suspected periodic paralysis. Record progression during transfer or observation.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Family history",
+        "4.Travel and exposure history"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pNICE",
+        "pGBSCanonical",
+        "pExam"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Systematic motor and sensory examination",
+      "text": "Assess consciousness, speech, cranial nerves including facial and bulbar function, posture, muscle bulk, fasciculations, tone and power by muscle group. Record tendon reflexes and plantar responses. Compare pinprick, vibration and joint-position sense and seek a consistent sensory level. Assess coordination relative to weakness, and gait only if safe. Examine spine and sphincter symptoms where indicated. Re-examine serially: a changing motor pattern may be more localising than one snapshot. Never assume a lack of reflexes rules out an acute spinal lesion.",
+      "fields": [
+        "4.Systemic examination",
+        "4.Positive findings",
+        "4.Relevant negative findings"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pExam",
+        "pTract",
+        "pGBSCanonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Record muscle strength in a reproducible way",
+      "text": "Common clinical MRC grades range from 0 (no contraction) through 1 (visible or palpable contraction), 2 (movement with gravity eliminated), 3 (movement against gravity), 4 (movement against resistance but reduced strength) and 5 (normal strength). Test comparable positions on both sides and document the individual muscles. Pain, effort, cognition and examiner variation can affect grade 4 especially; a grade is not an aetiological diagnosis. Follow neck and limb strength in progressive neuromuscular disease as part of serial monitoring.",
+      "fields": [
+        "7.Score calculation",
+        "7.Score interpretation",
+        "7.Limitations"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pExam",
+        "pGBSCanonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Emergency tests targeted to localisation",
+      "text": "Check bedside glucose, vital signs and ECG early. Serum electrolytes, particularly potassium, renal function and creatine kinase are useful when metabolic or muscular disease is possible. Sudden focal weakness needs immediate stroke imaging according to a stroke pathway; noncontrast CT can identify haemorrhage while vascular imaging may identify occlusion. Suspected cord compression needs urgent spinal MRI, not a delayed outpatient EMG. Appropriate testing should proceed alongside respiratory and circulatory stabilisation.",
+      "fields": [
+        "5.Initial investigation",
+        "5.Diagnostic approach",
+        "5.Imaging"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pStroke",
+        "pNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Neurophysiology, CSF and targeted confirmatory tests",
+      "text": "Nerve conduction and electromyography help distinguish peripheral demyelination, axonal injury and myopathic patterns. Repetitive stimulation or specialised testing can investigate neuromuscular transmission. In suspected GBS CSF often develops elevated protein with relatively few leukocytes; it can be normal early and marked pleocytosis should prompt reconsideration. Neurophysiology can also be nondiagnostic early and may require repeating. Check safety before lumbar puncture. Antibody and genetic tests depend on a specific hypothesis. There is no single gold standard for all presentations of paralysis.",
+      "fields": [
+        "5.Functional testing",
+        "5.Serology",
+        "5.False-negative results",
+        "5.Gold standard investigation"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pGBSCanonical",
+        "pEAN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Compare bedside localisation clues",
+      "text": "Use the pattern across multiple findings.\n - Cortex/subcortex: usually unilateral deficit with language, visual or neglect features in relevant lesions; urgent stroke evaluation.\n - Cord: sensory level, bilateral deficit below a level, long-tract signs or bladder dysfunction; early reflex suppression is possible.\n - Peripheral nerves/roots: sensory change and reduced reflexes, often symmetric in GBS.\n - Junction: fatigability, ocular/bulbar symptoms, usually preserved sensation.\n - Muscle/metabolic: weakness often proximal, without a definite sensory level. Potassium-related paralysis can be profound. These clues narrow tests but can overlap.",
+      "fields": [
+        "6.Clinical differentiation",
+        "6.Laboratory differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pNICE",
+        "pGBSCanonical",
+        "pExam"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Cause-directed management algorithm",
+      "text": "Stabilise airway, ventilation and circulation and assess glucose. Determine if the deficit is focal with sudden onset, spinal with sensory level or sphincter symptoms, or progressive neuromuscular weakness. Activate stroke care for suspected cerebral vascular disease; use emergency spine evaluation for suspected compressive pathology. For progressive peripheral weakness arrange monitored admission and assess eligibility for immune treatment. Check potassium and ECG before replacing potassium in suspected metabolic paralysis. Do not start a generic steroid course for undifferentiated weakness: immunotherapy, reperfusion, surgery and electrolyte treatment target different causes.",
+      "fields": [
+        "8.Management algorithm",
+        "8.Initial stabilization",
+        "8.Definitive management"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pStroke",
+        "pNICE",
+        "pEAN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "GBS: selection of disease-modifying treatment",
+      "text": "For confirmed or strongly suspected GBS causing inability to walk unaided, the 2023 EAN/PNS guideline recommends IV immunoglobulin within two weeks of weakness onset (good practice also considers two to four weeks), or plasma exchange within four weeks. Rapid deterioration or significant bulbar, respiratory or autonomic disease warrants urgent specialist evaluation even when the patient can still walk. Routine corticosteroid treatment does not improve GBS outcome; routine plasma exchange immediately followed by IVIG and a second IVIG course simply because prognosis is poor are discouraged. Treat associated respiratory failure independently.",
+      "fields": [
+        "8.First-line treatment",
+        "8.Treatment escalation",
+        "8.Refractory disease"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pEAN",
+        "pGBSCanonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "IV immunoglobulin dose calculation in GBS",
+      "text": "For eligible GBS patients the EAN/PNS dose is 0.4 g/kg IV daily for five days. For a hypothetical 60 kg patient using the selected dosing weight, this is 24 g/day and 120 g total. Verify product concentration and appropriate dosing weight before calculating fluid volume. Albumin replacement and exchange volumes are separate procedures managed by a specialist. IVIG is immune-modulating, not a drug that directly restores muscle strength during a respiratory crisis. Use the local formulation-specific infusion protocol rather than applying a generic mL/hour rate.",
+      "fields": [
+        "9.Drug class",
+        "9.Adult dosage",
+        "9.Duration of treatment",
+        "9.Route of administration"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pEAN",
+        "pGBSCanonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "IVIG infusion risks and safety assessment",
+      "text": "Immune globulin products can cause hypersensitivity reactions, thrombosis, haemolysis and renal injury. Assess renal function, hydration, thrombosis risk, previous severe reaction and the actual formulation's excipients. Use the product-specific initial rate, escalation and monitoring schedule with resuscitation available. An example US immune globulin label warns of thrombosis even without obvious risk factors and renal failure in predisposed patients. This label illustrates class risks and does not establish that its specific product is approved for GBS. Do not extrapolate its rate to another formulation.",
+      "fields": [
+        "9.Adverse effects",
+        "9.Monitoring parameters",
+        "9.Contraindications",
+        "9.Renal dose adjustment"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pIVIG",
+        "pEAN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "dose_adjustments",
+      "heading": "Medication review across causes",
+      "text": "Before prescribing, establish the target disorder and renal/hepatic function. Electrolyte replacement needs repeated measurements, ECG when indicated and a locally verified infusion protocol; a fixed empiric amount risks overcorrection. Drugs influencing neuromuscular transmission can aggravate vulnerable patients. In myasthenic crisis the management of airway and selection of immune therapy should be specialist-directed. No shared drug or fixed loading, maintenance, taper or antidote applies to all acute paralysis cases. Use the detailed linked condition after localisation.",
+      "fields": [
+        "9.Monitoring parameters",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pGBSCanonical",
+        "pNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Paediatric, obstetric and comorbid presentations",
+      "text": "Children need age-appropriate neurological assessment, respiratory measurements and weight-based therapies. Any acute flaccid paralysis in a child under 15 triggers polio surveillance evaluation; a presumptive GBS diagnosis does not remove this public-health requirement. Pregnancy and postpartum presentations require attention to vascular and metabolic causes and fetal/maternal assessment. In older patients assess vascular risk, falls/trauma and renal function; diabetes and immunosuppression increase concern for infective and metabolic causes. Standard adult dose examples do not replace population-specific specialist plans.",
+      "fields": [
+        "10.Pediatric patients",
+        "10.Pregnancy",
+        "10.Elderly patients",
+        "16.Pediatrics"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pAFP",
+        "pNICE",
+        "pGBSCanonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Admission versus intensive care",
+      "text": "Immediate monitored hospital assessment is appropriate for progressive weakness, loss of ambulation, dysphagia, respiratory signs, sphincter disturbance, fever or severe autonomic abnormalities. ICU evaluation is required for deteriorating ventilation, impaired airway protection, severe autonomic instability or rapid progression. For suspected GBS, measure vital capacity and inspiratory/expiratory pressures serially when feasible. The 20/30/40 risk rule identifies concern if vital capacity is below 20 mL/kg, absolute maximal inspiratory pressure below 30 cm H₂O or maximal expiratory pressure below 40 cm H₂O. These are risk markers, not automatic intubation or discharge thresholds; trajectory and bulbar function matter.",
+      "fields": [
+        "11.Admission criteria",
+        "11.ICU admission criteria",
+        "11.Monitoring frequency",
+        "7.Risk stratification"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pGBSCanonical",
+        "pNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Ward care, transfer and discharge",
+      "text": "Monitor respiratory mechanics, secretion clearance, heart rate, BP and autonomic function to match severity. Arrange timely access to ventilation, imaging or immune therapy when local facilities cannot provide it. Assess swallowing before oral intake if bulbar weakness is suspected. Prevent skin injury, venous thrombosis and contractures with an individualized care plan. Before discharge confirm stable respiratory and neurological function, a cause-directed plan, safe nutrition, equipment and mobility support, caregiver training and a rehabilitation follow-up. Any new deterioration overrides a scheduled appointment.",
+      "fields": [
+        "11.Ward management",
+        "11.Referral criteria",
+        "11.Discharge criteria",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pGBSCanonical",
+        "pEAN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Anticipate secondary disability",
+      "text": "Immediate risks include hypoventilation, aspiration, dangerous dysautonomia and progression of brain or spinal cord injury. Immobility contributes to venous thromboembolism, pressure injury, contractures and deconditioning. Sphincter dysfunction can cause retention and infection. Treatment risks vary with intervention, for example access complications from exchange or renal and thrombotic risks from IVIG. Reassess pain, sensation, cough and bladder function throughout admission; coordinate respiratory, nursing, rehabilitation and specialist care rather than concentrating solely on limb power.",
+      "fields": [
+        "12.Acute complications",
+        "12.Systemic complications",
+        "12.Prevention",
+        "12.Long-term sequelae"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pGBSCanonical",
+        "pIVIG"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Prognosis and recovery measures",
+      "text": "Recovery varies widely with cause and treatment delay. Some metabolic weakness can improve promptly after cause correction, whereas nerve and central nervous system injury may require months of rehabilitation or leave deficits. Follow respiratory and swallowing function, strength by muscle group, walking, hand use, pain, continence and participation in everyday activities. GBS may leave fatigue and pain even when walking improves; monitor for unexpected renewed deterioration and reconsider the diagnosis and treatment-related fluctuations. Set attainable functional goals and assess caregiver needs.",
+      "fields": [
+        "14.Prognosis",
+        "14.Monitoring targets",
+        "14.Rehabilitation",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pGBSCanonical",
+        "pEAN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Community medicine: acute flaccid paralysis surveillance",
+      "text": "WHO AFP surveillance seeks acute flaccid paralysis in any child younger than 15 and suspected polio at any age. Notify the designated surveillance service promptly and arrange appropriate specimen handling. WHO guidance aims for two adequate stool specimens collected at least 24 hours apart within 14 days of paralysis onset for accredited testing. This public health investigation runs alongside urgent clinical care. India and the WHO South-East Asia Region marked 15 years since the last regional wild poliovirus case in January 2026; maintaining vaccination and surveillance remains important.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Vaccination",
+        "16.PSM"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pAFP",
+        "pIndia"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — normal oxygen saturation",
+      "text": "A patient develops ascending weakness, reduced reflexes, weak cough and a progressively weaker voice. Oxygen saturation is 98%. What is the priority? A Discharge because oxygenation is normal. B Assess bulbar and ventilatory function urgently with serial respiratory measures. C Wait for repeat CSF protein. D Give steroids for all causes of paralysis. Answer B. Oxygen saturation may remain normal while ventilation worsens. The pattern suggests a neuromuscular emergency, and airway decisions must not await confirmatory studies.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pGBSCanonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — a lesion above the roots",
+      "text": "A patient has abrupt bilateral leg weakness, a clear thoracic sensory level, urinary retention and absent reflexes soon after severe back pain. Can a peripheral neuropathy be assumed? A Yes, because reflexes are absent. B No, urgent spinal evaluation is needed. C Only muscle biopsy can localise this. D Normal glucose excludes all cord disease. Answer B. Acute spinal shock can transiently reduce reflexes; a sensory level and sphincter involvement make cord pathology urgent.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pNICE",
+        "pTract"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Flashcard distinctions",
+      "text": "Sudden hemiparesis: stroke pathway. Bilateral weakness with sensory level: spinal assessment. Ascending areflexic pattern: GBS is one possibility. Fatigable ocular or bulbar symptoms: assess junctional disease. Severe weakness plus marked potassium disturbance: metabolic mechanism possible. ABC assessment and localisation precede targeted treatment. The original cases here are not authenticated PYQs.",
+      "fields": [
+        "15.Flashcards",
+        "15.Rapid revision notes"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pNICE",
+        "pGBSCanonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Evidence hierarchy and limitations",
+      "text": "ICMR's 2019 acute paralysis workflow gives an Indian referral structure. NICE NG127 provides immediate referral criteria, the 2023 EAN/PNS guideline specifies GBS immune treatment, and the 2019 international GBS review describes respiratory monitoring. The 2026 AHA stroke guideline provides a separate acute stroke pathway. This presentation review cannot replace all disease-specific drug tables, stroke reperfusion eligibility, spinal procedural protocols, or product-specific infusion rates. No universal histological diagnosis, therapy or score applies. Sources checked 18 December 2026.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Clinical limitations",
+        "18.Last reviewed date"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pNICE",
+        "pEAN",
+        "pGBSCanonical",
+        "pStroke"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Integrated neurological cross-links",
+      "text": "Use GBS for peripheral nerve mechanisms and immunotherapy, myasthenia gravis for failed neuromuscular transmission, hypokalaemia for muscle excitability, and stroke for focal central deficits. Spinal tuberculosis links infectious pathogenesis to compressive myelopathy. Clinical anatomy localises the lesion; physiology explains ventilation and excitation; medicine and anaesthesia address airway risk; radiology selects brain or spine imaging; orthopaedics and surgery contribute when cord compression is suspected; paediatrics and community medicine maintain AFP surveillance. Additional discipline links depend on the final cause.",
+      "fields": [
+        "17.Related diseases",
+        "17.Relevant anatomy",
+        "16.Anesthesiology",
+        "16.Orthopedics",
+        "16.Radiology",
+        "16.PSM"
+      ],
+      "sources": [
+        "icmrNeuro122",
+        "pNICE",
+        "pGBSCanonical",
+        "pAFP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

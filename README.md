@@ -32,6 +32,6 @@ Export encrypted backup to a local protected destination. To restore, close all 
 
 
 ## Development and coverage
-See HANDOFF.md and PROGRESS.json. Automated checklist entries indicate potential material or gaps; no clinical sign-off. Medicine and lab links open local reference views with a return button. Dengue and malaria use categorized, source-linked rows. Use the existing server and tools; avoid regenerating the entire medical catalog.
+See HANDOFF.md and PROGRESS.json. Automated checklist entries indicate potential material or gaps; no clinical sign-off. Medicine and lab links open local reference views with a return button. Dengue and malaria use categorized, source-linked rows. The neurology chapters (acute paralysis, dementia, epilepsy, headache and neuro-infections) use explicit 15-section navigation, chapter-local search and source-linked expanded passages. All 565 catalog entries remain available; 509 are still concise summaries and expanded entries need continued item-level review. Use the existing server and tools; avoid regenerating the entire medical catalog.
 
 

@@ -1,6 +1,7 @@
 /* atlas-navigation-start: generated coverage and navigation, no clinical content */
 const studyGroups=['Overview','Basic sciences','Presentation','Clinical examination','Diagnosis and differentials','Treatment','Pharmacology','Special populations','Hospital and emergency care','Complications','Prognosis and follow-up','Prevention','Exam practice','Evidence','Related topics']
 function studyGroup(m){
+ if(m.group)return m.group-1
  const keys=m.fields||[]
  if(keys.some(k=>k.startsWith('15.Clinical case')||k==='15.Practice MCQs'||k==='15.Flashcards'))return 12
  if(keys.some(k=>k.startsWith('14.Primary prevention')))return 11
@@ -46,6 +47,20 @@ function matchesStudy(i){
   return true
  })
 }
+function renderPassage(p){
+ const lines=p.split('\n').filter(x=>x.trim())
+ let out='',list=false
+ for(const line of lines){
+  if(line.startsWith('- ')){
+   if(!list){out+='<ul class="studyBullets">';list=true}
+   out+='<li>'+esc(line.slice(2))+'</li>'
+  }else{
+   if(list){out+='</ul>';list=false}
+   out+='<p>'+esc(line)+'</p>'
+  }
+ }
+ return out+(list?'</ul>':'')
+}
 function organizeStudy(i){
  const chapter=chapters[i],area=$('detail')
  const toc=area.querySelector('.toc6')
@@ -57,18 +72,53 @@ function organizeStudy(i){
    groups.get(g).push(j)
   })
   const destination=toc.parentElement
+  const footer=Array.from(destination.children).find(x=>x.tagName==='H4'&&x.textContent==='Follow the clinical links')
   const contents=document.createElement('details'),summary=document.createElement('summary')
   contents.className='study7'
   summary.textContent='Chapter contents ('+chapter.rows.length+' passages)'
   contents.append(summary)
   toc.before(contents)
   contents.append(toc)
+  const quick=document.createElement('div')
+  quick.className='toc6'
+  contents.before(quick)
+  const chapterSearch=document.createElement('input')
+  chapterSearch.type='search'
+  chapterSearch.placeholder='Find within this chapter'
+  chapterSearch.setAttribute('aria-label',chapterSearch.placeholder)
+  contents.after(chapterSearch)
+  chapterSearch.style.width='100%'
+  const searchFeedback=document.createElement('p')
+  searchFeedback.setAttribute('role','status')
+  chapterSearch.after(searchFeedback)
+  const rendered=[]
+  chapterSearch.oninput=()=>{
+   const words=norm(chapterSearch.value).split(' ').filter(Boolean)
+   let count=0
+   for(const {heading,rows} of rendered){
+    let shown=0
+    for(const j of rows){
+     const row=$('row6'+j)
+     const match=words.every(w=>norm([studyGroups[studyGroup(chapter.sectionMeta[j])],...chapter.rows[j].slice(0,2)].join(' ')).includes(w))
+     row.hidden=!match
+     if(match){shown++;count++}
+    }
+    heading.hidden=!shown
+   }
+   searchFeedback.textContent=words.length?count+' matching passages':''
+  }
   for(const [g,rows] of [...groups].sort((a,b)=>a[0]-b[0])){
    const h=document.createElement('h3')
    h.className='studyHeading'
    h.textContent=studyGroups[g]
-   destination.append(h)
-   for(const j of rows)destination.append($('row6'+j))
+   h.id='studyGroup'+g
+   destination.insertBefore(h,footer||null)
+   const button=document.createElement('button')
+   button.textContent=studyGroups[g]
+   button.onclick=()=>{chapterSearch.value='';chapterSearch.oninput();h.scrollIntoView({block:'start'})}
+   quick.append(button)
+   for(const j of rows)destination.insertBefore($('row6'+j),footer||null)
+   rendered.push({heading:h,rows})
   }
  }
  const hits=matchesStudy(i)
@@ -87,6 +137,8 @@ function organizeStudy(i){
    switch7(target==='er'?3:target==='recall'?4:0)
    const node=typeof target==='number'?$('row6'+target):target==='overview'?area.querySelector('.base7'):target==='recall'?area.querySelector('.quiz.exam7'):target==='er'?$('special7'):$(target)
    if(!node)return
+   const search=area.querySelector('input[aria-label="Find within this chapter"]')
+   if(search&&search.value){search.value='';search.oninput()}
    if(node.tagName==='DETAILS')node.open=true
    node.scrollIntoView({block:'center'})
    if(node.animate)node.animate([{backgroundColor:'#ffe89b'},{backgroundColor:'transparent'}],1300)

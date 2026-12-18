@@ -1,0 +1,576 @@
+{
+  "id": 125,
+  "title": "Headache — distinguish primary syndromes from time-critical secondary causes",
+  "related": [
+    643,
+    1146,
+    1147,
+    126,
+    127,
+    1135,
+    1140
+  ],
+  "refs": {
+    "icmrNeuro125": [
+      "ICMR India • neurology STW (October 2019)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf"
+    ],
+    "hWHO": [
+      "WHO headache disorders fact sheet",
+      "https://www.who.int/news-room/fact-sheets/detail/headache-disorders/"
+    ],
+    "hMig": [
+      "ICHD-3 migraine without aura",
+      "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/"
+    ],
+    "hTens": [
+      "ICHD-3 episodic tension headache",
+      "https://ichd-3.org/2-tension-type-headache/2-1-infrequent-episodic-tension-type-headache/"
+    ],
+    "hClust": [
+      "ICHD-3 cluster headache",
+      "https://ichd-3.org/3-trigeminal-autonomic-cephalalgias/3-1-cluster-headache/"
+    ],
+    "hNICE": [
+      "NICE CG150 headache recommendations, 2025 amendments",
+      "https://www.nice.org.uk/guidance/CG150/chapter/recommendations"
+    ],
+    "hPath": [
+      "Migraine mechanisms review",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7962070/"
+    ],
+    "hAura": [
+      "ICHD-3 migraine with aura",
+      "https://ichd-3.org/1-migraine/1-2-migraine-with-aura/"
+    ],
+    "hSAH": [
+      "AHA 2023 aneurysmal SAH recommendations",
+      "https://professional.heart.org/en/science-news/2023-guideline-for-the-management-of-patients-with-aneurysmal-subarachnoid-hemorrhage/top-things-to-know"
+    ],
+    "hMOH": [
+      "ICHD-3 medication-overuse headache",
+      "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/"
+    ],
+    "hSum": [
+      "DailyMed sumatriptan oral tablets",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1bf70380-8272-4c0d-8841-d39ef2772351"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and classification",
+      "text": "Headache is pain perceived in the head and may arise from a primary headache disorder or from another illness. Primary disorders include migraine, tension-type headache and trigeminal autonomic cephalalgias such as cluster headache. Secondary causes include vascular events, infection, intracranial pressure disturbances, trauma, eye disease and medication-related disorders. Classify timing (new versus established, episodic versus persistent), progression, phenotype and associated danger signs. ICD codes and severity measures vary by final diagnosis.",
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Etiology"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hWHO",
+        "hMig",
+        "hTens",
+        "hClust"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Burden and risk context",
+      "text": "Headache disorders are common and cause substantial disability. WHO's 2025 fact sheet identifies migraine as the third leading neurological disorder by age-standardised disability-adjusted life years in 2021. This ranks disability burden, not mortality and not prevalence of a specific Indian subgroup. Ask about family predisposition, sleep irregularity, analgesic frequency and comorbid conditions. Pregnancy/postpartum status, malignancy, immunosuppression, trauma and new neurological symptoms alter the risk of a secondary cause. No single incidence rate describes the whole complaint.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Risk factors",
+        "1.Associated conditions"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hWHO",
+        "hNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Pain-sensitive structures and pathways",
+      "text": "Brain parenchyma itself is relatively insensitive to pain. Meninges, cranial vessels and extracranial tissues can generate nociceptive input. Trigeminal afferents transmit information from cranial pain-sensitive structures and interact with central processing pathways. In migraine trigeminovascular signalling, including calcitonin gene-related peptide (CGRP), contributes to headache and sensory sensitivity. Cortical spreading depolarisation is associated with typical aura. Raised pressure, meningeal irritation, vascular injury and inflammation are different secondary mechanisms and require a cause-specific diagnosis.",
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Normal physiology",
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hPath",
+        "hMig",
+        "hAura"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Clinical manifestations explained by mechanism",
+      "text": "Migraine-associated nausea, light sensitivity and sound sensitivity reflect network involvement beyond local tissue pain. Slowly evolving visual or sensory aura differs from a persistent focal deficit, although the history alone sometimes cannot distinguish migraine from cerebral ischaemia. Cluster headache combines marked unilateral pain with autonomic activation on the same side of the face, such as tearing or nasal symptoms. Primary headache disorders generally lack a defining biopsy lesion; structural imaging and laboratory testing instead answer targeted questions about secondary causes.",
+      "fields": [
+        "2.Pathogenesis",
+        "5.Histopathology",
+        "3.Systemic manifestations"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hPath",
+        "hAura",
+        "hClust",
+        "hNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Migraine without aura: ICHD-3 clinical pattern",
+      "text": "The operational ICHD-3 pattern for adults requires at least five attacks, lasting 4–72 hours untreated or unsuccessfully treated, with at least two pain characteristics: unilateral location, pulsating quality, moderate/severe intensity or aggravation by routine activity. At least one associated feature is required: nausea/vomiting or both photophobia and phonophobia. Exclude a better explanation. Children may present differently, including bilateral pain or shorter duration. An isolated first attack with migraine-like symptoms may be secondary and should not be labelled definite migraine using this recurrent pattern.",
+      "fields": [
+        "3.Classical presentation",
+        "5.Diagnostic criteria",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hMig"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Aura, tension-type and cluster patterns",
+      "text": "Typical migraine aura comprises reversible visual, sensory or speech/language manifestations that often evolve over minutes; individual typical symptoms usually last 5–60 minutes. Tension-type attacks commonly cause bilateral pressing pain without aggravation by ordinary physical activity; episodic attacks may last 30 minutes to seven days. Cluster attacks cause very severe orbital/temporal unilateral pain lasting 15–180 minutes untreated, often with ipsilateral autonomic symptoms or agitation. Different primary syndromes may coexist. New abrupt deficits or persistent visual loss demand urgent evaluation.",
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "6.Clinical differentiation"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hAura",
+        "hTens",
+        "hClust"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Red flags and dangerous changes",
+      "text": "Seek emergency assessment for abrupt maximum intensity or a first/worst severe headache, new focal deficit, altered consciousness, seizures, fever with meningeal features or serious trauma. Progressive new headache with papilloedema, malignancy, immune suppression or pregnancy/postpartum status requires a low threshold for urgent investigation. A new painful red eye with visual change may represent an ocular emergency. A previous migraine history does not make a markedly changed attack benign; record exactly how the current attack differs.",
+      "fields": [
+        "3.Red flags",
+        "6.Dangerous differential diagnoses"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hSAH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "A history that distinguishes syndromes",
+      "text": "Record exact onset, time to maximum intensity, duration, frequency, side, location, quality, severity and impact on activity. Ask about posture, cough, exertion, waking, visual symptoms, vomiting, fever, focal symptoms, scalp sensitivity, trauma and precipitating medicines. Review sleep, menstruation, pregnancy/postpartum status and vascular or thrombotic risks. Determine actual days of acute medication use per month for each product, including OTC and combination preparations. Compare with well-described prior episodes and document days lost from normal function.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Personal history"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hMOH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "General and neurological examination",
+      "text": "Measure vital signs including BP and temperature, assess consciousness and look for systemic or ocular illness. Examine pupils, visual fields, eye movements, cranial nerves, strength, sensation, coordination and gait when safe; use fundus assessment for suspected optic disc swelling. Examine meningism when appropriate and inspect the eye if pain or vision symptoms suggest an ocular cause. A normal neurological examination supports uncomplicated established primary headache but does not exclude subarachnoid haemorrhage early in a thunderclap presentation.",
+      "fields": [
+        "4.General physical examination",
+        "4.Systemic examination",
+        "4.Relevant negative findings"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hSAH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Testing is selected by clinical risk",
+      "text": "A stable recurrent migraine pattern meeting clinical criteria, with normal examination and no red flags, generally does not require imaging just for reassurance. Sudden severe headache needs emergency evaluation and noncontrast head CT for possible haemorrhage; additional lumbar puncture or vascular imaging depends on time from onset, scan quality, results and specialist protocol. Progressive headache, focal signs, seizures or papilloedema may require MRI or CT and targeted vascular or venous imaging. Avoid lumbar puncture until safety has been assessed when raised pressure or a mass lesion is suspected.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Imaging",
+        "5.Investigations to avoid"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hSAH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Comparative diagnostic decisions",
+      "text": "Choose a test based on the concerning feature.\n - Thunderclap headache: evaluate vascular emergencies including subarachnoid haemorrhage even if pain subsides.\n - New headache and focal signs: evaluate stroke, haemorrhage or structural disease; distinguish an abrupt deficit from a patient's established aura pattern.\n - Progressive headache, seizures or papilloedema with thrombosis risk: consider cerebral venous thrombosis and appropriate venous imaging.\n - Fever, cognitive change or neck stiffness: consider CNS infection.\n - Painful red eye with reduced vision: urgent ocular evaluation. A single general headache investigation of choice or gold standard is not meaningful across these causes.",
+      "fields": [
+        "6.Clinical differentiation",
+        "6.Dangerous differential diagnoses",
+        "5.Investigation of choice"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hSAH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Medication-overuse diagnostic boundaries",
+      "text": "ICHD-3 defines medication-overuse headache in the setting of a pre-existing headache disorder with headache on at least 15 days per month and sustained overuse of acute medicines for more than three months. Thresholds depend on drug class. Triptans, opioids and combination analgesics generally use a threshold of 10 or more days per month; simple non-opioid analgesics generally 15 or more. Count days of exposure, not number of tablets. Document the underlying primary headache as well, and assess whether a secondary cause needs investigation.",
+      "fields": [
+        "5.Diagnostic criteria",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hMOH",
+        "hNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Separate acute treatment from prevention",
+      "text": "First exclude danger signs and establish diagnosis. For an eligible adult with established migraine, NICE recommends an oral triptan with an NSAID or paracetamol, or appropriate single-agent treatment depending on preference, contraindications and risks. An antiemetic can help some patients and nonoral options may be needed when oral treatment fails or vomiting is severe. Avoid opioid or ergot treatment of acute migraine. Tension-type pain may be treated with appropriate non-opioid analgesia. Cluster headache needs a faster, syndrome-specific pathway, not routine oral migraine therapy.",
+      "fields": [
+        "8.Management algorithm",
+        "8.First-line treatment",
+        "8.Supportive management"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Prevention and chronic management",
+      "text": "When attacks cause substantial disability or acute treatment is frequent, discuss prevention. NICE lists options including propranolol, topiramate and amitriptyline with shared selection based on contraindications and risks. Topiramate has important fetal risks; pregnancy and reproductive potential change eligibility and require specialist guidance. Track headache days and function before and after starting preventive therapy. For medication-overuse headache plan withdrawal of overused medicines with appropriate support. Opioid dependence or complex comorbidity requires individualized withdrawal; avoid simply replacing one frequently used rescue drug with another.",
+      "fields": [
+        "8.Chronic disease management",
+        "8.Treatment escalation",
+        "9.Withholding criteria"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hMOH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Cluster headache and definitive secondary treatment",
+      "text": "For an appropriately diagnosed acute cluster attack, NICE recommends oxygen and/or a rapid-acting subcutaneous or nasal triptan. When oxygen is used, the guideline specifies 100% oxygen with a reservoir/non-rebreathing mask at a flow rate of at least 12 L/min. Supply and fire risks require instruction and appropriate equipment. Preventive drug selection such as verapamil requires specialist review and cardiac monitoring. Secondary headache requires treatment of the underlying disorder, for example neurovascular management of aneurysmal subarachnoid haemorrhage or urgent antimicrobial treatment for CNS infection.",
+      "fields": [
+        "8.Definitive management",
+        "8.Emergency management",
+        "11.Oxygen therapy"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hSAH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Sumatriptan: adult oral example and mechanism",
+      "text": "Sumatriptan is a serotonin 5-HT1B/1D receptor agonist used to terminate a migraine attack after the diagnosis is established. It affects trigeminal signalling and cranial vascular responses. The cited oral tablet label lists single adult doses of 25, 50 or 100 mg. If needed, a second dose may be taken after at least two hours under the regimen, with no more than 200 mg in 24 hours. Higher exposure can increase adverse effects without assured additional benefit. This oral schedule is not interchangeable with injection or nasal preparations and is not a preventive treatment.",
+      "fields": [
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Frequency",
+        "9.Maximum dose"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hSum"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Sumatriptan: cardiovascular exclusions and interactions",
+      "text": "Do not use sumatriptan in known ischaemic coronary disease, coronary vasospasm, prior stroke or TIA, peripheral vascular disease, uncontrolled hypertension or other relevant label contraindications. The label also excludes hemiplegic and basilar migraine. Check cardiovascular risks before first use when indicated. Avoid another triptan or ergot-type drug within 24 hours and MAO-A inhibitors during use or within two weeks of discontinuation. Severe hepatic impairment precludes the cited product; mild/moderate hepatic impairment limits a single dose to 50 mg. New concerning chest symptoms or neurological signs require urgent assessment.",
+      "fields": [
+        "9.Contraindications",
+        "9.Drug interactions",
+        "9.Hepatic dose adjustment"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hSum"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Analgesic and preventive safety",
+      "text": "Review total exposure to paracetamol from all products and liver risk. NSAID selection depends on ulcer or bleeding history, renal function, cardiovascular risk, concomitant drugs and pregnancy. Preventive agents have different safety profiles: beta blockers may not be suitable with asthma or bradycardia, tricyclic medicines can cause sedation and anticholinergic effects, and topiramate has reproductive and cognitive safety implications. These are selection considerations, not a complete interchangeable prescription table. Full titration, interactions, renal/hepatic restrictions and pregnancy guidance for individual agents need separate verified drug cards.",
+      "fields": [
+        "9.Adverse effects",
+        "9.Monitoring parameters",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Pregnancy, adolescents, older adults and comorbidity",
+      "text": "A new severe headache in pregnancy or postpartum warrants urgent assessment for obstetric and vascular causes, including hypertensive disorders and thrombosis. Treatment of established migraine still requires individualized obstetric drug review; do not transfer routine adult triptan or preventive schedules automatically. Younger patients have age-specific headache criteria and treatment options. New headache in older adults or with cancer/immunosuppression deserves evaluation for secondary pathology. Renal, hepatic and cardiovascular status change analgesic and triptan selection.",
+      "fields": [
+        "10.Pregnancy",
+        "10.Pediatric patients",
+        "10.Elderly patients",
+        "10.Cardiovascular disease"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hMig",
+        "hSum"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Emergency triage, admission and discharge",
+      "text": "Assess consciousness, circulation, neurological status and concerning systemic features. Suspected haemorrhage, stroke, meningitis, dangerous pressure elevation or serious ocular disease requires urgent specialist pathways. Admit or transfer unstable patients and those with concerning progressive or refractory features requiring work-up or monitoring. Discharge uncomplicated primary headache only after appropriate assessment, symptom control, feasible care and advice on new red flags. Do not treat response to analgesics as proof that secondary disease has been excluded.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.Admission criteria",
+        "11.Referral criteria",
+        "11.Discharge criteria"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hSAH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Complications of disease and treatment",
+      "text": "Primary headache may become chronic, with substantial effects on sleep, mood, work or study. Frequent acute-treatment exposure can lead to medication-overuse headache. Secondary causes can produce irreversible neurological injury, visual loss or death, making early recognition important. Acute treatments may cause gastrointestinal, renal, hepatic, cardiovascular or sedative effects depending on drug class. Review escalating rescue-drug use instead of automatically providing larger supplies. New severe, prolonged or atypical symptoms should not be attributed to routine migraine without assessment.",
+      "fields": [
+        "12.Chronic complications",
+        "12.Treatment-related complications",
+        "12.Life-threatening complications"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hWHO",
+        "hNICE",
+        "hMOH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Measure longitudinal response",
+      "text": "Use a diary of headache days, days of acute medicine use, attack characteristics, suspected triggers, associated symptoms and disability. Review tolerability and actual reduction in headache burden rather than only pain intensity in one attack. Review preventive therapy after an adequate monitored trial and reconsider how long to continue based on current guidance and response. Return urgently for abrupt severe or altered headache, fever with neurological symptoms, new focal signs or vision loss. Prognosis is specific to the headache aetiology.",
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prevention and practical counselling",
+      "text": "Encourage regular sleep, meals, hydration and activity adapted to the person; identify reproducible triggers with a diary rather than imposing extensive restrictions. Reduce unplanned rescue-drug escalation and avoid unverified medication combinations. Discuss impact on education, work and quality of life and facilitate appropriate follow-up. Community awareness of stroke and CNS infection warning signs helps people with acute secondary headache seek care promptly. There is no universal vaccination or chemoprophylaxis for headache as a symptom; prevention depends on its cause.",
+      "fields": [
+        "14.Lifestyle modifications",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hWHO",
+        "hNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — a dangerous new pattern",
+      "text": "A patient with years of migraine develops a new explosive headache maximal almost immediately, without typical preceding aura. Examination is currently normal. What is the priority? A Usual rescue medication alone. B Emergency assessment for a vascular cause. C Reassure after a normal pulse. D Wait for another episode. Answer B. A major change to thunderclap onset overrides the previous primary headache diagnosis. Investigate subarachnoid haemorrhage and other dangerous secondary causes under the acute pathway.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hSAH",
+        "hNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — count medication days",
+      "text": "A patient with migraine now has headache on 20 days per month; for four months a triptan has been used on 12 different days every month. Which additional diagnosis is supported? A Cluster headache. B Medication-overuse headache. C Bacterial meningitis. D No concern because doses were within the daily maximum. Answer B. The exposure criterion depends on days per month and duration of overuse, not merely adherence to the maximum daily tablet dose. Assess other causes and plan supervised management.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Integrated questions"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hMOH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Rapid comparison cards",
+      "text": "Migraine: recurrent disabling attacks with nausea and/or light and sound sensitivity. Tension-type: pressing pain often bilateral and not worsened by ordinary activity. Cluster: brief severe unilateral orbital pain with autonomic features and restlessness. Thunderclap: emergency secondary-cause assessment. Frequent acute-medication days: assess overuse. Use actual ICHD-3 diagnostic criteria rather than declaring a disorder only from a buzzword. These questions and comparisons are original study material.",
+      "fields": [
+        "15.Flashcards",
+        "15.Rapid revision notes",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hMig",
+        "hTens",
+        "hClust",
+        "hMOH",
+        "hNICE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Guidelines and evidence boundaries",
+      "text": "ICMR 2019 offers an Indian referral pathway and older treatment examples. ICHD-3 provides validated descriptive criteria; NICE CG150 includes more recent amendments, including reproductive safety and treatment options. The AHA subarachnoid haemorrhage guideline governs a separate vascular emergency. The cited oral sumatriptan label supplies formulation-specific doses and exclusions. Detailed individual preventive protocols, newer CGRP-targeted therapies, pregnancy prescriptions, India-specific prevalence, licensed question images and authenticated PYQs remain outstanding. Evidence checked 18 December 2026.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Clinical limitations",
+        "18.Last reviewed date"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hSAH",
+        "hSum"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Connect the relevant topics and subjects",
+      "text": "Read migraine, tension-type and cluster headache for deeper syndrome-specific management. Cerebral venous thrombosis and subarachnoid haemorrhage explain vascular warning patterns; CNS infection explains fever and meningism. Anatomy and physiology cover trigeminovascular pathways, pathology explains secondary tissue injury, pharmacology identifies rescue and preventive risks, radiology guides imaging, ophthalmology and ENT assess eye and regional causes, obstetrics changes emergency assessment, and psychiatry/community medicine address mood, disability and medication overuse. Link the final diagnosis to additional applicable specialties.",
+      "fields": [
+        "17.Related diseases",
+        "17.Relevant investigations",
+        "16.Anatomy",
+        "16.Radiology",
+        "16.Ophthalmology",
+        "16.Obstetrics and Gynaecology"
+      ],
+      "sources": [
+        "icmrNeuro125",
+        "hNICE",
+        "hPath",
+        "hSAH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "id": 124,
+  "title": "Epilepsy — diagnosis, seizure classification and longitudinal care",
+  "related": [
+    1144,
+    1145,
+    1192,
+    126,
+    127,
+    1142,
+    177
+  ],
+  "refs": {
+    "icmrNeuro124": [
+      "ICMR India • neurology STW (October 2019)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf"
+    ],
+    "ilae14": [
+      "ILAE practical definition of epilepsy (2014)",
+      "https://www.ilae.org/files/ilaeGuideline/Definition2014.pdf"
+    ],
+    "epiBrain": [
+      "NINDS epilepsy and seizures",
+      "https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures"
+    ],
+    "whoEpi": [
+      "WHO epilepsy fact sheet (2024)",
+      "https://www.who.int/news-room/fact-sheets/detail/epilepsy/"
+    ],
+    "epiNCC": [
+      "WHO neurocysticercosis guidance (2021)",
+      "https://www.who.int/publications/i/item/9789240032231"
+    ],
+    "epiDx": [
+      "NICE NG217 section 1 (diagnosis)",
+      "https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy"
+    ],
+    "epiSE": [
+      "NICE NG217 section 7 (status)",
+      "https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures"
+    ],
+    "epiWHO": [
+      "WHO mhGAP antiseizure medicines (2023 update)",
+      "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/epilepsy-and-seizures/antiseizure-medicines-for-management-of-epilepsy-in-adults-and-children"
+    ],
+    "epiMonitor": [
+      "NICE NG217 section 4 (monitoring and withdrawal)",
+      "https://www.nice.org.uk/guidance/ng217/chapter/principles-of-treatment-safety-monitoring-and-withdrawal"
+    ],
+    "epiLEV": [
+      "DailyMed levetiracetam immediate-release",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfc218c5-672a-420a-b59e-2e0b054e99ad"
+    ],
+    "epiLTG": [
+      "DailyMed lamotrigine",
+      "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=3448839b-4933-4ef9-a80a-9e504d2c5696&type=display"
+    ],
+    "epiLZP": [
+      "DailyMed lorazepam injection",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc0e987-61c9-40c4-b0d5-fcea07c8733e"
+    ],
+    "epiFirst": [
+      "CDC seizure first aid",
+      "https://www.cdc.gov/epilepsy/first-aid-for-seizures/"
+    ],
+    "ilae25Canonical": [
+      "ILAE updated seizure classification (2025)",
+      "https://www.ilae.org/guidelines/definition-and-classification/updated-classification-of-epileptic-seizures-2025"
+    ],
+    "epiESETTCanonical": [
+      "Kapur et al. ESETT (2019)",
+      "https://www.nejm.org/doi/10.1056/NEJMoa1905795"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and diagnostic boundaries",
+      "text": "A seizure is a transient clinical event caused by disturbed neuronal activity. Epilepsy is the underlying predisposition to recurrent epileptic seizures. The ILAE operational definition includes two unprovoked or reflex seizures separated by more than 24 hours, a single such seizure with an estimated recurrence probability of at least 60% over the following ten years, or an identifiable epilepsy syndrome. A single convulsion during severe hypoglycaemia or acute brain infection can instead be an acute symptomatic seizure. The distinction determines whether chronic medication is needed.",
+      "fields": [
+        "1.Definition",
+        "5.Diagnostic criteria"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "ilae14",
+        "epiBrain"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Burden, causes and classifications",
+      "text": "WHO estimates roughly 50 million people worldwide live with epilepsy; do not interpret this as Indian incidence. Structural causes include stroke, traumatic scars, tumours and brain infection. Genetic epilepsy may involve altered ion-channel or synaptic function; infectious, metabolic, immune and unknown causes also occur. Neurocysticercosis is an important cause to consider with exposure in endemic parts of India. Classification requires both event description and cause; an apparently generalised convulsion can originate focally and spread bilaterally.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Etiology",
+        "1.Classification",
+        "1.Risk factors"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "whoEpi",
+        "epiNCC",
+        "ilae25Canonical",
+        "epiBrain"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Neuronal excitability and seizure spread",
+      "text": "Excitatory glutamatergic transmission, inhibitory GABAergic networks and voltage-sensitive ion channels regulate whether neuronal populations fire together. Epileptic seizures arise when abnormal activity recruits a network. A focal disturbance involving hippocampal and temporal networks may impair formation of new memories and awareness; spread into motor networks can cause bilateral convulsions. Generalised seizures engage bilateral networks from the beginning. Structural injury can lead to gliosis and altered connectivity, whereas some genetic syndromes have no visible lesion on routine MRI.",
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Normal physiology",
+        "16.Physiology"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiBrain",
+        "ilae25Canonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Why the underlying lesion matters",
+      "text": "A cortical scar after brain injury, an active inflammatory lesion and a genetically determined channelopathy do not have the same natural history. MRI evaluates gross structure; it cannot inventory every functional or microscopic abnormality. Histopathology is relevant in tissue removed during clinically indicated surgery, for example to investigate cortical malformations or tumours. Routine brain biopsy has no role in diagnosing ordinary epilepsy. Genetic assessment is syndrome-directed, particularly in early-onset developmental epilepsies.",
+      "fields": [
+        "2.Genetics",
+        "2.Gross pathology",
+        "5.Histopathology"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiBrain",
+        "epiDx"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Describe the event before classifying it",
+      "text": "Clinical events may include sudden cessation of activity, staring, stereotyped turns of the head, unilateral jerks, brief shock-like movements, loss of tone or bilateral tonic and clonic movements. Sensory phenomena, autonomic sensations and experiential symptoms may occur without obvious movements. Distinguish awareness during the event from recovery afterwards. A brief stereotyped focal sensory event recurring in the same pattern can be important even without collapse. Do not diagnose epilepsy from an isolated symptom without its temporal context.",
+      "fields": [
+        "3.Symptoms",
+        "3.Classical presentation",
+        "3.Atypical presentation"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "ilae25Canonical",
+        "epiBrain"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "The 2025 ILAE terminology and examination traps",
+      "text": "Current classification retains focal, generalised, unknown whether focal or generalised, and unclassified groups. Focal seizures can evolve to bilateral tonic-clonic seizures. For focal and unknown-onset events, document whether consciousness is preserved or impaired when known. Earlier exam materials use terms including focal aware and focal impaired-awareness; keep the older vocabulary recognisable but classify real events using the current system. Absence events often involve brief interruption of activity with rapid return; prolonged confusion should prompt reconsideration.",
+      "fields": [
+        "1.Classification",
+        "15.Important exceptions",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "ilae25Canonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Structured seizure history",
+      "text": "Interview the patient and a witness separately where useful. Record the sequence from immediately before the event through recovery.\n- Before: circumstances, posture, missed drugs, febrile illness, sleep, alcohol or substance exposure, head injury, precipitating medications and warning sensations.\n- During: earliest observable sign, asymmetry, awareness, colour change, pattern of movements, duration and any injury. A safely obtained witness video can assist specialist review.\n- After: time to orientation, headache, fatigue, focal weakness and whether there was a complete return to baseline. Record all regular medicines and relevant cardiac and neurological history.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Past medical history"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiDx",
+        "epiBrain"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Examination between events and during recovery",
+      "text": "Check airway, breathing, circulation and bedside glucose in an acute event. Examine for trauma and systemic infection; document consciousness, pupils, cranial nerves, power, sensation and gait when safe. Measure heart rate and blood pressure. Persistent focal deficits may be due to stroke, a lesion or postictal paresis; do not assume the last explanation without excluding time-critical alternatives. A normal examination between events is compatible with epilepsy.",
+      "fields": [
+        "4.General physical examination",
+        "4.Systemic examination",
+        "3.Red flags"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiDx",
+        "epiSE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "The diagnostic sequence after a first suspected unprovoked seizure",
+      "text": "Take a detailed witness account and obtain a 12-lead ECG to investigate cardiac mimics. Check glucose and clinically indicated electrolytes, renal and hepatic tests, toxicology or infection studies; the circumstances determine the panel. NICE advises specialist assessment after the first suspected seizure. Where EEG is requested it should be obtained as soon as feasible, ideally within 72 hours. Epileptiform abnormalities support classification and recurrence-risk estimation. EEG alone cannot prove that every described episode is epileptic.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Initial investigation",
+        "5.ECG findings"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiDx"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "EEG and structural imaging",
+      "text": "A normal routine interictal EEG does not exclude epilepsy. If uncertainty persists, a sleep-deprived EEG or longer ambulatory recording may improve yield; capturing a typical event on video EEG can discriminate important mimics. MRI with an epilepsy protocol helps detect a focal structural cause and plan specialist care. CT is especially useful for urgent concerns such as bleeding or injury where MRI is impractical. Diagnostic performance varies with recording method, timing, seizure syndrome and pretest probability; a universal sensitivity figure is misleading.",
+      "fields": [
+        "5.Investigation of choice",
+        "5.False-negative results",
+        "5.Imaging",
+        "5.Functional testing"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiDx",
+        "epiBrain"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Comparison of seizure mimics",
+      "text": "Compare chronology instead of relying on incontinence or jerks alone.\n- Syncope: provocation by posture or pain, presyncopal symptoms and relatively rapid recovery can favour transient circulatory loss; short jerks may occur.\n- Functional seizures: variable semiology can raise suspicion, but no isolated sign is definitive. A positive specialist diagnosis may require recording a habitual event.\n- Acute symptomatic seizure: identify immediate metabolic, infectious, toxic or structural causes.\n- Sleep disorders and movement disorders: examine timing, responsiveness and stereotypy. Persistent diagnostic uncertainty merits specialist review rather than escalating medication on guesswork.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiDx",
+        "epiBrain"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Select maintenance treatment by seizure type and patient",
+      "text": "The goal is seizure freedom without unacceptable adverse effects. WHO mhGAP 2023 supports lamotrigine or levetiracetam as first-line options for focal-onset epilepsy and for generalised epilepsy in people who may become pregnant. For generalised epilepsy in people without childbearing potential, valproate is another first-line option. Start one appropriate agent where feasible and titrate according to a validated formulation-specific schedule. Selection also considers behavioural symptoms, renal or liver disease, interactions, affordability and syndrome-specific worsening with certain drugs. Absence epilepsy has its own treatment choices; do not apply a generic focal-seizure prescription.",
+      "fields": [
+        "8.Goals of treatment",
+        "8.First-line treatment",
+        "8.Definitive management"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiWHO",
+        "epiBrain"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Breakthrough events and drug-resistant epilepsy",
+      "text": "Confirm that recurrent events are truly seizures, review missed doses and access to medication, check drug exposure and identify new precipitants before changing therapy. If a properly selected monotherapy is ineffective or not tolerated, use an appropriate alternative; overlapping changes require supervision. Persistent seizures despite suitable medication trials warrant referral to an epilepsy specialist for reassessment and consideration of surgery, neuromodulation or dietary therapy for eligible syndromes. Avoid abrupt discontinuation of maintenance medicines in routine circumstances.",
+      "fields": [
+        "8.Refractory disease",
+        "8.Treatment escalation",
+        "13.Indications"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiWHO",
+        "epiBrain",
+        "epiMonitor"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Levetiracetam: adult immediate-release maintenance example",
+      "text": "Levetiracetam binds synaptic vesicle protein SV2A and modulates transmitter release. For an adult with focal epilepsy and normal renal function, the cited US immediate-release label begins with 500 mg orally every 12 hours. A clinician may increase the total daily dose by 1,000 mg every two weeks to a labelled maximum of 3,000 mg/day in this indication. This maintenance schedule is not the dose for status epilepticus. Somnolence and fatigue affect driving and fall risk; new irritability, aggression, depression or suicidal thoughts need review. The drug has relatively little hepatic enzyme induction but still requires medication reconciliation.",
+      "fields": [
+        "9.Generic name",
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Frequency",
+        "9.Maximum dose",
+        "9.Adverse effects"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiLEV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "dose_adjustments",
+      "heading": "Levetiracetam: kidney function and dosing units",
+      "text": "Renal clearance determines much of exposure. The cited label uses creatinine clearance adjusted to body surface area (mL/min/1.73 m²). For adults with normal clearance above 80, its range is 500–1,500 mg every 12 hours. At 50–80 use 500–1,000 mg every 12 hours; at 30–50 use 250–750 mg every 12 hours; below 30 use 250–500 mg every 12 hours. For haemodialysis it lists 500–1,000 mg every 24 hours with 250–500 mg after dialysis. The labelled mild and moderate ranges meet at 50; verify the product table and clinical dosing decision at this boundary. Verify actual clearance, product, indication and tolerability. Do not apply these adult ranges to paediatric patients or use them as status loading instructions.",
+      "fields": [
+        "9.Renal dose adjustment",
+        "10.Renal impairment"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiLEV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Lamotrigine and valproate: a titration safety lesson",
+      "text": "Lamotrigine acts on voltage-sensitive sodium channels and affects excitatory transmitter release. Severe rashes including Stevens–Johnson syndrome and toxic epidermal necrolysis are recognised risks. Valproate reduces lamotrigine clearance; some enzyme-inducing antiseizure medicines increase clearance. The starting dose and escalation interval consequently differ substantially by co-medication, age and indication. Do not reuse a schedule intended for monotherapy when valproate is present. New rash needs urgent assessment and label-directed discontinuation unless clearly unrelated. A complete interacting-drug and paediatric dosing table is still required.",
+      "fields": [
+        "9.Mechanism of action",
+        "9.Drug interactions",
+        "9.Discontinuation criteria",
+        "9.Toxicity"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiLTG"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Lorazepam injection: monitored adult emergency example",
+      "text": "Benzodiazepines enhance GABA-A mediated inhibition. For adults aged at least 18, the cited lorazepam injection label specifies 4 mg IV slowly at 2 mg/min for status epilepticus. The same product label permits one further 4 mg IV dose after 10–15 minutes of ongoing or recurrent seizures. If the seizure has stopped, no second dose is needed. Modern emergency pathways may use different reassessment intervals; follow the local status protocol and prepare second-line treatment promptly rather than delaying escalation. Respiratory depression, sedation and hypotension require resuscitation capability; opioids and other sedatives increase danger. The cited product requires specific dilution before IV use; use its manufacturer instructions and do not interchange concentrations. The emergency team must track any doses already given before arrival. This is not a home maintenance regimen.",
+      "fields": [
+        "9.Loading dose",
+        "9.Infusion rate",
+        "9.Adverse effects",
+        "9.Drug interactions"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiLZP",
+        "epiSE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Pregnancy, childhood and comorbid disease",
+      "text": "Review pregnancy intentions and contraception before selecting therapy. WHO advises lamotrigine or levetiracetam for females with childbearing potential and advises against valproate because fetal malformations and adverse neurodevelopment are important risks. Do not abruptly stop an effective drug on discovering pregnancy; arrange urgent specialist review. In children, choose therapy with age, weight, syndrome and developmental status in mind. Older adults often need lower starting exposure and closer monitoring for falls, cognition, polypharmacy and renal impairment. Mental health and bone health also matter over years of treatment.",
+      "fields": [
+        "10.Pregnancy",
+        "10.Pediatric patients",
+        "10.Elderly patients",
+        "9.Pregnancy considerations"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiWHO",
+        "epiMonitor",
+        "epiLEV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "First aid and convulsive status epilepticus",
+      "text": "Time a convulsive event. Keep the surroundings safe, protect the head, loosen restrictive clothing, turn the person gently onto the side when feasible, and avoid restraint or placing objects in the mouth. Call emergency services for a seizure lasting five minutes or more, repeated events without recovery, breathing difficulty, serious injury, or first seizure. In hospital use resuscitation, glucose assessment and prompt first-line benzodiazepine treatment. If two appropriate benzodiazepine doses fail, hospital protocols use IV levetiracetam, fosphenytoin/phenytoin or valproate with monitoring and patient-specific exclusions. Persistent seizures warrant urgent critical care and EEG-supported management.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.Immediate interventions",
+        "11.ICU admission criteria"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiFirst",
+        "epiSE",
+        "epiESETTCanonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Admission and discharge after the event",
+      "text": "Persistent impaired consciousness, newly focal deficit, fever with meningeal symptoms, repeated seizures, serious injury or unstable physiology require urgent hospital care. Consider electrographic seizures when the patient fails to recover despite visible convulsions stopping. Before discharge establish the likely diagnosis, ensure return to a safe baseline and arrange timely review of investigations. Provide first aid instructions, medication reconciliation, supervision where needed, and clear advice on when to return. Driving and safety rules should be checked in the applicable jurisdiction.",
+      "fields": [
+        "11.Admission criteria",
+        "11.Discharge criteria",
+        "11.Discharge medications",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiDx",
+        "epiSE",
+        "epiFirst"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Complications beyond the seizure itself",
+      "text": "Seizures can cause falls, burns, aspiration, drowning and traumatic injury. Prolonged seizure activity threatens consciousness and breathing and may cause systemic and neuronal injury. Sudden unexpected death in epilepsy (SUDEP) is an important counselling topic, particularly when bilateral tonic-clonic seizures remain uncontrolled. Medication effects can impair mood, cognition, balance, bone health or organ function. Discuss active prevention and adherence without implying that every event can be avoided.",
+      "fields": [
+        "12.Acute complications",
+        "12.Life-threatening complications",
+        "12.Treatment-related complications",
+        "12.Prevention"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "whoEpi",
+        "epiBrain",
+        "epiMonitor"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Natural history, follow-up and withdrawal",
+      "text": "WHO estimates that as many as 70% of people with epilepsy could live without seizures with appropriate diagnosis and treatment. Individual prognosis depends on cause, syndrome, response and comorbidities. Use a seizure diary and review frequency, severity, adverse effects, mood, adherence and access. NICE proposes individual relapse-risk assessment after two seizure-free years rather than automatic discontinuation. If withdrawal is agreed, taper gradually over an individually planned period; for most medicines at least three months and longer for benzodiazepines or barbiturates. A recurrent seizure requires prompt review of the plan.",
+      "fields": [
+        "14.Prognosis",
+        "14.Recurrence risk",
+        "14.Follow-up schedule",
+        "9.Tapering schedule"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "whoEpi",
+        "epiMonitor"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Community prevention and patient counselling",
+      "text": "Reduce avoidable injuries with helmet and road-safety measures, safer water and fire activities, and supervision around hazards during uncontrolled seizures. Public health measures targeting perinatal brain injury, CNS infection, head trauma and stroke can prevent some acquired epilepsy. In endemic settings neurocysticercosis prevention includes sanitation and disruption of transmission of Taenia solium eggs. Encourage regular sleep and adherence, help address stigma and protect access to education and work. Do not impose blanket restrictions unrelated to an individual's seizure pattern and risk.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "whoEpi",
+        "epiNCC",
+        "epiFirst"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — the first event",
+      "text": "A patient has a convulsion during documented severe hypoglycaemia, returns to baseline when glucose is corrected and has no previous unprovoked event. Which is most accurate? A Established epilepsy. B Acute symptomatic seizure requiring evaluation of its cause. C Generalised epilepsy syndrome proven by the movements. D Normal EEG would exclude all future epilepsy. Answer B. An acute insult can produce a seizure without establishing an enduring predisposition. The underlying cause and future risk must be assessed before committing to long-term therapy.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "ilae14",
+        "epiDx"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — renal adjustment",
+      "text": "An adult with focal seizures takes levetiracetam. New renal dysfunction brings adjusted creatinine clearance into the 30–50 mL/min/1.73 m² range. Which feature matters for maintenance dosing? A Adjusted renal function. B Orange urine. C A normal CT alone. D Use the emergency loading dose every day. Answer A. In the referenced immediate-release label the corresponding range is 250–750 mg every 12 hours; individualized review is needed. Loading in status and routine maintenance address different clinical goals.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Integrated questions"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiLEV"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Rapid revision and flashcards",
+      "text": "Unprovoked event: evaluate enduring recurrence risk. Acute symptomatic event: treat the current cause. Normal interictal EEG: does not exclude epilepsy. First sustained convulsion reaching five minutes: activate a status pathway. Uncontrolled bilateral tonic-clonic seizures: review injury and SUDEP risk. Use current ILAE classifications, while recognising older examination names. Questions in this chapter are newly written; no past-paper provenance is claimed.",
+      "fields": [
+        "15.Flashcards",
+        "15.Rapid revision notes",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "ilae14",
+        "ilae25Canonical",
+        "epiDx",
+        "epiSE",
+        "epiMonitor"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Evidence comparison and remaining gaps",
+      "text": "The 2019 Indian workflow is useful for referral and emergency recognition. ILAE 2025 updates terminology and WHO 2023 updates maintenance selection. ESETT compared three second-line IV agents after benzodiazepine-resistant convulsive status and found no clearly superior agent; roughly half achieved the trial's combined clinical endpoint. It does not establish identical contraindications or safe use without monitoring. Labels provide formulation-specific safety details. Full syndrome-by-syndrome, IV compatibility and pregnancy tables, authenticated PYQs and licensed teaching images remain to be developed. Evidence checked 18 December 2026.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Landmark clinical trials",
+        "18.Clinical limitations",
+        "18.Last reviewed date"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "ilae25Canonical",
+        "epiWHO",
+        "epiSE",
+        "epiESETTCanonical"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Connect neuroanatomy, pharmacology and related topics",
+      "text": "For a brief staring event compare absence epilepsy with focal seizures that impair consciousness. Use the status epilepticus topic for an emergency sequence and neuro-infections when seizures accompany fever. Stroke and brain injury can cause structural epilepsy; a persistent deficit after a seizure demands urgent localisation. Physiology explains membrane excitability, pharmacology explains maintenance drug selection, radiology guides the search for lesions, paediatrics and obstetrics change treatment, and community medicine covers injury prevention and infection control. Other subject connections should be added where directly applicable.",
+      "fields": [
+        "17.Related diseases",
+        "17.Associated medications",
+        "17.Relevant investigations",
+        "16.Pharmacology",
+        "16.Radiology",
+        "16.Pediatrics",
+        "16.Obstetrics and Gynaecology",
+        "16.PSM"
+      ],
+      "sources": [
+        "icmrNeuro124",
+        "epiBrain",
+        "epiWHO",
+        "epiDx",
+        "epiNCC"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

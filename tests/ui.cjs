@@ -15,6 +15,17 @@ async function test(browser,url,isDesktop){
    }
   },ids.slice(j,j+25))
  }
+ await p.evaluate(()=>go(124))
+ assert.equal(await p.locator('.chapter6 .studyHeading').count(),15)
+ const chapterSearch=p.getByRole('searchbox',{name:'Find within this chapter'})
+ await chapterSearch.fill('Levetiracetam')
+ assert(await p.locator('.chapter6 .studyHeading:visible').count()<15)
+ assert(await p.locator('.chapter6 .studyHeading:visible').count()>0)
+ assert((await p.locator('.chapter6 [role=status]').innerText()).includes('matching passages'))
+ await p.locator('.chapter6 .toc6').first().getByRole('button',{name:'Overview',exact:true}).click()
+ assert.equal(await chapterSearch.inputValue(),'')
+ assert.equal(await p.locator('.chapter6 .studyHeading:visible').count(),15)
+ assert(await p.locator('.chapter6 .studyBullets li').count()>0)
  await p.locator('#find').fill('monohydrate')
  await p.locator('.studyMatches button').filter({hasText:'Adult lower UTI'}).first().click()
  assert.equal(await p.evaluate(()=>active),117)

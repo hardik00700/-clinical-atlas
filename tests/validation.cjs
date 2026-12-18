@@ -3,7 +3,7 @@ const assert=require('node:assert/strict'),path=require('node:path'),{snapshot,r
 const s=snapshot(),t=snapshot(path.join(root,'standalone.html'))
 assert.deepEqual(s,t,'Both builds must expose identical medical content')
 const r=validate(s);assert.equal(r.errors.length,0)
-assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,51)
+assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,56)
 assert.equal(r.coverage.find(t=>t.id===0).missing.length,0,'Structured metadata should cover each field')
 assert.equal(s.topics.find(t=>t.id===0).chapter.rows.length,14)
 assert.equal(r.coverage.find(t=>t.id===1).missing.length,0)
@@ -17,6 +17,16 @@ for(const name of ['dengue','malaria','enteric-fever','scrub-typhus','leptospiro
  assert.equal(r.coverage.find(x=>x.id===t.id).missing.length,0)
 }
 assert.equal(r.summary.focusedReviews,26)
+assert.equal(r.summary.allReadingSections,5)
+for(let id=122;id<=126;id++){
+ const entry=s.topics.find(x=>x.id===id), record=require('../content/neuro-'+id+'.json')
+ assert.deepEqual(entry.chapter.rows,record.rows.map(x=>[x.heading,x.text,x.sources]))
+ assert.deepEqual(entry.chapter.sectionMeta,record.rows.map(({section,verifiedOn,reviewStatus,fields,group})=>({section,verifiedOn,reviewStatus,fields,group})))
+ assert.deepEqual([...new Set(record.rows.map(x=>x.group))].sort((a,b)=>a-b),Array.from({length:15},(_,j)=>j+1))
+ assert(record.rows.length>=25)
+ assert.equal(record.refs['icmrNeuro'+id][1],entry.url)
+ for(const [key,ref] of Object.entries(record.refs))assert.deepEqual(s.refs[key],ref)
+}
 for(let id=116;id<=119;id++){
  const entry=s.topics.find(x=>x.id===id), record=require('../content/renal-'+id+'.json')
  assert.deepEqual(entry.chapter.rows,record.rows.map(x=>[x.heading,x.text,x.sources]))
@@ -42,6 +52,7 @@ for(const id of [6,...tb.related.filter(i=>i>=172&&i<=193)]){
 assert.equal(r.summary.curriculumItems,310)
 assert(r.coverage.every(t=>Object.keys(t.curriculum.linked).length+t.curriculum.unmapped===310))
 for(let [problem,mutate] of [
+ ['Invalid structured section metadata',v=>v.topics.find(x=>x.id===122).chapter.sectionMeta[0].group=16],
  ['Invalid curriculum mapping',v=>v.topics.find(x=>x.id===5).chapter.sectionMeta[0].fields=['99.fake']],
  ['Duplicate ID',v=>v.topics.push(v.topics[0])],
  ['Duplicate normalized title',v=>v.topics[1].name=v.topics[0].name],
@@ -50,5 +61,5 @@ for(let [problem,mutate] of [
  ['Unknown citation',v=>v.topics.find(x=>x.chapter).chapter.rows[0][2].push('nonexistent')],
  ['Missing content',v=>v.topics[0].summary[0]='']
 ]){const v=structuredClone(s);mutate(v);assert(validate(v).errors.some(e=>e.problem===problem),problem)}
-console.log('PASS: same catalog, 51 chapters, link/ID/title/missing content/citation negative controls')
+console.log('PASS: same catalog, 56 chapters, link/ID/title/missing content/citation negative controls')
 
