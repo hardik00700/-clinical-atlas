@@ -1,28 +1,45 @@
 {
-  "nextTask": "Deepen fever curriculum and check emergency references. See TASKS.md",
+  "nextTask": "Complete the 15-part monograph plan in DISEASE_SCHEMA.md. See TASKS.md",
   "structuredIds": [
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    189,
+    190,
+    191,
+    192,
+    193,
     0,
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
   ],
   "summary": {
+    "focusedReviews": 15,
     "curriculumItems": 310,
-    "linkedItems": 188,
+    "linkedItems": 405,
     "topics": 565,
-    "expanded": 24,
-    "short": 541,
+    "expanded": 40,
+    "short": 525,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 946,
+    "referenceSyntaxChecks": 975,
     "errors": 0,
     "warnings": 357,
-    "missingSections": 4829
+    "missingSections": 4790
   },
   "errors": [],
   "warnings": [
@@ -6063,36 +6080,70 @@
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Surgery": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 172,
       "name": "Adult Abdominal Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Abdominal compartments"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -6119,59 +6170,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Pathology": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 173,
       "name": "Adult Lymph Node Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Peripheral and deep nodes"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -6198,59 +6285,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Orthopedics": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 174,
       "name": "Adult Musculoskeletal Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Spine and peripheral joints"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -6277,59 +6400,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Medicine": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 175,
       "name": "Adult Pericardial Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Pericardial pressure and filling"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -6356,59 +6515,101 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Medicine": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "5.Sensitivity and specificity": [
+            2
+          ],
+          "18.Quality of evidence": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 300
       },
       "id": 176,
       "name": "Adult Pleural Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Pleural fluid and tissue"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -6435,59 +6636,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Medicine": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 177,
       "name": "Adult Tubercular Meningitis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Basal meningitis and raised pressure"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -6514,59 +6751,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Dermatology": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 178,
       "name": "Cutaneous Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Skin morphology and underlying focus"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -6593,59 +6866,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Obstetrics and Gynaecology": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 179,
       "name": "Female Genital Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Infertility and genital tract disease"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -6672,59 +6981,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Surgery": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 180,
       "name": "Genitourinary Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Persistent urinary symptoms"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -6751,59 +7096,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Ophthalmology": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 181,
       "name": "Intraocular Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Inflammation inside the eye"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -6830,24 +7211,26 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
@@ -7090,36 +7473,70 @@
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Pediatrics": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 189,
       "name": "Paediatric Abdominal Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Abdominal disease and growth"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -7146,59 +7563,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Pediatrics": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 190,
       "name": "Paediatric Intrathoracic Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Intrathoracic disease and growth faltering"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -7225,59 +7678,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Pediatrics": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 191,
       "name": "Paediatric Lymph node Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "A persistent neck mass in a child"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -7304,59 +7793,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Pediatrics": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 192,
       "name": "Paediatric Osteoarticular Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "A limp, swollen joint or changing spine"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -7383,59 +7908,95 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "4.History of presenting illness": [
+            0
+          ],
+          "16.Pediatrics": [
+            0
+          ],
+          "5.Diagnostic approach": [
+            1
+          ],
+          "5.Laboratory investigations": [
+            1
+          ],
+          "15.Clinical case scenarios": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2
+          ],
+          "14.Monitoring targets": [
+            3
+          ],
+          "11.Follow-up instructions": [
+            3
+          ]
+        },
+        "unmapped": 302
       },
       "id": 193,
       "name": "Paediatric Tubercular Meningitis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
           "status": "missing",
           "candidates": []
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "A child with subacute neurological change"
+          ]
         },
         "pathophysiology": {
           "status": "overview",
           "candidates": []
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Which test or specimen helps most?",
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original case - avoid a diagnostic error"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "pharmacology": {
           "status": "missing",
@@ -7462,24 +8023,26 @@
           "candidates": []
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management and follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
         "definition",
-        "differential",
         "pharmacology",
         "contraindications",
         "dose_adjustments",
         "interactions",
         "complications",
-        "prognosis",
-        "follow_up"
+        "prognosis"
       ],
       "reviewStatus": "not signed off"
     },
@@ -22155,81 +22718,410 @@
     },
     {
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0,
+            8
+          ],
+          "3.Asymptomatic disease": [
+            0
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Predisposing factors": [
+            1
+          ],
+          "10.Diabetes mellitus": [
+            1,
+            15
+          ],
+          "10.Malnutrition": [
+            1
+          ],
+          "2.Relevant anatomy": [
+            2
+          ],
+          "2.Immunology": [
+            2
+          ],
+          "2.Pathogenesis": [
+            2
+          ],
+          "2.Microbiology": [
+            2
+          ],
+          "16.Anatomy": [
+            2
+          ],
+          "16.Microbiology": [
+            2
+          ],
+          "2.Gross pathology": [
+            3
+          ],
+          "2.Microscopic pathology": [
+            3
+          ],
+          "5.Histopathology": [
+            3
+          ],
+          "16.Pathology": [
+            3
+          ],
+          "3.Classical presentation": [
+            4
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "3.Systemic manifestations": [
+            4
+          ],
+          "10.Immunocompromised patients": [
+            4
+          ],
+          "4.History of presenting illness": [
+            5
+          ],
+          "4.Past medical history": [
+            5
+          ],
+          "4.General physical examination": [
+            5
+          ],
+          "4.Systemic examination": [
+            5
+          ],
+          "4.Drug history": [
+            5,
+            15
+          ],
+          "5.Diagnostic approach": [
+            6
+          ],
+          "5.Initial investigation": [
+            6
+          ],
+          "5.Imaging": [
+            6
+          ],
+          "5.False-negative results": [
+            6
+          ],
+          "5.Gold standard investigation": [
+            7
+          ],
+          "5.Investigation of choice": [
+            7
+          ],
+          "5.Microbiological investigations": [
+            7
+          ],
+          "15.Common examination traps": [
+            7,
+            24
+          ],
+          "5.Laboratory interpretation": [
+            8
+          ],
+          "8.Targeted treatment": [
+            8
+          ],
+          "6.Common differential diagnoses": [
+            9
+          ],
+          "6.Dangerous differential diagnoses": [
+            9
+          ],
+          "6.Diagnostic pitfalls": [
+            9
+          ],
+          "8.Goals of treatment": [
+            10
+          ],
+          "8.First-line treatment": [
+            10
+          ],
+          "9.Duration of treatment": [
+            10
+          ],
+          "18.Guideline comparison": [
+            10
+          ],
+          "8.Treatment failure": [
+            11
+          ],
+          "8.Recurrent disease": [
+            11
+          ],
+          "8.Treatment escalation": [
+            11
+          ],
+          "9.Generic name": [
+            12
+          ],
+          "9.Adult dosage": [
+            12
+          ],
+          "9.Route of administration": [
+            12
+          ],
+          "9.Frequency": [
+            12
+          ],
+          "16.Pharmacology": [
+            12
+          ],
+          "9.Mechanism of action": [
+            13
+          ],
+          "9.Adverse effects": [
+            13
+          ],
+          "9.Patient counselling": [
+            13
+          ],
+          "9.Contraindications": [
+            14
+          ],
+          "9.Monitoring parameters": [
+            14
+          ],
+          "16.Ophthalmology": [
+            14
+          ],
+          "9.Drug interactions": [
+            15
+          ],
+          "9.Renal dose adjustment": [
+            16
+          ],
+          "9.Hepatic dose adjustment": [
+            16
+          ],
+          "10.Renal impairment": [
+            16
+          ],
+          "10.Hepatic impairment": [
+            16
+          ],
+          "10.Pregnancy": [
+            17
+          ],
+          "10.Lactation": [
+            17
+          ],
+          "10.Pediatric patients": [
+            17
+          ],
+          "16.Obstetrics and Gynaecology": [
+            17
+          ],
+          "16.Pediatrics": [
+            17
+          ],
+          "11.Emergency recognition": [
+            18
+          ],
+          "11.Referral criteria": [
+            18
+          ],
+          "11.Discharge criteria": [
+            18
+          ],
+          "12.Long-term sequelae": [
+            19
+          ],
+          "12.Life-threatening complications": [
+            19
+          ],
+          "14.Return precautions": [
+            19
+          ],
+          "14.Follow-up schedule": [
+            20
+          ],
+          "14.Monitoring targets": [
+            20
+          ],
+          "5.Monitoring investigations": [
+            20
+          ],
+          "14.Rehabilitation": [
+            20
+          ],
+          "14.Prognosis": [
+            21
+          ],
+          "14.Poor prognostic factors": [
+            21
+          ],
+          "14.Recurrence risk": [
+            21
+          ],
+          "14.Primary prevention": [
+            22
+          ],
+          "14.Screening recommendations": [
+            22
+          ],
+          "14.Vaccination": [
+            22
+          ],
+          "16.PSM": [
+            22
+          ],
+          "15.Practice MCQs": [
+            23
+          ],
+          "15.Clinical case scenarios": [
+            23
+          ],
+          "15.Integrated questions": [
+            23
+          ],
+          "15.Flashcards": [
+            24
+          ],
+          "15.Rapid revision notes": [
+            24
+          ],
+          "18.Landmark clinical trials": [
+            25
+          ],
+          "18.Clinical limitations": [
+            25,
+            26
+          ],
+          "17.Related diseases": [
+            26
+          ],
+          "17.Relevant investigations": [
+            26
+          ],
+          "18.Last reviewed date": [
+            26
+          ]
+        },
+        "unmapped": 215
       },
       "id": 6,
       "name": "Tuberculosis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "1. Overview • infection versus disease",
+            "Epidemiology • interpret the denominator"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "3. Presentation • ordinary and atypical disease",
+            "4. Clinical examination • build a timeline",
+            "Mechanism and bedside counselling"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Mechanism and bedside counselling",
+            "2. Basic sciences • from alveolus to granuloma",
+            "Pathology • what a cavity means"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "5. Diagnosis • choose the test for the question",
+            "Initial test versus reference method",
+            "Compare the competing diagnoses",
+            "9. Hospital care • danger before diagnostic certainty",
+            "13. Original NEET PG case • two tests, two questions",
+            "Interpretation • read both result lines",
+            "Rapid revision • three flashcards"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "10. Complications • distinguish damage from recurrence",
+            "Compare the competing diagnoses"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "6. Treatment • make the resistance decision first",
+            "Ethambutol • document vision before treatment",
+            "When response is poor",
+            "Pregnancy, breastfeeding and childhood",
+            "9. Hospital care • danger before diagnostic certainty"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "7. Pharmacology • decode the adult combination",
+            "Mechanism and bedside counselling"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Ethambutol • document vision before treatment"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "8. Special populations • renal and hepatic disease"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Medication reconciliation with a purpose"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "10. Complications • distinguish damage from recurrence"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Prognosis • what changes the outlook?"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "11. Follow-up • define response objectively",
+            "12. Community medicine • what follows notification?"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "14. Landmark evidence • what was shortened?",
+            "15. Cross-links and limits of this chapter",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {

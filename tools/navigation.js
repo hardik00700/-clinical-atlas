@@ -28,7 +28,52 @@ function visitEntity(target){
  }
  root.prepend(back)
 }
+function studyPassages(i){
+ const chapter=chapters[i], area=$('detail')
+ if(!chapter?.sectionMeta)return
+ const visible=area.querySelector('.chapter6')
+ if(!visible)return
+ const isSite=chapter.sectionMeta.some((m,j)=>chapter.rows[j][2].includes('icmrTB'+i))
+ const tag=area.querySelector('.meta6 small')
+ if(tag)tag.textContent=(isSite?'Focused review':'Expanded chapter')+' | '+chapter.rows.length+' passages | '+chapter.sectionMeta.map(m=>m.verifiedOn).sort().at(-1)
+ if(isSite){
+  const box=document.createElement('div')
+  box.className='study7'
+  const text=document.createElement('p')
+  text.textContent='This review covers the affected site. For the underlying infection, resistance testing and drug safety, read the main TB chapter. Its adult pulmonary dose example does not set treatment for this site.'
+  const button=document.createElement('button')
+  button.textContent='Read the main tuberculosis chapter'
+  button.onclick=()=>jump6(6)
+  box.append(text,button)
+  visible.querySelector('h3').after(box)
+ }
+ const cards=document.createElement('section')
+ cards.className='exam7 practiceCases7'
+ chapter.rows.forEach(([heading,body,refs],j)=>{
+  const m=chapter.sectionMeta[j]
+  if(!m.fields?.some(k=>k==='15.Clinical case scenarios'||k==='15.Practice MCQs'))return
+  const pivot=body.search(/Answer [A-D]\./)
+  const split=pivot>=0?pivot:body.indexOf('?')+1
+  if(split<=0)return
+  const caseBox=document.createElement('article'), label=document.createElement('h4'),prompt=document.createElement('p')
+  label.textContent='Original practice | '+by(i)[1]
+  prompt.textContent=body.slice(0,split).trim()
+  const reveal=document.createElement('details'),summary=document.createElement('summary'),answer=document.createElement('p'),sources=document.createElement('div')
+  summary.textContent='Reveal answer and evidence'
+  answer.textContent=body.slice(split).trim()
+  sources.className='cite6'
+  sources.innerHTML=ref6(refs)
+  reveal.append(summary,answer,sources)
+  caseBox.append(label,prompt,reveal)
+  cards.append(caseBox)
+ })
+ if(cards.childElementCount){
+  $('special7').after(cards)
+  cards.hidden=area.dataset.view!=='4'
+ }
+}
 function enrichEntities(i){
+ studyPassages(i)
  const {targets,pattern}=entityLinks
  for(let el of $('detail').querySelectorAll('p,.soft,.chapter6 li')){
   if(el.matches('.soft')&&el.querySelector('p'))continue

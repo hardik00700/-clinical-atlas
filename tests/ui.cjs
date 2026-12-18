@@ -15,6 +15,17 @@ async function test(browser,url,isDesktop){
    }
   },ids.slice(j,j+25))
  }
+ await p.evaluate(()=>go(176))
+ assert((await p.locator('.chapter6').innerText()).includes('74.0%'))
+ await p.getByRole('button',{name:'Read the main tuberculosis chapter'}).click()
+ assert.equal(await p.evaluate(()=>active),6)
+ assert((await p.locator('.chapter6').innerText()).includes('55 kg'))
+ await p.locator('.switch7 button').nth(4).click()
+ await p.locator('.practiceCases7 summary').click()
+ assert((await p.locator('.practiceCases7').innerText()).includes('Answer C.'))
+ assert(await p.locator('.practiceCases7 a').count()>=2)
+ await p.locator('.switch7 button').nth(0).click()
+ assert(await p.locator('.practiceCases7').isHidden())
  for(const id of [5,4,2,3]){
   await p.evaluate(id=>go(id),id)
   assert((await p.locator('.chapter6').innerText()).includes('India'))
@@ -60,6 +71,7 @@ async function test(browser,url,isDesktop){
  server=spawn(process.execPath,[path.join(root,'desktop.cjs'),'--test'],{cwd:root,stdio:['ignore','pipe','inherit']})
  const url=await Promise.race([new Promise((res,rej)=>{server.stdout.once('data',d=>res(String(d).trim()));server.once('error',rej)}),new Promise((_,rej)=>setTimeout(()=>rej(Error('Server timeout')),10000).unref())])
  assert.equal((await fetch(new URL(url).origin+'/read')).status,403)
+ assert.equal(await (await fetch(url)).text(),fs.readFileSync(path.join(root,'index.html'),'utf8'))
  await test(b,url,true)
  }finally{if(server)server.kill();if(b)await b.close()}
 })().catch(e=>{console.error(e);process.exitCode=1})

@@ -1,0 +1,95 @@
+{
+  "id": 181,
+  "title": "Intraocular Tuberculosis - clinical decisions",
+  "related": [
+    6,
+    177
+  ],
+  "refs": {
+    "icmrTB181": [
+      "ICMR India - Intraocular Tuberculosis (2022)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964687_10_intraocular_tuberculosis_15032022.pdf"
+    ],
+    "tbEP": [
+      "NTEP extrapulmonary training module, chapter 12",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=188"
+    ],
+    "tbDx": [
+      "WHO Module 3, Diagnosis 2025",
+      "https://iris.who.int/bitstream/handle/10665/381003/9789240107984-eng.pdf#page=14"
+    ],
+    "tbE": [
+      "DailyMed ethambutol tablets",
+      "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c12b3482-55f0-4324-bdcd-b129ca2dae73&type=display"
+    ],
+    "tbRx": [
+      "WHO Module 4, Treatment and care 2025",
+      "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=27"
+    ]
+  },
+  "rows": [
+    {
+      "section": "presentation",
+      "heading": "Inflammation inside the eye",
+      "text": "Ask about visual blur, floaters, pain, redness and light sensitivity. Determine whether one or both eyes are affected. Granulomatous anterior uveitis, vitreous inflammation, retinal vasculitis or choroiditis can raise suspicion. New loss of sight requires urgent ophthalmic assessment.",
+      "fields": [
+        "4.History of presenting illness",
+        "16.Ophthalmology"
+      ],
+      "sources": [
+        "icmrTB181",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Which test or specimen helps most?",
+      "text": "Measure acuity in each eye. Slit-lamp and dilated retinal examinations localise inflammation. Retinal imaging or angiography can document vascular involvement. Look for systemic TB evidence and assess competing infectious and inflammatory causes. Immune sensitisation alone cannot establish that TB caused the ocular findings.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations"
+      ],
+      "sources": [
+        "icmrTB181",
+        "tbDx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original case - avoid a diagnostic error",
+      "text": "Vision deteriorates on treatment. Is this necessarily progression of uveitis? No. Consider inflammatory complications and ethambutol toxicity. Compare colour vision, acuity and fundus findings with baseline and seek urgent joint ophthalmology and TB review.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrTB181",
+        "tbEP",
+        "tbE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Management and follow-up",
+      "text": "ICMR suggests reviews every 1 to 2 weeks in the first month, monthly for the next three months and then every three months, adjusted to response. With topical steroids monitor intraocular pressure, cataract and infection. With systemic steroids review blood pressure, glucose and weight.",
+      "fields": [
+        "14.Monitoring targets",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrTB181",
+        "tbRx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

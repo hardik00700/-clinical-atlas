@@ -1,0 +1,95 @@
+{
+  "id": 176,
+  "title": "Adult Pleural Tuberculosis - clinical decisions",
+  "related": [
+    6,
+    1053,
+    175,
+    190
+  ],
+  "refs": {
+    "icmrTB176": [
+      "ICMR India - Adult Pleural Tuberculosis (2022)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_5_plural_tb_18032022.pdf"
+    ],
+    "tbEP": [
+      "NTEP extrapulmonary training module, chapter 12",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=188"
+    ],
+    "tbDx": [
+      "WHO Module 3, Diagnosis 2025",
+      "https://iris.who.int/bitstream/handle/10665/381003/9789240107984-eng.pdf#page=14"
+    ],
+    "tbRx": [
+      "WHO Module 4, Treatment and care 2025",
+      "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=27"
+    ]
+  },
+  "rows": [
+    {
+      "section": "presentation",
+      "heading": "Pleural fluid and tissue",
+      "text": "Fever, unilateral pleuritic pain and breathlessness may accompany a pleural effusion. Compare expansion, percussion and breath sounds on both sides. A large collection can compromise breathing. Marked respiratory distress calls for immediate assessment of oxygenation and the need for drainage.",
+      "fields": [
+        "4.History of presenting illness",
+        "16.Medicine"
+      ],
+      "sources": [
+        "icmrTB176",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Which test or specimen helps most?",
+      "text": "Confirm fluid with imaging and use ultrasound guidance for aspiration. Compare pleural and serum chemistry, differential cell count, ADA, microbiology and cytology. Seek sputum evidence of concurrent lung disease. Lymphocyte predominance supports TB but can occur with malignancy. Negative fluid testing may require pleural biopsy.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations"
+      ],
+      "sources": [
+        "icmrTB176",
+        "tbDx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original case - avoid a diagnostic error",
+      "text": "Can a negative pleural Ultra exclude TB? In 13 adult and adolescent studies with 1,041 participants, WHO reports pooled sensitivity of 74.0% and specificity of 88.1% against a microbiological reference. Certainty was low and very low respectively. About one quarter of reference-positive cases could be missed. These figures cannot be applied to sputum or CSF.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "6.Diagnostic pitfalls",
+        "5.Sensitivity and specificity",
+        "18.Quality of evidence"
+      ],
+      "sources": [
+        "icmrTB176",
+        "tbEP",
+        "tbDx"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Management and follow-up",
+      "text": "Check fever and breathing early. ICMR suggests a follow-up chest film at 4 to 8 weeks, earlier for worsening. Increasing fluid can signal paradoxical inflammation, treatment problems or another diagnosis. Reassess for bacterial infection and malignancy before attributing it to TB alone.",
+      "fields": [
+        "14.Monitoring targets",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrTB176",
+        "tbRx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

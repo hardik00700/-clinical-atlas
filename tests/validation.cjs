@@ -3,7 +3,7 @@ const assert=require('node:assert/strict'),path=require('node:path'),{snapshot,r
 const s=snapshot(),t=snapshot(path.join(root,'standalone.html'))
 assert.deepEqual(s,t,'Both builds must expose identical medical content')
 const r=validate(s);assert.equal(r.errors.length,0)
-assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,24)
+assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,40)
 assert.equal(r.coverage.find(t=>t.id===0).missing.length,0,'Structured metadata should cover each field')
 assert.equal(s.topics.find(t=>t.id===0).chapter.rows.length,14)
 assert.equal(r.coverage.find(t=>t.id===1).missing.length,0)
@@ -16,6 +16,15 @@ for(const name of ['dengue','malaria','enteric-fever','scrub-typhus','leptospiro
  assert.deepEqual(t.chapter.sectionMeta.map(x=>x.fields),record.rows.map(x=>x.fields))
  assert.equal(r.coverage.find(x=>x.id===t.id).missing.length,0)
 }
+const tb=require('../content/tuberculosis.json')
+for(const id of [6,...tb.related.filter(i=>i>=172&&i<=193)]){
+ const record=id===6?tb:require('../content/tb-'+id+'.json')
+ const entry=s.topics.find(x=>x.id===id)
+ assert.deepEqual(entry.chapter.rows,record.rows.map(x=>[x.heading,x.text,x.sources]))
+ assert.deepEqual(entry.chapter.sectionMeta.map(x=>x.fields),record.rows.map(x=>x.fields))
+ assert.equal(r.coverage.find(x=>x.id===id).missing.length===0,id===6)
+ for(const [key,ref] of Object.entries(record.refs))assert.deepEqual(s.refs[key],ref)
+}
 assert.equal(r.summary.curriculumItems,310)
 assert(r.coverage.every(t=>Object.keys(t.curriculum.linked).length+t.curriculum.unmapped===310))
 for(let [problem,mutate] of [
@@ -27,5 +36,5 @@ for(let [problem,mutate] of [
  ['Unknown citation',v=>v.topics.find(x=>x.chapter).chapter.rows[0][2].push('nonexistent')],
  ['Missing content',v=>v.topics[0].summary[0]='']
 ]){const v=structuredClone(s);mutate(v);assert(validate(v).errors.some(e=>e.problem===problem),problem)}
-console.log('PASS: same catalog, 24 chapters, link/ID/title/missing content/citation negative controls')
+console.log('PASS: same catalog, 40 chapters, link/ID/title/missing content/citation negative controls')
 

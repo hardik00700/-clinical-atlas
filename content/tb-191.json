@@ -1,0 +1,91 @@
+{
+  "id": 191,
+  "title": "Paediatric Lymph node Tuberculosis - clinical decisions",
+  "related": [
+    6,
+    173,
+    190
+  ],
+  "refs": {
+    "icmrTB191": [
+      "ICMR India - Paediatric Lymph node Tuberculosis (2022)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964682_3_paediatric_ln_tb.pdf"
+    ],
+    "tbEP": [
+      "NTEP extrapulmonary training module, chapter 12",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=188"
+    ],
+    "tbDx": [
+      "WHO Module 3, Diagnosis 2025",
+      "https://iris.who.int/bitstream/handle/10665/381003/9789240107984-eng.pdf#page=14"
+    ],
+    "tbRx": [
+      "WHO Module 4, Treatment and care 2025",
+      "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=27"
+    ]
+  },
+  "rows": [
+    {
+      "section": "presentation",
+      "heading": "A persistent neck mass in a child",
+      "text": "Ask how long the swelling has persisted and inspect the drainage area for a scalp or skin infection. Nodes larger than 2 cm, matting, a cold collection or chronic sinus increase concern, especially beyond two weeks. Record fever, appetite, weight trajectory, TB contact and the timing and side of BCG vaccination.",
+      "fields": [
+        "4.History of presenting illness",
+        "16.Pediatrics"
+      ],
+      "sources": [
+        "icmrTB191",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Which test or specimen helps most?",
+      "text": "A fluctuant node can yield aspirated material. Otherwise consider fine-needle aspiration for cytology, AFB smear and molecular testing. Evaluate intrathoracic disease with chest imaging. Persistent unexplained nodes, atypical features or concern for malignancy require specialist assessment for biopsy.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations"
+      ],
+      "sources": [
+        "icmrTB191",
+        "tbDx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original case - avoid a diagnostic error",
+      "text": "An infant develops an axillary node on the same side as recent BCG vaccination. Does an acid-fast smear prove ordinary nodal TB? No. Consider regional BCG adenitis. A smear cannot establish the mycobacterial species. Review the vaccine history and involve paediatric specialists before assigning treatment.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrTB191",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Management and follow-up",
+      "text": "Compare serial size with weight and systemic symptoms. Residual stable tissue alone does not justify extending a course. New systemic symptoms, progressive enlargement or suppuration requires reassessment for abscess, paradoxical inflammation, resistance or a different diagnosis.",
+      "fields": [
+        "14.Monitoring targets",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrTB191",
+        "tbRx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

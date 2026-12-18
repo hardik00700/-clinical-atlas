@@ -1,0 +1,91 @@
+{
+  "id": 172,
+  "title": "Adult Abdominal Tuberculosis - clinical decisions",
+  "related": [
+    6,
+    189,
+    621
+  ],
+  "refs": {
+    "icmrTB172": [
+      "ICMR India - Adult Abdominal Tuberculosis (2022)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_1_adult_abdominal_tb_18032022.pdf"
+    ],
+    "tbEP": [
+      "NTEP extrapulmonary training module, chapter 12",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=188"
+    ],
+    "tbDx": [
+      "WHO Module 3, Diagnosis 2025",
+      "https://iris.who.int/bitstream/handle/10665/381003/9789240107984-eng.pdf#page=14"
+    ],
+    "tbRx": [
+      "WHO Module 4, Treatment and care 2025",
+      "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=27"
+    ]
+  },
+  "rows": [
+    {
+      "section": "presentation",
+      "heading": "Abdominal compartments",
+      "text": "Ask whether pain accompanies meals, distension or vomiting. Bowel involvement can obstruct, peritoneal disease can cause ascites and deep nodes may form a mass. Document weight and oral intake. The differential changes with the dominant compartment. Ileocaecal thickening may mimic Crohn disease, while peritoneal nodularity can resemble malignancy.",
+      "fields": [
+        "4.History of presenting illness",
+        "16.Surgery"
+      ],
+      "sources": [
+        "icmrTB172",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Which test or specimen helps most?",
+      "text": "Use ultrasound to locate fluid or accessible nodes. Ascitic chemistry, cell profile and adenosine deaminase (ADA) can support suspicion. Send appropriate fluid for NAAT and culture. If intestinal disease predominates, inspect and biopsy abnormal mucosa. Consider image-guided sampling of deep nodes or peritoneal tissue if fluid is nondiagnostic.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations"
+      ],
+      "sources": [
+        "icmrTB172",
+        "tbDx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original case - avoid a diagnostic error",
+      "text": "A patient gains weight but develops worsening colicky pain and vomiting. Does the weight gain rule out obstruction? No. A narrowing can persist during healing. Assess urgently for mechanical obstruction and peritonitis. Complete obstruction or perforation requires surgical assessment regardless of microbiological response.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrTB172",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Management and follow-up",
+      "text": "Compare weight, pain, bowel function and abdominal examination with baseline. For peritoneal disease ICMR suggests checking ascites by ultrasound around weeks 4 to 8. When expected improvement is absent, revisit pathology, susceptibility and alternative causes before prolonging empirical treatment.",
+      "fields": [
+        "14.Monitoring targets",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrTB172",
+        "tbRx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

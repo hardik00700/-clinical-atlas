@@ -1,0 +1,90 @@
+{
+  "id": 179,
+  "title": "Female Genital Tuberculosis - clinical decisions",
+  "related": [
+    6,
+    172
+  ],
+  "refs": {
+    "icmrTB179": [
+      "ICMR India - Female Genital Tuberculosis (2022)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_8_fgtm_15032022.pdf"
+    ],
+    "tbEP": [
+      "NTEP extrapulmonary training module, chapter 12",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=188"
+    ],
+    "tbDx": [
+      "WHO Module 3, Diagnosis 2025",
+      "https://iris.who.int/bitstream/handle/10665/381003/9789240107984-eng.pdf#page=14"
+    ],
+    "tbRx": [
+      "WHO Module 4, Treatment and care 2025",
+      "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=27"
+    ]
+  },
+  "rows": [
+    {
+      "section": "presentation",
+      "heading": "Infertility and genital tract disease",
+      "text": "Ask about primary or secondary infertility, amenorrhoea, other menstrual changes, chronic pelvic pain, discharge and previous TB. Tubal injury can impair transport while endometrial damage can affect implantation. Infection can be clinically quiet. Infertility alone has many causes and does not establish TB.",
+      "fields": [
+        "4.History of presenting illness",
+        "16.Obstetrics and Gynaecology"
+      ],
+      "sources": [
+        "icmrTB179",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Which test or specimen helps most?",
+      "text": "Coordinate sampling with gynaecology. Endometrial tissue can be submitted for histopathology, molecular tests and mycobacterial culture. When laparoscopy is independently indicated, suspicious peritoneal or pelvic lesions can be biopsied. The sampled compartment matters because a negative endometrial test may miss predominantly tubal disease.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations"
+      ],
+      "sources": [
+        "icmrTB179",
+        "tbDx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original case - avoid a diagnostic error",
+      "text": "Does a positive systemic immune test explain infertility? No. It demonstrates immune sensitisation and does not identify the affected organ. Review imaging, tissue evidence and alternative causes of infertility before attributing symptoms to active genital TB.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrTB179",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Management and follow-up",
+      "text": "Discuss disease control and fertility as separate outcomes. Resolution of infection may not reverse established tubal damage or adhesions. Reassess menstrual symptoms and pain and arrange fertility counselling after treatment according to clinical findings and reproductive goals.",
+      "fields": [
+        "14.Monitoring targets",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrTB179",
+        "tbRx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

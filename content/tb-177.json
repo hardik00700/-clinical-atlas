@@ -1,0 +1,92 @@
+{
+  "id": 177,
+  "title": "Adult Tubercular Meningitis - clinical decisions",
+  "related": [
+    6,
+    193,
+    646
+  ],
+  "refs": {
+    "icmrTB177": [
+      "ICMR India - Adult Tubercular Meningitis (2022)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_6_adult_tbm_21032022.pdf"
+    ],
+    "tbEP": [
+      "NTEP extrapulmonary training module, chapter 12",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=188"
+    ],
+    "tbDx": [
+      "WHO Module 3, Diagnosis 2025",
+      "https://iris.who.int/bitstream/handle/10665/381003/9789240107984-eng.pdf#page=14"
+    ],
+    "tbRx": [
+      "WHO Module 4, Treatment and care 2025",
+      "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=27"
+    ]
+  },
+  "rows": [
+    {
+      "section": "presentation",
+      "heading": "Basal meningitis and raised pressure",
+      "text": "Subacute headache, fever and vomiting may progress to confusion, a cranial nerve deficit, seizures or hemiparesis. Examine consciousness, pupils, ocular movements and limbs. Basal inflammatory material may impede CSF flow or affect vessels. Hydrocephalus and cerebral infarction are distinct reasons for deterioration.",
+      "fields": [
+        "4.History of presenting illness",
+        "16.Medicine"
+      ],
+      "sources": [
+        "icmrTB177",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Which test or specimen helps most?",
+      "text": "Assess safety before lumbar puncture. Papilloedema, reduced consciousness or focal deficits require urgent expert assessment and appropriate neuroimaging. If safe, request CSF cells, protein, glucose with paired blood glucose, rapid molecular testing and culture. A lymphocyte-rich fluid with high protein and low glucose supports TB but overlaps with other infections.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations"
+      ],
+      "sources": [
+        "icmrTB177",
+        "tbDx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original case - avoid a diagnostic error",
+      "text": "A patient has basal enhancement, hydrocephalus and a negative CSF NAAT. Does that end the workup? No. Low organism burden can produce a negative result. Escalate immediately for specialist treatment when suspicion remains high. Evaluate competing bacterial and fungal causes urgently.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrTB177",
+        "tbEP",
+        "tbDx"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Management and follow-up",
+      "text": "WHO recommends adjunctive dexamethasone or prednisolone tapered over 6 to 8 weeks with TB therapy in TB meningitis. Monitor consciousness, new seizures, vision and focal deficits. Worsening can reflect hydrocephalus, infarction or tuberculoma and may require neurosurgery. Use the CNS treatment pathway rather than the routine pulmonary duration.",
+      "fields": [
+        "14.Monitoring targets",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrTB177",
+        "tbRx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

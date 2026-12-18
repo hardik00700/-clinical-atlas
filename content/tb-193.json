@@ -1,0 +1,92 @@
+{
+  "id": 193,
+  "title": "Paediatric Tubercular Meningitis - clinical decisions",
+  "related": [
+    6,
+    177,
+    646
+  ],
+  "refs": {
+    "icmrTB193": [
+      "ICMR India - Paediatric Tubercular Meningitis (2022)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf"
+    ],
+    "tbEP": [
+      "NTEP extrapulmonary training module, chapter 12",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=188"
+    ],
+    "tbDx": [
+      "WHO Module 3, Diagnosis 2025",
+      "https://iris.who.int/bitstream/handle/10665/381003/9789240107984-eng.pdf#page=14"
+    ],
+    "tbRx": [
+      "WHO Module 4, Treatment and care 2025",
+      "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=27"
+    ]
+  },
+  "rows": [
+    {
+      "section": "presentation",
+      "heading": "A child with subacute neurological change",
+      "text": "Caregivers may report several days of fever, vomiting, irritability, reduced interaction or new sleepiness before obvious neck stiffness. Ask about seizures, eye deviation, facial asymmetry, reduced use of a limb and recent exposure. Examine consciousness, cranial nerves and limb movement promptly.",
+      "fields": [
+        "4.History of presenting illness",
+        "16.Pediatrics"
+      ],
+      "sources": [
+        "icmrTB193",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Which test or specimen helps most?",
+      "text": "Stabilise first and assess for raised intracranial pressure before CSF sampling. When safe, request cells and differential, protein, glucose with paired blood glucose, molecular testing and cultures including bacterial culture. Imaging can demonstrate basal inflammation, hydrocephalus, infarcts or tuberculomas. Assess alternative causes of meningitis in parallel.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations"
+      ],
+      "sources": [
+        "icmrTB193",
+        "tbDx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original case - avoid a diagnostic error",
+      "text": "The rapid CSF test is negative and the child becomes less responsive. Can treatment wait for culture? No. Urgently escalate suspected CNS infection, address seizures or pressure complications and reassess the whole CSF and imaging pattern. A negative molecular test cannot exclude childhood TB meningitis.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrTB193",
+        "tbEP",
+        "tbDx"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Management and follow-up",
+      "text": "Coordinate a paediatric CNS regimen and adjunctive corticosteroids with specialists. Monitor consciousness, seizures and focal deficits. Hydrocephalus requires prompt neurosurgical review. After stabilisation document development, motor function and vision so residual disability leads to rehabilitation and follow-up.",
+      "fields": [
+        "14.Monitoring targets",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrTB193",
+        "tbRx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

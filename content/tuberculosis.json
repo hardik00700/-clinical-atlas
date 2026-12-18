@@ -1,0 +1,559 @@
+{
+  "id": 6,
+  "title": "Tuberculosis in India — from first contact to treatment outcome",
+  "related": [
+    510,
+    613,
+    615,
+    254,
+    410,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    189,
+    190,
+    191,
+    192,
+    193
+  ],
+  "refs": {
+    "tbBase": [
+      "WHO TB questions and answers, November 2026",
+      "https://www.who.int/news-room/questions-and-answers/item/tuberculosis"
+    ],
+    "tbPath": [
+      "CDC Core Curriculum, chapter 2",
+      "https://www.cdc.gov/tb/media/Core_Curriculum_TB_eBook.pdf#page=12"
+    ],
+    "tbDx": [
+      "WHO Module 3, Diagnosis 2025",
+      "https://iris.who.int/bitstream/handle/10665/381003/9789240107984-eng.pdf#page=14"
+    ],
+    "tbLab": [
+      "CDC diagnosis and laboratory assessment",
+      "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+    ],
+    "tbRx": [
+      "WHO Module 4, Treatment and care 2025",
+      "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=27"
+    ],
+    "tbIN": [
+      "NTEP India training modules 1 to 4",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/NTEPTrainingModules1to4.pdf#page=108"
+    ],
+    "tbEP": [
+      "NTEP extrapulmonary training module, chapter 12",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=188"
+    ],
+    "tbAE": [
+      "CDC adverse effects of TB medicines",
+      "https://www.cdc.gov/tb/hcp/treatment/adverse-events.html"
+    ],
+    "tbE": [
+      "DailyMed ethambutol tablets",
+      "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c12b3482-55f0-4324-bdcd-b129ca2dae73&type=display"
+    ],
+    "tbR": [
+      "DailyMed rifampin capsules",
+      "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=0391f1e1-70d4-4b15-8b58-055bb6a385b8&type=display"
+    ],
+    "tbNotify": [
+      "Central TB Division notification amendment",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7919036579TB-Notification-ammendment.pdf#page=1"
+    ],
+    "tbIndia": [
+      "WHO Global TB Report 2025, India extracts",
+      "https://cdn.who.int/media/docs/default-source/hq-hiv-hepatitis-and-stis-library/1-12_tb-vaccine-research-evidence-from-india.pdf#page=2"
+    ],
+    "tbTrial": [
+      "Study 31, Dorman et al. NEJM 2021",
+      "https://www.nejm.org/doi/full/10.1056/NEJMoa2033400"
+    ],
+    "tbFact": [
+      "WHO TB fact sheet",
+      "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "1. Overview • infection versus disease",
+      "text": "Tuberculosis (TB) is caused by organisms of the Mycobacterium tuberculosis complex. Infection without disease describes an immune response to exposure with no evidence of active illness. Such people do not transmit TB. Disease may involve lung parenchyma, other organs or both. Some people with pulmonary disease report few symptoms yet can transmit infection. Use site, microbiological confirmation, prior treatment and resistance pattern to classify a case. There is no single stage number that describes all these dimensions.",
+      "sources": [
+        "tbBase",
+        "tbLab",
+        "tbFact"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "3.Asymptomatic disease"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "heading": "Epidemiology • interpret the denominator",
+      "text": "India accounted for approximately one quarter of estimated global incident TB cases in 2024 in the WHO 2025 report. That proportion describes India's share of new disease worldwide. It does not mean one in four residents develops TB. Exposure is more likely with prolonged indoor contact and poor ventilation. After infection, progression is more likely with HIV, undernutrition, diabetes or immunosuppressive therapy. Young children can progress rapidly.",
+      "sources": [
+        "tbIndia",
+        "tbFact",
+        "tbPath"
+      ],
+      "fields": [
+        "1.Indian epidemiology",
+        "1.Risk factors",
+        "1.Predisposing factors",
+        "10.Diabetes mellitus",
+        "10.Malnutrition"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "2. Basic sciences • from alveolus to granuloma",
+      "text": "Inhaled small particles carry bacilli into distal airspaces. Alveolar macrophages engulf them, but some organisms survive and multiply. Lymphatic drainage brings organisms to regional nodes. Early spread through blood can seed distant sites before cell-mediated immunity develops. Activated macrophages and lymphocytes organise around infected foci as granulomas. Containment can persist for years or fail later. This sequence connects a remote exposure to later nodal, skeletal or meningeal disease.",
+      "sources": [
+        "tbPath",
+        "tbEP"
+      ],
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Immunology",
+        "2.Pathogenesis",
+        "2.Microbiology",
+        "16.Anatomy",
+        "16.Microbiology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Pathology • what a cavity means",
+      "text": "Caseation describes necrotic material within a lesion. When liquefied material drains into an airway, an air-containing cavity can remain. Communication with bronchi facilitates organisms entering sputum. A necrotising granuloma supports a compatible diagnosis but does not identify drug susceptibility. Coordinate sampling for histology and microbiology before fixing the entire biopsy. If all material is placed in formalin, viable organisms cannot be recovered for culture.",
+      "sources": [
+        "tbPath",
+        "tbEP",
+        "tbLab"
+      ],
+      "fields": [
+        "2.Gross pathology",
+        "2.Microscopic pathology",
+        "5.Histopathology",
+        "16.Pathology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "3. Presentation • ordinary and atypical disease",
+      "text": "Persistent cough, sputum, fever, night sweats, fatigue, weight loss and haemoptysis suggest pulmonary involvement. A child may first stop gaining weight. In advanced immunosuppression the presentation can be disseminated and chest imaging less typical. Ask separately about painless enlarging nodes, pleuritic pain, back pain, persistent headache and changes in consciousness. Absence of cough cannot exclude a nonpulmonary site.",
+      "sources": [
+        "tbFact",
+        "tbEP",
+        "tbLab"
+      ],
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Systemic manifestations",
+        "10.Immunocompromised patients"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "4. Clinical examination • build a timeline",
+      "text": "Record the first symptom, change in weight, household or workplace exposure, prior TB results, actual drugs taken and any interruptions. Ask what resistance was found in a known source case. Check vital signs, oxygenation, nutritional state and nodes. Examine for asymmetrical expansion, altered percussion and breath sounds. Add a neurological examination for headache, weakness or spinal symptoms. A normal chest examination cannot safely end the assessment.",
+      "sources": [
+        "tbLab",
+        "tbEP",
+        "tbIN"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "4.General physical examination",
+        "4.Systemic examination",
+        "4.Drug history"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "5. Diagnosis • choose the test for the question",
+      "text": "A tuberculin skin test or interferon gamma release assay detects sensitisation. Neither localises bacilli nor distinguishes active disease from contained infection. In symptomatic adults or adolescents, obtain a respiratory specimen for a WHO-recommended rapid molecular test. Do not wait for an infection test before investigating disease. Chest radiography helps identify distribution and complications but cannot by itself confirm the organism.",
+      "sources": [
+        "tbDx",
+        "tbLab"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Initial investigation",
+        "5.Imaging",
+        "5.False-negative results"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Initial test versus reference method",
+      "text": "WHO recommends a low-complexity automated nucleic acid amplification test (NAAT) as the initial respiratory test in symptomatic adults and adolescents. It can identify TB rapidly and some platforms report rifampicin resistance. Culture remains a reference method for recovering viable organisms and enables phenotypic susceptibility testing. A smear detects acid-fast bacilli without reliably identifying species. Negative smear or NAAT with persistent suspicion warrants review of specimen quality, repeat or alternative sampling and culture.",
+      "sources": [
+        "tbDx",
+        "tbLab"
+      ],
+      "fields": [
+        "5.Gold standard investigation",
+        "5.Investigation of choice",
+        "5.Microbiological investigations",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Interpretation • read both result lines",
+      "text": "If MTB is detected, read the resistance result separately. No rifampicin resistance detected does not establish susceptibility to every drug. Rifampicin resistance requires prompt programme review and further resistance testing. Multidrug-resistant TB includes at least isoniazid and rifampicin resistance. An indeterminate result is unresolved. Obtain an appropriate repeat specimen and laboratory advice instead of assuming susceptibility.",
+      "sources": [
+        "tbDx",
+        "tbIN",
+        "tbRx"
+      ],
+      "fields": [
+        "5.Laboratory interpretation",
+        "1.Classification",
+        "8.Targeted treatment"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Compare the competing diagnoses",
+      "text": "A short febrile illness with focal consolidation may be bacterial pneumonia. Recurrent purulent sputum and bleeding suggest bronchiectasis. Persistent haemoptysis, weight loss or a focal opacity can also indicate lung cancer. TB and malignancy can coexist. When radiology and microbiology disagree, revisit the anatomical target and consider specialist tissue sampling. Repeated empirical antibiotics can postpone a definitive diagnosis.",
+      "sources": [
+        "tbLab",
+        "tbIN",
+        "tbEP"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "6. Treatment • make the resistance decision first",
+      "text": "The goals are cure, prevention of relapse and resistance, and interruption of transmission. Confirm the disease site, resistance results, baseline weight, major comorbidities and interacting medicines. For uncomplicated drug-susceptible pulmonary TB, the Indian training module describes two months of daily HRZE followed by four months of daily HRE. WHO's six-month comparator uses HR during continuation. Use the applicable NTEP regimen and verify current local instructions. CNS, skeletal and resistant disease need separate decisions.",
+      "sources": [
+        "tbIN",
+        "tbRx",
+        "tbEP"
+      ],
+      "fields": [
+        "8.Goals of treatment",
+        "8.First-line treatment",
+        "9.Duration of treatment",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "When response is poor",
+      "text": "Reconstruct doses actually swallowed, weight changes, vomiting, interacting drugs and interruptions. Recheck microbiology and drug susceptibility when persistent positivity or recurrence is suspected. Review alternative diagnoses, paradoxical inflammation and complications. Do not add one drug to a failing combination. Resistance results and eligibility guide a new regimen. The next step is a drug-resistant TB service assessment, not a universal second or third drug.",
+      "sources": [
+        "tbRx",
+        "tbIN",
+        "tbEP"
+      ],
+      "fields": [
+        "8.Treatment failure",
+        "8.Recurrent disease",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "7. Pharmacology • decode the adult combination",
+      "text": "H is isoniazid, R rifampicin, Z pyrazinamide and E ethambutol. For an eligible 55 kg adult with normal organ function, the NTEP table for 50 to 64 kg gives four oral tablets once daily. Each intensive-phase tablet contains H 75 mg, R 150 mg, Z 400 mg and E 275 mg. Four give 300, 600, 1600 and 1100 mg respectively. Four continuation tablets containing H 75 mg, R 150 mg and E 275 mg each give 300, 600 and 1100 mg daily. These are formulation-specific totals, not universal maxima. Recheck weight and tablet strength at each phase.",
+      "sources": [
+        "tbIN",
+        "tbEP"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "16.Pharmacology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Mechanism and bedside counselling",
+      "text": "Rifampicin binds the bacterial DNA-dependent RNA polymerase and inhibits transcription. Enzyme induction also changes exposure to many concomitant drugs. Orange urine alone is expected. Tea-coloured urine accompanied by anorexia, vomiting, abdominal pain or jaundice is different and needs immediate evaluation for hepatic injury. Ask about tingling or numbness with isoniazid and blurred or altered colour vision with ethambutol.",
+      "sources": [
+        "tbR",
+        "tbAE",
+        "tbE"
+      ],
+      "fields": [
+        "9.Mechanism of action",
+        "9.Adverse effects",
+        "9.Patient counselling"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Ethambutol • document vision before treatment",
+      "text": "Check acuity in each eye and colour discrimination where feasible. The cited US product label lists hypersensitivity and inability to report visual changes as contraindications and cautions against use with established optic neuritis unless clinical judgement supports it. New visual change requires urgent review and assessment for drug withdrawal. Paediatric programme use needs age-appropriate monitoring under the relevant Indian protocol. A US label alone does not define that protocol.",
+      "sources": [
+        "tbE",
+        "tbAE",
+        "tbIN"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Monitoring parameters",
+        "16.Ophthalmology"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Medication reconciliation with a purpose",
+      "text": "Rifampicin can reduce exposure to hormonal contraceptives, warfarin, some oral glucose-lowering drugs and several antiretrovirals. Plan alternative contraception, INR or glucose monitoring and HIV regimen review as appropriate. Isoniazid can raise phenytoin concentrations. Ask about anticonvulsants before treatment, especially with CNS disease. Recheck medicines when rifampicin is stopped because the interaction changes again.",
+      "sources": [
+        "tbAE",
+        "tbR"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "4.Drug history",
+        "10.Diabetes mellitus"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "8. Special populations • renal and hepatic disease",
+      "text": "Ethambutol can accumulate when renal clearance falls. WHO discusses less frequent pyrazinamide and ethambutol administration after haemodialysis in selected patients. A standard daily combination tablet cannot selectively change the interval of just two components. Obtain individual prescribing advice. In pre-existing liver disease, establish baseline severity and liver tests, review hepatotoxic exposures and arrange closer monitoring before selecting a regimen.",
+      "sources": [
+        "tbRx",
+        "tbE",
+        "tbAE"
+      ],
+      "fields": [
+        "9.Renal dose adjustment",
+        "9.Hepatic dose adjustment",
+        "10.Renal impairment",
+        "10.Hepatic impairment"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Pregnancy, breastfeeding and childhood",
+      "text": "Untreated maternal TB threatens both mother and infant. WHO supports standard drug-susceptible treatment in pregnancy with liver assessment and consideration of pyridoxine. Support breastfeeding with an individual infection-control plan and assess the exposed infant separately. Drug transfer in milk is insufficient to treat the infant. Children need paediatric formulations, repeated weight assessment and disease-severity review. Do not divide the adult example by age.",
+      "sources": [
+        "tbRx",
+        "tbPath",
+        "tbIN"
+      ],
+      "fields": [
+        "10.Pregnancy",
+        "10.Lactation",
+        "10.Pediatric patients",
+        "16.Obstetrics and Gynaecology",
+        "16.Pediatrics"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "9. Hospital care • danger before diagnostic certainty",
+      "text": "Major airway bleeding, respiratory distress, impaired consciousness or a new focal deficit requires emergency assessment. Prioritise airway, breathing and circulation while arranging monitored care and appropriate respiratory precautions. Suspected pulmonary TB warrants source control, ventilation and separation from vulnerable patients. Before outpatient transfer confirm clinical stability, an effective treatment plan, access to medicines, a named follow-up service and clear instructions for deterioration.",
+      "sources": [
+        "tbIN",
+        "tbEP",
+        "tbPath"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria",
+        "11.Discharge criteria"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "10. Complications • distinguish damage from recurrence",
+      "text": "Cavitation and healing may leave structural lung damage. Recurrent cough or bleeding after treatment can reflect bronchiectasis, residual disease or recurrent infection. Recheck microbiology and compare current imaging with prior films before labelling relapse. New leg weakness with back pain suggests spinal compromise. New confusion with headache raises concern for CNS disease. Both require urgent specialist assessment.",
+      "sources": [
+        "tbEP",
+        "tbRx",
+        "tbLab"
+      ],
+      "fields": [
+        "12.Long-term sequelae",
+        "12.Life-threatening complications",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "11. Follow-up • define response objectively",
+      "text": "At least monthly review adherence, symptoms, weight, adverse effects and barriers to care. Use programme-scheduled sputum testing for pulmonary disease and site-specific measures for extrapulmonary disease. A molecular assay may detect residual DNA and should not be used alone to certify cure. Document outcomes and assess persistent breathlessness or functional limitation for rehabilitation.",
+      "sources": [
+        "tbAE",
+        "tbIN",
+        "tbRx",
+        "tbDx"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "5.Monitoring investigations",
+        "14.Rehabilitation"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Prognosis • what changes the outlook?",
+      "text": "Drug-susceptible TB is generally curable with an effective completed regimen. Delayed diagnosis, advanced HIV, malnutrition, resistance and severe disseminated disease complicate recovery. A second episode can represent relapse or reinfection. Record previous results and seek fresh susceptibility evidence rather than presuming the old strain and regimen still apply.",
+      "sources": [
+        "tbFact",
+        "tbRx",
+        "tbIN"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Poor prognostic factors",
+        "14.Recurrence risk"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "12. Community medicine • what follows notification?",
+      "text": "Link diagnosed cases to India's National TB Elimination Programme and complete required notification through the designated Ni-kshay process. Maintain confidentiality. Identify household contacts, prioritising young children and people with HIV. Evaluate for TB disease before preventive treatment. BCG helps protect young children from severe disease, including meningeal TB. Prior BCG does not exclude later pulmonary disease.",
+      "sources": [
+        "tbNotify",
+        "tbIN",
+        "tbFact",
+        "tbPath"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Screening recommendations",
+        "14.Vaccination",
+        "16.PSM"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "13. Original NEET PG case • two tests, two questions",
+      "text": "An adult contact has three weeks of cough, weight loss and a positive IGRA. Which next test best addresses pulmonary TB and rifampicin resistance? A Repeat IGRA. B Tuberculin skin test. C Sputum molecular assay reporting rifampicin resistance. D ESR alone. Answer C. A and B measure immune sensitisation. D is nonspecific. The sputum assay tests the suspected compartment and provides actionable resistance information.",
+      "sources": [
+        "tbDx",
+        "tbLab"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Integrated questions"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Rapid revision • three flashcards",
+      "text": "Can a negative smear exclude disease? No, especially with few organisms. Can imaging prove susceptibility? No, obtain microbiological testing. Does a positive IGRA justify preventive therapy immediately in a symptomatic contact? No, investigate disease first. Remember the sequence of questions as exposure, site, organism and resistance.",
+      "sources": [
+        "tbDx",
+        "tbLab",
+        "tbIN"
+      ],
+      "fields": [
+        "15.Flashcards",
+        "15.Rapid revision notes",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "14. Landmark evidence • what was shortened?",
+      "text": "Study 31 tested specific rifapentine-based combinations in pulmonary TB. The four-month regimen containing moxifloxacin met noninferiority criteria against standard six-month therapy. The rifapentine arm without moxifloxacin did not establish noninferiority. The study does not support simply stopping standard HRZE-based therapy at four months. Check population eligibility and programme adoption.",
+      "sources": [
+        "tbTrial",
+        "tbRx"
+      ],
+      "fields": [
+        "18.Landmark clinical trials",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "15. Cross-links and limits of this chapter",
+      "text": "Use the connected topics for organ-specific sampling and emergency decisions. Contrast meningitis with pleural disease before interpreting a negative fluid assay. Review HIV care for drug interactions and haemoptysis for procedural management. Evidence checked 18 December 2026. Full drug-resistant prescribing, individual hepatic dosing, authenticated past questions and licensed teaching images remain outstanding. The case above is original.",
+      "sources": [
+        "tbDx",
+        "tbEP",
+        "tbRx"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Relevant investigations",
+        "18.Last reviewed date",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

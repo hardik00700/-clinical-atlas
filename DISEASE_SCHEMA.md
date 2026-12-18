@@ -459,6 +459,26 @@ Rather than presenting all this information on one enormous page, I would organi
 | MoHFW | Indian national health programmes |
 | PubMed and Cochrane | Research and evidence verification |
 
+## Standard Disease Monograph for NEET PG and clinical practice
+
+Apply these 15 reading sections to all topics. Retain every applicable detail in the numbered tables above, adapting clinical questions to presentations and procedures. Missing evidence is not inapplicability. Headings, hyperlinks and short extracts cannot establish completeness.
+
+1. Disease overview (table 1). Include synonyms, demographics, Indian epidemiology, causes, risks, classification, variants, staging, grading, natural history and associations.
+2. Basic sciences (table 2). Connect anatomy, physiology, biochemistry, genetics and inheritance, immunity and microbiology to pathogenesis, pathophysiology, gross pathology and histology.
+3. Clinical presentation (table 3). Describe symptoms and signs, typical and atypical disease, early and late features, specific findings, triads, eponyms, systemic involvement and red flags.
+4. Examination (table 4). Teach history, general and systemic examination, special tests, relevant positives and negatives.
+5. Diagnosis (tables 5 to 7). Explain criteria and algorithms, screening, initial, preferred, reference and confirmatory tests, laboratories, biomarkers, imaging, ECG, histology, test performance, distinguishing features, scoring and severity.
+6. Treatment (tables 8 and 13). Explain goals, stabilisation, emergencies, first through third lines where supported, preferred and definitive therapy, support, non-drug care, interventions, indications and contraindications, recurrence, failure, escalation, duration and endpoints.
+7. Pharmacology (table 9). Cover each agent separately, including class, mechanisms, PK, PD, indications, route, frequency, duration, loading, maintenance, maxima, IV preparation and infusion, organ adjustments, pregnancy, lactation, adverse effects, interactions, monitoring, toxicity, antidotes, alternatives and discontinuation.
+8. Special populations (table 10). Address children, older adults, pregnancy, lactation, kidney and liver impairment, immunosuppression and relevant comorbidities.
+9. Hospital and emergency care (table 11). Cover recognition, resuscitation, admission, ICU, outpatient and ward care, monitoring, referral and discharge including medicines and instructions.
+10. Complications (table 12). Explain acute, chronic, local, systemic, life-threatening and treatment-related problems, recognition, prevention, management and sequelae.
+11. Prognosis and follow-up (table 14). Include mortality, morbidity, prognostic factors, recurrence, review schedules, repeat investigations, rehabilitation, counselling and return precautions.
+12. Prevention and community medicine (tables 14 and 16). Cover primary, secondary and tertiary prevention, screening, vaccination, prophylaxis, lifestyle, Indian programmes, public health and verified medicolegal obligations.
+13. NEET PG and INI-CET (table 15). Include most common and most discriminatory findings with context, diagnostic and treatment choices, associations, exceptions, commonly confused concepts, comparison tables, licensed image questions, integrated cases, verified PYQs, original explained MCQs, mnemonics, flashcards and rapid review.
+14. Evidence (tables 18 and 20). Compare current Indian and international guidance, trials, advances and outdated practices. Include verified textbook and research references with verification and update dates.
+15. Cross-linking (tables 16 and 17). Link diseases, medicines, investigations, complications, procedures, anatomy, physiology and scores. Review all 19 subject connections for relevance.
+
 ## My recommendation for your 565-disease medical application
 
 Since you are preparing for NEET PG 2028 while also developing your clinical knowledge for internship, I would structure the application around **four equally important objectives**:

@@ -1,0 +1,93 @@
+{
+  "id": 190,
+  "title": "Paediatric Intrathoracic Tuberculosis - clinical decisions",
+  "related": [
+    6,
+    144,
+    176,
+    510
+  ],
+  "refs": {
+    "icmrTB190": [
+      "ICMR India - Paediatric Intrathoracic Tuberculosis (2022)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964684_2_paediatric_intrathoracis_tb.pdf"
+    ],
+    "tbEP": [
+      "NTEP extrapulmonary training module, chapter 12",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=188"
+    ],
+    "tbDx": [
+      "WHO Module 3, Diagnosis 2025",
+      "https://iris.who.int/bitstream/handle/10665/381003/9789240107984-eng.pdf#page=14"
+    ],
+    "tbRx": [
+      "WHO Module 4, Treatment and care 2025",
+      "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=27"
+    ]
+  },
+  "rows": [
+    {
+      "section": "presentation",
+      "heading": "Intrathoracic disease and growth faltering",
+      "text": "A child may have persistent cough or fever for two weeks, declining weight or failure to gain despite adequate food. Ask who in the household had TB and whether the source isolate was resistant. Measure weight, mid-arm circumference where appropriate, temperature and respiratory effort. Look for nodes or other accessible lesions.",
+      "fields": [
+        "4.History of presenting illness",
+        "16.Pediatrics"
+      ],
+      "sources": [
+        "icmrTB190",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Which test or specimen helps most?",
+      "text": "Chest imaging can show hilar or mediastinal adenopathy, consolidation or an effusion. In symptomatic children with negative or unknown HIV status, WHO recommends concurrent molecular testing of respiratory and stool samples. Respiratory collection may require induced sputum or gastric aspirate under trained supervision. A pleural collection needs its own assessment.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations"
+      ],
+      "sources": [
+        "icmrTB190",
+        "tbDx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original case - avoid a diagnostic error",
+      "text": "A child with HIV has suggestive imaging and no sputum. Is a skin test enough? No. WHO conditionally supports concurrent testing with respiratory and stool molecular assays and urine LF-LAM in symptomatic children with HIV. A negative single test cannot resolve a high-probability presentation.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrTB190",
+        "tbEP",
+        "tbDx"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Management and follow-up",
+      "text": "Track breathing, cough, fever, intake and weight. Reassess dosing as weight changes. Repeat chest imaging for deterioration or slow resolution. Molecular positivity can outlast viable organisms and is unsuitable as a stand-alone response marker. Seek urgent care for respiratory compromise.",
+      "fields": [
+        "14.Monitoring targets",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrTB190",
+        "tbRx",
+        "tbEP"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
