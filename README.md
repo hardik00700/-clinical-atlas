@@ -1,0 +1,32 @@
+# Clinical Atlas India • Study edition 06
+18 December 2026
+
+## Start on Windows
+1. Extract the complete ZIP to a local folder outside any cloud-synced directory.
+2. Start Ollama if you want question answering. The expected local model is qwen2.5-coder:3b.
+3. Double-click Launch Atlas.cmd. Requires Node.js 22 or later on PATH and Microsoft Edge. No npm packages, registration or API key. Leave the console open during use. If startup fails, run node desktop.cjs from this folder to inspect the error.
+4. The launcher opens an Edge app window with an ephemeral loopback port and per-launch secret. No public site is created. Keep the launch URL private. Close the console when finished. Do not expose the port or use this on a shared Windows account.
+
+## Expanded chapters
+Select Expanded chapters for 12 adult topics with section references. Underlined clinical terms navigate locally. Related links are automated reading suggestions and may not match the exact context. A mention does not imply causation. Use Back to return. The 553 other entries remain short reviews. The formulary now has 30 selected adult cards. Product examples include US labels. No hospital approval, live guideline updates or patient-specific calculations. Cross-check current Indian prescribing information.
+
+## Study workflow
+Search a condition, test or medicine. Multiple terms narrow results. Use Ward essentials for a curated teaching set, not a ranking of prevalence. Select Save for favourites and Save notes before moving between entries. The notes file and its exports are unencrypted. NEVER include patient information. The standalone AtlasStudy6.html uses independent browser storage. It has no vault or Ollama interface.
+
+Each topic includes three revision prompts and a randomized matching exercise. Some clues overlap between diagnoses. Heart lab sounds and ECGs are synthetic teaching examples only. The emergency section omits protocol branches. Adult dose cards cover selected indications and exclusions only. Always verify against current Indian prescribing information. Laboratory intervals vary by method. Calculator validation is limited to examples. Recall includes one question per topic and 12 original clinical MCQs. These are not official exam questions. Diagrams are schematic teaching aids and omit branches of full protocols. India data separates population surveys and historical case counts. State selection changes dengue and malaria charts only.
+
+Ask AI retrieves local summaries and uses Ollama to choose one passage by number. The app displays the saved text and associated links. It does not retrieve live PDFs, generate treatment plans or send vault records to the model. Ask a general study question, ideally from a selected topic. Never enter personal details into the prompt. Even a valid selection can be irrelevant or incomplete. A cold model may take several minutes. If unavailable, keyword results remain accessible. Only clicking source links or PubMed opens external pages. Browser and OS background services are outside this application.
+
+## Encrypted practice register
+For fictional data only until clinically, legally and technically reviewed and authorised. Local storage alone does not make real patient processing lawful. This software is not an approved clinical EMR or diagnostic device. It has no institutional authentication, audit log, managed recovery or multiple-user permissions.
+
+Under Records choose a unique passphrase (14 or more characters). Use a case code rather than a name. Choose New patient and enter a date (including an older visit) and presentation. Save, select the code, then Add visit for the next date. Click a column heading to change sort order. Search filters all visits. Select a code to see the full chronological history and edit a visit. Deleting from the active database does not remove copies in backups.
+
+Save before switching tabs. The vault locks when leaving Records, when the document is hidden, or after five minutes without interaction. Unsaved input can be lost. Data is encrypted in the browser with AES-256-GCM and a PBKDF2-SHA256 passphrase-derived key, 600000 iterations, random salt and fresh IV per save. The entire vault is read into memory on unlock and written as one encrypted object, intended for small prototypes. Keep one instance open. There is no passphrase reset. A locked vault does not protect against malicious software, screen capture or privileged access.
+
+The Windows data folder is %LOCALAPPDATA%\ClinicalAtlasIndia. vault.json is encrypted. vault.json.previous holds the previous encrypted state after a change. study.json contains unencrypted study notes and favourites. The application also uses a separate Edge profile. Do not store the data folder in Git, a cloud drive or the app directory.
+Export encrypted backup to a local protected destination. To restore, close all Atlas windows and consoles. Preserve the existing vault.json and vault.json.previous separately before changes. Copy the exported JSON into the data folder as vault.json. Restart and unlock with the original passphrase. Check the entries before relying on a backup. Manual restore has not been independently validated.
+
+## Evidence boundaries
+565 entries include 315 concise ward reviews plus the original 250 topics covering 160 ICMR workflow topics (conditions, presentations and procedures), 7 fever lessons, 12 WHO-based reviews and 71 additional clinical topics. The library is a static educational compilation. Summaries and exam explanations are original drafts and have not been independently medically signed off. Source links support further reading, not claim-by-claim validation. Publication dates vary. Some official workflows are older or cannot be dated. Four radiology PDF links are identified as unverified. Some topics lack a matched Indian or international guideline. NICE is UK guidance. MSD and WHO fact sheets are reference materials. Look for newer national instructions, local resistance data and current product information before clinical use. Confirm redistribution rights before publishing. No copyrighted PDF collection is bundled.
+
