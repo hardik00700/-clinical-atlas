@@ -1,0 +1,54 @@
+{
+  "id": 2,
+  "title": "Chikungunya in India",
+  "related": [
+    0,
+    1,
+    3,
+    5,
+    4
+  ],
+  "refs": {
+    "feverDx2": [
+      "CDC • Chikungunya",
+      "https://www.cdc.gov/chikungunya/hcp/diagnosis-testing/"
+    ],
+    "feverIN": [
+      "NCDC India §3.1",
+      "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=34"
+    ]
+  },
+  "rows": [
+    {
+      "section": "investigations",
+      "heading": "Which specimen today?",
+      "text": "Abrupt fever with disabling joint pain on day three warrants consideration of both chikungunya and dengue. Serum RT-PCR can detect chikungunya RNA during the first eight days. Negative IgM this early provides little reassurance because antibodies usually emerge near the end of week one.",
+      "sources": [
+        "feverDx2"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "investigations",
+      "heading": "Interpretation and repeat testing",
+      "text": "If acute testing is negative and suspicion remains, obtain convalescent serum. A positive chikungunya IgM may be false positive. Seek confirmatory neutralising antibody testing through a reference laboratory. Continue evaluating dengue independently.",
+      "sources": [
+        "feverDx2"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "investigations",
+      "heading": "India • when to consider serology",
+      "text": "The Indian acute undifferentiated fever pathway considers targeted IgM testing after five days of fever according to clinical suspicion. This is a point to consider testing. It does not guarantee detectable antibodies on day six. Interpret results against illness day and assay type.",
+      "sources": [
+        "feverDx2",
+        "feverIN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "draft"
+    }
+  ]
+}

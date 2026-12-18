@@ -1,0 +1,54 @@
+{
+  "id": 5,
+  "title": "Scrub typhus in India",
+  "related": [
+    0,
+    1,
+    3,
+    4,
+    2
+  ],
+  "refs": {
+    "feverDx5": [
+      "CDC • Scrub typhus",
+      "https://www.cdc.gov/typhus/hcp/clinical-overview/clinical-overview-of-scrub-typhus.html"
+    ],
+    "feverIN": [
+      "NCDC India §3.1",
+      "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=34"
+    ]
+  },
+  "rows": [
+    {
+      "section": "investigations",
+      "heading": "Which specimen today?",
+      "text": "A patient presents on day four after field work. Examine covered areas with consent for an eschar. If present, an eschar swab can provide material for PCR. Whole blood is another option even without an eschar. Early seronegativity does not exclude disease. Do not delay indicated treatment for confirmation.",
+      "sources": [
+        "feverDx5"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "investigations",
+      "heading": "Interpretation and repeat testing",
+      "text": "Obtain acute serum in week one and a convalescent sample 2–10 weeks later. A fourfold titre rise supports recent infection. IgG may only appear around days 7–10 and persist for years. Thus both a negative early result and an isolated positive late titre can mislead.",
+      "sources": [
+        "feverDx5"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "investigations",
+      "heading": "India • when to consider serology",
+      "text": "The Indian acute undifferentiated fever pathway considers targeted IgM testing after five days of fever according to clinical suspicion. This is a point to consider testing. It does not guarantee detectable antibodies on day six. Interpret results against illness day and assay type.",
+      "sources": [
+        "feverDx5",
+        "feverIN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "draft"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Ordered backlog
 1. Enteric fever ID 3 expanded. Pending clinician review, special populations, surgical detail, carrier treatment and full curriculum audit.
-2. Continue Indian fever comparisons with scrub typhus 5, leptospirosis 4 and chikungunya 2. Link existing dengue 0 and malaria 1. Recheck malaria state protocols, pregnancy, full prescribing tables and drug safety before any clinical deployment.
+2. Complete staged investigation drafts in content/ before applying each chapter. Continue Indian fever comparisons with scrub typhus 5, leptospirosis 4 and chikungunya 2. Link existing dengue 0 and malaria 1. Recheck malaria state protocols, pregnancy, full prescribing tables and drug safety before any clinical deployment.
 3. Resolve the three emergency reference fallbacks (DKA, suspected septic shock, snakebite), ten medicine fallbacks, four radiology PDF flags and missing source dates. Test URLs and article reader live when available.
 4. Extend the 14-field validator to track applicable subheadings in DISEASE_SCHEMA.md and reviewed exceptions. Add semantic duplicate review, per-claim evidence checks and clinician sign-off workflow. Migrate legacy chapters incrementally. Expand remaining high-burden inpatient and outpatient topics with India-specific epidemiology, algorithms, licensed visuals, clinical cases and integrated exam practice.
 5. Maintain synthetic-only records until independent institutional, legal, clinical and security review. No automated clinical prescribing or deployment.

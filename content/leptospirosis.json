@@ -1,0 +1,55 @@
+{
+  "id": 4,
+  "title": "Leptospirosis in India",
+  "related": [
+    0,
+    1,
+    3,
+    5,
+    2,
+    223
+  ],
+  "refs": {
+    "feverDx4": [
+      "CDC • Leptospirosis",
+      "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html"
+    ],
+    "feverIN": [
+      "NCDC India §3.1",
+      "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=34"
+    ]
+  },
+  "rows": [
+    {
+      "section": "investigations",
+      "heading": "Which specimen today?",
+      "text": "After floodwater exposure, calf pain and conjunctival suffusion raise suspicion. On day four prioritise whole blood PCR during the bacteremic phase. After week one include urine PCR. If meningitis is suspected, CSF PCR may help when CSF sampling is clinically appropriate.",
+      "sources": [
+        "feverDx4"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "investigations",
+      "heading": "Interpretation and repeat testing",
+      "text": "Collect paired acute and convalescent sera when possible. Serology becomes more sensitive during week two. Confirm a positive IgM screening result by microscopic agglutination testing where available. A positive PCR confirms infection. Slow, insensitive culture alone is inadequate.",
+      "sources": [
+        "feverDx4"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "investigations",
+      "heading": "India • when to consider serology",
+      "text": "The Indian acute undifferentiated fever pathway considers targeted IgM testing after five days of fever according to clinical suspicion. This is a point to consider testing. It does not guarantee detectable antibodies on day six. Interpret results against illness day and assay type.",
+      "sources": [
+        "feverDx4",
+        "feverIN"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "draft"
+    }
+  ]
+}
