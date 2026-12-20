@@ -15,6 +15,14 @@ async function test(browser,url,isDesktop){
    }
   },ids.slice(j,j+25))
  }
+ await p.evaluate(()=>go(149))
+ const sibling=p.locator('.subjectBrowse7 button').last()
+ const next=Number(await sibling.getAttribute('data-topic'))
+ assert.equal(next,150)
+ await sibling.click()
+ assert.equal(await p.evaluate(()=>active),150)
+ await p.evaluate(()=>back6())
+ assert.equal(await p.evaluate(()=>active),149)
  await p.evaluate(()=>go(124))
  assert.equal(await p.locator('.chapter6 .studyHeading').count(),15)
  const chapterSearch=p.getByRole('searchbox',{name:'Find within this chapter'})

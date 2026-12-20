@@ -238,6 +238,29 @@ function studyPassages(i){
   cards.hidden=area.dataset.view!=='4'
  }
 }
+// Subject browsing is independent of curated clinical relationships.
+function subjectBrowse7(id){
+ const current=catalog.find(row=>row[2]===id)
+ const peers=catalog.filter(row=>row[0]===current[0])
+ if(peers.length<2)return
+ const pos=peers.indexOf(current)
+ const nav=document.createElement('nav')
+ nav.className='toc6 subjectBrowse7'
+ nav.setAttribute('aria-label','Browse '+current[0])
+ const label=document.createElement('strong')
+ label.textContent=current[0]+' · '+(pos+1)+' of '+peers.length
+ nav.append(label)
+ for(const step of peers.length===2?[1]:[-1,1]){
+  const target=peers[(pos+step+peers.length)%peers.length]
+  const b=document.createElement('button')
+  b.type='button'
+  b.dataset.topic=target[2]
+  b.textContent=(step<0?'Previous · ':'Next · ')+target[1]
+  b.onclick=()=>jump6(target[2])
+  nav.append(b)
+ }
+ $('detail').querySelector('.coverage7').after(nav)
+}
 function enrichEntities(i){
  organizeStudy(i)
  studyPassages(i)
@@ -324,6 +347,7 @@ function enrichEntities(i){
  box.addEventListener('toggle',()=>{if(box.open&&!results.childElementCount)renderChecklist()})
  search.addEventListener('input',renderChecklist)
  $('detail').querySelector('.guard6').after(box)
+ subjectBrowse7(i)
 }
 const entityLinks=buildEntityLinks()
 /* atlas-navigation-end */

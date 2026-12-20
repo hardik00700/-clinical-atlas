@@ -565,7 +565,7 @@
     "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations": "access restricted",
     "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations": "access restricted",
     "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf": "retrieved",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/": "unconfirmed",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/": "retrieved",
     "https://www.ccjm.org/content/ccjom/92/3/152.full.pdf": "access restricted",
     "https://www.idsociety.org/practice-guideline/diabetic-foot-infections": "retrieved",
     "https://www.nice.org.uk/guidance/ng19/chapter/recommendations": "access restricted",
@@ -721,7 +721,7 @@
     "https://www.nhs.uk/medicines/omeprazole/": "retrieved",
     "https://www.thinkkidneys.nhs.uk/aki/glossary/metformin/": "retrieved",
     "https://www.nhs.uk/medicines/ibuprofen-for-adults/?trk=article-ssr-frontend-pulse_little-text-block": "retrieved",
-    "https://www.ncbi.nlm.nih.gov/books/NBK482189/?report=reader": "unconfirmed",
+    "https://www.ncbi.nlm.nih.gov/books/NBK482189/?report=reader": "retrieved",
     "https://www.merckmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/overview-of-cardiovascular-tests-and-procedures?media=print.html": "retrieved",
     "https://www.glasgowcomascale.org/": "retrieved",
     "https://clinicalinfo.hiv.gov/themes/custom/aidsinfo/documents/cdc-hiv-prep-guidelines-2017.pdf": "retrieved",
@@ -864,7 +864,7 @@
     "https://diabetesjournals.org/care/article-pdf/47/8/1257/780938/dci240032.pdf": "access restricted",
     "https://www.thyroid.org/patient-thyroid-information/ct-for-patients/march-2026/vol-19-issue-2-p-3-4/": "retrieved",
     "https://link.springer.com/article/10.1007/s00270-022-03127-w": "retrieved",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/": "unconfirmed",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/": "retrieved",
     "https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-%20ischemic-stroke/top-things-to-know": "retrieved",
     "https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-diseases": "retrieved",
     "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/": "retrieved",
@@ -872,7 +872,7 @@
     "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/choosing-treatment": "retrieved",
     "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/peritoneal-dialysis": "retrieved",
     "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16": "access restricted",
-    "https://www.ncbi.nlm.nih.gov/books/NBK597487/": "access restricted",
+    "https://www.ncbi.nlm.nih.gov/books/NBK597487/": "retrieved",
     "https://iris.who.int/bitstream/handle/10665/376603/9789240089662-eng.pdf": "access restricted",
     "https://www.who.int/southeastasia/news/detail/13-01-2026-south-east-asia-marks-15-years-since-the-last-case-of-wild-poliovirus-polio-legacy-continues-to-drive-broader-public-health-gains": "retrieved",
     "https://www.ncbi.nlm.nih.gov/books/NBK535423/": "access restricted",
@@ -900,7 +900,7 @@
     "https://www.cdc.gov/epilepsy/first-aid-for-seizures/": "retrieved",
     "https://www.who.int/news-room/fact-sheets/detail/headache-disorders/": "retrieved",
     "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/": "retrieved",
-    "https://ichd-3.org/2-tension-type-headache/2-1-infrequent-episodic-tension-type-headache/": "access restricted",
+    "https://ichd-3.org/2-tension-type-headache/2-1-infrequent-episodic-tension-type-headache/": "retrieved",
     "https://ichd-3.org/3-trigeminal-autonomic-cephalalgias/3-1-cluster-headache/": "access restricted",
     "https://www.nice.org.uk/guidance/CG150/chapter/recommendations": "access restricted",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7962070/": "access restricted",
@@ -965,7 +965,7 @@
     "https://www.nice.org.uk/guidance/ng88/chapter/recommendations": "access restricted",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12553110/": "retrieved",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC13001707/": "retrieved",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6501471/": "access restricted",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6501471/": "retrieved",
     "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/abnormal-uterine-bleeding": "retrieved",
     "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40e3e10f-a787-42f2-a2c0-0ce2cb1ab916": "retrieved",
     "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcbd6aa2-b3fa-479a-a676-56ea742962fc": "retrieved",
@@ -1003,5 +1003,18 @@
     "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-in-infants-and-children": "retrieved",
     "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84f6eb1c-a287-489a-8c3e-aa5954cf1992": "retrieved"
   },
-  "lastBatchCheckedOn": "2026-12-20"
+  "lastBatchCheckedOn": "2026-12-20",
+  "recheck": {
+    "attempted": 183,
+    "retrievedTitles": {
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/": "Hyperglycaemic crises in adults with diabetes: a consensus report - PMC",
+      "https://www.ncbi.nlm.nih.gov/books/NBK482189/?report=reader": "Blood Pressure Measurement - StatPearls - NCBI Bookshelf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/": "AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma - PMC",
+      "https://www.ncbi.nlm.nih.gov/books/NBK597487/": "Clinical Assessment of Brain Disorders - Machine Learning for Brain Disorders - NCBI Bookshelf",
+      "https://ichd-3.org/2-tension-type-headache/2-1-infrequent-episodic-tension-type-headache/": "2.1 Infrequent episodic tension-type headache - ICHD-3",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6501471/": "Endometrial polyps: Pathogenesis, sequelae and treatment - PMC"
+    },
+    "unresolved": 177,
+    "scope": "Previously unresolved documents only. Retrieval does not verify indication or claim support. Prior status retained where access remained inconclusive."
+  }
 }
