@@ -7,3 +7,6 @@ Browser/
 *.csv
 *.log
 quality/local-worker*.json
+
+research-import/inbox/*
+research-import/review/*
