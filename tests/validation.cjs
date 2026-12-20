@@ -3,7 +3,7 @@ const assert=require('node:assert/strict'),path=require('node:path'),{snapshot,r
 const s=snapshot(),t=snapshot(path.join(root,'standalone.html'))
 assert.deepEqual(s,t,'Both builds must expose identical medical content')
 const r=validate(s);assert.equal(r.errors.length,0)
-assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,70)
+assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,71)
 assert.equal(r.coverage.find(t=>t.id===0).missing.length,0,'Structured metadata should cover each field')
 assert.equal(s.topics.find(t=>t.id===0).chapter.rows.length,26)
 assert.equal(r.coverage.find(t=>t.id===1).missing.length,0)
@@ -17,7 +17,7 @@ for(const name of ['dengue','malaria','enteric-fever','scrub-typhus','leptospiro
  assert.equal(r.coverage.find(x=>x.id===t.id).missing.length,0)
 }
 assert.equal(r.summary.focusedReviews,26)
-assert.equal(r.summary.allReadingSections,25)
+assert.equal(r.summary.allReadingSections,26)
 // Check every explicit 15-section JSON monograph, including future additions.
 const fs=require('node:fs'),groupedRecords=fs.readdirSync(path.join(root,'content')).filter(n=>n.endsWith('.json')).map(n=>JSON.parse(fs.readFileSync(path.join(root,'content',n),'utf8'))).filter(x=>x.rows?.some(r=>r.group!==undefined))
 assert.equal(groupedRecords.length,r.summary.allReadingSections)
@@ -68,3 +68,24 @@ for(let [problem,mutate] of [
 ]){const v=structuredClone(s);mutate(v);assert(validate(v).errors.some(e=>e.problem===problem),problem)}
 console.log('PASS: same catalog, '+r.summary.expanded+' chapters, '+groupedRecords.length+' explicitly grouped records; link/ID/title/missing content/citation negative controls')
 
+
+// Check the rendered graph, not just existence of target IDs.
+const byId=new Map(s.topics.map(t=>[t.id,t]))
+for(const item of s.topics){
+ assert(!item.related.includes(item.id),'Self-link '+item.id)
+ for(const id of item.related) assert(byId.get(id).incoming.includes(item.id),'Missing backlink '+item.id+' to '+id)
+ for(const id of item.incoming) assert(byId.get(id).related.includes(item.id),'Stale backlink '+id+' to '+item.id)
+ for(const id of item.chapter?.related||[]) assert(item.related.includes(id),'Hidden chapter link '+id)
+ if(!item.related.length&&!item.incoming.length) assert(s.topics.some(t=>t.subject===item.subject&&t.id!==item.id),'No subject neighbour '+item.id)
+}
+for(const [id,name,kind,body,url] of s.meds)assert(new URL(url).protocol==='https:',name)
+for(const row of s.emergency)assert(new URL(s.sourceCards[row.at(-1)]).protocol==='https:',row[1])
+for(const record of groupedRecords)for(const row of record.rows){
+ assert(row.fields?.length && row.sources?.length && row.group>=1 && row.group<=15,record.title+' / '+row.heading)
+}
+for(const id of [131,133,134,630]){
+ const record=require('../content/ob-'+id+'.json')
+ assert(record.rows.filter(r=>r.fields.includes('15.Practice MCQs')&&r.text.includes('Answer ')).length>=2)
+ assert(record.rows.every(r=>r.sources.every(k=>Object.hasOwn(record.refs,k))))
+}
+console.log('PASS: reciprocal navigation, explicit medicine and emergency sources, grouped passage mappings and gynaecology questions')

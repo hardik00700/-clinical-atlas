@@ -46,6 +46,7 @@
     191,
     192,
     193,
+    630,
     0,
     1,
     2,
@@ -55,22 +56,22 @@
     6
   ],
   "summary": {
-    "allReadingSections": 25,
+    "allReadingSections": 26,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 3081,
+    "linkedItems": 3157,
     "topics": 565,
-    "expanded": 70,
-    "short": 495,
+    "expanded": 71,
+    "short": 494,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1206,
+    "referenceSyntaxChecks": 1214,
     "errors": 0,
     "warnings": 344,
-    "missingSections": 4607
+    "missingSections": 4598
   },
   "errors": [],
   "warnings": [
@@ -27658,83 +27659,377 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "2.Relevant anatomy": [
+            0
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "4.Past medical history": [
+            1,
+            4
+          ],
+          "1.Associated conditions": [
+            1
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "12.Mechanism of complications": [
+            2
+          ],
+          "3.Classical presentation": [
+            3
+          ],
+          "3.Red flags": [
+            3
+          ],
+          "3.Atypical presentation": [
+            3
+          ],
+          "4.History of presenting illness": [
+            4
+          ],
+          "4.Relevant negative findings": [
+            4
+          ],
+          "4.Vital signs": [
+            5
+          ],
+          "4.Systemic examination": [
+            5
+          ],
+          "11.Emergency recognition": [
+            5
+          ],
+          "5.Initial investigation": [
+            6
+          ],
+          "5.Imaging": [
+            6,
+            7
+          ],
+          "5.Diagnostic approach": [
+            6,
+            10
+          ],
+          "5.Confirmatory test": [
+            7
+          ],
+          "6.Diagnostic pitfalls": [
+            7,
+            10
+          ],
+          "5.Laboratory interpretation": [
+            8,
+            9
+          ],
+          "5.Monitoring investigations": [
+            8
+          ],
+          "5.Investigations to avoid": [
+            8
+          ],
+          "14.Follow-up schedule": [
+            9,
+            13,
+            23
+          ],
+          "11.Referral criteria": [
+            10,
+            21
+          ],
+          "6.Dangerous differential diagnoses": [
+            11
+          ],
+          "6.Clinical differentiation": [
+            11
+          ],
+          "15.Important exceptions": [
+            11
+          ],
+          "8.Conservative management": [
+            12
+          ],
+          "8.Treatment endpoints": [
+            12
+          ],
+          "11.Follow-up instructions": [
+            12
+          ],
+          "14.Monitoring targets": [
+            13,
+            23
+          ],
+          "8.Treatment failure": [
+            13,
+            23
+          ],
+          "8.Management algorithm": [
+            14
+          ],
+          "9.Indications": [
+            14
+          ],
+          "8.Treatment escalation": [
+            14
+          ],
+          "13.Indications": [
+            15
+          ],
+          "8.Surgical management": [
+            15
+          ],
+          "8.Emergency management": [
+            15
+          ],
+          "13.Surgical options": [
+            16
+          ],
+          "13.Procedural principles": [
+            16
+          ],
+          "12.Long-term sequelae": [
+            16
+          ],
+          "9.Mechanism of action": [
+            17
+          ],
+          "9.Adult dosage": [
+            17
+          ],
+          "9.Route of administration": [
+            17
+          ],
+          "9.Monitoring parameters": [
+            17
+          ],
+          "9.Contraindications": [
+            18
+          ],
+          "10.Lactation": [
+            18
+          ],
+          "10.Hepatic impairment": [
+            18
+          ],
+          "9.Drug interactions": [
+            19
+          ],
+          "9.Adverse effects": [
+            19
+          ],
+          "4.Drug history": [
+            19
+          ],
+          "10.Renal impairment": [
+            20
+          ],
+          "9.Renal dose adjustment": [
+            20
+          ],
+          "9.Withholding criteria": [
+            20
+          ],
+          "11.Resuscitation": [
+            21
+          ],
+          "11.Immediate interventions": [
+            21
+          ],
+          "12.Life-threatening complications": [
+            22
+          ],
+          "12.Early recognition": [
+            22
+          ],
+          "14.Return precautions": [
+            22,
+            25
+          ],
+          "14.Recurrence risk": [
+            24
+          ],
+          "14.Patient education": [
+            24
+          ],
+          "14.Prognosis": [
+            24
+          ],
+          "14.Secondary prevention": [
+            25
+          ],
+          "11.Clinical documentation": [
+            25
+          ],
+          "15.Practice MCQs": [
+            26,
+            27
+          ],
+          "15.Clinical case scenarios": [
+            26,
+            27
+          ],
+          "15.Common examination traps": [
+            26
+          ],
+          "15.Integrated questions": [
+            27
+          ],
+          "18.Guideline comparison": [
+            28
+          ],
+          "18.Clinical limitations": [
+            28
+          ],
+          "18.Indian guidelines": [
+            28
+          ],
+          "17.Related diseases": [
+            29
+          ],
+          "17.Emergency conditions": [
+            29
+          ],
+          "17.Differential diagnoses": [
+            29
+          ]
+        },
+        "unmapped": 234
       },
       "id": 630,
       "name": "Ectopic pregnancy",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Location determines the problem",
+            "Ask about the tubes"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Examination before the scan",
+            "Recognise the emergency without a full triad",
+            "Reconstruct the sequence"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why external bleeding misleads"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Separate pregnancy, location and viability",
+            "What was actually seen?",
+            "Stable PUL • the first 48 hours",
+            "Interpreting the PUL trend",
+            "When the change is inconclusive",
+            "Original MCQ • a reassuring rise?"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Miscarriage and heterotopic pregnancy",
+            "Link the decision to the next chapter"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Medical treatment eligibility",
+            "Expectant care is an active plan",
+            "The observation schedule",
+            "When surgery leads",
+            "Tube removal or preservation",
+            "Suspected rupture in a referring facility",
+            "Original MCQ • calculate response"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Specialist single-dose protocol"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Exclude contraindications first"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Renal impairment is a selection issue"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Review medicines before injection"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Rupture during follow-up"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Day 4 to day 7 after methotrexate"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Rupture during follow-up",
+            "Future pregnancy",
+            "Prevent a missed deterioration"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Apply the correct pathway",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {

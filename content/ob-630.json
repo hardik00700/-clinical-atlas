@@ -1,0 +1,549 @@
+{
+  "id": 630,
+  "title": "Ectopic pregnancy in India • triage, location and treatment",
+  "related": [
+    130,
+    131,
+    634,
+    1200,
+    1308,
+    501
+  ],
+  "refs": {
+    "gynectBase": [
+      "MSD Professional • Ectopic pregnancy",
+      "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/ectopic-pregnancy"
+    ],
+    "gynectIn": [
+      "NHM India • CEmONC 2024 emergency referral",
+      "https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_1.pdf#page=126"
+    ],
+    "gynectR": [
+      "RCOG • ectopic pregnancy counselling",
+      "https://www.rcog.org.uk/media/a22mfxd4/pi-ectopic-pregnancy-lp-2024-updated-links.pdf#page=4"
+    ],
+    "gynectD": [
+      "NICE NG126 • pregnancy of unknown location",
+      "https://www.nice.org.uk/guidance/NG126/chapter/diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy"
+    ],
+    "gynectObs": [
+      "NICE NG126 • expectant monitoring",
+      "https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037#page=37"
+    ],
+    "gynectN": [
+      "NICE NG126 • medical and surgical treatment",
+      "https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037#page=39"
+    ],
+    "gynectA": [
+      "AAFP • methotrexate protocol and eligibility",
+      "https://www.aafp.org/afp/2020/0515/p599"
+    ],
+    "gynectM": [
+      "DailyMed • methotrexate injection hazards",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bd287e89-32f9-4396-95fa-4b562869f476"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Location determines the problem",
+      "text": "Ectopic pregnancy implants outside the endometrial lining of the uterine cavity. Most cases are tubal. Cervical, ovarian, abdominal and scar implantations require site-specific expertise. The treatment cutoffs below concern tubal pregnancy and should not be exported to unusual sites.",
+      "sources": [
+        "gynectBase"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "2.Relevant anatomy"
+      ],
+      "group": 1,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "heading": "Ask about the tubes",
+      "text": "Prior ectopic pregnancy, pelvic infection, tubal damage or surgery and assisted reproduction increase concern. Ask about previous sterilisation as well as infertility treatment. A patient without a recognised risk factor can still have an ectopic pregnancy.",
+      "sources": [
+        "gynectBase"
+      ],
+      "fields": [
+        "1.Risk factors",
+        "4.Past medical history",
+        "1.Associated conditions"
+      ],
+      "group": 1,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Why external bleeding misleads",
+      "text": "Growth at a tubal implantation site can disrupt local tissue and vessels. Blood can accumulate inside the peritoneal cavity. Minimal vaginal loss therefore gives little reassurance when abdominal pain, dizziness or circulatory deterioration suggests internal haemorrhage.",
+      "sources": [
+        "gynectBase",
+        "gynectIn"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "12.Mechanism of complications"
+      ],
+      "group": 2,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Recognise the emergency without a full triad",
+      "text": "A missed period, pelvic pain and spotting suggest the diagnosis, but the patient may not know she is pregnant. Unilateral pain, shoulder-tip pain, syncope or collapse warrant urgent assessment. Severe pain or instability overrides outpatient testing schedules.",
+      "sources": [
+        "gynectBase",
+        "gynectR"
+      ],
+      "fields": [
+        "3.Classical presentation",
+        "3.Red flags",
+        "3.Atypical presentation"
+      ],
+      "group": 3,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Reconstruct the sequence",
+      "text": "Record the last normal period, cycle certainty, pregnancy test dates, onset and progression of pain, bleeding, dizziness and prior scans. Ask whether an intrauterine pregnancy was actually demonstrated. A report of passing tissue does not establish where implantation occurred.",
+      "sources": [
+        "gynectBase",
+        "gynectD"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "4.Relevant negative findings"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Examination before the scan",
+      "text": "Assess mental status, pulse, blood pressure and peripheral perfusion. Look for abdominal tenderness, guarding or signs of peritoneal irritation. Reassess if pain changes. If rupture is suspected, mobilise emergency gynaecology and resuscitation immediately rather than awaiting serial results.",
+      "sources": [
+        "gynectBase",
+        "gynectIn"
+      ],
+      "fields": [
+        "4.Vital signs",
+        "4.Systemic examination",
+        "11.Emergency recognition"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Separate pregnancy, location and viability",
+      "text": "A positive pregnancy test establishes detectable hCG. Transvaginal ultrasound assesses location and viability. When neither an intrauterine nor an ectopic pregnancy is demonstrated, record pregnancy of unknown location (PUL). This is a temporary classification requiring follow-up.",
+      "sources": [
+        "gynectBase",
+        "gynectD"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.Imaging",
+        "5.Diagnostic approach"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "What was actually seen?",
+      "text": "An extrauterine gestational sac containing a yolk sac or embryo provides strong direct evidence. An empty uterine cavity alone does not. Assess adnexa and free fluid and correlate with symptoms. Avoid giving methotrexate solely because a single hCG value and an empty uterus appear discordant.",
+      "sources": [
+        "gynectD",
+        "gynectBase"
+      ],
+      "fields": [
+        "5.Imaging",
+        "5.Confirmatory test",
+        "6.Diagnostic pitfalls"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Stable PUL • the first 48 hours",
+      "text": "NICE advises two serum hCG measurements as close to 48 hours apart as possible, no earlier. Use the change to plan review, never to assign location. Serum progesterone is not an adjunct for identifying viable intrauterine versus ectopic pregnancy in this pathway. New symptoms require reassessment at any time.",
+      "sources": [
+        "gynectD"
+      ],
+      "fields": [
+        "5.Laboratory interpretation",
+        "5.Monitoring investigations",
+        "5.Investigations to avoid"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Interpreting the PUL trend",
+      "text": "A rise greater than 63% suggests developing intrauterine pregnancy but ectopic implantation remains possible. Arrange transvaginal ultrasound in 7–14 days, considering earlier scanning at 1,500 IU/L or above. A fall greater than 50% leads to a urine pregnancy test 14 days after sample two. A positive result requires prompt review.",
+      "sources": [
+        "gynectD"
+      ],
+      "fields": [
+        "5.Laboratory interpretation",
+        "14.Follow-up schedule"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "When the change is inconclusive",
+      "text": "A rise from 800 to 1,040 IU/L is 30%, below the expected NICE PUL branch of more than 63%. Arrange clinical review within 24 hours for a rise below 63% or a decline below 50%. At a boundary or plateau obtain specialist direction. Deterioration demands immediate assessment.",
+      "sources": [
+        "gynectD"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "6.Diagnostic pitfalls",
+        "11.Referral criteria"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Miscarriage and heterotopic pregnancy",
+      "text": "Bleeding with a falling hCG may represent early loss but does not prove an intrauterine location. An intrauterine gestation makes concurrent ectopic pregnancy unusual. After fertility treatment, persistent unilateral pain or free fluid still warrants adnexal evaluation for heterotopic pregnancy.",
+      "sources": [
+        "gynectBase",
+        "gynectD"
+      ],
+      "fields": [
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "15.Important exceptions"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Expectant care is an active plan",
+      "text": "NICE offers observation if clinically stable and pain free, the tubal mass measures under 35 mm with no visible heartbeat, hCG is at most 1,000 IU/L and follow-up is reliable. Consider it above 1,000 but below 1,500 with the same safeguards. Give written emergency instructions.",
+      "sources": [
+        "gynectObs"
+      ],
+      "fields": [
+        "8.Conservative management",
+        "8.Treatment endpoints",
+        "11.Follow-up instructions"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "The observation schedule",
+      "text": "Check hCG on days 2, 4 and 7 after baseline. If each falls at least 15% from the preceding value, continue weekly until below 20 IU/L under this NICE pathway. Smaller falls, a plateau or a rise require clinical review and senior advice. This schedule differs from methotrexate monitoring.",
+      "sources": [
+        "gynectObs"
+      ],
+      "fields": [
+        "14.Monitoring targets",
+        "14.Follow-up schedule",
+        "8.Treatment failure"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Medical treatment eligibility",
+      "text": "For confirmed unruptured tubal ectopic pregnancy with no significant pain, mass under 35 mm, no visible heartbeat, no intrauterine pregnancy and reliable follow-up, NICE offers methotrexate below 1,500 IU/L if medically suitable. At 1,500 to below 5,000 IU/L discuss methotrexate or surgery if all other criteria hold.",
+      "sources": [
+        "gynectN",
+        "gynectA"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "9.Indications",
+        "8.Treatment escalation"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "When surgery leads",
+      "text": "For diagnosed tubal ectopic pregnancy NICE recommends surgery first with significant pain, visible fetal heartbeat, mass at least 35 mm, hCG at least 5,000 IU/L or inability to return for surveillance. Suspected rupture or instability requires emergency operative assessment regardless of measurements.",
+      "sources": [
+        "gynectN",
+        "gynectIn"
+      ],
+      "fields": [
+        "13.Indications",
+        "8.Surgical management",
+        "8.Emergency management"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Tube removal or preservation",
+      "text": "Salpingectomy removes the affected tube or segment. Salpingostomy removes the ectopic tissue while retaining the tube. Discuss the opposite tube, fertility goals and follow-up. With tube-conserving treatment, residual trophoblast may persist and requires hCG surveillance.",
+      "sources": [
+        "gynectA",
+        "gynectBase"
+      ],
+      "fields": [
+        "13.Surgical options",
+        "13.Procedural principles",
+        "12.Long-term sequelae"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Specialist single-dose protocol",
+      "text": "Methotrexate antagonises folate metabolism in proliferating trophoblast. In the cited protocol an eligible patient receives 50 mg/m² intramuscularly on day 1 after baseline hCG, CBC, renal and liver assessment. Verify body surface area and product with the treating team. This is not a weekly rheumatology schedule.",
+      "sources": [
+        "gynectBase",
+        "gynectA"
+      ],
+      "fields": [
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Monitoring parameters"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Exclude contraindications first",
+      "text": "Do not use systemic methotrexate for suspected rupture, a potentially viable intrauterine pregnancy or inability to complete follow-up. The AAFP review also excludes breastfeeding, liver disease, significant blood count abnormalities, renal insufficiency and active peptic ulcer disease. Obtain specialist alternatives.",
+      "sources": [
+        "gynectA",
+        "gynectN"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "10.Lactation",
+        "10.Hepatic impairment"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Review medicines before injection",
+      "text": "Ask specifically about NSAIDs and nonprescription products. Methotrexate labelling warns of serious toxicity with NSAID exposure, especially at high doses. Review analgesia and interactions with pharmacy. Do not interpret new severe abdominal pain simply as a predictable medication effect.",
+      "sources": [
+        "gynectM",
+        "gynectA"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Adverse effects",
+        "4.Drug history"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Renal impairment is a selection issue",
+      "text": "Impaired clearance can increase exposure and toxicity. In this ectopic protocol renal insufficiency excludes routine methotrexate treatment. Do not borrow a reduced oncology dose. Discuss a safe alternative with gynaecology and continue surveillance until resolution.",
+      "sources": [
+        "gynectA",
+        "gynectM"
+      ],
+      "fields": [
+        "10.Renal impairment",
+        "9.Renal dose adjustment",
+        "9.Withholding criteria"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Suspected rupture in a referring facility",
+      "text": "Activate emergency obstetric and surgical support. Assess airway, breathing and circulation, establish IV access and arrange crossmatch and blood support. NHM India emphasises immediate operative control where available. If unavailable, initiate resuscitation and organise urgent supported transfer to a surgical centre. Do not await a second hCG.",
+      "sources": [
+        "gynectIn",
+        "gynectBase"
+      ],
+      "fields": [
+        "11.Resuscitation",
+        "11.Referral criteria",
+        "11.Immediate interventions"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Rupture during follow-up",
+      "text": "Risk continues until resolution. Increasing abdominal pain, shoulder pain, presyncope or collapse requires immediate reassessment even after treatment or falling hCG. Consider intraperitoneal bleeding and urgent surgery. A previously reassuring scan or falling marker must not overrule the current examination.",
+      "sources": [
+        "gynectBase",
+        "gynectA"
+      ],
+      "fields": [
+        "12.Life-threatening complications",
+        "12.Early recognition",
+        "14.Return precautions"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Day 4 to day 7 after methotrexate",
+      "text": "The AAFP single-dose pathway compares day 7 with day 4. A fall over 15% leads to weekly testing until undetectable. At 15% or less, review urgently with gynaecology for further treatment or surgery. A day 4 rise alone does not establish failure. Do not redose automatically.",
+      "sources": [
+        "gynectA",
+        "gynectBase"
+      ],
+      "fields": [
+        "8.Treatment failure",
+        "14.Monitoring targets",
+        "14.Follow-up schedule"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Future pregnancy",
+      "text": "RCOG counselling estimates recurrence around 7–10 in 100 following ectopic pregnancy. This is a UK counselling estimate. Advise early contact after another positive test and discuss ultrasound around six to eight weeks to confirm location. New symptoms require earlier assessment.",
+      "sources": [
+        "gynectR"
+      ],
+      "fields": [
+        "14.Recurrence risk",
+        "14.Patient education",
+        "14.Prognosis"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Prevent a missed deterioration",
+      "text": "Before outpatient follow-up confirm a reachable emergency unit, transport, the date of the next test and who reviews the result. Give written instructions for new pain, faintness or worsening bleeding. A follow-up plan is unsafe if the patient cannot access it.",
+      "sources": [
+        "gynectD",
+        "gynectR"
+      ],
+      "fields": [
+        "14.Secondary prevention",
+        "14.Return precautions",
+        "11.Clinical documentation"
+      ],
+      "group": 12,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original MCQ • a reassuring rise?",
+      "text": "Stable PUL with hCG increasing from 600 to 1,080 IU/L in 48 hours. Choose A confirmed intrauterine pregnancy, B arrange repeat imaging and safety advice, or C immediate methotrexate. Answer B. An 80% rise favours a developing pregnancy but cannot establish location.",
+      "sources": [
+        "gynectD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Original MCQ • calculate response",
+      "text": "Day 4 hCG is 2,000 and day 7 is 1,640 IU/L after methotrexate. The patient remains well. Choose A weekly surveillance, B automatic second dose, or C discharge without follow-up. Answer A. The 360 decline divided by 2,000 is 18%, exceeding the cited response threshold. Resolution still needs confirmation.",
+      "sources": [
+        "gynectA"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Integrated questions"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "Apply the correct pathway",
+      "text": "Indian NHM training emphasises urgent referral and surgery for rupture. NICE provides tubal eligibility bands and observation intervals. The AAFP example describes a specific methotrexate schedule. Local specialist policy governs use in India. Non-tubal pregnancy and anti-D decisions require separate current guidance.",
+      "sources": [
+        "gynectIn",
+        "gynectN",
+        "gynectObs",
+        "gynectA"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Clinical limitations",
+        "18.Indian guidelines"
+      ],
+      "group": 14,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Link the decision to the next chapter",
+      "text": "Open Hypovolaemic shock for impaired perfusion and Anaemia for blood loss. Compare Spontaneous abortion when assessing early bleeding. Review Pelvic inflammatory disease as a risk for tubal damage. A history of infection does not confirm the current pregnancy location.",
+      "sources": [
+        "gynectBase",
+        "gynectIn"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Emergency conditions",
+        "17.Differential diagnoses"
+      ],
+      "group": 15,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
