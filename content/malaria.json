@@ -47,6 +47,10 @@
     "mal8": [
       "NCVBDC India • dengue differential diagnoses, 2023",
       "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf"
+    ],
+    "malPublic": [
+      "WHO • Malaria fact sheet",
+      "https://www.who.int/news-room/fact-sheets/detail/malaria"
     ]
   },
   "rows": [
@@ -63,7 +67,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "1.Definition"
-      ]
+      ],
+      "group": 1
     },
     {
       "section": "presentation",
@@ -78,7 +83,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "4.Travel and exposure history"
-      ]
+      ],
+      "group": 4
     },
     {
       "section": "pathophysiology",
@@ -93,7 +99,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "2.Pathogenesis"
-      ]
+      ],
+      "group": 2
     },
     {
       "section": "investigations",
@@ -107,7 +114,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "5.Initial investigation"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "differential",
@@ -122,7 +130,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "6.Clinical differentiation"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "management",
@@ -137,7 +146,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "8.Emergency management"
-      ]
+      ],
+      "group": 6
     },
     {
       "section": "pharmacology",
@@ -152,7 +162,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "18.Indian guidelines"
-      ]
+      ],
+      "group": 7
     },
     {
       "section": "contraindications",
@@ -166,7 +177,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "9.Adverse effects"
-      ]
+      ],
+      "group": 7
     },
     {
       "section": "dose_adjustments",
@@ -180,7 +192,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "9.Pediatric dosage"
-      ]
+      ],
+      "group": 8
     },
     {
       "section": "interactions",
@@ -193,7 +206,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "9.Drug interactions"
-      ]
+      ],
+      "group": 7
     },
     {
       "section": "complications",
@@ -207,7 +221,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "12.Life-threatening complications"
-      ]
+      ],
+      "group": 10
     },
     {
       "section": "prognosis",
@@ -221,7 +236,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "1.Natural history"
-      ]
+      ],
+      "group": 11
     },
     {
       "section": "follow_up",
@@ -235,7 +251,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "11.Follow-up instructions"
-      ]
+      ],
+      "group": 11
     },
     {
       "section": "references",
@@ -252,7 +269,245 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "18.Clinical limitations"
-      ]
+      ],
+      "group": 14
+    },
+    {
+      "section": "presentation",
+      "heading": "Do not wait for periodic fever",
+      "text": "Ask about fever, headache and chills after exposure. Impaired consciousness, repeated convulsions, extreme weakness, dark urine, jaundice, bleeding or laboured breathing demand urgent assessment. Do not wait for the next fever spike to sample blood. Determine severity while the species is being identified.",
+      "sources": [
+        "malPublic",
+        "mal2"
+      ],
+      "fields": [
+        "3.Red flags",
+        "3.Systemic manifestations",
+        "10.Critically ill patients"
+      ],
+      "group": 3,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Reconstruct the treatment history",
+      "text": "Record place and dates of exposure, previous episodes, preventive medicines and the exact tablets already taken. Ask when food was tolerated and when vomiting occurred relative to each dose. Document pregnancy and current tuberculosis or seizure treatment. Distinguish an incomplete course from a recurrence after observed treatment.",
+      "sources": [
+        "mal4",
+        "malPublic",
+        "mal5"
+      ],
+      "fields": [
+        "4.Travel and exposure history",
+        "4.Drug history",
+        "4.Past medical history"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "What each slide contributes",
+      "text": "A thick film concentrates a larger blood volume for detection. The thin film preserves red-cell morphology for species identification and quantification. Ask the laboratory for both, including a parasite estimate. A rapid antigen result alone cannot provide the density needed for serial assessment.",
+      "sources": [
+        "mal4"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations",
+        "16.Microbiology"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "When the first film is negative",
+      "text": "For persistent suspicion in a stable patient, CDC recommends repeat microscopy every 12–24 hours for three sets in total. Low initial density can escape detection. Continue looking for competing diagnoses. Suspected severe malaria requires emergency action without waiting for the third film.",
+      "sources": [
+        "mal4",
+        "mal2"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "15.Common examination traps"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Emergency handover",
+      "text": "Record consciousness, breathing, circulation, glucose, urine output, measured weight and pregnancy status. Send urgent films. Start parenteral treatment promptly for severe malaria regardless of species and arrange higher-level support where needed. Hand over actual dose times, pending results and complications so that transfer does not interrupt treatment.",
+      "sources": [
+        "mal2",
+        "mal4"
+      ],
+      "fields": [
+        "11.Immediate interventions",
+        "11.Referral criteria",
+        "11.Emergency medications"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "US severe-malaria pathway • August 2026",
+      "text": "CDC uses IV artesunate 2.4 mg/kg per dose at 0, 12 and 24 hours. Assess a thin film at least four hours after dose three. If parasitaemia exceeds 1% or oral medication cannot be tolerated, continue the same IV dose daily with daily reassessment, up to seven total IV days. Once at or below 1% and tolerating oral therapy, complete the follow-on regimen. Keep this US pathway separate from WHO weight bands.",
+      "sources": [
+        "mal2"
+      ],
+      "fields": [
+        "9.Frequency",
+        "9.Maintenance dose",
+        "8.Treatment endpoints",
+        "18.International guidelines"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Uncomplicated falciparum • six-dose label example",
+      "text": "For eligible patients selected for oral artemether–lumefantrine 20/120 mg tablets, the US Coartem label gives tablets per dose by weight. From 5 to under 15 kg give one, 15 to under 25 kg two, 25 to under 35 kg three, and at least 35 kg four. Give the first dose, repeat after eight hours, then morning and evening for two more days with food. This example excludes severe malaria and its follow-on course.",
+      "sources": [
+        "mal5",
+        "indiaMal1"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Pediatric dosage",
+        "9.Frequency",
+        "9.Duration of treatment"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "Why six and ten doses both appear",
+      "text": "The six-dose product schedule describes uncomplicated infection. From August 2026 CDC recommends an extended five-day, ten-dose course when artemether–lumefantrine is chosen after IV artesunate for severe falciparum malaria in the US. This indication-specific update does not establish an Indian programme change. Verify the current Indian hospital protocol before step-down.",
+      "sources": [
+        "mal2",
+        "mal5",
+        "indiaMal1"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Clinical limitations",
+        "18.Recent advances"
+      ],
+      "group": 14,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Vomiting and enzyme induction",
+      "text": "Food improves absorption. The Coartem label directs a repeat dose for vomiting within one to two hours and an alternative antimalarial if that repeat is vomited. Rifampicin, carbamazepine and phenytoin induce CYP3A4 and can markedly reduce exposure. Concomitant use is contraindicated. Seek another appropriate regimen and reassess severity.",
+      "sources": [
+        "mal5"
+      ],
+      "fields": [
+        "9.Food interactions",
+        "9.Drug interactions",
+        "9.Contraindications",
+        "9.Patient counselling"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Organ impairment and route",
+      "text": "The Coartem label requires no adjustment for mild or moderate hepatic impairment and advises caution with severe renal or hepatic impairment because experience is limited. First determine whether the patient now has severe malaria. Acute organ failure may change the entire treatment pathway, making an oral dose adjustment the wrong question.",
+      "sources": [
+        "mal5",
+        "mal2"
+      ],
+      "fields": [
+        "10.Renal impairment",
+        "10.Hepatic impairment",
+        "9.Hepatic dose adjustment"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Prevention during and after travel",
+      "text": "Use insecticide-treated nets and appropriate mosquito repellents. Before further travel obtain destination-specific prophylaxis advice. Fever despite precautions still warrants prompt testing. Give the clinician the itinerary and dates because species and resistance patterns influence treatment.",
+      "sources": [
+        "malPublic"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "group": 12,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Original MCQ • the boundary weight",
+      "text": "A 25 kg child with uncomplicated falciparum malaria is eligible for the cited 20/120 mg formulation. How many tablets for the full course? A 12, B 18, C 24. Answer B. Exactly 25 kg enters the three-tablet band. Three tablets multiplied by six doses gives 18. The lower band ends before 25 kg.",
+      "sources": [
+        "mal5"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Integrated questions"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original MCQ • preventing relapse",
+      "text": "A patient recovering from vivax malaria is being assessed for primaquine radical cure under CDC guidance. Choose A platelet count, B quantitative G6PD activity, or C a negative film as the specific safety check. Answer B. Oxidative haemolysis risk depends on enzyme activity. A clear film neither measures G6PD nor excludes dormant liver forms. Other eligibility restrictions still apply.",
+      "sources": [
+        "mal6"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Link the finding to the next decision",
+      "text": "With altered consciousness check glucose promptly and review Hypoglycaemia alongside cerebral malaria. Falling urine output directs attention to Acute Kidney Injury. After treatment, new pallor merits evaluation for anaemia and haemolysis. Review G6PD deficiency separately before radical cure. Delayed haemolysis after artesunate and oxidant injury from primaquine have different exposure histories.",
+      "sources": [
+        "mal2",
+        "mal6",
+        "malPublic"
+      ],
+      "fields": [
+        "17.Complications",
+        "17.Relevant investigations",
+        "17.Related diseases"
+      ],
+      "group": 15,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
     }
   ]
 }

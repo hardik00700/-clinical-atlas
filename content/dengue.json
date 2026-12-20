@@ -40,6 +40,14 @@
     "dengLabel": [
       "DailyMed • acetaminophen label, Aug 2026",
       "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=543f93d1-df14-0bd2-e063-6294a90a4413"
+    ],
+    "dengShockIN": [
+      "NCVBDC 2023 • shock pathways, figure 12 and following",
+      "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf#page=62"
+    ],
+    "dengPublic": [
+      "WHO • Dengue and severe dengue",
+      "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
     ]
   },
   "rows": [
@@ -55,7 +63,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "1.Definition"
-      ]
+      ],
+      "group": 1
     },
     {
       "section": "presentation",
@@ -69,7 +78,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "3.Incubation period"
-      ]
+      ],
+      "group": 3
     },
     {
       "section": "pathophysiology",
@@ -83,7 +93,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "2.Pathophysiology"
-      ]
+      ],
+      "group": 2
     },
     {
       "section": "investigations",
@@ -97,7 +108,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "5.Diagnostic approach"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "differential",
@@ -111,7 +123,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "6.Common differential diagnoses"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "management",
@@ -126,7 +139,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "8.Management algorithm"
-      ]
+      ],
+      "group": 6
     },
     {
       "section": "pharmacology",
@@ -140,7 +154,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "8.Supportive management"
-      ]
+      ],
+      "group": 7
     },
     {
       "section": "contraindications",
@@ -154,7 +169,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "9.Contraindications"
-      ]
+      ],
+      "group": 7
     },
     {
       "section": "dose_adjustments",
@@ -169,7 +185,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "9.Hepatic dose adjustment"
-      ]
+      ],
+      "group": 8
     },
     {
       "section": "interactions",
@@ -183,7 +200,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "4.Drug history"
-      ]
+      ],
+      "group": 7
     },
     {
       "section": "complications",
@@ -197,7 +215,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "3.Red flags"
-      ]
+      ],
+      "group": 10
     },
     {
       "section": "prognosis",
@@ -212,7 +231,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "14.Prognosis"
-      ]
+      ],
+      "group": 11
     },
     {
       "section": "follow_up",
@@ -220,13 +240,15 @@
       "text": "Arrange close follow-up through the risk period, including clinical review and repeat laboratory testing based on status. Counsel patients to return urgently for warning signs even after fever settles. Prevent mosquito bites (including during daytime) using protective clothing, suitable repellent and screens, and reduce standing water around homes. Follow local vector-control guidance.",
       "sources": [
         "indiaDeng",
-        "dengWHO"
+        "dengWHO",
+        "dengPublic"
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
       "fields": [
         "11.Follow-up instructions"
-      ]
+      ],
+      "group": 12
     },
     {
       "section": "references",
@@ -242,7 +264,202 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "18.Clinical limitations"
-      ]
+      ],
+      "group": 14
+    },
+    {
+      "section": "presentation",
+      "heading": "Measure pulse pressure in context",
+      "text": "Compare a prior BP of 110/70 mmHg with 100/85 mmHg. Pulse pressure has narrowed from 40 to 15 mmHg. Check capillary refill, alertness and urine output immediately. A relatively preserved systolic pressure can conceal deteriorating perfusion. Recheck the measurement and escalate suspected shock promptly.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "4.Vital signs",
+        "4.General physical examination",
+        "4.Clinical assessment"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Examine again when fever settles",
+      "text": "Ask about persistent vomiting, severe abdominal pain and mucosal bleeding. Check for tenderness, liver enlargement, fluid accumulation and a change in behaviour. Compare serial haematocrit measurements. A patient returning drowsy after defervescence needs immediate reassessment even if the platelet count has barely changed.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "4.Systemic examination",
+        "3.Red flags",
+        "4.History of presenting illness"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "A negative NS1 on day three",
+      "text": "CDC recommends serum NAAT plus IgM or NS1 plus IgM during days 0–7. A positive NAAT or NS1 establishes acute infection. A negative direct test cannot exclude dengue. If initial testing is negative but suspicion persists, obtain convalescent serum. After day seven IgM becomes the primary test. Continue clinical monitoring during the workup.",
+      "sources": [
+        "dengCDCtest"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.Confirmatory test",
+        "5.Diagnostic approach"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Disposition without warning signs",
+      "text": "CDC recommends inpatient care for pregnancy, acute renal failure, coagulopathy or inability to tolerate fluids. Chronic kidney disease, anticoagulation, age over 65 and poor access to transport also influence admission decisions. Distinguish chronic renal disease from an acute fall in output. Document the decision and route back to care.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "10.Pregnancy",
+        "10.Renal impairment",
+        "11.Admission criteria",
+        "10.Elderly patients"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Ward monitoring with warning signs",
+      "text": "Admit and establish a baseline for pulse, pressure, intake, urine output and haematocrit. CDC advises reassessment every 4–6 hours or sooner if the condition changes. Escalate immediately for worsening perfusion, respiratory distress, substantial bleeding or organ dysfunction. A scheduled blood count must never delay reassessment.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "11.Ward management",
+        "11.Monitoring frequency",
+        "11.Deterioration criteria"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Shock • reassess after each intervention",
+      "text": "Activate the emergency team and use the NCVBDC compensated or decompensated shock pathway as appropriate. Start isotonic crystalloid under the applicable protocol. Reassess pulse pressure, refill, mentation, output, breathing and haematocrit after intervention. Severe cases need critical care capacity. CDC calls for continuous or at least 1–2 hourly vital signs in the critical phase, with immediate reassessment during instability.",
+      "sources": [
+        "dengCDCcare",
+        "dengShockIN"
+      ],
+      "fields": [
+        "11.ICU admission criteria",
+        "11.Resuscitation",
+        "11.Fluid management"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "A rising respiratory rate after resuscitation",
+      "text": "Reassess perfusion and examine for fluid accumulation. Leakage can cause respiratory distress, but excessive replacement can also worsen fluid overload as permeability normalises. Review cumulative fluid balance. Reduce IV rates progressively with stabilisation and recovery, often around 48 hours after defervescence. The clock alone cannot determine the rate.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "12.Iatrogenic complications",
+        "12.Prevention",
+        "8.Treatment de-escalation"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "The packet may set a lower limit",
+      "text": "The cited US 500 mg acetaminophen gelcap label permits at most six gelcaps in 24 hours without medical direction. That is 3 g. A higher general adult ceiling in a guideline does not override product instructions. Check every product and withhold further self-dosing if the total is uncertain. Suspected excess warrants urgent assessment.",
+      "sources": [
+        "dengLabel",
+        "indiaDeng"
+      ],
+      "fields": [
+        "9.Maximum dose",
+        "9.Patient counselling",
+        "9.Withholding criteria"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Outpatient safety plan",
+      "text": "Arrange regular review, ideally daily during the risk period, with CBC daily or as indicated. Ask the family to track intake, urine and behaviour. Return immediately for persistent vomiting, severe abdominal pain, bleeding, drowsiness, breathlessness or worsening as fever resolves. Confirm that transport is available.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Return precautions",
+        "14.Monitoring targets"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Original MCQ • two falling values",
+      "text": "After adequate fluid replacement a patient remains shocked and haematocrit falls. Choose A assume recovery, B urgently evaluate occult haemorrhage and prepare for blood transfusion, or C give prophylactic platelets. Answer B. Dilution can lower haematocrit, but continuing shock makes concealed blood loss dangerous to miss. Prophylactic platelets cannot substitute for haemorrhage management.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original MCQ • day nine",
+      "text": "A patient first presents on day nine. Choose A IgM, B isolated IgG, or C exclude dengue if NS1 is negative. Answer A. IgM is the preferred initial marker after day seven. A single IgG can reflect remote infection and a late negative antigen test cannot rule out disease. Interpret IgM in light of flavivirus cross-reactivity.",
+      "sources": [
+        "dengCDCtest"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Integrated questions"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Select the next chapter by physiology",
+      "text": "For narrowing pulse pressure and poor refill open Hypovolaemic shock, then return to dengue-specific fluid guidance. For reduced urine review Acute Kidney Injury. For a child, switch to Dengue in children before selecting fluid or dose tables. These branches address different decisions in the same patient.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "17.Emergency conditions",
+        "17.Complications",
+        "17.Related diseases"
+      ],
+      "group": 15,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
     }
   ]
 }

@@ -51,10 +51,10 @@
     6
   ],
   "summary": {
-    "allReadingSections": 17,
+    "allReadingSections": 21,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 2682,
+    "linkedItems": 2788,
     "topics": 565,
     "expanded": 66,
     "short": 499,
@@ -63,7 +63,7 @@
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1170,
+    "referenceSyntaxChecks": 1175,
     "errors": 0,
     "warnings": 357,
     "missingSections": 4640
@@ -29862,7 +29862,23 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -29875,7 +29891,8 @@
             2
           ],
           "5.Diagnostic approach": [
-            3
+            3,
+            16
           ],
           "6.Common differential diagnoses": [
             4
@@ -29896,7 +29913,8 @@
             9
           ],
           "3.Red flags": [
-            10
+            10,
+            15
           ],
           "14.Prognosis": [
             11
@@ -29906,9 +29924,109 @@
           ],
           "18.Clinical limitations": [
             13
+          ],
+          "4.Vital signs": [
+            14
+          ],
+          "4.General physical examination": [
+            14
+          ],
+          "4.Clinical assessment": [
+            14
+          ],
+          "4.Systemic examination": [
+            15
+          ],
+          "4.History of presenting illness": [
+            15
+          ],
+          "5.Initial investigation": [
+            16
+          ],
+          "5.Confirmatory test": [
+            16
+          ],
+          "10.Pregnancy": [
+            17
+          ],
+          "10.Renal impairment": [
+            17
+          ],
+          "11.Admission criteria": [
+            17
+          ],
+          "10.Elderly patients": [
+            17
+          ],
+          "11.Ward management": [
+            18
+          ],
+          "11.Monitoring frequency": [
+            18
+          ],
+          "11.Deterioration criteria": [
+            18
+          ],
+          "11.ICU admission criteria": [
+            19
+          ],
+          "11.Resuscitation": [
+            19
+          ],
+          "11.Fluid management": [
+            19
+          ],
+          "12.Iatrogenic complications": [
+            20
+          ],
+          "12.Prevention": [
+            20
+          ],
+          "8.Treatment de-escalation": [
+            20
+          ],
+          "9.Maximum dose": [
+            21
+          ],
+          "9.Patient counselling": [
+            21
+          ],
+          "9.Withholding criteria": [
+            21
+          ],
+          "14.Follow-up schedule": [
+            22
+          ],
+          "14.Return precautions": [
+            22
+          ],
+          "14.Monitoring targets": [
+            22
+          ],
+          "15.Clinical case scenarios": [
+            23
+          ],
+          "15.Practice MCQs": [
+            23,
+            24
+          ],
+          "15.Common examination traps": [
+            23
+          ],
+          "15.Integrated questions": [
+            24
+          ],
+          "17.Emergency conditions": [
+            25
+          ],
+          "17.Complications": [
+            25
+          ],
+          "17.Related diseases": [
+            25
           ]
         },
-        "unmapped": 296
+        "unmapped": 263
       },
       "id": 0,
       "name": "Dengue",
@@ -29923,7 +30041,9 @@
         "presentation": {
           "status": "candidate",
           "candidates": [
-            "Clinical presentation and bedside assessment"
+            "Clinical presentation and bedside assessment",
+            "Measure pulse pressure in context",
+            "Examine again when fever settles"
           ]
         },
         "pathophysiology": {
@@ -29937,25 +30057,35 @@
           "candidates": [
             "Clinical presentation and bedside assessment",
             "Investigations and diagnostic interpretation",
-            "Differential diagnosis in India"
+            "Differential diagnosis in India",
+            "Shock • reassess after each intervention",
+            "A negative NS1 on day three",
+            "Original MCQ • day nine"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
-            "Differential diagnosis in India"
+            "Differential diagnosis in India",
+            "Select the next chapter by physiology"
           ]
         },
         "management": {
           "status": "candidate",
           "candidates": [
-            "Management and escalation"
+            "Management and escalation",
+            "A rising respiratory rate after resuscitation",
+            "Disposition without warning signs",
+            "Ward monitoring with warning signs",
+            "Shock • reassess after each intervention",
+            "Original MCQ • two falling values"
           ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
-            "Pharmacology and symptom relief"
+            "Pharmacology and symptom relief",
+            "The packet may set a lower limit"
           ]
         },
         "contraindications": {
@@ -29979,7 +30109,8 @@
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Complications and warning signs"
+            "Complications and warning signs",
+            "A rising respiratory rate after resuscitation"
           ]
         },
         "prognosis": {
@@ -29992,7 +30123,9 @@
           "status": "candidate",
           "candidates": [
             "Drug interactions and monitoring",
-            "Follow-up and prevention"
+            "Follow-up and prevention",
+            "Ward monitoring with warning signs",
+            "Outpatient safety plan"
           ]
         },
         "references": {
@@ -30007,20 +30140,38 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
         "linked": {
           "1.Definition": [
             0
           ],
           "4.Travel and exposure history": [
-            1
+            1,
+            15
           ],
           "2.Pathogenesis": [
             2
           ],
           "5.Initial investigation": [
-            3
+            3,
+            17
           ],
           "6.Clinical differentiation": [
             4
@@ -30035,10 +30186,12 @@
             7
           ],
           "9.Pediatric dosage": [
-            8
+            8,
+            20
           ],
           "9.Drug interactions": [
-            9
+            9,
+            22
           ],
           "12.Life-threatening complications": [
             10
@@ -30050,10 +30203,120 @@
             12
           ],
           "18.Clinical limitations": [
-            13
+            13,
+            21
+          ],
+          "3.Red flags": [
+            14
+          ],
+          "3.Systemic manifestations": [
+            14
+          ],
+          "10.Critically ill patients": [
+            14
+          ],
+          "4.Drug history": [
+            15
+          ],
+          "4.Past medical history": [
+            15
+          ],
+          "5.Diagnostic approach": [
+            16
+          ],
+          "5.Laboratory investigations": [
+            16
+          ],
+          "16.Microbiology": [
+            16
+          ],
+          "15.Common examination traps": [
+            17,
+            26
+          ],
+          "11.Immediate interventions": [
+            18
+          ],
+          "11.Referral criteria": [
+            18
+          ],
+          "11.Emergency medications": [
+            18
+          ],
+          "9.Frequency": [
+            19,
+            20
+          ],
+          "9.Maintenance dose": [
+            19
+          ],
+          "8.Treatment endpoints": [
+            19
+          ],
+          "18.International guidelines": [
+            19
+          ],
+          "9.Adult dosage": [
+            20
+          ],
+          "9.Duration of treatment": [
+            20
+          ],
+          "18.Guideline comparison": [
+            21
+          ],
+          "18.Recent advances": [
+            21
+          ],
+          "9.Food interactions": [
+            22
+          ],
+          "9.Contraindications": [
+            22
+          ],
+          "9.Patient counselling": [
+            22
+          ],
+          "10.Renal impairment": [
+            23
+          ],
+          "10.Hepatic impairment": [
+            23
+          ],
+          "9.Hepatic dose adjustment": [
+            23
+          ],
+          "14.Primary prevention": [
+            24
+          ],
+          "14.Patient education": [
+            24
+          ],
+          "16.PSM": [
+            24
+          ],
+          "15.Clinical case scenarios": [
+            25,
+            26
+          ],
+          "15.Practice MCQs": [
+            25,
+            26
+          ],
+          "15.Integrated questions": [
+            25
+          ],
+          "17.Complications": [
+            27
+          ],
+          "17.Relevant investigations": [
+            27
+          ],
+          "17.Related diseases": [
+            27
           ]
         },
-        "unmapped": 296
+        "unmapped": 261
       },
       "id": 1,
       "name": "Malaria",
@@ -30062,25 +30325,32 @@
         "definition": {
           "status": "candidate",
           "candidates": [
+            "Original MCQ • the boundary weight",
             "Which infection and how severe?"
           ]
         },
         "presentation": {
           "status": "candidate",
           "candidates": [
-            "History and physical examination"
+            "History and physical examination",
+            "Reconstruct the treatment history",
+            "Do not wait for periodic fever"
           ]
         },
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
+            "Why six and ten doses both appear",
             "Blood stages and delayed relapse"
           ]
         },
         "investigations": {
           "status": "candidate",
           "candidates": [
-            "Confirmation and serial assessment"
+            "Confirmation and serial assessment",
+            "What each slide contributes",
+            "When the first film is negative",
+            "Original MCQ • preventing relapse"
           ]
         },
         "differential": {
@@ -30093,13 +30363,18 @@
           "status": "candidate",
           "candidates": [
             "Treatment pathway and escalation",
-            "Deterioration despite treatment"
+            "Deterioration despite treatment",
+            "Reconstruct the treatment history",
+            "Emergency handover",
+            "US severe-malaria pathway • August 2026"
           ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
-            "Indian programme and international protocols"
+            "Indian programme and international protocols",
+            "Uncomplicated falciparum • six-dose label example",
+            "Original MCQ • the boundary weight"
           ]
         },
         "contraindications": {
@@ -30111,19 +30386,22 @@
         "dose_adjustments": {
           "status": "candidate",
           "candidates": [
-            "Severe malaria and weight"
+            "Severe malaria and weight",
+            "Organ impairment and route"
           ]
         },
         "interactions": {
           "status": "candidate",
           "candidates": [
-            "Medication reconciliation"
+            "Medication reconciliation",
+            "Vomiting and enzyme induction"
           ]
         },
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Deterioration despite treatment"
+            "Deterioration despite treatment",
+            "Link the finding to the next decision"
           ]
         },
         "prognosis": {
@@ -30135,13 +30413,15 @@
         "follow_up": {
           "status": "candidate",
           "candidates": [
-            "Monitoring after discharge"
+            "Monitoring after discharge",
+            "Prevention during and after travel"
           ]
         },
         "references": {
           "status": "candidate",
           "candidates": [
             "What the sources cover",
+            "Why six and ten doses both appear",
             "Chapter row citation keys"
           ]
         }
@@ -30150,7 +30430,23 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -30169,10 +30465,12 @@
             1
           ],
           "4.History of presenting illness": [
-            2
+            2,
+            20
           ],
           "4.Systemic examination": [
-            2
+            2,
+            20
           ],
           "16.Orthopedics": [
             2
@@ -30196,7 +30494,8 @@
             5
           ],
           "5.Confirmatory test": [
-            5
+            5,
+            25
           ],
           "18.Indian guidelines": [
             6,
@@ -30215,22 +30514,26 @@
             8
           ],
           "11.Referral criteria": [
-            8
+            8,
+            22
           ],
           "16.Obstetrics and Gynaecology": [
-            8
+            8,
+            21
           ],
           "9.Adult dosage": [
             9
           ],
           "9.Maximum dose": [
-            9
+            9,
+            24
           ],
           "9.Frequency": [
             9
           ],
           "9.Patient counselling": [
-            9
+            9,
+            24
           ],
           "9.Contraindications": [
             10
@@ -30249,7 +30552,8 @@
             18
           ],
           "9.Drug interactions": [
-            12
+            12,
+            24
           ],
           "4.Drug history": [
             12
@@ -30273,25 +30577,88 @@
             15
           ],
           "12.Long-term sequelae": [
-            15
+            15,
+            26
           ],
           "14.Rehabilitation": [
             16
           ],
           "14.Monitoring targets": [
-            16
+            16,
+            26
           ],
           "8.Chronic disease management": [
             16
           ],
           "15.Practice MCQs": [
-            17
+            17,
+            28
           ],
           "15.Common examination traps": [
             17
+          ],
+          "3.Atypical presentation": [
+            19
+          ],
+          "10.Pediatric patients": [
+            19
+          ],
+          "3.Signs": [
+            19
+          ],
+          "4.Positive findings": [
+            20
+          ],
+          "10.Pregnancy": [
+            21
+          ],
+          "10.Neonates": [
+            21
+          ],
+          "11.Emergency recognition": [
+            22
+          ],
+          "16.Pediatrics": [
+            22
+          ],
+          "10.Elderly patients": [
+            23
+          ],
+          "10.Diabetes mellitus": [
+            23
+          ],
+          "4.Past medical history": [
+            23
+          ],
+          "5.Diagnostic approach": [
+            25
+          ],
+          "14.Morbidity": [
+            26
+          ],
+          "14.Primary prevention": [
+            27
+          ],
+          "14.Patient education": [
+            27
+          ],
+          "16.PSM": [
+            27
+          ],
+          "15.Clinical case scenarios": [
+            28
+          ],
+          "15.Integrated questions": [
+            28
+          ],
+          "17.Differential diagnoses": [
+            29
+          ],
+          "17.Related diseases": [
+            29
           ]
         },
-        "unmapped": 265
+        "unmapped": 245
       },
       "id": 2,
       "name": "Chikungunya",
@@ -30307,7 +30674,10 @@
           "status": "candidate",
           "candidates": [
             "Examine function as well as pain",
-            "Phase and host risk"
+            "Phase and host risk",
+            "When a child cannot describe arthralgia",
+            "Pain, inflammation or loss of function?",
+            "Maternal fever near delivery"
           ]
         },
         "pathophysiology": {
@@ -30323,26 +30693,31 @@
             "Reassess after the acute phase",
             "Which specimen today?",
             "India • when to consider serology",
-            "Original MCQ - choose the window"
+            "Original MCQ - choose the window",
+            "What a positive IgM can establish"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
-            "Dengue changes immediate decisions"
+            "Dengue changes immediate decisions",
+            "Original MCQ • day four of life",
+            "Choose the link by illness phase"
           ]
         },
         "management": {
           "status": "candidate",
           "candidates": [
             "Supportive care during the febrile phase",
-            "Read the NSAID recommendation carefully"
+            "Read the NSAID recommendation carefully",
+            "Unwell newborn after maternal fever"
           ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
-            "Adult analgesia and duplicate products"
+            "Adult analgesia and duplicate products",
+            "Read the strength before counting tablets"
           ]
         },
         "contraindications": {
@@ -30366,7 +30741,8 @@
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Look beyond the joints"
+            "Look beyond the joints",
+            "Older adults with comorbidity"
           ]
         },
         "prognosis": {
@@ -30378,7 +30754,9 @@
         "follow_up": {
           "status": "candidate",
           "candidates": [
-            "Reassess after the acute phase"
+            "Two follow-up pathways",
+            "Reassess after the acute phase",
+            "Prevent the next household infection"
           ]
         },
         "references": {
@@ -30740,7 +31118,23 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -30750,7 +31144,8 @@
             0
           ],
           "4.Travel and exposure history": [
-            0
+            0,
+            19
           ],
           "16.Microbiology": [
             0
@@ -30772,7 +31167,8 @@
             2
           ],
           "4.Systemic examination": [
-            2
+            2,
+            19
           ],
           "3.Red flags": [
             3
@@ -30781,7 +31177,8 @@
             3
           ],
           "11.Emergency recognition": [
-            3
+            3,
+            21
           ],
           "5.Initial investigation": [
             4
@@ -30805,13 +31202,15 @@
             8
           ],
           "9.Adult dosage": [
-            8
+            8,
+            24
           ],
           "9.Duration of treatment": [
             8
           ],
           "18.Guideline comparison": [
-            8
+            8,
+            23
           ],
           "8.Treatment escalation": [
             9
@@ -30826,7 +31225,8 @@
             10
           ],
           "9.Patient counselling": [
-            10
+            10,
+            25
           ],
           "9.Contraindications": [
             11
@@ -30839,13 +31239,16 @@
             12
           ],
           "11.Referral criteria": [
-            12
+            12,
+            21
           ],
           "4.Drug history": [
-            13
+            13,
+            25
           ],
           "9.Drug interactions": [
-            13
+            13,
+            25
           ],
           "12.Treatment-related complications": [
             14
@@ -30854,10 +31257,12 @@
             14
           ],
           "14.Mortality": [
-            15
+            15,
+            26
           ],
           "14.Poor prognostic factors": [
-            15
+            15,
+            26
           ],
           "14.Primary prevention": [
             16
@@ -30869,13 +31274,69 @@
             16
           ],
           "15.Practice MCQs": [
-            17
+            17,
+            27
           ],
           "15.Clinical case scenarios": [
-            17
+            17,
+            27
+          ],
+          "4.General physical examination": [
+            19
+          ],
+          "2.Pathophysiology": [
+            20
+          ],
+          "12.Mechanism of complications": [
+            20
+          ],
+          "16.Pathology": [
+            20
+          ],
+          "11.Immediate interventions": [
+            21
+          ],
+          "11.Fluid management": [
+            22
+          ],
+          "11.Electrolyte correction": [
+            22
+          ],
+          "10.Critically ill patients": [
+            22
+          ],
+          "10.Pregnancy": [
+            23
+          ],
+          "10.Lactation": [
+            23
+          ],
+          "10.Pediatric patients": [
+            23
+          ],
+          "9.Frequency": [
+            24
+          ],
+          "9.Route of administration": [
+            24
+          ],
+          "8.First-line treatment": [
+            24
+          ],
+          "15.Common examination traps": [
+            27
+          ],
+          "17.Complications": [
+            28
+          ],
+          "17.Emergency conditions": [
+            28
+          ],
+          "17.Relevant investigations": [
+            28
           ]
         },
-        "unmapped": 267
+        "unmapped": 249
       },
       "id": 4,
       "name": "Leptospirosis",
@@ -30891,12 +31352,16 @@
           "status": "candidate",
           "candidates": [
             "The bedside pattern",
-            "Recognise severe disease early"
+            "At first contact in India",
+            "Interpret risk at the bedside",
+            "Recognise severe disease early",
+            "Reconstruct the exposure and the decline"
           ]
         },
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
+            "Why pulmonary disease can dominate",
             "Two phases explain the tests"
           ]
         },
@@ -30905,6 +31370,7 @@
           "candidates": [
             "Two phases explain the tests",
             "Interpretation and repeat testing",
+            "Original MCQ • the negative test",
             "Which specimen today?",
             "India • when to consider serology",
             "Original MCQ - day nine"
@@ -30913,26 +31379,31 @@
         "differential": {
           "status": "candidate",
           "candidates": [
-            "Fever after heavy rain"
+            "Fever after heavy rain",
+            "Connect jaundice, kidney injury and respiratory failure"
           ]
         },
         "management": {
           "status": "candidate",
           "candidates": [
             "Early treatment for mild disease",
-            "When oral therapy is insufficient"
+            "When oral therapy is insufficient",
+            "At first contact in India",
+            "Escalate organ support in parallel"
           ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
-            "Counselling for oral doxycycline"
+            "Counselling for oral doxycycline",
+            "Severe adult disease • preserve the units"
           ]
         },
         "contraindications": {
           "status": "candidate",
           "candidates": [
-            "Check the host before prescribing"
+            "Check the host before prescribing",
+            "Which doxycycline rule applies?"
           ]
         },
         "dose_adjustments": {
@@ -30944,7 +31415,8 @@
         "interactions": {
           "status": "candidate",
           "candidates": [
-            "Medication reconciliation"
+            "Medication reconciliation",
+            "A hidden reason for poor exposure"
           ]
         },
         "complications": {
@@ -30956,7 +31428,8 @@
         "prognosis": {
           "status": "candidate",
           "candidates": [
-            "Read the denominator"
+            "Read the denominator",
+            "Interpret risk at the bedside"
           ]
         },
         "follow_up": {

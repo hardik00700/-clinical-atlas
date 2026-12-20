@@ -7,7 +7,9 @@
     3,
     5,
     2,
-    223
+    223,
+    114,
+    1050
   ],
   "refs": {
     "feverDx4": [
@@ -29,6 +31,10 @@
     "lepCDC": [
       "CDC clinical overview",
       "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/"
+    ],
+    "lepFlow": [
+      "NCDC India • referral and treatment algorithm, p. 17",
+      "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/File558.pdf#page=17"
     ]
   },
   "rows": [
@@ -47,7 +53,8 @@
         "16.Microbiology"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 1
     },
     {
       "section": "pathophysiology",
@@ -62,7 +69,8 @@
         "5.Microbiological investigations"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 2
     },
     {
       "section": "presentation",
@@ -77,7 +85,8 @@
         "4.Systemic examination"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 3
     },
     {
       "section": "presentation",
@@ -93,7 +102,8 @@
         "11.Emergency recognition"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 3
     },
     {
       "section": "investigations",
@@ -107,7 +117,8 @@
       "fields": [
         "5.Initial investigation",
         "5.Microbiological investigations"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "investigations",
@@ -121,7 +132,8 @@
       "fields": [
         "5.Serology",
         "5.Confirmatory test"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "investigations",
@@ -135,7 +147,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "18.Indian guidelines"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "differential",
@@ -150,7 +163,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 5
     },
     {
       "section": "management",
@@ -169,7 +183,8 @@
         "18.Guideline comparison"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 6
     },
     {
       "section": "management",
@@ -185,7 +200,8 @@
         "11.Ward management"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 6
     },
     {
       "section": "pharmacology",
@@ -199,7 +215,8 @@
         "9.Patient counselling"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 7
     },
     {
       "section": "contraindications",
@@ -215,7 +232,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 8
     },
     {
       "section": "dose_adjustments",
@@ -230,7 +248,8 @@
         "11.Referral criteria"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 8
     },
     {
       "section": "interactions",
@@ -245,7 +264,8 @@
         "9.Drug interactions"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 7
     },
     {
       "section": "complications",
@@ -259,7 +279,8 @@
         "15.Classical associations"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 10
     },
     {
       "section": "prognosis",
@@ -273,7 +294,8 @@
         "14.Poor prognostic factors"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 11
     },
     {
       "section": "follow_up",
@@ -289,7 +311,8 @@
         "16.PSM"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 12
     },
     {
       "section": "investigations",
@@ -303,7 +326,8 @@
         "15.Clinical case scenarios"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 13
     },
     {
       "section": "references",
@@ -317,6 +341,177 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed",
+      "group": 14
+    },
+    {
+      "section": "presentation",
+      "heading": "Reconstruct the exposure and the decline",
+      "text": "Ask when the patient cleaned a flooded room or worked in wet fields, then date the first fever and the last normal urine output. Examine conjunctivae, calf tenderness and scleral colour. Check orientation, pulse regularity, extremity temperature and breathing. Document haemoptysis, melaena or haematemesis explicitly. Absence of jaundice does not clear a breathless patient.",
+      "sources": [
+        "lepFlow",
+        "feverDx4"
+      ],
+      "fields": [
+        "4.Travel and exposure history",
+        "4.General physical examination",
+        "4.Systemic examination"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Why pulmonary disease can dominate",
+      "text": "Blood entering alveoli compromises gas exchange. Pulmonary haemorrhage can progress to respiratory failure while attention is focused on renal or hepatic abnormalities. New dyspnoea after a flood exposure therefore changes the immediate assessment even before the cause of jaundice is known.",
+      "sources": [
+        "lepIN",
+        "feverDx4"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "12.Mechanism of complications",
+        "16.Pathology"
+      ],
+      "group": 2,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "At first contact in India",
+      "text": "With suspected infection, look immediately for oliguria, bleeding, confusion, breathlessness, cold extremities or an irregular pulse. Any such finding warrants urgent higher-centre assessment. Start appropriate treatment on suspicion and communicate the organ findings during transfer. A negative rapid test cannot safely reverse this decision.",
+      "sources": [
+        "lepFlow",
+        "feverDx4"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria",
+        "11.Immediate interventions"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Escalate organ support in parallel",
+      "text": "Record intake and urine output, reassess circulation and breathing, and correct volume and electrolyte disturbances under monitoring. Seek renal support for oliguric failure and critical care for deteriorating oxygenation. Dialysis and assisted ventilation address different immediate threats. Neither replaces antimicrobial therapy.",
+      "sources": [
+        "feverDx4",
+        "lepIN"
+      ],
+      "fields": [
+        "11.Fluid management",
+        "11.Electrolyte correction",
+        "10.Critically ill patients"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Which doxycycline rule applies?",
+      "text": "The Indian algorithm advises avoiding doxycycline during pregnancy, lactation and in children under eight. It lists ampicillin for pregnancy and lactation. CDC provides paediatric doxycycline guidance for mild illness subject to contraindications. Use the Indian pathway locally and verify the alternative against allergy, age, weight and renal function. Organ involvement takes priority over outpatient selection.",
+      "sources": [
+        "lepFlow",
+        "lepCDC",
+        "dox7"
+      ],
+      "fields": [
+        "10.Pregnancy",
+        "10.Lactation",
+        "10.Pediatric patients",
+        "18.Guideline comparison"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Severe adult disease • preserve the units",
+      "text": "The CDC severe adult regimen uses penicillin G 1.5 million units intravenously every six hours. Four scheduled doses total 6 million units in 24 hours before any adjustment. Check immediate beta-lactam allergy, renal function and the actual formulation with pharmacy. Do not convert units to milligrams by inspection or transfer this example to a child or dialysis patient.",
+      "sources": [
+        "lepCDC",
+        "lepFlow"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Frequency",
+        "9.Route of administration",
+        "8.First-line treatment"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "A hidden reason for poor exposure",
+      "text": "Ask specifically about iron tablets, bismuth and antacids containing aluminium, calcium or magnesium. Taking these together with oral doxycycline can reduce absorption. Review timing with a pharmacist and check whether doses were retained. Deterioration still requires urgent organ assessment even if an interaction is found.",
+      "sources": [
+        "dox7"
+      ],
+      "fields": [
+        "4.Drug history",
+        "9.Drug interactions",
+        "9.Patient counselling"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Interpret risk at the bedside",
+      "text": "Older age, altered mentation, respiratory insufficiency and oliguria predict a worse course. CDC reports 5–15% fatality among severe cases and over 50% in some pulmonary haemorrhage series. These estimates have different denominators and cannot be applied to every febrile person exposed to floodwater.",
+      "sources": [
+        "feverDx4"
+      ],
+      "fields": [
+        "14.Poor prognostic factors",
+        "14.Mortality"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original MCQ • the negative test",
+      "text": "A drain cleaner has fever, calf pain, a negative early rapid test and new haemoptysis. Choose A repeat serology next week at home, B urgent transfer and treatment, or C observe until jaundice appears. Answer B. Pulmonary bleeding is an organ warning sign. Early antibody testing may miss infection and neither delayed serology nor waiting for jaundice addresses respiratory risk.",
+      "sources": [
+        "feverDx4",
+        "lepFlow"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Connect jaundice, kidney injury and respiratory failure",
+      "text": "Open Jaundice to organise the differential and Acute Kidney Injury to interpret falling output alongside renal indices. If oxygenation worsens, review acute respiratory distress syndrome and consider pulmonary haemorrhage. These links describe syndromes that can coexist. None confirms the infectious cause.",
+      "sources": [
+        "lepFlow",
+        "feverDx4"
+      ],
+      "fields": [
+        "17.Complications",
+        "17.Emergency conditions",
+        "17.Relevant investigations"
+      ],
+      "group": 15,
+      "verifiedOn": "2026-12-20",
       "reviewStatus": "source-reviewed"
     }
   ]
