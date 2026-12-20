@@ -1,15 +1,15 @@
 # Clinical Atlas India – research handoff
 
-Catalog snapshot: application-content checkpoint **ddc727f**. Generated from the repository catalog and PROGRESS.json, not an estimated disease count. This file is intended for a separate ChatGPT research session. It contains no patient data.
+Catalog snapshot: application-content checkpoint **00b961a**. Generated from the repository catalog and PROGRESS.json, not an estimated disease count. This file is intended for a separate ChatGPT research session. It contains no patient data.
 
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 22 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 26 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
 - 45 other expanded / partial records.
-- 498 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
+- 494 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 2880 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 3157 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -75,7 +75,10 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 126 | Neuro-infections | Neurology | 15/15 | 96/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf |
 | 127 | Stroke | Neurology | 15/15 | 119/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf |
 | 130 | Antenatal Diagnosis and Management | Obstetrics & Gynecology | 15/15 | 155/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf |
+| 131 | Dilatation & Curettage(D&C) | Obstetrics & Gynecology | 15/15 | 59/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateddc.pdf |
 | 132 | Fibroids and polyps | Obstetrics & Gynecology | 15/15 | 150/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateduterinefibroidsandpolyps.pdf |
+| 133 | Heavy menstrual bleeding | Obstetrics & Gynecology | 15/15 | 77/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf |
+| 134 | Hysterectomy | Obstetrics & Gynecology | 15/15 | 65/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf |
 | 135 | Post partum haemorrhage(PPH) | Obstetrics & Gynecology | 15/15 | 92/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf |
 | 138 | Acute Encephalitis Syndrome(AES) | Paediatrics | 15/15 | 118/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725959608_paediatrics_acute_encephalitis_syndrome.pdf |
 | 139 | Dengue in children | Paediatrics | 15/15 | 118/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf |
@@ -84,6 +87,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 142 | Paediatric sepsis | Paediatrics | 15/15 | 201/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf |
 | 143 | Severe Acute Malnutrition(SAM) | Paediatrics | 15/15 | 201/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf |
 | 144 | Severe pneumonia in children | Paediatrics | 15/15 | 266/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf |
+| 630 | Ectopic pregnancy | Obstetrics & Gynecology | 15/15 | 76/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/ectopic-pregnancy |
 
 ### Expanded but partial or legacy chapters (preserve and deepen)
 | ID | Catalog name | Subject | Explicit groups | Mapped checklist fields | Catalog primary source URL |
@@ -137,9 +141,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 ### Concise-only topics (detailed expansion queue)
 | ID | Catalog name | Subject | Explicit groups | Mapped checklist fields | Catalog primary source URL |
 |---:|---|---|---:|---:|---|
-| 131 | Dilatation & Curettage(D&C) | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateddc.pdf |
-| 133 | Heavy menstrual bleeding | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf |
-| 134 | Hysterectomy | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf |
 | 147 | Alcohol Use Disorder | Psychiatry | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952335_psychiatry_alcohol_use_disorders.pdf |
 | 148 | Anxiety and OCD | Psychiatry | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_anxiety_disorder.pdf |
 | 149 | Child and Adolescent Behavioral Disorders | Psychiatry | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_child_behavioral_disorder.pdf |
@@ -283,7 +284,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 627 | Primary hyperparathyroidism | Endocrinology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/parathyroid-disorders/hyperparathyroidism |
 | 628 | Polycystic ovary syndrome (PCOS) | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/polyendocrine-metabolic-ovarian-syndrome-pmos |
 | 629 | Endometriosis | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/endometriosis/endometriosis |
-| 630 | Ectopic pregnancy | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/ectopic-pregnancy |
 | 631 | Pre-eclampsia and eclampsia | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/preeclampsia-and-eclampsia |
 | 632 | Gestational diabetes | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/diabetes-mellitus-in-pregnancy |
 | 633 | Placenta praevia | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa |
@@ -1889,7 +1889,7 @@ The deterministic importer checks catalog IDs, modes, structural fields, valid g
 
 ## 9. Representative expanded record (all 15 reading groups, not clinician-signed-off)
 
-This is an actual application record, pedagogical model for structure and level of detail, not a directive to use its medical recommendations for other diseases. Its content checkpoint is ddc727f. In a research submission add mode as explained above. Do not regenerate it.
+This is an actual application record, pedagogical model for structure and level of detail, not a directive to use its medical recommendations for other diseases. Its content checkpoint is 00b961a. In a research submission add mode as explained above. Do not regenerate it.
 
 ```json
 {

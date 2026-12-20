@@ -1,4 +1,20 @@
-## Current checkpoint • 20 December 2026
+## Current checkpoint | 20 December 2026
+Continue in this tree from application commit 00b961a. Earlier notes below are historical. Read AGENTS.md and HANDOFF.md. No parallel chats, external publishing or pushes. Use deterministic checks. Local models may only assist with reviewed nonclinical work.
+
+| ID | New chapter | Passages | Explicit fields / 310 |
+|---|---|---:|---:|
+|131|Dilatation and curettage|26|59|
+|133|Heavy menstrual bleeding|28|77|
+|134|Benign hysterectomy|29|65|
+|630|Ectopic pregnancy|30|76|
+
+All four cover 15 reading groups with original practice cases. Across 565 topics, 26 have all groups, 45 are other expanded records and 494 are concise. No independent clinician sign-off. No claim of field completeness. PROGRESS.json has the item-level record. Validation shows 0 errors, 344 warnings and 4598 missing validation sections. Both Windows Edge suites and intake tests passed.
+
+All 14 medicine cards and 12 emergency cards now have direct sources. Tests check all reciprocal topic edges and rendering parity. Adjacent subject navigation is for browsing only. 233 topics still lack curated or automatically detected topic relationships. Of 183 previously unresolved documents rechecked, six returned titled content and 177 remain unresolved. This recheck excluded newly added links. Track live access separately from clinical verification.
+
+Next emergency priority is 631 pre-eclampsia and eclampsia, then 633 placenta praevia and 632 gestational diabetes. Continue 628, 629, 634 and remaining obstetric and paediatric topics. Revisit local drug labels, anti-D policy, operative prophylaxis, images, authenticated exam questions and item-level review. Retain the deferred ID 3 and 5 drafts outside Git. See TASKS.md for the older backlog, superseded where already addressed.
+
+## Earlier fever and PPH checkpoint
 Continue from this tree. Content commit ddc727f follows fever commit fe68e04 and restored handoff 6e52650 on 54985fc. The older queue and counts below are historical. Use git log for the latest documentation commit.
 
 | Topic ID | Passages | Mapped fields out of 310 |
