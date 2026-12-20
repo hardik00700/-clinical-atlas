@@ -52,7 +52,7 @@ async function test(browser,url,isDesktop){
  assert(await p.locator('.practiceCases7 a').count()>=2)
  await p.locator('.switch7 button').nth(0).click()
  assert(await p.locator('.practiceCases7').isHidden())
- for(const id of [5,4,2,3,0,1,135]){
+ for(const id of [5,4,2,3,0,1,135,131,133,134]){
   await p.evaluate(id=>go(id),id)
   assert((await p.locator('.chapter6').innerText()).includes('India'))
   await p.locator('.coverage7 > summary').click()

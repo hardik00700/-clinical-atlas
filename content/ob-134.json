@@ -1,0 +1,528 @@
+{
+  "id": 134,
+  "title": "Hysterectomy in India • benign gynaecological indications",
+  "related": [
+    501,
+    132,
+    133,
+    135,
+    608,
+    629,
+    1222,
+    1223
+  ],
+  "refs": {
+    "gynin134": [
+      "ICMR • Benign hysterectomy, Dec 2025",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf"
+    ],
+    "gyntypes": [
+      "NHS • Hysterectomy procedures",
+      "https://www.nhs.uk/tests-and-treatments/hysterectomy/what-happens/"
+    ],
+    "gynng": [
+      "NICE NG88 • Heavy menstrual bleeding",
+      "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations"
+    ],
+    "gynroute2": [
+      "ACOG Committee Opinion 701 • route selection",
+      "https://pubmed.ncbi.nlm.nih.gov/28538495/"
+    ],
+    "gynvte2": [
+      "NICE NG89 • Abdominal surgery and VTE",
+      "https://www.nice.org.uk/guidance/ng89/chapter/Recommendations"
+    ],
+    "gynhe": [
+      "DailyMed • Enoxaparin sodium injection",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45a66675-b159-42b8-9f18-ff80f28e1503"
+    ],
+    "gynrc": [
+      "RCOG • Recovery after abdominal hysterectomy",
+      "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/abdominal-hysterectomy-recovering-well/"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Define the operation and goal",
+      "text": "Hysterectomy removes the uterus and permanently ends the ability to carry a pregnancy. For benign disease ICMR asks whether childbearing is complete and whether surgery will improve quality of life. Emergency obstetric haemorrhage and suspected malignancy require different decision pathways.",
+      "sources": [
+        "gynin134",
+        "gyntypes"
+      ],
+      "fields": [
+        "1.Definition",
+        "13.Indications",
+        "13.Expected outcomes"
+      ],
+      "group": 1,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "heading": "Extent and route answer different questions",
+      "text": "Total hysterectomy removes uterus and cervix. Subtotal hysterectomy leaves the cervix. Salpingectomy removes a tube and oophorectomy removes an ovary. Vaginal, laparoscopic and abdominal describe access. The word total alone does not imply removal of both ovaries.",
+      "sources": [
+        "gyntypes"
+      ],
+      "fields": [
+        "1.Classification",
+        "2.Relevant anatomy",
+        "13.Surgical options"
+      ],
+      "group": 1,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Why ovarian conservation matters",
+      "text": "Removal of the uterus ends uterine menstruation. Retained functioning ovaries can continue producing hormones. Bilateral removal of functioning ovaries before natural menopause causes surgical menopause. Discuss endocrine effects and fertility separately before consent.",
+      "sources": [
+        "gynin134",
+        "gyntypes"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "16.Obstetrics and Gynaecology",
+        "13.Expected outcomes"
+      ],
+      "group": 2,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Anatomy behind the risk discussion",
+      "text": "The bladder, ureters and bowel are potential sites of injury during pelvic surgery. Discuss organ injury explicitly. After surgery, interpret new urinary symptoms or increasing abdominal pain in light of the operative findings and any difficulty encountered.",
+      "sources": [
+        "gynin134"
+      ],
+      "fields": [
+        "2.Relevant anatomy",
+        "12.Surgical complications",
+        "16.Anatomy"
+      ],
+      "group": 2,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Which symptoms support referral?",
+      "text": "Document bleeding severe enough to cause anaemia, bulk symptoms, pressure on the urinary tract, prolapse or disabling symptoms despite appropriate conservative management. Establish the diagnosis responsible for the disability. The presence of a fibroid alone does not explain every pelvic symptom.",
+      "sources": [
+        "gynin134",
+        "gynng"
+      ],
+      "fields": [
+        "3.Chief complaints",
+        "13.Indications"
+      ],
+      "group": 3,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Elicit the decision history",
+      "text": "Record prior medical and uterine-preserving treatments, response and adverse effects. Ask what benefit the patient expects and whether future pregnancy or uterine preservation matters. Distinguish informed preference from an assumption based on age or parity.",
+      "sources": [
+        "gynin134",
+        "gynng"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "13.Preoperative evaluation"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Assess feasibility",
+      "text": "Assess uterine size, mobility and accessibility, vaginal access and prolapse. Review suspected extrauterine disease and the need for additional procedures. These findings influence operative access. They do not by themselves establish a reason for hysterectomy.",
+      "sources": [
+        "gynroute2",
+        "gynin134"
+      ],
+      "fields": [
+        "4.Systemic examination",
+        "13.Preoperative evaluation"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Prepare for blood loss and anaesthesia",
+      "text": "ICMR lists complete blood count, grouping and crossmatch, glycaemic assessment, renal and liver testing, urine assessment and pre-anaesthetic review. Identify anaemia and organ impairment early. Tailor further cardiopulmonary testing to the patient, procedure and local anaesthetic pathway.",
+      "sources": [
+        "gynin134"
+      ],
+      "fields": [
+        "5.Laboratory investigations",
+        "13.Anesthesia considerations",
+        "13.Preoperative evaluation"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "When the indication is weak",
+      "text": "ICMR warns against hysterectomy solely for white discharge, cervicitis, nonspecific pelvic pain or minor prolapse. Investigate the actual complaint. For isolated heavy bleeding, review appropriate investigation and conservative options. An irreversible procedure should address an established target.",
+      "sources": [
+        "gynin134",
+        "gynng"
+      ],
+      "fields": [
+        "6.Diagnostic pitfalls",
+        "13.Contraindications"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Do not assume a benign cause",
+      "text": "Persistent irregular bleeding or treatment failure may warrant endometrial assessment. Review available histology before scheduling benign surgery. Atypical hyperplasia or suspected cancer requires specialist planning because the operative intent and required assessment may change.",
+      "sources": [
+        "gynin134",
+        "gynng"
+      ],
+      "fields": [
+        "5.Histopathology",
+        "6.Dangerous differential diagnoses"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Choose among alternatives",
+      "text": "For heavy menstrual bleeding discuss suitable medical options, hysteroscopic treatment of accessible lesions and uterine-preserving interventions. For fibroids, consider the symptom burden, anatomy, prior response and preference. Revisit the decision if conservative care fails or major complications develop.",
+      "sources": [
+        "gynin134",
+        "gynng"
+      ],
+      "fields": [
+        "8.Conservative management",
+        "8.Treatment escalation",
+        "13.Indications"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Select access by feasibility",
+      "text": "ACOG favours vaginal hysterectomy among feasible minimally invasive approaches. Laparoscopy is an alternative when vaginal access is unsuitable. Open abdominal surgery remains appropriate in selected cases. Consider uterine access, disease outside the uterus, other planned procedures, expertise and informed preference.",
+      "sources": [
+        "gynin134",
+        "gynroute2"
+      ],
+      "fields": [
+        "13.Surgical options",
+        "13.Procedural principles"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Tubes and ovaries require separate consent",
+      "text": "The ICMR benign workflow favours preserving healthy premenopausal ovaries unless removal is specifically indicated. It recommends accompanying bilateral salpingectomy in this setting to reduce subsequent ovarian malignancy risk. Discuss feasibility and consent. Removing the tubes does not remove the ovaries or eliminate all cancer risk.",
+      "sources": [
+        "gynin134",
+        "gyntypes"
+      ],
+      "fields": [
+        "13.Indications",
+        "14.Primary prevention",
+        "16.Obstetrics and Gynaecology"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Thromboprophylaxis after abdominal surgery",
+      "text": "Assess venous thromboembolism and bleeding risk together. NICE recommends adding pharmacological prophylaxis for at least seven days after abdominal surgery when VTE risk exceeds bleeding risk. A low molecular weight heparin such as enoxaparin is one option. Confirm eligibility, weight, renal function and anaesthetic timing locally.",
+      "sources": [
+        "gynvte2",
+        "gynhe"
+      ],
+      "fields": [
+        "9.Drug class",
+        "9.Indications",
+        "9.Duration of treatment",
+        "14.Chemoprophylaxis"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Before anticoagulant prophylaxis",
+      "text": "Review ongoing bleeding, haemostasis, platelet count, prior heparin reactions and the neuraxial plan. Active major bleeding contraindicates enoxaparin. Monitor for new bleeding and changes in counts. Reassess the balance of harms whenever the clinical picture changes.",
+      "sources": [
+        "gynhe"
+      ],
+      "fields": [
+        "9.Withholding criteria",
+        "9.Monitoring parameters",
+        "12.Iatrogenic complications"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Antiplatelet therapy and neuraxial procedures",
+      "text": "Platelet inhibitors can increase haemorrhage risk with enoxaparin. Reconcile all agents and coordinate epidural catheter placement or removal with anaesthesia. Record the last anticoagulant dose and the next planned dose. Do not assume a standard interval is safe for every regimen.",
+      "sources": [
+        "gynhe"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "4.Drug history",
+        "13.Anesthesia considerations"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Renal impairment alters planning",
+      "text": "At creatinine clearance below 30 mL/min enoxaparin clearance is reduced. Check the appropriate renal regimen and procedural timing with pharmacy and anaesthesia. Neuraxial precautions may need longer intervals. A prophylactic schedule and a therapeutic schedule cannot be interchanged.",
+      "sources": [
+        "gynhe"
+      ],
+      "fields": [
+        "10.Renal impairment",
+        "9.Renal dose adjustment",
+        "10.Perioperative patients"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Second opinion in India",
+      "text": "The December 2025 ICMR workflow calls for a qualified gynaecologist’s second opinion for women younger than 40 years and/or with low parity. Document the indication, alternatives and second opinion. This is a statement about the cited workflow and does not replace individual informed consent.",
+      "sources": [
+        "gynin134"
+      ],
+      "fields": [
+        "13.Preoperative evaluation",
+        "11.Clinical documentation",
+        "18.Indian guidelines"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Early recovery on the ward",
+      "text": "Review bleeding, pain control, urine passage, wound condition and mobility. Assist early mobilisation as clinically appropriate. Ensure the VTE plan is understood and reassess if bleeding develops. Confirm the patient knows how to obtain urgent review after discharge.",
+      "sources": [
+        "gynrc",
+        "gynvte2"
+      ],
+      "fields": [
+        "13.Postoperative management",
+        "11.Ward management",
+        "12.Prevention"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Recognise dangerous deterioration",
+      "text": "Urgently assess heavy or offensive bleeding, fever or worsening abdominal pain, especially with vomiting. A hot swollen painful leg raises concern for DVT. New chest pain, breathlessness or coughing blood warrants emergency assessment for pulmonary embolism.",
+      "sources": [
+        "gynrc",
+        "gynin134"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria",
+        "3.Red flags"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Neurological symptoms after neuraxial care",
+      "text": "After neuraxial intervention with anticoagulant exposure, new midline back pain, lower-limb weakness or sensory loss, or bladder or bowel dysfunction may indicate spinal haematoma. Seek immediate anaesthetic and specialist assessment. Delay can leave permanent injury.",
+      "sources": [
+        "gynhe"
+      ],
+      "fields": [
+        "12.Life-threatening complications",
+        "12.Early recognition",
+        "16.Anesthesiology"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Distinguish expected recovery from harm",
+      "text": "Light vaginal bleeding can occur for one to two weeks after abdominal hysterectomy. Increasing loss, foul discharge or systemic illness changes the assessment. Consider infection, bleeding and visceral injury. A later abdominal wall bulge may indicate an incisional hernia.",
+      "sources": [
+        "gynin134",
+        "gynrc"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Surgical complications",
+        "13.Postoperative complications"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Discuss expected benefit honestly",
+      "text": "Removal of the uterus prevents future uterine bleeding from that organ. It does not guarantee resolution of unexplained pain. If the cervix remains, discuss possible residual bleeding and continuing cervical screening under applicable guidance. Review prior cervical pathology separately.",
+      "sources": [
+        "gynin134",
+        "gyntypes"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "13.Expected outcomes",
+        "14.Patient education"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Discharge and pathology review",
+      "text": "Give written operative details including the route and structures removed. Assign a clinician to review histopathology and communicate unexpected findings. Review bleeding, wound symptoms, bladder function and recovery. Reassess menopausal symptoms and the individual need for hormone therapy.",
+      "sources": [
+        "gynin134",
+        "gynrc"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Return precautions",
+        "11.Follow-up instructions"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Returning to activity",
+      "text": "Encourage gradual walking during uncomplicated recovery. ICMR advises avoiding heavy lifting and sexual intercourse for eight weeks in this workflow. Give procedure-specific instructions reflecting healing and complications. Clarify when restrictions will be reviewed and which symptoms require earlier contact.",
+      "sources": [
+        "gynin134",
+        "gynrc"
+      ],
+      "fields": [
+        "14.Rehabilitation",
+        "14.Patient education",
+        "12.Prevention"
+      ],
+      "group": 12,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Original MCQ • understand the consent",
+      "text": "A premenopausal woman is scheduled for total hysterectomy with bilateral salpingectomy and ovarian conservation. Choose A immediate surgical menopause is inevitable, B the cervix and tubes are removed while ovaries remain, or C the cervix remains. Answer B. Total defines cervical removal and salpingectomy concerns the tubes.",
+      "sources": [
+        "gynin134",
+        "gyntypes"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Integrated questions",
+        "15.Practice MCQs"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Original MCQ • postoperative breathlessness",
+      "text": "A patient with a new swollen calf develops sudden breathlessness after discharge. Choose A routine follow-up, B emergency evaluation for pulmonary embolism, or C exercise alone. Answer B. The paired leg and respiratory symptoms suggest venous thromboembolism. Prior prophylaxis cannot exclude it.",
+      "sources": [
+        "gynrc"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "Boundaries of this chapter",
+      "text": "ICMR supplies Indian selection and counselling guidance. ACOG addresses operative access and NICE addresses VTE prevention. Recovery details from RCOG concern abdominal surgery. Do not automatically apply elective benign pathways to cancer surgery or emergency obstetric hysterectomy.",
+      "sources": [
+        "gynin134",
+        "gynroute2",
+        "gynvte2"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Clinical limitations",
+        "18.Indian guidelines"
+      ],
+      "group": 14,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Choose the related chapter",
+      "text": "For an elective indication compare Heavy menstrual bleeding, Fibroids and polyps or Uterine prolapse. Review Anaemia during preoperative preparation. After new respiratory symptoms use the Pulmonary embolism pathway. Emergency surgery for uncontrolled obstetric bleeding belongs in Postpartum haemorrhage.",
+      "sources": [
+        "gynin134",
+        "gynng",
+        "gynrc"
+      ],
+      "fields": [
+        "17.Relevant procedures",
+        "17.Related diseases",
+        "17.Emergency conditions"
+      ],
+      "group": 15,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

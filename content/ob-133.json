@@ -1,0 +1,492 @@
+{
+  "id": 133,
+  "title": "Heavy menstrual bleeding in India • assessment and treatment",
+  "related": [
+    501,
+    131,
+    132,
+    134,
+    629,
+    630,
+    1222
+  ],
+  "refs": {
+    "gynin133": [
+      "ICMR • Heavy menstrual bleeding, Dec 2025",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf"
+    ],
+    "gynng": [
+      "NICE NG88 • Heavy menstrual bleeding",
+      "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations"
+    ],
+    "gyntx": [
+      "DailyMed • Oral tranexamic acid for cyclic bleeding",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40e3e10f-a787-42f2-a2c0-0ce2cb1ab916"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "What makes bleeding heavy?",
+      "text": "Heavy menstrual bleeding (HMB) disrupts physical, emotional, social or material quality of life. Ask what normal activities the patient misses. ICMR lists ICD-11 GA20. A numerical estimate of menstrual volume is not required to take disabling symptoms seriously.",
+      "sources": [
+        "gynin133",
+        "gynng"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Synonyms",
+        "1.ICD classification"
+      ],
+      "group": 1,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "heading": "Organise causes before choosing treatment",
+      "text": "Separate structural lesions such as fibroids, polyps and adenomyosis from bleeding without an obvious structural cause. In the latter group consider ovulatory disturbance, coagulation disorders and medication effects. Pregnancy-related bleeding and bleeding after menopause need separate assessment.",
+      "sources": [
+        "gynin133",
+        "gynng"
+      ],
+      "fields": [
+        "1.Classification",
+        "1.Etiology",
+        "6.Common differential diagnoses"
+      ],
+      "group": 1,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Location matters more than a single diameter",
+      "text": "A submucosal fibroid projects into the cavity. An intramural lesion lies within the muscle and may or may not distort the cavity. This distinction affects whether hysteroscopic removal is feasible and whether an intrauterine system is appropriate. Ask the sonographer to describe location and distortion.",
+      "sources": [
+        "gynin133",
+        "gynng"
+      ],
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Pathophysiology",
+        "16.Anatomy"
+      ],
+      "group": 2,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Clot formation versus clot breakdown",
+      "text": "Tranexamic acid limits fibrinolysis by interfering with plasminogen binding to fibrin. It helps preserve formed clot during menstruation. This mechanism explains why bleeding can improve without removal of a polyp or correction of an abnormal cycle pattern.",
+      "sources": [
+        "gyntx"
+      ],
+      "fields": [
+        "9.Mechanism of action",
+        "9.Drug class",
+        "16.Pharmacology"
+      ],
+      "group": 2,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Separate volume from timing",
+      "text": "Ask about flooding, clots, night changes, missed school or work and fatigue. Then ask whether bleeding occurs between periods, after intercourse or after prolonged gaps. Persistent intermenstrual bleeding changes the investigation even when the heaviest days occur during menstruation.",
+      "sources": [
+        "gynin133",
+        "gynng"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Red flags",
+        "3.Chief complaints"
+      ],
+      "group": 3,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Build the timeline",
+      "text": "Establish age at onset, whether heavy bleeding began at menarche, cycle pattern, contraception and past treatment response. Ask about easy bruising, dental or operative bleeding and affected relatives. Review anticoagulants and other medicines before attributing bleeding to a structural lesion.",
+      "sources": [
+        "gynin133",
+        "gynng"
+      ],
+      "fields": [
+        "4.Family history",
+        "4.Drug history",
+        "4.History of presenting illness"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Examine for instability and a pelvic cause",
+      "text": "Check pulse, pressure, pallor and general condition. With consent, tailor speculum and pelvic assessment to symptoms and the clinical setting. A palpable mass, bulky tender uterus or cervical abnormality changes the next step. Examine before fitting an intrauterine system.",
+      "sources": [
+        "gynin133",
+        "gynng"
+      ],
+      "fields": [
+        "4.General physical examination",
+        "4.Systemic examination",
+        "4.Vital signs"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "First tests",
+      "text": "Exclude pregnancy with appropriate consent in reproductive-age patients. Obtain a full blood count alongside treatment. Use haemoglobin to assess the consequence of bleeding and the platelet count to identify an additional clue. New acute loss still requires clinical assessment even when the first haemoglobin is reassuring.",
+      "sources": [
+        "gynin133",
+        "gynng"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.Laboratory investigations",
+        "10.Pregnancy"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "When to investigate haemostasis",
+      "text": "HMB since menarche plus a personal or family bleeding history warrants consideration of a coagulation disorder such as von Willebrand disease. Discuss appropriate testing with haematology. NICE advises against routine thyroid testing in isolated HMB without other features of thyroid disease.",
+      "sources": [
+        "gynng"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Investigations to avoid",
+        "4.Family history"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Choose the investigation that sees the target",
+      "text": "Suspected cavity disease favours outpatient hysteroscopy. A palpable uterus, suspected mass or inconclusive examination favours pelvic ultrasound. Significant dysmenorrhoea or a bulky tender uterus raises adenomyosis and favours transvaginal ultrasound if suitable and acceptable. Explain limitations of alternatives.",
+      "sources": [
+        "gynng"
+      ],
+      "fields": [
+        "5.Imaging",
+        "6.Clinical differentiation",
+        "16.Radiology"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Who needs tissue assessment?",
+      "text": "Consider endometrial disease with persistent irregular or intermenstrual bleeding, infrequent heavy cycles with obesity or PCOS, or treatment failure. NICE advises considering biopsy during hysteroscopy for higher-risk patients. A premenopausal thickness measurement alone cannot settle every clinical question.",
+      "sources": [
+        "gynng",
+        "gynin133"
+      ],
+      "fields": [
+        "5.Histopathology",
+        "6.Diagnostic pitfalls",
+        "7.Risk stratification"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Stable symptoms and a suitable cavity",
+      "text": "Ask about desire for pregnancy, contraception and uterine preservation. NICE favours a levonorgestrel-releasing intrauterine system (LNG-IUS) for no identified pathology, suspected or diagnosed adenomyosis or fibroids under 3 cm without cavity distortion, provided the patient accepts it and is eligible.",
+      "sources": [
+        "gynng",
+        "gynin133"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "8.Goals of treatment",
+        "9.Indications"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "When an intrauterine system is declined",
+      "text": "Discuss nonhormonal options such as tranexamic acid or NSAIDs and hormonal options such as combined hormonal contraception or cyclical oral progestogens. Select according to contraindications and fertility goals. Separate alternatives on a list are not automatically safe in combination.",
+      "sources": [
+        "gynng",
+        "gynin133"
+      ],
+      "fields": [
+        "8.Second-line treatment",
+        "9.Alternative drugs",
+        "8.Treatment escalation"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "When a lesion changes treatment",
+      "text": "Consider hysteroscopic removal of a submucosal fibroid. Fibroids of 3 cm or more warrant specialist discussion of number, location, size and symptoms. Options include myomectomy, uterine artery embolisation and hysterectomy. Discuss effects on fertility before choosing an intervention.",
+      "sources": [
+        "gynng",
+        "gynin133"
+      ],
+      "fields": [
+        "13.Surgical options",
+        "8.Surgical management",
+        "13.Indications"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Cyclic oral tranexamic acid • US label example",
+      "text": "For eligible patients with normal renal function, the cited US 650 mg tablet label specifies 1,300 mg orally three times daily during menstruation, for at most five days per cycle. Two tablets per dose give 3,900 mg/day. Exclude relevant endometrial pathology first. Verify the dispensed strength and local indication.",
+      "sources": [
+        "gyntx"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Maximum dose",
+        "9.Duration of treatment"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Thrombosis history changes the choice",
+      "text": "The cited US oral label contraindicates active thromboembolic disease, previous thrombosis or an intrinsic thrombotic risk, and hypersensitivity to tranexamic acid. Ask explicitly about previous venous or arterial events, including retinal occlusion. Check for contraindications before starting each new course.",
+      "sources": [
+        "gyntx"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Withholding criteria"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Do not combine options by default",
+      "text": "The cited oral tranexamic acid label contraindicates concomitant combined hormonal contraception because of thrombotic risk. Ask about the pill, patch or ring and verify the formulation. If combined hormonal contraception is already used, seek a different appropriate strategy with the treating clinician.",
+      "sources": [
+        "gyntx",
+        "gynng"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "4.Drug history"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Renal adjustment for that oral product",
+      "text": "Use serum creatinine in mg/dL for this specific label. Above 1.4 through 2.8 use 1,300 mg twice daily. Above 2.8 through 5.7 use 1,300 mg once daily. Above 5.7 use 650 mg once daily. The five-day limit remains. These are not IV or postpartum dosing bands.",
+      "sources": [
+        "gyntx"
+      ],
+      "fields": [
+        "9.Renal dose adjustment",
+        "10.Renal impairment",
+        "9.Frequency"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Age and risk change the investigation",
+      "text": "In adolescents, ask about a bleeding history since the first period and the impact on school. In adults, obesity, diabetes or anovulatory patterns increase concern for endometrial pathology. Postmenopausal bleeding should never be classified as an unusually heavy period.",
+      "sources": [
+        "gynin133",
+        "gynng"
+      ],
+      "fields": [
+        "10.Pediatric patients",
+        "10.Obesity",
+        "10.Diabetes mellitus"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Acute bleeding at first contact",
+      "text": "ICMR calls for higher-centre referral with acute ongoing loss or haemoglobin below 7 g/dL. Assess haemodynamic status, initiate local emergency stabilisation, arrange access to blood support and communicate pregnancy status. Ongoing loss is an independent trigger. Do not wait for haemoglobin to fall.",
+      "sources": [
+        "gynin133"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria",
+        "11.Immediate interventions"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Anaemia is an outcome to treat",
+      "text": "Ask about reduced exercise tolerance, weakness and impact on daily activity. Evaluate anaemia and arrange treatment alongside control of the bleeding. If haemoglobin fails to recover, reassess continued loss and the diagnosis. Symptomatic improvement alone does not establish haematological recovery.",
+      "sources": [
+        "gynin133",
+        "gynng"
+      ],
+      "fields": [
+        "12.Chronic complications",
+        "12.Early recognition",
+        "14.Morbidity"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Measure the benefit the patient wanted",
+      "text": "Record changes in flooding, night waking, days off work, pain and tolerance of treatment. Improvement in one measure may coexist with continuing disability. Revisit the diagnosis and treatment choice if the original goal is unmet.",
+      "sources": [
+        "gynng"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Monitoring targets",
+        "8.Treatment endpoints"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Counsel before LNG-IUS placement",
+      "text": "Irregular bleeding can occur in the first cycles and may last beyond six months. NICE advises allowing at least six cycles to assess benefit when clinically appropriate. New severe symptoms, suspected pregnancy or deterioration warrant earlier evaluation.",
+      "sources": [
+        "gynng"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "9.Patient counselling"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Protect future reproductive choices",
+      "text": "Discuss the effect of ablation and hysterectomy on fertility before referral. Pregnancy should be avoided after endometrial ablation. Discuss effective contraception because ablation itself is not reliable contraception. Document whether preserving the ability to carry a pregnancy is a priority.",
+      "sources": [
+        "gynng"
+      ],
+      "fields": [
+        "14.Patient education",
+        "13.Contraindications"
+      ],
+      "group": 12,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original MCQ • bleeding since menarche",
+      "text": "A teenager has heavy periods from menarche, recurrent epistaxis and an affected sibling. Choose A assess for a coagulation disorder, B routine curettage, or C thyroid testing alone. Answer A. The chronology and family history suggest a systemic bleeding tendency. A normal pelvic scan cannot exclude it.",
+      "sources": [
+        "gynng"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Integrated questions"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Original MCQ • the boundary value",
+      "text": "For the cited US oral product, an otherwise eligible adult has stable creatinine 2.8 mg/dL. Choose A 1,300 mg three times daily, B 1,300 mg twice daily, or C 650 mg once daily. Answer B. The first reduced band includes 2.8. Check units and indication before applying this table.",
+      "sources": [
+        "gyntx"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "Do not merge the protocols",
+      "text": "ICMR describes referral by facility level and an acute bleeding pathway. NICE addresses outpatient investigation and treatment selection. The US tablet schedule is a product-specific example for cyclic HMB. It must not be added to the Indian acute regimen or used as an emergency prescription.",
+      "sources": [
+        "gynin133",
+        "gynng",
+        "gyntx"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Indian guidelines",
+        "18.Clinical limitations"
+      ],
+      "group": 14,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Follow the clinical branch",
+      "text": "Use Anaemia for consequences of chronic loss and Fibroids and polyps for structural disease. Pain may also warrant Endometriosis review. Review D&C for sampling limits and Hysterectomy for irreversible treatment decisions. Suspicious tissue findings require specialist assessment.",
+      "sources": [
+        "gynng",
+        "gynin133"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Relevant investigations",
+        "17.Relevant procedures"
+      ],
+      "group": 15,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

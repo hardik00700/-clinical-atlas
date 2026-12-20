@@ -19,7 +19,10 @@
     126,
     127,
     130,
+    131,
     132,
+    133,
+    134,
     135,
     138,
     139,
@@ -52,22 +55,22 @@
     6
   ],
   "summary": {
-    "allReadingSections": 22,
+    "allReadingSections": 25,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 2880,
+    "linkedItems": 3081,
     "topics": 565,
-    "expanded": 67,
-    "short": 498,
+    "expanded": 70,
+    "short": 495,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1194,
+    "referenceSyntaxChecks": 1206,
     "errors": 0,
     "warnings": 344,
-    "missingSections": 4634
+    "missingSections": 4607
   },
   "errors": [],
   "warnings": [
@@ -7245,83 +7248,318 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Synonyms": [
+            0
+          ],
+          "13.Indications": [
+            0,
+            6
+          ],
+          "1.Classification": [
+            1
+          ],
+          "13.Surgical options": [
+            1
+          ],
+          "2.Relevant anatomy": [
+            2
+          ],
+          "16.Anatomy": [
+            2
+          ],
+          "6.Diagnostic pitfalls": [
+            2,
+            7
+          ],
+          "3.Chief complaints": [
+            3
+          ],
+          "3.Red flags": [
+            3
+          ],
+          "4.History of presenting illness": [
+            4
+          ],
+          "4.Past medical history": [
+            4
+          ],
+          "10.Pregnancy": [
+            4,
+            14
+          ],
+          "4.Systemic examination": [
+            5
+          ],
+          "13.Preoperative evaluation": [
+            5,
+            8
+          ],
+          "5.Diagnostic approach": [
+            6
+          ],
+          "5.Histopathology": [
+            6,
+            20
+          ],
+          "6.Common differential diagnoses": [
+            7
+          ],
+          "11.Clinical documentation": [
+            8
+          ],
+          "13.Procedural principles": [
+            9
+          ],
+          "12.Prevention": [
+            9,
+            21
+          ],
+          "9.Generic name": [
+            10
+          ],
+          "9.Drug class": [
+            10
+          ],
+          "13.Anesthesia considerations": [
+            10
+          ],
+          "9.Drug interactions": [
+            11
+          ],
+          "9.Monitoring parameters": [
+            11
+          ],
+          "16.Anesthesiology": [
+            11
+          ],
+          "13.Contraindications": [
+            12
+          ],
+          "9.Indications": [
+            12
+          ],
+          "10.Perioperative patients": [
+            13
+          ],
+          "9.Withholding criteria": [
+            13
+          ],
+          "18.International guidelines": [
+            14
+          ],
+          "18.Outdated practices": [
+            14
+          ],
+          "11.Referral criteria": [
+            15
+          ],
+          "11.Immediate interventions": [
+            15
+          ],
+          "11.Emergency recognition": [
+            15
+          ],
+          "11.Discharge criteria": [
+            16
+          ],
+          "11.Monitoring frequency": [
+            16
+          ],
+          "13.Postoperative management": [
+            16
+          ],
+          "12.Acute complications": [
+            17
+          ],
+          "12.Surgical complications": [
+            17
+          ],
+          "12.Early recognition": [
+            17
+          ],
+          "12.Long-term sequelae": [
+            18
+          ],
+          "12.Chronic complications": [
+            18
+          ],
+          "13.Expected outcomes": [
+            19
+          ],
+          "14.Monitoring targets": [
+            19
+          ],
+          "14.Follow-up schedule": [
+            20
+          ],
+          "14.Return precautions": [
+            20
+          ],
+          "14.Patient education": [
+            21
+          ],
+          "15.Clinical case scenarios": [
+            22,
+            23
+          ],
+          "15.Practice MCQs": [
+            22,
+            23
+          ],
+          "15.Common examination traps": [
+            22
+          ],
+          "15.High-yield facts": [
+            23
+          ],
+          "18.Indian guidelines": [
+            24
+          ],
+          "18.Guideline comparison": [
+            24
+          ],
+          "18.Clinical limitations": [
+            24
+          ],
+          "17.Related diseases": [
+            25
+          ],
+          "17.Relevant procedures": [
+            25
+          ],
+          "17.Differential diagnoses": [
+            25
+          ]
+        },
+        "unmapped": 251
       },
       "id": 131,
       "name": "Dilatation & Curettage(D&C)",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "What is the clinical question?",
+            "Separate the procedures"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Presentations that need different pathways",
+            "Examination changes the plan",
+            "Before an elective referral"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why the sample may be unrepresentative",
+            "Why no universal local dose is given"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Observation is an active assessment",
+            "Select a method by lesion pattern"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "A benign report with continuing bleeding",
+            "Original MCQ • persistent spotting",
+            "Where to go next"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Consent before scheduling",
+            "Safety checks in a trained facility",
+            "Pregnancy changes the method",
+            "Suspected perforation",
+            "Observation is an active assessment",
+            "Original MCQ • method selection"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Analgesia and anaesthesia choices"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Infection and elective instrumentation"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why no universal local dose is given"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Add up local anaesthetic exposure"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Delayed consequences",
+            "Cramping versus injury"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Define success before the procedure"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Close the pathology loop",
+            "Prevent avoidable harm"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Read each recommendation in context",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
@@ -7940,163 +8178,725 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Synonyms": [
+            0
+          ],
+          "1.ICD classification": [
+            0
+          ],
+          "1.Classification": [
+            1
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "6.Common differential diagnoses": [
+            1
+          ],
+          "2.Relevant anatomy": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "16.Anatomy": [
+            2
+          ],
+          "9.Mechanism of action": [
+            3
+          ],
+          "9.Drug class": [
+            3
+          ],
+          "16.Pharmacology": [
+            3
+          ],
+          "3.Symptoms": [
+            4
+          ],
+          "3.Red flags": [
+            4
+          ],
+          "3.Chief complaints": [
+            4
+          ],
+          "4.Family history": [
+            5,
+            8
+          ],
+          "4.Drug history": [
+            5,
+            16
+          ],
+          "4.History of presenting illness": [
+            5
+          ],
+          "4.General physical examination": [
+            6
+          ],
+          "4.Systemic examination": [
+            6
+          ],
+          "4.Vital signs": [
+            6
+          ],
+          "5.Initial investigation": [
+            7
+          ],
+          "5.Laboratory investigations": [
+            7
+          ],
+          "10.Pregnancy": [
+            7
+          ],
+          "5.Diagnostic approach": [
+            8
+          ],
+          "5.Investigations to avoid": [
+            8
+          ],
+          "5.Imaging": [
+            9
+          ],
+          "6.Clinical differentiation": [
+            9
+          ],
+          "16.Radiology": [
+            9
+          ],
+          "5.Histopathology": [
+            10
+          ],
+          "6.Diagnostic pitfalls": [
+            10
+          ],
+          "7.Risk stratification": [
+            10
+          ],
+          "8.First-line treatment": [
+            11
+          ],
+          "8.Goals of treatment": [
+            11
+          ],
+          "9.Indications": [
+            11
+          ],
+          "8.Second-line treatment": [
+            12
+          ],
+          "9.Alternative drugs": [
+            12
+          ],
+          "8.Treatment escalation": [
+            12
+          ],
+          "13.Surgical options": [
+            13
+          ],
+          "8.Surgical management": [
+            13
+          ],
+          "13.Indications": [
+            13
+          ],
+          "9.Adult dosage": [
+            14
+          ],
+          "9.Route of administration": [
+            14
+          ],
+          "9.Frequency": [
+            14,
+            17
+          ],
+          "9.Maximum dose": [
+            14
+          ],
+          "9.Duration of treatment": [
+            14
+          ],
+          "9.Contraindications": [
+            15
+          ],
+          "9.Withholding criteria": [
+            15
+          ],
+          "9.Drug interactions": [
+            16
+          ],
+          "9.Renal dose adjustment": [
+            17
+          ],
+          "10.Renal impairment": [
+            17
+          ],
+          "10.Pediatric patients": [
+            18
+          ],
+          "10.Obesity": [
+            18
+          ],
+          "10.Diabetes mellitus": [
+            18
+          ],
+          "11.Emergency recognition": [
+            19
+          ],
+          "11.Referral criteria": [
+            19
+          ],
+          "11.Immediate interventions": [
+            19
+          ],
+          "12.Chronic complications": [
+            20
+          ],
+          "12.Early recognition": [
+            20
+          ],
+          "14.Morbidity": [
+            20
+          ],
+          "14.Prognosis": [
+            21
+          ],
+          "14.Monitoring targets": [
+            21
+          ],
+          "8.Treatment endpoints": [
+            21
+          ],
+          "14.Follow-up schedule": [
+            22
+          ],
+          "9.Patient counselling": [
+            22
+          ],
+          "14.Patient education": [
+            23
+          ],
+          "13.Contraindications": [
+            23
+          ],
+          "15.Clinical case scenarios": [
+            24,
+            25
+          ],
+          "15.Practice MCQs": [
+            24,
+            25
+          ],
+          "15.Integrated questions": [
+            24
+          ],
+          "15.Common examination traps": [
+            25
+          ],
+          "18.Guideline comparison": [
+            26
+          ],
+          "18.Indian guidelines": [
+            26
+          ],
+          "18.Clinical limitations": [
+            26
+          ],
+          "17.Related diseases": [
+            27
+          ],
+          "17.Relevant investigations": [
+            27
+          ],
+          "17.Relevant procedures": [
+            27
+          ]
+        },
+        "unmapped": 233
       },
       "id": 133,
       "name": "Heavy menstrual bleeding",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Original MCQ • the boundary value",
+            "What makes bleeding heavy?",
+            "Organise causes before choosing treatment"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Thrombosis history changes the choice",
+            "Acute bleeding at first contact",
+            "Separate volume from timing",
+            "Build the timeline",
+            "Examine for instability and a pelvic cause"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Location matters more than a single diameter",
+            "Clot formation versus clot breakdown"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "First tests",
+            "When to investigate haemostasis",
+            "Choose the investigation that sees the target",
+            "Who needs tissue assessment?",
+            "Age and risk change the investigation",
+            "Original MCQ • bleeding since menarche"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Who needs tissue assessment?",
+            "Follow the clinical branch"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Organise causes before choosing treatment",
+            "Examine for instability and a pelvic cause",
+            "When a lesion changes treatment",
+            "Stable symptoms and a suitable cavity",
+            "When an intrauterine system is declined",
+            "Acute bleeding at first contact"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Cyclic oral tranexamic acid • US label example",
+            "Original MCQ • the boundary value"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Thrombosis history changes the choice"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Renal adjustment for that oral product"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Do not combine options by default"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Anaemia is an outcome to treat"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Measure the benefit the patient wanted"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Counsel before LNG-IUS placement",
+            "Protect future reproductive choices"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Do not merge the protocols",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "13.Indications": [
+            0,
+            4,
+            10,
+            12
+          ],
+          "13.Expected outcomes": [
+            0,
+            2,
+            22
+          ],
+          "1.Classification": [
+            1
+          ],
+          "2.Relevant anatomy": [
+            1,
+            3
+          ],
+          "13.Surgical options": [
+            1,
+            11
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "16.Obstetrics and Gynaecology": [
+            2,
+            12
+          ],
+          "12.Surgical complications": [
+            3,
+            21
+          ],
+          "16.Anatomy": [
+            3
+          ],
+          "3.Chief complaints": [
+            4
+          ],
+          "4.History of presenting illness": [
+            5
+          ],
+          "4.Past medical history": [
+            5
+          ],
+          "13.Preoperative evaluation": [
+            5,
+            6,
+            7,
+            17
+          ],
+          "4.Systemic examination": [
+            6
+          ],
+          "5.Laboratory investigations": [
+            7
+          ],
+          "13.Anesthesia considerations": [
+            7,
+            15
+          ],
+          "6.Diagnostic pitfalls": [
+            8
+          ],
+          "13.Contraindications": [
+            8
+          ],
+          "5.Histopathology": [
+            9
+          ],
+          "6.Dangerous differential diagnoses": [
+            9
+          ],
+          "8.Conservative management": [
+            10
+          ],
+          "8.Treatment escalation": [
+            10
+          ],
+          "13.Procedural principles": [
+            11
+          ],
+          "14.Primary prevention": [
+            12
+          ],
+          "9.Drug class": [
+            13
+          ],
+          "9.Indications": [
+            13
+          ],
+          "9.Duration of treatment": [
+            13
+          ],
+          "14.Chemoprophylaxis": [
+            13
+          ],
+          "9.Withholding criteria": [
+            14
+          ],
+          "9.Monitoring parameters": [
+            14
+          ],
+          "12.Iatrogenic complications": [
+            14
+          ],
+          "9.Drug interactions": [
+            15
+          ],
+          "4.Drug history": [
+            15
+          ],
+          "10.Renal impairment": [
+            16
+          ],
+          "9.Renal dose adjustment": [
+            16
+          ],
+          "10.Perioperative patients": [
+            16
+          ],
+          "11.Clinical documentation": [
+            17
+          ],
+          "18.Indian guidelines": [
+            17,
+            27
+          ],
+          "13.Postoperative management": [
+            18
+          ],
+          "11.Ward management": [
+            18
+          ],
+          "12.Prevention": [
+            18,
+            24
+          ],
+          "11.Emergency recognition": [
+            19
+          ],
+          "11.Referral criteria": [
+            19
+          ],
+          "3.Red flags": [
+            19
+          ],
+          "12.Life-threatening complications": [
+            20
+          ],
+          "12.Early recognition": [
+            20
+          ],
+          "16.Anesthesiology": [
+            20
+          ],
+          "12.Acute complications": [
+            21
+          ],
+          "13.Postoperative complications": [
+            21
+          ],
+          "14.Prognosis": [
+            22
+          ],
+          "14.Patient education": [
+            22,
+            24
+          ],
+          "14.Follow-up schedule": [
+            23
+          ],
+          "14.Return precautions": [
+            23
+          ],
+          "11.Follow-up instructions": [
+            23
+          ],
+          "14.Rehabilitation": [
+            24
+          ],
+          "15.Clinical case scenarios": [
+            25,
+            26
+          ],
+          "15.Integrated questions": [
+            25
+          ],
+          "15.Practice MCQs": [
+            25,
+            26
+          ],
+          "15.Common examination traps": [
+            26
+          ],
+          "18.Guideline comparison": [
+            27
+          ],
+          "18.Clinical limitations": [
+            27
+          ],
+          "17.Relevant procedures": [
+            28
+          ],
+          "17.Related diseases": [
+            28
+          ],
+          "17.Emergency conditions": [
+            28
+          ]
+        },
+        "unmapped": 245
       },
       "id": 134,
       "name": "Hysterectomy",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Define the operation and goal",
+            "Extent and route answer different questions"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Elicit the decision history",
+            "Which symptoms support referral?",
+            "Assess feasibility"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why ovarian conservation matters",
+            "Anatomy behind the risk discussion"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Assess feasibility",
+            "Prepare for blood loss and anaesthesia",
+            "Do not assume a benign cause"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Choose among alternatives",
+            "Distinguish expected recovery from harm",
+            "When the indication is weak",
+            "Choose the related chapter"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Antiplatelet therapy and neuraxial procedures",
+            "Choose among alternatives",
+            "Select access by feasibility",
+            "Tubes and ovaries require separate consent",
+            "Second opinion in India",
+            "Early recovery on the ward",
+            "Recognise dangerous deterioration",
+            "Original MCQ • understand the consent"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Thromboprophylaxis after abdominal surgery"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Before anticoagulant prophylaxis"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Renal impairment alters planning"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Antiplatelet therapy and neuraxial procedures"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Neurological symptoms after neuraxial care",
+            "Distinguish expected recovery from harm",
+            "Original MCQ • postoperative breathlessness"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Early recovery on the ward",
+            "Distinguish expected recovery from harm",
+            "Discuss expected benefit honestly"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Discharge and pathology review",
+            "Returning to activity"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Boundaries of this chapter",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {

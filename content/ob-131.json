@@ -1,0 +1,456 @@
+{
+  "id": 131,
+  "title": "Dilatation and curettage in India • choosing the right procedure",
+  "related": [
+    501,
+    132,
+    133,
+    630,
+    1200,
+    1201,
+    1222
+  ],
+  "refs": {
+    "gynin131": [
+      "ICMR • Dilatation and curettage, Dec 2025",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateddc.pdf"
+    ],
+    "gynng": [
+      "NICE NG88 • Heavy menstrual bleeding",
+      "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations"
+    ],
+    "gynin133": [
+      "ICMR • Heavy menstrual bleeding, Dec 2025",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf"
+    ],
+    "gynana": [
+      "DailyMed • Lidocaine hydrochloride injection",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b0282a6-9bfd-4052-b69c-2c68d488d009"
+    ],
+    "gyndc": [
+      "WHO • Abortion care, recommendation 23",
+      "https://iris.who.int/bitstream/handle/10665/349316/9789240039483-eng.pdf?sequence=1#page=101"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "What is the clinical question?",
+      "text": "Dilatation and curettage (D&C) involves cervical dilatation and removal of tissue from the uterine cavity. Distinguish the need for a diagnostic endometrial sample from evacuation of pregnancy-related tissue. The indication determines the technique, consent, setting and follow-up.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Synonyms",
+        "13.Indications"
+      ],
+      "group": 1,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "heading": "Separate the procedures",
+      "text": "Endometrial aspiration samples the lining, often in a nonpregnant outpatient. Differential sampling distinguishes endocervical from endometrial material. Hysteroscopy allows a suspicious site to be seen. These terms should not be used interchangeably with dilatation and evacuation.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "1.Classification",
+        "13.Surgical options"
+      ],
+      "group": 1,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Why the sample may be unrepresentative",
+      "text": "The canal connects the external os to the uterine cavity through the internal os. An instrument entering the cavity without visual guidance can collect normal lining beside a polyp. A technically adequate specimen can therefore fail to answer a focal diagnostic question.",
+      "sources": [
+        "gynin131",
+        "gynng"
+      ],
+      "fields": [
+        "2.Relevant anatomy",
+        "16.Anatomy",
+        "6.Diagnostic pitfalls"
+      ],
+      "group": 2,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Presentations that need different pathways",
+      "text": "Distinguish regular heavy periods, bleeding between periods, bleeding after menopause and bleeding associated with possible pregnancy. Persistent irregular bleeding or unsuccessful treatment raises concern about endometrial pathology. Active heavy loss requires immediate assessment before elective investigation.",
+      "sources": [
+        "gynin131",
+        "gynng"
+      ],
+      "fields": [
+        "3.Chief complaints",
+        "3.Red flags"
+      ],
+      "group": 3,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Before an elective referral",
+      "text": "Document timing, duration, current loss, previous sampling and response to treatment. Establish pregnancy possibility with consent. Ask about fever, discharge and pelvic pain. Review previous investigations and record why less invasive assessment did not answer the question.",
+      "sources": [
+        "gynin131",
+        "gynin133"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "10.Pregnancy"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Examination changes the plan",
+      "text": "Evaluate fitness for the planned anaesthesia and look for pelvic infection. The ICMR checklist includes a bimanual assessment before instrumentation. Document uterine orientation and relevant findings. Explain the examination and obtain consent before proceeding.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "4.Systemic examination",
+        "13.Preoperative evaluation"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Select a method by lesion pattern",
+      "text": "If sampling is indicated and diffuse pathology is suspected, discuss the available outpatient options. With suspected polyps or submucosal fibroids, prioritise hysteroscopy. In the NICE heavy menstrual bleeding pathway, obtain indicated biopsies during hysteroscopy and avoid blind biopsy.",
+      "sources": [
+        "gynin131",
+        "gynng"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Histopathology",
+        "13.Indications"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "A benign report with continuing bleeding",
+      "text": "Check whether adequate endometrium was present and whether the target lesion was sampled. A benign result after blind sampling is less reassuring when imaging suggests a focal lesion. Reconcile symptoms, imaging and pathology with gynaecology instead of repeatedly performing the same test.",
+      "sources": [
+        "gynin131",
+        "gynng"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Diagnostic pitfalls"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Consent before scheduling",
+      "text": "Record the proposed benefit, alternatives, whether anaesthesia is needed and the possibility of inadequate tissue. Discuss bleeding, infection, cervical injury, uterine perforation and later adhesions. Document written consent and identify who will communicate the histology result.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "13.Preoperative evaluation",
+        "11.Clinical documentation"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Safety checks in a trained facility",
+      "text": "Confirm indication, patient identity and procedure. ICMR emphasises strict asepsis, safe positioning and avoidance of force. It advises against sounding a pregnant uterus. Suspected perforation is a reason to abandon the procedure and escalate immediately.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "13.Procedural principles",
+        "12.Prevention"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Analgesia and anaesthesia choices",
+      "text": "ICMR includes a paracervical block with 1% lidocaine among options alongside analgesia, sedation, regional or general anaesthesia. One percent means 10 mg/mL. Concentration alone does not determine safe volume. The anaesthesia team must assess total exposure, monitoring and rescue capacity.",
+      "sources": [
+        "gynin131",
+        "gynana"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "13.Anesthesia considerations"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Add up local anaesthetic exposure",
+      "text": "Ask about local anaesthetic already administered by another clinician. Systemic toxicity from local anaesthetics can be additive. Record drug, concentration, volume and time. Monitor neurological and cardiovascular status when agents overlap and activate the local toxicity response if deterioration occurs.",
+      "sources": [
+        "gynana"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Monitoring parameters",
+        "16.Anesthesiology"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Infection and elective instrumentation",
+      "text": "Acute pelvic or vaginal infection is a contraindication in the elective ICMR workflow. Reassess the indication and treat infection appropriately. This rule must not delay urgent specialist care for a systemically unwell patient with possible septic pregnancy loss.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "13.Contraindications",
+        "9.Indications"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Why no universal local dose is given",
+      "text": "Before a block, reconcile all local anaesthetic sources and establish a patient-specific dose limit with the anaesthesia team. If prior exposure is uncertain, clarify it before adding more. A block concentration cannot be used as a substitute for a dose calculation.",
+      "sources": [
+        "gynin131",
+        "gynana"
+      ],
+      "fields": [
+        "10.Perioperative patients",
+        "9.Withholding criteria"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Pregnancy changes the method",
+      "text": "For surgical abortion before 14 weeks WHO recommends vacuum aspiration and advises against sharp D&C, including routine sharp checks after aspiration. This recommendation concerns surgical abortion. It does not define the workup of nonpregnant abnormal bleeding.",
+      "sources": [
+        "gyndc",
+        "gynin131"
+      ],
+      "fields": [
+        "10.Pregnancy",
+        "18.International guidelines",
+        "18.Outdated practices"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Suspected perforation",
+      "text": "Stop the procedure. Call senior gynaecology and anaesthesia support, assess circulation and ongoing loss and arrange urgent higher-level care where needed. Communicate concern about bowel or bladder injury. Do not continue blind instrumentation to complete the sample.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "11.Referral criteria",
+        "11.Immediate interventions",
+        "11.Emergency recognition"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Observation is an active assessment",
+      "text": "ICMR specifies at least two hours of observation after D&C. Monitor bleeding, pain and recovery of alertness. Discharge requires comfort, alertness and absence of concerning findings. Anaesthetic recovery or complications may require longer monitoring.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "11.Discharge criteria",
+        "11.Monitoring frequency",
+        "13.Postoperative management"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Cramping versus injury",
+      "text": "Mild abdominal cramps are common. Severe or worsening pain, heavy bleeding, fever or malodorous discharge warrant urgent review. Consider cervical laceration, uterine perforation, infection or adjacent-organ injury according to the timing and examination.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Surgical complications",
+        "12.Early recognition"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "Delayed consequences",
+      "text": "Intrauterine adhesions are a recognised delayed complication. If menstrual patterns change after instrumentation, document the timing and obtain specialist review. A normal immediate recovery cannot establish that later cavity complications are absent.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "12.Long-term sequelae",
+        "12.Chronic complications"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Define success before the procedure",
+      "text": "For a diagnostic procedure the endpoint is a representative specimen that answers the original question. For treatment, reassess the bleeding and its cause. Improvement in symptoms does not remove the need to review histopathology.",
+      "sources": [
+        "gynin131",
+        "gynng"
+      ],
+      "fields": [
+        "13.Expected outcomes",
+        "14.Monitoring targets"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Close the pathology loop",
+      "text": "Send removed tissue for histopathology and arrange additional testing when indicated. ICMR advises review at about one week with the report. If results are pending, assign responsibility for follow-up. Give urgent return instructions for severe pain, bleeding, fever or offensive discharge.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Return precautions",
+        "5.Histopathology"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Prevent avoidable harm",
+      "text": "Explain the expected course and how to obtain help after discharge. Asepsis and careful selection of the procedure reduce avoidable risk. Antibiotic decisions depend on the procedure and clinical context. Apply the relevant pregnancy or nonpregnancy protocol.",
+      "sources": [
+        "gynin131"
+      ],
+      "fields": [
+        "14.Patient education",
+        "12.Prevention"
+      ],
+      "group": 12,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original MCQ • persistent spotting",
+      "text": "Imaging suggests a polyp but blind sampling showed benign tissue. Choose A discharge, B hysteroscopy with targeted assessment, or C repeat blind sampling indefinitely. Answer B. Disease may occupy a small part of the cavity. The original specimen may accurately represent only the adjacent lining.",
+      "sources": [
+        "gynng",
+        "gynin131"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Original MCQ • method selection",
+      "text": "For a patient choosing surgical abortion at ten weeks, which method does WHO recommend? A vacuum aspiration, B sharp curettage alone, or C routine sharp checking after aspiration. Answer A. Both alternatives introduce sharp curettage despite the recommendation against this practice.",
+      "sources": [
+        "gyndc"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.High-yield facts"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "Read each recommendation in context",
+      "text": "ICMR retains selected roles when alternatives are unavailable or inadequate. NICE advises against D&C alone for diagnosing heavy menstrual bleeding and against using it as HMB treatment. WHO addresses a different population. Document the indication before applying any of these recommendations.",
+      "sources": [
+        "gynin131",
+        "gynng",
+        "gyndc"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "group": 14,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Where to go next",
+      "text": "For recurrent heavy cycles open Heavy menstrual bleeding. A suspected focal lesion links to Fibroids and polyps. Suspicious histology warrants specialist assessment and review of Endometrial cancer. With pregnancy-related bleeding, reassess location and consider Ectopic pregnancy before assuming intrauterine loss.",
+      "sources": [
+        "gynin131",
+        "gynng",
+        "gynin133"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Relevant procedures",
+        "17.Differential diagnoses"
+      ],
+      "group": 15,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
