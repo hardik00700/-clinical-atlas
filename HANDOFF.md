@@ -1,3 +1,5 @@
+**Current batch, 20 Dec 2026.** Read START_HERE.md before older notes below. IDs 3 and 5 have 32 and 28 passages respectively. 17 grouped, 49 partial, 499 concise. Continue at ID 4. Earlier counts and queue positions below are historical.
+
 # Resume Clinical Atlas India after antenatal, gynaecology and paediatrics batch
 Open the repository containing this file (originally work/Atlas7). Read AGENTS.md, PROJECT_STATE.md and TASKS.md. Check git status --short and git log -3 --oneline. For a ZIP without .git, use the included source tree as the baseline or clone the separate Git bundle to recover history. Do not restart or rerun old generators.
 

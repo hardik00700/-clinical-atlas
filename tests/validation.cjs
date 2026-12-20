@@ -17,7 +17,7 @@ for(const name of ['dengue','malaria','enteric-fever','scrub-typhus','leptospiro
  assert.equal(r.coverage.find(x=>x.id===t.id).missing.length,0)
 }
 assert.equal(r.summary.focusedReviews,26)
-assert.equal(r.summary.allReadingSections,15)
+assert.equal(r.summary.allReadingSections,17)
 // Check every explicit 15-section JSON monograph, including future additions.
 const fs=require('node:fs'),groupedRecords=fs.readdirSync(path.join(root,'content')).filter(n=>n.endsWith('.json')).map(n=>JSON.parse(fs.readFileSync(path.join(root,'content',n),'utf8'))).filter(x=>x.rows?.some(r=>r.group!==undefined))
 assert.equal(groupedRecords.length,r.summary.allReadingSections)

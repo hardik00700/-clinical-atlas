@@ -51,10 +51,10 @@
     6
   ],
   "summary": {
-    "allReadingSections": 15,
+    "allReadingSections": 17,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 2626,
+    "linkedItems": 2682,
     "topics": 565,
     "expanded": 66,
     "short": 499,
@@ -63,7 +63,7 @@
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1156,
+    "referenceSyntaxChecks": 1170,
     "errors": 0,
     "warnings": 357,
     "missingSections": 4640
@@ -30393,7 +30393,23 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -30439,7 +30455,8 @@
             11
           ],
           "9.Contraindications": [
-            12
+            12,
+            26
           ],
           "9.Renal dose adjustment": [
             13
@@ -30457,13 +30474,153 @@
             17
           ],
           "15.Practice MCQs": [
-            18
+            18,
+            29
           ],
           "18.Clinical limitations": [
             19
+          ],
+          "1.Epidemiology": [
+            20
+          ],
+          "1.Indian epidemiology": [
+            20,
+            21
+          ],
+          "1.Demographics": [
+            20
+          ],
+          "2.Mechanism of complications": [
+            22
+          ],
+          "2.Pathogenesis": [
+            22
+          ],
+          "3.Chief complaints": [
+            23
+          ],
+          "3.Classical presentation": [
+            23
+          ],
+          "3.Atypical presentation": [
+            23
+          ],
+          "3.Signs": [
+            23
+          ],
+          "3.Systemic manifestations": [
+            23
+          ],
+          "3.Early manifestations": [
+            23
+          ],
+          "4.General physical examination": [
+            24
+          ],
+          "4.Vital signs": [
+            24
+          ],
+          "4.Systemic examination": [
+            24
+          ],
+          "4.Positive findings": [
+            24
+          ],
+          "4.Relevant negative findings": [
+            24
+          ],
+          "4.Clinical assessment": [
+            24
+          ],
+          "8.Surgical management": [
+            25
+          ],
+          "13.Indications": [
+            25
+          ],
+          "13.Surgical options": [
+            25
+          ],
+          "13.Procedural principles": [
+            25
+          ],
+          "10.Neonates": [
+            26
+          ],
+          "10.Pediatric patients": [
+            26
+          ],
+          "14.Secondary prevention": [
+            27
+          ],
+          "8.Chronic disease management": [
+            27
+          ],
+          "8.Recurrent disease": [
+            27
+          ],
+          "14.Screening recommendations": [
+            27
+          ],
+          "14.Vaccination": [
+            28
+          ],
+          "14.Primary prevention": [
+            28
+          ],
+          "18.Recent advances": [
+            28
+          ],
+          "18.Guideline publication date": [
+            28
+          ],
+          "15.Integrated questions": [
+            29
+          ],
+          "15.Clinical case scenarios": [
+            29
+          ],
+          "15.Common examination traps": [
+            29
+          ],
+          "15.Flashcards": [
+            30
+          ],
+          "15.High-yield facts": [
+            30
+          ],
+          "15.Rapid revision notes": [
+            30
+          ],
+          "15.Important exceptions": [
+            30
+          ],
+          "17.Related diseases": [
+            31
+          ],
+          "17.Differential diagnoses": [
+            31
+          ],
+          "17.Associated medications": [
+            31
+          ],
+          "17.Relevant investigations": [
+            31
+          ],
+          "17.Relevant procedures": [
+            31
+          ],
+          "16.Microbiology": [
+            31
+          ],
+          "16.Surgery": [
+            31
+          ],
+          "16.PSM": [
+            31
           ]
         },
-        "unmapped": 288
+        "unmapped": 242
       },
       "id": 3,
       "name": "Enteric fever",
@@ -30472,12 +30629,16 @@
         "definition": {
           "status": "candidate",
           "candidates": [
-            "Typhoid and paratyphoid"
+            "Typhoid and paratyphoid",
+            "Indian burden: interpreting incidence rather than prevalence",
+            "Resistance surveillance: ICMR 2025 blood isolates"
           ]
         },
         "presentation": {
           "status": "candidate",
           "candidates": [
+            "Examination clues beyond the fever pattern",
+            "Bedside examination and reassessment",
             "Reconstruct the timeline",
             "Triage before assigning a label"
           ]
@@ -30486,13 +30647,18 @@
           "status": "candidate",
           "candidates": [
             "Why the WHO dose looks different",
-            "Link histology to the acute abdomen"
+            "Link histology to the acute abdomen",
+            "Biliary persistence and recurrent shedding",
+            "Active recall: organism, tissue and therapy"
           ]
         },
         "investigations": {
           "status": "candidate",
           "candidates": [
             "Positive Widal, uncertain diagnosis",
+            "Bedside examination and reassessment",
+            "Intestinal perforation: source control options",
+            "Original NEET PG cases: vaccine and intestinal pathology",
             "What does one negative culture mean?",
             "Original NEET PG practice • day six"
           ]
@@ -30500,12 +30666,15 @@
         "differential": {
           "status": "candidate",
           "candidates": [
-            "Avoid anchoring on a fever pattern"
+            "Avoid anchoring on a fever pattern",
+            "Cross-links for integrated study and clinical review"
           ]
         },
         "management": {
           "status": "candidate",
           "candidates": [
+            "Intestinal perforation: source control options",
+            "Active recall: organism, tissue and therapy",
             "Uncomplicated adult • Indian pathway",
             "Why the WHO dose looks different",
             "Complicated adult • inpatient care",
@@ -30521,7 +30690,8 @@
         "contraindications": {
           "status": "candidate",
           "candidates": [
-            "Before the first dose"
+            "Before the first dose",
+            "Neonatal ceftriaxone exclusions"
           ]
         },
         "dose_adjustments": {
@@ -30551,7 +30721,11 @@
         "follow_up": {
           "status": "candidate",
           "candidates": [
-            "Recurrence and public health"
+            "Resistance surveillance: ICMR 2025 blood isolates",
+            "Bedside examination and reassessment",
+            "Recurrence and public health",
+            "Carrier evaluation and eradication strategy",
+            "TCV and updated WHO routine and booster policy (2026)"
           ]
         },
         "references": {
@@ -30803,7 +30977,23 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
         "linked": {
           "1.Definition": [
@@ -30816,7 +31006,8 @@
             0
           ],
           "4.Travel and exposure history": [
-            0
+            0,
+            20
           ],
           "16.Microbiology": [
             0
@@ -30894,7 +31085,8 @@
             9
           ],
           "18.Landmark clinical trials": [
-            9
+            9,
+            26
           ],
           "11.Emergency recognition": [
             9
@@ -30930,7 +31122,8 @@
             13
           ],
           "12.Life-threatening complications": [
-            14
+            14,
+            21
           ],
           "11.Referral criteria": [
             14
@@ -30948,16 +31141,50 @@
             16
           ],
           "15.Practice MCQs": [
-            17
+            17,
+            23,
+            24
           ],
           "15.Common examination traps": [
-            17
+            17,
+            23
           ],
           "18.Clinical limitations": [
-            18
+            18,
+            26
+          ],
+          "3.Early manifestations": [
+            19
+          ],
+          "3.Signs": [
+            19
+          ],
+          "4.History of presenting illness": [
+            20
+          ],
+          "14.Primary prevention": [
+            22
+          ],
+          "14.Patient education": [
+            22
+          ],
+          "15.Integrated questions": [
+            24
+          ],
+          "15.Flashcards": [
+            25
+          ],
+          "15.Rapid revision notes": [
+            25
+          ],
+          "17.Differential diagnoses": [
+            27
+          ],
+          "17.Complications": [
+            27
           ]
         },
-        "unmapped": 260
+        "unmapped": 250
       },
       "id": 5,
       "name": "Scrub typhus",
@@ -30972,7 +31199,10 @@
         "presentation": {
           "status": "candidate",
           "candidates": [
-            "Search for an eschar with consent"
+            "Search for an eschar with consent",
+            "Two skin findings on different timelines",
+            "Reconstruct the illness before interpreting serum tests",
+            "Three recall prompts for the ward viva"
           ]
         },
         "pathophysiology": {
@@ -30988,23 +31218,27 @@
           "candidates": [
             "Interpretation and repeat testing",
             "Low platelets are not a diagnosis",
+            "Reconstruct the illness before interpreting serum tests",
             "Separate disease clues from danger signals",
             "Which specimen today?",
             "India • when to consider serology",
-            "Original MCQ - early negative serology"
+            "Original MCQ - early negative serology",
+            "Original MCQ • paired sera"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
-            "Low platelets are not a diagnosis"
+            "Low platelets are not a diagnosis",
+            "Connecting fever, renal and neurological chapters"
           ]
         },
         "management": {
           "status": "candidate",
           "candidates": [
             "Suspected uncomplicated infection in an adult",
-            "Severe infection and the INTREST trial"
+            "Severe infection and the INTREST trial",
+            "Original MCQ • reading a trial endpoint"
           ]
         },
         "pharmacology": {
@@ -31034,7 +31268,8 @@
         "complications": {
           "status": "candidate",
           "candidates": [
-            "New breathlessness after a week"
+            "New breathlessness after a week",
+            "Respiratory findings in severe disease"
           ]
         },
         "prognosis": {
@@ -31046,13 +31281,15 @@
         "follow_up": {
           "status": "candidate",
           "candidates": [
-            "Safety net after discharge"
+            "Safety net after discharge",
+            "Explain the transmission stage"
           ]
         },
         "references": {
           "status": "candidate",
           "candidates": [
             "Scope of this review",
+            "INTREST • understand the denominator and endpoints",
             "Chapter row citation keys"
           ]
         }

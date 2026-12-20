@@ -6,7 +6,9 @@
     1,
     3,
     4,
-    2
+    2,
+    114,
+    138
   ],
   "refs": {
     "feverDx5": [
@@ -32,6 +34,22 @@
     "scrubPath": [
       "Scrub typhus pathogenesis and diagnostics",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7431554/"
+    ],
+    "r5CDCOverview": [
+      "CDC clinical overview of scrub typhus",
+      "https://www.cdc.gov/typhus/hcp/clinical-overview/clinical-overview-of-scrub-typhus.html"
+    ],
+    "r5INTREST23": [
+      "INTREST, NEJM 2023, severe scrub typhus",
+      "https://pubmed.ncbi.nlm.nih.gov/36856615/"
+    ],
+    "r5Prevent": [
+      "CDC • About scrub typhus",
+      "https://www.cdc.gov/typhus/about/scrub.html"
+    ],
+    "r5IndiaFever": [
+      "ICMR antimicrobial guidelines 2019, acute fever differential",
+      "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf#page=32"
     ]
   },
   "rows": [
@@ -51,7 +69,8 @@
         "16.Microbiology"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 1
     },
     {
       "section": "pathophysiology",
@@ -68,7 +87,8 @@
         "16.Pathology"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 2
     },
     {
       "section": "presentation",
@@ -85,7 +105,8 @@
         "16.Dermatology"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 4
     },
     {
       "section": "investigations",
@@ -101,7 +122,8 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 9
     },
     {
       "section": "investigations",
@@ -115,7 +137,8 @@
       "fields": [
         "5.Initial investigation",
         "5.Microbiological investigations"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "investigations",
@@ -129,7 +152,8 @@
       "fields": [
         "5.Serology",
         "5.Confirmatory test"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "investigations",
@@ -143,7 +167,8 @@
       "reviewStatus": "source-reviewed",
       "fields": [
         "18.Indian guidelines"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "differential",
@@ -159,7 +184,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 5
     },
     {
       "section": "management",
@@ -178,7 +204,8 @@
         "18.Guideline comparison"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 6
     },
     {
       "section": "management",
@@ -194,7 +221,8 @@
         "11.Emergency recognition"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 6
     },
     {
       "section": "pharmacology",
@@ -210,7 +238,8 @@
         "9.Patient counselling"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 7
     },
     {
       "section": "contraindications",
@@ -226,7 +255,8 @@
         "16.Obstetrics and Gynaecology"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 8
     },
     {
       "section": "dose_adjustments",
@@ -241,7 +271,8 @@
         "9.Pharmacokinetics"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 8
     },
     {
       "section": "interactions",
@@ -255,7 +286,8 @@
         "4.Drug history"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 7
     },
     {
       "section": "complications",
@@ -269,7 +301,8 @@
         "11.Referral criteria"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 10
     },
     {
       "section": "prognosis",
@@ -283,7 +316,8 @@
         "14.Prognosis"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 11
     },
     {
       "section": "follow_up",
@@ -297,7 +331,8 @@
         "11.Follow-up instructions"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 11
     },
     {
       "section": "investigations",
@@ -311,7 +346,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "group": 13
     },
     {
       "section": "references",
@@ -326,6 +362,143 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed",
+      "group": 14
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "fields": [
+        "3.Early manifestations",
+        "3.Signs"
+      ],
+      "sources": [
+        "r5CDCOverview"
+      ],
+      "heading": "Two skin findings on different timelines",
+      "text": "A necrotic bite-site lesion can precede systemic illness. A separate macular or maculopapular eruption may spread outward from the abdomen. Many patients never develop a generalized rash, so record the two findings independently.",
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "fields": [
+        "4.Travel and exposure history",
+        "4.History of presenting illness"
+      ],
+      "sources": [
+        "r5CDCOverview"
+      ],
+      "heading": "Reconstruct the illness before interpreting serum tests",
+      "text": "Record the first febrile day, possible exposure dates, onset of respiratory or neurological symptoms and date of serum collection. An early negative antibody report has a different meaning from a negative result later in illness.",
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "fields": [
+        "12.Life-threatening complications"
+      ],
+      "sources": [
+        "r5CDCOverview",
+        "r5INTREST23"
+      ],
+      "heading": "Respiratory findings in severe disease",
+      "text": "Pneumonia and acute respiratory distress syndrome both occur. In INTREST, respiratory involvement was recorded in 62% of the severe cohort. This figure describes a selected hospital population and includes respiratory complications beyond ARDS.",
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "fields": [
+        "14.Primary prevention",
+        "14.Patient education"
+      ],
+      "sources": [
+        "r5Prevent"
+      ],
+      "heading": "Explain the transmission stage",
+      "text": "No vaccine is available. Ask which activities bring the patient into contact with scrub or tall grass. Avoid dense vegetation where feasible and use protective clothing and a suitable insect repellent to reduce chigger bites.",
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "r5CDCOverview"
+      ],
+      "heading": "Original MCQ • paired sera",
+      "text": "Which finding most strongly supports recent infection by serology? A isolated IgG positivity, B a fourfold increase in paired titres, C a negative IgG on day three, D thrombocytopenia. Answer B. A may represent remote exposure, C may precede seroconversion and D occurs in several febrile diseases.",
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "management",
+      "fields": [
+        "15.Integrated questions",
+        "15.Practice MCQs"
+      ],
+      "sources": [
+        "r5INTREST23"
+      ],
+      "heading": "Original MCQ • reading a trial endpoint",
+      "text": "What did INTREST demonstrate in severe scrub typhus? A lower composite event rate with combination therapy, B proven mortality benefit, C superiority of azithromycin alone over doxycycline alone, D benefit in all outpatient cases. Answer A. Mortality was similar, the monotherapies did not differ significantly and uncomplicated outpatients were outside the study population.",
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "presentation",
+      "fields": [
+        "15.Flashcards",
+        "15.Rapid revision notes"
+      ],
+      "sources": [
+        "r5CDCOverview"
+      ],
+      "heading": "Three recall prompts for the ward viva",
+      "text": "Which stage transmits infection? Larval mite. Which skin lesion can appear before fever? An eschar. What does a negative IgG early in week one exclude? Very little, because antibody formation can lag behind symptoms.",
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "fields": [
+        "18.Landmark clinical trials",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "r5INTREST23"
+      ],
+      "heading": "INTREST • understand the denominator and endpoints",
+      "text": "The modified intention-to-treat analysis included 794 patients aged at least 15 years with severe disease and organ involvement. Seven-day IV regimens were compared. The combined endpoint included death by day 28, persistent complications at day 7 or persistent fever at day 5. Events occurred in 33% with combination therapy, 47% with doxycycline and 48% with azithromycin. Mortality at 28 days was similar across groups.",
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "differential",
+      "fields": [
+        "17.Differential diagnoses",
+        "17.Complications"
+      ],
+      "sources": [
+        "r5CDCOverview",
+        "r5IndiaFever"
+      ],
+      "heading": "Connecting fever, renal and neurological chapters",
+      "text": "Use dengue, malaria and leptospirosis chapters when fever and thrombocytopenia overlap. Follow the acute kidney injury chapter for rising creatinine. In children with acute encephalopathy, review the paediatric acute encephalitis syndrome pathway while considering scrub typhus as one possible cause.",
+      "verifiedOn": "2026-12-20",
       "reviewStatus": "source-reviewed"
     }
   ]

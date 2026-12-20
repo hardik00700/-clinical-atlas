@@ -1,3 +1,5 @@
+**Current batch, 20 Dec 2026.** Read START_HERE.md before older notes below. IDs 3 and 5 have 32 and 28 passages respectively. 17 grouped, 49 partial, 499 concise. Continue at ID 4. Earlier counts and queue positions below are historical.
+
 # Project state: antenatal, gynaecology and paediatrics batch, 20 December 2026
 Baseline 8d5555b was clean before this batch. The release tag atlas-v7.2 identifies the original handoff commit. Check git rev-parse HEAD and git status --short for live state.
 

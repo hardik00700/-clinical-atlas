@@ -91,7 +91,7 @@ async function test(browser,url,isDesktop){
 }
 ;(async()=>{let b,server
  try{
- let edge=path.join(process.env['ProgramFiles(x86)']||'C:/Program Files (x86)','Microsoft','Edge','Application','msedge.exe')
+ let edge=process.env.ATLAS_TEST_BROWSER||path.join(process.env['ProgramFiles(x86)']||'C:/Program Files (x86)','Microsoft','Edge','Application','msedge.exe')
  b=await chromium.launch({executablePath:edge,args:['--no-sandbox']})
  await test(b,pathToFileURL(path.join(root,'standalone.html')).href,false)
  server=spawn(process.execPath,[path.join(root,'desktop.cjs'),'--test'],{cwd:root,stdio:['ignore','pipe','inherit']})

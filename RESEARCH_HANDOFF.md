@@ -1,19 +1,19 @@
 # Clinical Atlas India – research handoff
 
-Catalog snapshot: application-content checkpoint **05fda6c**. Generated from the repository catalog and PROGRESS.json, not an estimated disease count. This file is intended for a separate ChatGPT research session. It contains no patient data.
+Catalog snapshot: application-content checkpoint **108ceef**. Generated from the repository catalog and PROGRESS.json, not an estimated disease count. This file is intended for a separate ChatGPT research session. It contains no patient data.
 
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 15 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
-- 51 other expanded / partial records.
+- 17 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 49 other expanded / partial records.
 - 499 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 2626 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 2682 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
-Work in small batches. Start with enteric fever ID 3 as an **additive expansion**; then use the queue below or coordinate with the main development chat before claiming an ID. Do not rewrite earlier clinical material unnecessarily. For concise-only topics, produce substantive, disease-specific coverage across all 15 reading groups, with multiple entries per group when clinically appropriate. For existing chapters, return new passages only and identify any proposed corrections separately; the importing agent will reconcile them against the existing chapter. Adapt procedural and presentation topics to their relevant scope.
+Work in small batches. Continue with leptospirosis ID 4 as an **additive expansion**; then use the queue below or coordinate with the main development chat before claiming an ID. Do not rewrite earlier clinical material unnecessarily. For concise-only topics, produce substantive, disease-specific coverage across all 15 reading groups, with multiple entries per group when clinically appropriate. For existing chapters, return new passages only and identify any proposed corrections separately; the importing agent will reconcile them against the existing chapter. Adapt procedural and presentation topics to their relevant scope.
 
 Use ChatGPT for original medical writing and source verification. Use current authoritative Indian guidelines (ICMR, NCDC, MoHFW/NHM, relevant Indian specialty bodies), WHO and appropriate international specialty guidelines, official drug labels, systematic reviews, and primary trials. Avoid repeated searches of identical sources: build source bundles and verify high-risk or changing decisions against exact guidance. Verify every dosage, formulation, route, interval, duration, maximum, organ adjustment, contraindication, interaction, population threshold, diagnostic accuracy number, epidemiological statistic and resuscitation recommendation. Distinguish regional/state practice, local antimicrobial resistance, adult/child/pregnancy and inpatient/outpatient populations. Never fabricate a source, PYQ, statistic, or dose. Never treat an inaccessible reference or a model recollection as verified. If information is uncertain, mark the row draft and explain the unresolved issue; provide a separate concise verification note. Do not add stock generic filler, falsely claim a gold standard, or present invented PYQs as genuine. Cite original MCQs as original. Preserve educational framing pending independent clinician review.
 
@@ -57,11 +57,13 @@ The existing application-content JSON sample in section 9 omits intake-only mode
 
 ## 4. Priority queue
 
-First deepen ID 3 (enteric fever). Subsequent gaps: IDs 5 (scrub typhus), 4 (leptospirosis), 2 (chikungunya), 0 (dengue), 1 (malaria); new priority queue from TASKS.md includes IDs 135 (postpartum haemorrhage), 131 (D&C), 133 (heavy menstrual bleeding) and 134 (hysterectomy). Coordinate all assignments with the main developer so two sessions do not draft the same topic. Then continue the remaining short-topic list below in clinically related batches. The catalog includes procedures and presentations: do not invent disease-specific headings if they do not apply.
+Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 2 (chikungunya), 0 (dengue), 1 (malaria); new priority queue from TASKS.md includes IDs 135 (postpartum haemorrhage), 131 (D&C), 133 (heavy menstrual bleeding) and 134 (hysterectomy). Coordinate all assignments with the main developer so two sessions do not draft the same topic. Then continue the remaining short-topic list below in clinically related batches. The catalog includes procedures and presentations: do not invent disease-specific headings if they do not apply.
 
 ### Expanded chapters with all 15 groups (still require item-level review)
 | ID | Catalog name | Subject | Explicit groups | Mapped checklist fields | Catalog primary source URL |
 |---:|---|---|---:|---:|---|
+| 3 | Enteric fever | Fever series | 15/15 | 68/310 | https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html |
+| 5 | Scrub typhus | Fever series | 15/15 | 60/310 | https://www.cdc.gov/typhus/hcp/clinical-overview/clinical-overview-of-scrub-typhus.html |
 | 122 | Acute paralysis | Neurology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf |
 | 123 | Dementia | Neurology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf |
 | 124 | Epilepsy | Neurology | 15/15 | 92/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf |
@@ -84,9 +86,7 @@ First deepen ID 3 (enteric fever). Subsequent gaps: IDs 5 (scrub typhus), 4 (lep
 | 0 | Dengue | Fever series | 0/15 | 14/310 | https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue |
 | 1 | Malaria | Fever series | 0/15 | 14/310 | https://www.who.int/news-room/fact-sheets/detail/malaria |
 | 2 | Chikungunya | Fever series | 0/15 | 45/310 | https://www.who.int/news-room/questions-and-answers/item/chikungunya |
-| 3 | Enteric fever | Fever series | 0/15 | 22/310 | https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html |
 | 4 | Leptospirosis | Fever series | 0/15 | 43/310 | https://www.cdc.gov/leptospirosis/hcp/clinical-overview/ |
-| 5 | Scrub typhus | Fever series | 0/15 | 50/310 | https://www.cdc.gov/typhus/hcp/clinical-overview/clinical-overview-of-scrub-typhus.html |
 | 6 | Tuberculosis | Fever series | 0/15 | 95/310 | https://www.who.int/news-room/fact-sheets/detail/tuberculosis |
 | 95 | Atrial Fibrillation | Cardiology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823343_cardiology_1-1.pdf |
 | 96 | Bradyarrhythmias | Cardiology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492063_bradyarrthymia13_2_2.pdf |
@@ -638,7 +638,7 @@ First deepen ID 3 (enteric fever). Subsequent gaps: IDs 5 (scrub typhus), 4 (lep
 
 ## 5. Enteric fever: current record and next research
 
-Existing record: 20 rows, 22/310 explicitly mapped fields; zero explicit 15-section groups yet. Initial small validation sections are covered but this is not full monograph completeness. Prioritize special-population management, complications, indications and details of surgical referral/intervention, carrier management, prevention and public health, and genuinely missing Indian epidemiology, resistance-specific dosing and safety details. Keep exact current headings distinct; flag conflicting recommendations separately. Existing headings:
+Existing record: 32 rows, 68/310 explicitly mapped fields; 15 explicit reading groups. Initial small validation sections are covered but this is not full monograph completeness. Prioritize special-population management, complications, indications and details of surgical referral/intervention, carrier management, prevention and public health, and genuinely missing Indian epidemiology, resistance-specific dosing and safety details. Keep exact current headings distinct; flag conflicting recommendations separately. Existing headings:
 - Typhoid and paratyphoid
 - Reconstruct the timeline
 - Triage before assigning a label
@@ -659,6 +659,18 @@ Existing record: 20 rows, 22/310 explicitly mapped fields; zero explicit 15-sect
 - Recurrence and public health
 - Original NEET PG practice • day six
 - Evidence boundaries
+- Indian burden: interpreting incidence rather than prevalence
+- Resistance surveillance: ICMR 2025 blood isolates
+- Biliary persistence and recurrent shedding
+- Examination clues beyond the fever pattern
+- Bedside examination and reassessment
+- Intestinal perforation: source control options
+- Neonatal ceftriaxone exclusions
+- Carrier evaluation and eradication strategy
+- TCV and updated WHO routine and booster policy (2026)
+- Original NEET PG cases: vaccine and intestinal pathology
+- Active recall: organism, tissue and therapy
+- Cross-links for integrated study and clinical review
 
 Current enteric fever JSON (for gap review; do not simply return it unchanged):
 ```json
@@ -671,7 +683,9 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
     5,
     4,
     2,
-    387
+    387,
+    114,
+    172
   ],
   "refs": {
     "efIN": [
@@ -701,6 +715,46 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
     "efGI": [
       "Tropical GI pathology • enteric fever",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7087759/"
+    ],
+    "r3SEFI": [
+      "Burden of Typhoid and Paratyphoid Fever in India, NEJM 2023;388:1491–1500",
+      "https://www.nejm.org/doi/full/10.1056/NEJMoa2209449"
+    ],
+    "r3ICMR2025": [
+      "ICMR AMRSN annual report 2025, table 4.3, p.136",
+      "https://www.icmr.gov.in/icmrobject/uploads/Report/1795081223_amrsnannualreport2025_c.pdf#page=137"
+    ],
+    "r3Carrier": [
+      "Antimicrobial agents for treatment of enteric fever chronic carriage: systematic review, 2022",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9337697/"
+    ],
+    "r3Path": [
+      "Salmonella biofilm formation, chronic infection and immunity within intestine and hepatobiliary tract, 2021",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7885405/"
+    ],
+    "r3Micro": [
+      "The Brief Case: Salmonella enterica serovar Typhi in a Central American refugee, J Clin Microbiol 2021",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8091846/"
+    ],
+    "r3BMJ": [
+      "Basnyat et al., Enteric fever, BMJ 2021;372:n437",
+      "https://www.bmj.com/content/372/bmj.n437"
+    ],
+    "r3WSES": [
+      "2017 WSES guidelines, intra-abdominal infections; small bowel perforations",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5504840/"
+    ],
+    "r3MSF": [
+      "MSF Medical Guidelines, enteric (typhoid and paratyphoid) fevers",
+      "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html"
+    ],
+    "r3WHO2026": [
+      "WHO position paper on typhoid vaccines, August 2026, WER 101(32)",
+      "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-32/"
+    ],
+    "r3CDCClinical": [
+      "CDC clinical guidance for typhoid and paratyphoid fever",
+      "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html"
     ]
   },
   "rows": [
@@ -717,7 +771,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "fields": [
         "1.Definition",
         "1.Etiology"
-      ]
+      ],
+      "group": 1
     },
     {
       "section": "presentation",
@@ -731,7 +786,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "3.Incubation period"
-      ]
+      ],
+      "group": 3
     },
     {
       "section": "presentation",
@@ -745,7 +801,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "3.Red flags"
-      ]
+      ],
+      "group": 9
     },
     {
       "section": "pathophysiology",
@@ -760,7 +817,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "2.Microscopic pathology"
-      ]
+      ],
+      "group": 2
     },
     {
       "section": "investigations",
@@ -776,7 +834,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "fields": [
         "5.Initial investigation",
         "5.Sensitivity and specificity"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "investigations",
@@ -791,7 +850,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "5.Serology"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "differential",
@@ -806,7 +866,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "6.Common differential diagnoses"
-      ]
+      ],
+      "group": 5
     },
     {
       "section": "management",
@@ -822,7 +883,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "9.Adult dosage"
-      ]
+      ],
+      "group": 6
     },
     {
       "section": "management",
@@ -836,7 +898,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "18.Guideline comparison"
-      ]
+      ],
+      "group": 14
     },
     {
       "section": "management",
@@ -851,7 +914,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "8.Treatment de-escalation"
-      ]
+      ],
+      "group": 6
     },
     {
       "section": "management",
@@ -865,7 +929,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "2.Microbiology"
-      ]
+      ],
+      "group": 6
     },
     {
       "section": "pharmacology",
@@ -880,7 +945,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "9.Mechanism of action"
-      ]
+      ],
+      "group": 7
     },
     {
       "section": "contraindications",
@@ -894,7 +960,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "9.Contraindications"
-      ]
+      ],
+      "group": 7
     },
     {
       "section": "dose_adjustments",
@@ -909,7 +976,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "9.Renal dose adjustment"
-      ]
+      ],
+      "group": 8
     },
     {
       "section": "interactions",
@@ -923,7 +991,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "9.Drug interactions"
-      ]
+      ],
+      "group": 7
     },
     {
       "section": "complications",
@@ -938,7 +1007,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "12.Acute complications"
-      ]
+      ],
+      "group": 10
     },
     {
       "section": "prognosis",
@@ -952,7 +1022,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "8.Treatment failure"
-      ]
+      ],
+      "group": 11
     },
     {
       "section": "follow_up",
@@ -966,7 +1037,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "14.Recurrence risk"
-      ]
+      ],
+      "group": 11
     },
     {
       "section": "investigations",
@@ -980,7 +1052,8 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "15.Practice MCQs"
-      ]
+      ],
+      "group": 13
     },
     {
       "section": "references",
@@ -998,7 +1071,228 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
       "reviewStatus": "source-reviewed",
       "fields": [
         "18.Clinical limitations"
-      ]
+      ],
+      "group": 14
+    },
+    {
+      "section": "definition",
+      "heading": "Indian burden: interpreting incidence rather than prevalence",
+      "text": "SEFI community surveillance in 2017–2020 followed 24,062 children aged 6 months–14 years. In its three urban cohorts, culture-confirmed typhoid incidence ranged from 576 to 1,173 per 100,000 child-years; the rural Pune cohort recorded 35 per 100,000 child-years. These are site- and age-specific incidence rates, not current national prevalence.",
+      "sources": [
+        "r3SEFI"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "1.Demographics"
+      ],
+      "group": 1
+    },
+    {
+      "section": "definition",
+      "heading": "Resistance surveillance: ICMR 2025 blood isolates",
+      "text": "In ICMR AMRSN table 4.3, S. Typhi blood-isolate susceptibility in 2025 was ceftriaxone 1013/1049 (96.6%), azithromycin 1048/1054 (99.4%), ciprofloxacin 21/1055 (2.0%), cefixime 302/317 (95.3%), and TMP-SMX 1012/1042 (97.1%). These are observed susceptibility proportions among tested network isolates, not estimates of the probability of treatment success or uniform district-level resistance. The denominator differs by antimicrobial. Use the local antibiogram and individual isolate result, and avoid routine empirical fluoroquinolones in India.",
+      "sources": [
+        "r3ICMR2025",
+        "efIC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Indian epidemiology"
+      ],
+      "group": 1
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Biliary persistence and recurrent shedding",
+      "text": "The gallbladder is an important anatomical reservoir in prolonged carriage. Experimental evidence links colonization of biliary epithelium and cholesterol-rich gallstones with biofilm formation; the biofilm may protect organisms against eradication. Persistent organisms can also occupy other biliary or extra-biliary sites. This helps explain why treatment that clears acute bacteremia may not eradicate carriage and why gallbladder removal is not a guaranteed cure.",
+      "sources": [
+        "r3Carrier",
+        "r3Path"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Mechanism of complications",
+        "2.Pathogenesis"
+      ],
+      "group": 2
+    },
+    {
+      "section": "presentation",
+      "heading": "Examination clues beyond the fever pattern",
+      "text": "Headache, profound malaise, anorexia, abdominal discomfort and variable bowel habits are typical but overlap with other infections. Dry cough, myalgia or sore throat can occur. Hepatosplenomegaly may be found; a fleeting pink maculopapular truncal eruption (rose spots) is possible. The absence of rose spots, diarrhoea or a textbook temperature pattern does not rule out infection. Clinical features alone do not reliably distinguish Typhi from Paratyphi.",
+      "sources": [
+        "efCDC",
+        "r3Micro"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "3.Chief complaints",
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Signs",
+        "3.Systemic manifestations",
+        "3.Early manifestations"
+      ],
+      "group": 3
+    },
+    {
+      "section": "presentation",
+      "heading": "Bedside examination and reassessment",
+      "text": "Assess temperature, pulse, blood pressure, breathing, oxygenation, perfusion, mental status and hydration. Examine conjunctiva and skin for pallor, jaundice, rashes or bleeding; palpate the abdomen gently for hepatosplenomegaly, focal or generalized tenderness, distension and guarding. Assess respiratory and neurologic findings when indicated. Recheck changing vital signs and abdominal findings rather than using a single normal exam to exclude complications.",
+      "sources": [
+        "efCDC",
+        "r3BMJ"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.General physical examination",
+        "4.Vital signs",
+        "4.Systemic examination",
+        "4.Positive findings",
+        "4.Relevant negative findings",
+        "4.Clinical assessment"
+      ],
+      "group": 4
+    },
+    {
+      "section": "management",
+      "heading": "Intestinal perforation: source control options",
+      "text": "Suspected perforation with peritonitis demands early surgical and anaesthetic involvement and resuscitation. Manage as complicated intra-abdominal infection, with appropriate antibacterial coverage including anaerobes. A small isolated defect in relatively healthy bowel with limited contamination may be repaired primarily; unhealthy or multiple perforated segments may require resection. Anastomosis versus diversion depends on perfusion, tissue friability, fecal contamination and physiology. An ileostomy can be necessary when restoration of continuity is unsafe. No single operation is suitable for every patient.",
+      "sources": [
+        "r3WSES",
+        "r3MSF"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Surgical management",
+        "13.Indications",
+        "13.Surgical options",
+        "13.Procedural principles"
+      ],
+      "group": 6
+    },
+    {
+      "section": "contraindications",
+      "heading": "Neonatal ceftriaxone exclusions",
+      "text": "Suspected invasive Salmonella infection in a neonate requires neonatal sepsis management and specialist assessment rather than the enteric-fever adult or older-child pathway. Ceftriaxone is contraindicated in premature neonates until postmenstrual age 41 weeks, in hyperbilirubinemic neonates, and in neonates aged 28 days or less who need or are expected to need IV calcium-containing solutions. Bilirubin displacement and calcium precipitation are distinct hazards. Use the neonatal service's age-specific regimen.",
+      "sources": [
+        "efCT"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "10.Neonates",
+        "9.Contraindications",
+        "10.Pediatric patients"
+      ],
+      "group": 8
+    },
+    {
+      "section": "follow_up",
+      "heading": "Carrier evaluation and eradication strategy",
+      "text": "Prolonged asymptomatic excretion has implications for food handling and close-contact transmission. Discuss stool-culture clearance and occupational restrictions with public-health services; the number and timing of specimens depend on local public-health guidance. For persistent shedding, obtain susceptibility results and specialist evaluation for a biliary reservoir or gallstones. Older trials support prolonged susceptible-agent therapy, but evidence is sparse for contemporary resistant strains. Cholecystectomy in selected patients is not uniformly curative. Avoid empirically reusing standard short-course acute-fever regimens for chronic carriage.",
+      "sources": [
+        "r3Carrier",
+        "efCDC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Secondary prevention",
+        "8.Chronic disease management",
+        "8.Recurrent disease",
+        "14.Screening recommendations"
+      ],
+      "group": 12
+    },
+    {
+      "section": "follow_up",
+      "heading": "TCV and updated WHO routine and booster policy (2026)",
+      "text": "WHO's August 2026 position paper replaces its 2018 guidance. It prioritizes TCV introduction in high/very-high-incidence settings, settings with high fatality or resistant Typhi burden, with primary programme vaccination at 9–24 months in these settings. Medium-incidence settings may consider later administration based on local evidence. Catch-up targeting commonly includes children younger than 15 years; in very-high-incidence settings a booster around age 5 can be considered after primary vaccination at 9–24 months. Other settings require evidence of waning protection and local programme decisions. These are WHO programme recommendations, not proof of universal Indian UIP implementation or an individual prescription. Check the locally applicable Indian schedule and product licence.",
+      "sources": [
+        "r3WHO2026"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Vaccination",
+        "14.Primary prevention",
+        "18.Recent advances",
+        "18.Guideline publication date"
+      ],
+      "group": 12
+    },
+    {
+      "section": "investigations",
+      "heading": "Original NEET PG cases: vaccine and intestinal pathology",
+      "text": "Original MCQ 1: What capsular component forms the antigen in a typhoid conjugate vaccine? A O lipopolysaccharide, B Vi capsular polysaccharide, C H flagellin, D bacterial peptidoglycan. Answer B. Conjugation links the Vi antigen to a carrier protein. Original MCQ 2: A patient with treated enteric fever develops diffuse abdominal rigidity. A repeat Widal, B await fever clearance, C urgent surgical assessment, D routine discharge. Answer C; terminal ileal ulceration can perforate, and the acute abdomen overrides routine febrile reassessment. Neither question is a genuine PYQ.",
+      "sources": [
+        "r3Micro",
+        "r3WHO2026",
+        "r3WSES"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Integrated questions",
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "group": 13
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Active recall: organism, tissue and therapy",
+      "text": "Flashcards: What structure is affected in terminal ileum? Peyer patches. Which antigen is capsular? Vi. What distinguishes relapse from carriage? Recurrent symptomatic disease versus persistent shedding without necessary symptoms. Why is ciprofloxacin not a reliable default in India? Very low susceptibility in contemporary ICMR Typhi data. What distinguishes a severe presentation requiring urgent assessment? Organ dysfunction, circulatory instability or major complications, not a positive antibody titre.",
+      "sources": [
+        "r3Path",
+        "r3Micro",
+        "r3ICMR2025",
+        "efCDC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Flashcards",
+        "15.High-yield facts",
+        "15.Rapid revision notes",
+        "15.Important exceptions"
+      ],
+      "group": 13
+    },
+    {
+      "section": "differential",
+      "heading": "Cross-links for integrated study and clinical review",
+      "text": "Fever syndromes: malaria, dengue, scrub typhus, leptospirosis and chikungunya are linked from the current record. Organ complications: review acute kidney injury (catalog 114) for relevant renal assessment; adult abdominal tuberculosis (catalog 172) is a separate ileocecal pathology that may mimic chronic abdominal disease and requires its own evaluation. Microbiology: blood culture, susceptibility testing and Salmonella antigen structure. Pharmacology: azithromycin, ceftriaxone, cefixime and co-trimoxazole. Surgery: ileal perforation, peritonitis and source control; PSM: water, sanitation and TCV.",
+      "sources": [
+        "r3BMJ",
+        "r3WSES",
+        "r3MSF",
+        "r3WHO2026",
+        "r3CDCClinical"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "17.Related diseases",
+        "17.Differential diagnoses",
+        "17.Associated medications",
+        "17.Relevant investigations",
+        "17.Relevant procedures",
+        "16.Microbiology",
+        "16.Surgery",
+        "16.PSM"
+      ],
+      "group": 15
     }
   ]
 }
@@ -1595,7 +1889,7 @@ The deterministic importer checks catalog IDs, modes, structural fields, valid g
 
 ## 9. Representative expanded record (all 15 reading groups, not clinician-signed-off)
 
-This is an actual application record, pedagogical model for structure and level of detail, not a directive to use its medical recommendations for other diseases. Its content checkpoint is 05fda6c. In a research submission add mode as explained above. Do not regenerate it.
+This is an actual application record, pedagogical model for structure and level of detail, not a directive to use its medical recommendations for other diseases. Its content checkpoint is 108ceef. In a research submission add mode as explained above. Do not regenerate it.
 
 ```json
 {
