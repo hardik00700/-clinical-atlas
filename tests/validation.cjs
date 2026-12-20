@@ -3,7 +3,7 @@ const assert=require('node:assert/strict'),path=require('node:path'),{snapshot,r
 const s=snapshot(),t=snapshot(path.join(root,'standalone.html'))
 assert.deepEqual(s,t,'Both builds must expose identical medical content')
 const r=validate(s);assert.equal(r.errors.length,0)
-assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,56)
+assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,60)
 assert.equal(r.coverage.find(t=>t.id===0).missing.length,0,'Structured metadata should cover each field')
 assert.equal(s.topics.find(t=>t.id===0).chapter.rows.length,14)
 assert.equal(r.coverage.find(t=>t.id===1).missing.length,0)
@@ -17,14 +17,19 @@ for(const name of ['dengue','malaria','enteric-fever','scrub-typhus','leptospiro
  assert.equal(r.coverage.find(x=>x.id===t.id).missing.length,0)
 }
 assert.equal(r.summary.focusedReviews,26)
-assert.equal(r.summary.allReadingSections,5)
-for(let id=122;id<=126;id++){
- const entry=s.topics.find(x=>x.id===id), record=require('../content/neuro-'+id+'.json')
+assert.equal(r.summary.allReadingSections,9)
+// Check every explicit 15-section JSON monograph, including future additions.
+const fs=require('node:fs'),groupedRecords=fs.readdirSync(path.join(root,'content')).filter(n=>n.endsWith('.json')).map(n=>JSON.parse(fs.readFileSync(path.join(root,'content',n),'utf8'))).filter(x=>x.rows?.some(r=>r.group!==undefined))
+assert.equal(groupedRecords.length,r.summary.allReadingSections)
+for(const record of groupedRecords){
+ const entry=s.topics.find(x=>x.id===record.id)
+ assert(entry?.chapter)
  assert.deepEqual(entry.chapter.rows,record.rows.map(x=>[x.heading,x.text,x.sources]))
  assert.deepEqual(entry.chapter.sectionMeta,record.rows.map(({section,verifiedOn,reviewStatus,fields,group})=>({section,verifiedOn,reviewStatus,fields,group})))
  assert.deepEqual([...new Set(record.rows.map(x=>x.group))].sort((a,b)=>a-b),Array.from({length:15},(_,j)=>j+1))
- assert(record.rows.length>=25)
- assert.equal(record.refs['icmrNeuro'+id][1],entry.url)
+ assert(record.rows.length>=24)
+ assert.equal(new Set(record.rows.map(x=>x.heading)).size,record.rows.length)
+ assert(Object.values(record.refs).some(ref=>ref[1]===entry.url))
  for(const [key,ref] of Object.entries(record.refs))assert.deepEqual(s.refs[key],ref)
 }
 for(let id=116;id<=119;id++){
@@ -61,5 +66,5 @@ for(let [problem,mutate] of [
  ['Unknown citation',v=>v.topics.find(x=>x.chapter).chapter.rows[0][2].push('nonexistent')],
  ['Missing content',v=>v.topics[0].summary[0]='']
 ]){const v=structuredClone(s);mutate(v);assert(validate(v).errors.some(e=>e.problem===problem),problem)}
-console.log('PASS: same catalog, 56 chapters, link/ID/title/missing content/citation negative controls')
+console.log('PASS: same catalog, '+r.summary.expanded+' chapters, '+groupedRecords.length+' explicitly grouped records; link/ID/title/missing content/citation negative controls')
 

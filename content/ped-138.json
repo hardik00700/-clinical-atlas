@@ -1,0 +1,529 @@
+{
+  "id": 138,
+  "title": "Acute encephalitis syndrome in children — syndromic triage, causes and rehabilitation",
+  "related": [
+    1,
+    5,
+    124,
+    126,
+    177,
+    193,
+    646,
+    1012,
+    1142,
+    1192,
+    139
+  ],
+  "refs": {
+    "icmrAES": [
+      "ICMR AES in children workflow (2019)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725959608_paediatrics_acute_encephalitis_syndrome.pdf"
+    ],
+    "aesFIM": [
+      "MoHFW Facility-based IMNCI chart booklet (2023)",
+      "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Chart-Booklet-2023.pdf#page=31"
+    ],
+    "aesJE": [
+      "WHO Japanese encephalitis fact sheet",
+      "https://www.who.int/news-room/fact-sheets/detail/japanese-encephalitis/"
+    ],
+    "aesUIP": [
+      "NCVBDC India JE prevention and control",
+      "https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=2&lid=3761&sublinkid=5927"
+    ],
+    "aesMen": [
+      "WHO meningitis diagnostic and therapy recommendations (2025)",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK614844/"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition: syndrome rather than a single pathogen",
+      "text": "Acute encephalitis syndrome (AES) is a clinical and surveillance category for fever with recent altered mental state and/or new seizures, excluding simple febrile seizures. It triggers urgent neurological and systemic assessment. Encephalitis specifically implies inflammation of the brain parenchyma, whereas meningitis primarily involves meninges and metabolic or toxic encephalopathy may impair brain function without direct inflammation. A child may have overlapping meningoencephalitis. Japanese encephalitis (JE) is only one possible cause and cannot be diagnosed from the AES label. ICMR's 2019 workflow uses a short acute febrile history of roughly 5–7 days.",
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Synonyms"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM",
+        "aesJE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Causes in India and epidemiological clues",
+      "text": "Consider JE and other neurotropic viruses, herpes simplex virus, acute bacterial meningitis, cerebral malaria, scrub typhus and other systemic infections. Children may instead have hypoglycaemia, electrolyte derangement, a toxin exposure, hepatic dysfunction or another metabolic illness. Geography, seasonal exposures, vaccination status and age influence prior probability. JE transmission is associated with mosquito exposure in areas where the virus circulates between mosquito and animal hosts, including rural or agricultural settings. Geographic or seasonal association is insufficient to identify the individual aetiology; obtain appropriate testing.",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Demographics",
+        "1.Associated conditions"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM",
+        "aesJE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Neuroinvasion and inflammation",
+      "text": "A pathogen may reach the central nervous system through the blood, neural pathways or local spread. The resulting inflammatory response, altered permeability of the blood-brain barrier and cellular injury contribute to cerebral oedema, seizures and impaired consciousness. Meningeal inflammation may coexist with parenchymal involvement. Systemic infection may produce low perfusion, abnormal glucose and electrolyte disturbance without requiring direct infection of the brain. Both mechanisms can coexist, so correcting systemic derangements and treating the likely pathogen must proceed together.",
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Immunology",
+        "2.Mechanism of symptoms"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesMen",
+        "aesFIM"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Japanese encephalitis microbiology and neurological injury",
+      "text": "JE virus is a mosquito-transmitted flavivirus. Most human infections do not cause clinical encephalitis, but clinically apparent neurological disease can be severe. Humans are not the usual amplifying reservoir; circulation involves mosquitoes, pigs and water birds. Inflammation within central neural networks can cause altered sensorium, movement abnormalities, weakness and seizures. HSV encephalitis and other viral infections differ in their pathogenic mechanisms and specific therapy. There is no established virus-specific curative treatment for JE; management centres on support and complication prevention.",
+      "fields": [
+        "2.Microbiology",
+        "2.Pathogenesis",
+        "2.Mechanism of complications",
+        "1.Associated conditions"
+      ],
+      "sources": [
+        "aesJE",
+        "icmrAES"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Typical presentation and red flags",
+      "text": "Children can present with fever, headache, vomiting, irritability, drowsiness, confusion, abnormal behaviour, seizures or new limb weakness. Younger children may have non-specific feeding difficulty, decreased responsiveness or abnormal movements. Meningism may suggest meningeal inflammation but absence of stiffness does not exclude CNS infection. Urgent threats include ongoing seizures, inability to protect the airway, unequal or poorly responsive pupils, abnormal posturing, respiratory irregularity, shock and progressive fall in consciousness. Assess these before pursuing detailed aetiology.",
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags",
+        "3.Early manifestations"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM",
+        "aesMen"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "History: exposure and developmental baseline",
+      "text": "Obtain the duration and sequence of fever, seizure and altered consciousness; verify seizure type and recovery. Ask about travel, local outbreaks, insect exposure, immunisation, animals, medicines or toxic products accessible at home, trauma, recurrent encephalopathy and antecedent illness. Establish previous development, motor and language abilities, seizure disorders and immunocompromise. Assess recent antimicrobial use because it can alter cultures. Ask if family members are ill and document any relevant public-health exposures without assuming a specific pathogen.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "4.Drug history",
+        "4.Travel and exposure history",
+        "4.Personal history"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Examination and level of consciousness",
+      "text": "Perform a rapid paediatric ABCDE assessment with temperature, glucose, oxygenation, pulse, perfusion and BP. Evaluate general examination including rash, petechiae, jaundice and pallor. Measure age-appropriate GCS, pupils, gaze, symmetric motor responses, focal deficits, meningeal signs and active or subtle seizure activity. Unequal pupils or extensor posturing can suggest severe intracranial dysfunction. Inspect for an eschar when scrub typhus is plausible, but its absence does not exclude the infection. Repeat neurologic assessments and document trends, not only a single score.",
+      "fields": [
+        "4.General physical examination",
+        "4.Vital signs",
+        "4.Systemic examination",
+        "4.Positive findings",
+        "4.Clinical assessment",
+        "7.Severity scores"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Initial tests and lumbar puncture decisions",
+      "text": "Check glucose immediately. Obtain CBC, electrolytes, renal and hepatic tests, blood cultures when indicated and malaria testing based on context. Suspected meningitis requires CSF assessment as soon as safe, ideally before antimicrobial therapy. In unstable patients or those with possible raised intracranial pressure/herniation, focal abnormalities or major bleeding risk, defer LP and use appropriate neuroimaging/specialist assessment. Do not withhold time-critical empirical therapy while waiting for CT or LP. Cerebrospinal fluid microscopy, cell count and differential, glucose paired with serum glucose, protein, culture and targeted PCR/antibody testing help define cause.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Initial investigation",
+        "5.Laboratory investigations",
+        "5.Microbiological investigations",
+        "5.Imaging",
+        "5.Investigations to avoid"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesMen",
+        "aesFIM"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Interpret pathogen-specific and neurological tests",
+      "text": "JE-specific IgM by capture ELISA supports diagnosis; WHO prefers CSF when feasible because serum may reflect infection or vaccination history. An early negative result may require convalescent testing. HSV CSF PCR is a targeted diagnostic investigation; result timing and clinical context determine whether repeat sampling is needed. MRI may clarify parenchymal patterns when stable and available, while EEG helps investigate persistent altered awareness and suspected nonconvulsive seizures. A positive dengue or malaria test must be interpreted with the neurologic picture; concurrent pathology remains possible.",
+      "fields": [
+        "5.Confirmatory test",
+        "5.Serology",
+        "5.Microbiological investigations",
+        "5.False-negative results",
+        "5.False-positive results",
+        "5.Functional testing"
+      ],
+      "sources": [
+        "aesJE",
+        "icmrAES",
+        "aesMen"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Major alternatives and discriminating findings",
+      "text": "- Simple febrile seizure: generalised brief seizure with complete recovery in an age-appropriate child; persistent altered state or focal/repeated seizure needs further evaluation.\n- Meningitis: meningeal signs, systemic sepsis and CSF changes; overlap with encephalitis.\n- Cerebral malaria: parasitological evidence and impaired consciousness after other explanations are addressed.\n- Metabolic encephalopathy: glucose, electrolytes, hepatic/renal abnormalities or ingestion. Correct immediately reversible causes while evaluating infection.\n- Non-infectious encephalitis is considered after initial life-threatening infectious and metabolic diagnoses are addressed.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Mimicking conditions",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM",
+        "aesMen"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "First hours: stabilise and treat likely causes",
+      "text": "Stabilise airway, ventilation and perfusion, correct hypoglycaemia, stop ongoing seizures and identify signs of intracranial hypertension. Collect time-sensitive samples where safe without delaying therapy. Suspected bacterial meningitis needs prompt empirical antibacterial treatment, and suspected sporadic HSV encephalitis prompts early IV acyclovir. Consider severe malaria and rickettsial disease in the appropriate Indian context. The 2023 F-IMNCI pathway supports context-specific empirical treatment with reassessment and de-escalation when evidence clarifies the cause. Refer early if monitoring, ventilation or neurocritical care is unavailable.",
+      "fields": [
+        "8.Management algorithm",
+        "8.Initial stabilization",
+        "8.Emergency management",
+        "8.Empirical treatment",
+        "8.Treatment de-escalation"
+      ],
+      "sources": [
+        "aesFIM",
+        "icmrAES",
+        "aesMen"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Cause-specific care and escalation",
+      "text": "Treat confirmed infection with appropriate organism-directed therapy and duration; do not continue all initial agents automatically. JE has no established specific antiviral therapy, so respiratory and nutritional support, seizure management and complication surveillance are essential. Ongoing convulsions following adequate initial benzodiazepine treatment require protocol-selected second-line treatment and possible intensive care for refractory status. In suspected intracranial hypertension maintain adequate oxygenation and perfusion, avoid noxious stimulation and obtain urgent expert help; osmotherapy and ventilation targets require specific critical-care protocols.",
+      "fields": [
+        "8.Targeted treatment",
+        "8.Supportive management",
+        "8.Second-line treatment",
+        "8.Refractory disease",
+        "8.Treatment escalation"
+      ],
+      "sources": [
+        "aesFIM",
+        "icmrAES",
+        "aesJE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Ceftriaxone: paediatric meningitis example",
+      "text": "Ceftriaxone is a third-generation cephalosporin that inhibits bacterial cell-wall synthesis. The Indian 2023 hospital pathway uses 100 mg/kg/day IV for meningitis/AES when bacterial infection is suspected; it may be administered as 50 mg/kg every 12 hours. The cited label caps the total meningitis dose at 4 g/day. Example: 20 kg child gives 2 g/day, or 1 g every 12 hours under the divided regimen. Confirm formulation dilution, allergy, age and organ function. Assess pathogen and susceptibilities for definitive duration rather than fixing an identical treatment course for all AES.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Pediatric dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Maximum dose",
+        "9.Indications"
+      ],
+      "sources": [
+        "aesFIM",
+        "nCTRX2",
+        "aesMen"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Acyclovir differences across paediatric references",
+      "text": "Acyclovir is a nucleoside analogue activated in infected cells to inhibit viral DNA polymerase. The 2023 F-IMNCI syndromic chart lists 10 mg/kg IV every eight hours, whereas the 2019 ICMR HSV-specific workflow lists 500 mg/m² every eight hours for ages 3 months to 12 years and 10 mg/kg every eight hours above 12 years. The cited US product uses a different weight-based schedule for younger children with confirmed HSV encephalitis. These schedules are not interchangeable. Confirm age, body size, indication, renal function and the institution's paediatric infectious disease protocol before calculating. Proven HSV needs the appropriate prolonged pathogen-specific course, not a fixed syndromic duration.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Indications",
+        "9.Pediatric dosage",
+        "9.Frequency",
+        "9.Route of administration"
+      ],
+      "sources": [
+        "aesFIM",
+        "icmrAES",
+        "nACY"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Antimicrobial toxicity and treatment checks",
+      "text": "Give IV acyclovir as a diluted infusion over at least one hour according to the product label, not a rapid bolus. Maintain appropriate hydration and monitor renal function; adjustment is necessary in renal impairment. Accumulation can produce neurotoxicity, which may mimic worsening encephalopathy. Check nephrotoxic co-medications. Ceftriaxone needs review of severe allergy, calcium-containing IV solutions, biliary/renal effects and neonatal exclusions. Combined severe renal and hepatic dysfunction may require a lower dose or alternative. Separate neonatal meningitis or HSV regimens must be used rather than these examples.",
+      "fields": [
+        "9.Infusion rate",
+        "9.Renal dose adjustment",
+        "9.Adverse effects",
+        "9.Drug interactions",
+        "9.Monitoring parameters",
+        "9.Contraindications",
+        "9.Toxicity"
+      ],
+      "sources": [
+        "nACY",
+        "nCTRX2"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Special populations and safety exceptions",
+      "text": "Young infants and neonates may show poor feeding, temperature instability or subtle seizures: follow neonatal sepsis and HSV pathways, not older-child dosage assumptions. Immunocompromised patients require a broader pathogen differential and specialist antimicrobial selection. Assess nutritional status and dehydration, renal/hepatic function, existing epilepsy and baseline neurodevelopment. Severe malnutrition may change fluid and drug management. In older adolescents consider pregnancy where relevant and coordinate obstetric and paediatric expertise. The AES definition and acute assessment apply more broadly than any one treatment table.",
+      "fields": [
+        "10.Neonates",
+        "10.Pediatric patients",
+        "10.Immunocompromised patients",
+        "10.Renal impairment",
+        "10.Malnutrition",
+        "10.Hepatic impairment"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM",
+        "aesMen",
+        "nACY"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Admission, PICU and monitoring",
+      "text": "Febrile altered consciousness is generally an urgent hospital presentation. Transfer/escalate for decreased airway reflexes, inadequate ventilation/oxygenation, repeated or refractory seizures, shock, pupil changes or worsening GCS. Check glucose, electrolytes, urine output, respiratory status, perfusion and neurologic findings serially. Use seizure and intracranial pressure pathways in monitored settings, not unmonitored sedative escalation. Reassess diagnoses in a child who deteriorates despite therapy. Document samples, antimicrobial administration times and evolving results during transfer.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.ABCDE assessment",
+        "11.Admission criteria",
+        "11.ICU admission criteria",
+        "11.Referral criteria",
+        "11.Deterioration criteria",
+        "11.Clinical documentation"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Acute complications and longer-term effects",
+      "text": "Aspiration, respiratory failure, haemodynamic instability, seizures or status epilepticus, raised intracranial pressure and sodium disturbances threaten survival. Drug-related renal injury, hospital infection, pressure damage and immobility can add morbidity. Survivors may have weakness, movement disorders, hearing or vision problems, chronic epilepsy, behavioural change, learning difficulties or impaired development. Plan neurologic, nutritional and rehabilitation assessments even after fever and consciousness improve. JE can have substantial neurologic sequelae among survivors of severe disease.",
+      "fields": [
+        "12.Acute complications",
+        "12.Chronic complications",
+        "12.Life-threatening complications",
+        "12.Treatment-related complications",
+        "12.Long-term sequelae"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM",
+        "aesJE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Recovery and functional follow-up",
+      "text": "Aetiology, delay to effective treatment, initial neurological dysfunction and systemic complications influence recovery. Before discharge ensure cardiorespiratory stability, safe nutrition, controlled seizures, caregiver plan and appropriate completion of treatment. Record developmental and neurologic baseline and deficits at discharge. Arrange paediatric follow-up, rehabilitation, hearing or vision assessment and seizure review where needed. Repeat assessments of school participation, speech, movement and behaviour because disability may become apparent later. New seizures, altered awareness, fever or feeding deterioration merit urgent reassessment.",
+      "fields": [
+        "14.Prognosis",
+        "14.Morbidity",
+        "14.Rehabilitation",
+        "14.Patient education",
+        "14.Return precautions",
+        "11.Discharge criteria"
+      ],
+      "sources": [
+        "aesFIM",
+        "icmrAES",
+        "aesJE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "JE vaccination and population prevention",
+      "text": "The Indian UIP uses JE vaccination in endemic districts; NCVBDC describes two childhood doses at approximately 9–12 months and 16–24 months (confirm local eligibility and current schedule). Vaccination prevents JE but does not prevent other AES causes. Reduce mosquito exposures through screened housing, protective clothing, repellent where age appropriate, vector control and community measures. Suspected clustered illness warrants coordination with the local surveillance/public-health system for laboratory classification. Do not label every AES outbreak as JE without evidence.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Vaccination",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "sources": [
+        "aesUIP",
+        "aesJE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "differential",
+      "heading": "Original MCQ — not a simple febrile seizure",
+      "text": "A child with fever has repeated seizures and remains obtunded between episodes. Which is most appropriate?\nA. Treat as a simple febrile seizure and discharge.\nB. Stabilise and urgently investigate AES, including treatable infectious/metabolic causes.\nC. Diagnose JE solely from residence.\nD. Delay all treatment until CSF is obtained.\nAnswer B. Persistent altered brain function or recurrent seizures require emergency assessment. AES is a syndrome; LP timing depends on safety, and treatment must not wait for delayed testing in a critically ill child.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM",
+        "aesMen"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Revision cards — differentiate tests and syndromes",
+      "text": "- JE: mosquito-borne flavivirus; CSF JE IgM capture ELISA is preferred when safe and available.\n- HSV: targeted CSF PCR and early appropriate acyclovir for suspected disease.\n- Meningitis: prompt CSF testing unless deferred for safety; start indicated antibacterial therapy without waiting for delayed LP.\n- Hypoglycaemia: bedside glucose first.\n- Recurrent seizures or persistent altered state: do not dismiss as uncomplicated febrile seizure.\n- Persistent neurological disability: arrange rehabilitation even after successful acute treatment.",
+      "fields": [
+        "15.High-yield facts",
+        "15.Rapid revision notes",
+        "15.Flashcards",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "aesJE",
+        "aesMen",
+        "aesFIM"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Evidence comparison and detailed gaps",
+      "text": "ICMR 2019 gives an India-oriented paediatric AES workflow. MoHFW F-IMNCI 2023 supports syndromic emergency management, and WHO 2025 meningitis guidance clarifies CSF timing. WHO JE and NCVBDC prevention sources support specific testing and vaccination. HSV dose conventions and duration differ by age, indication and source; the exact local paediatric drug chart must be reviewed separately. Detailed neonatal treatment, osmotherapy, status dosing, local epidemiology by cause, individual aetiology therapies, licensed images and verified PYQs remain pending. Sources checked 18 December 2026.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Last reviewed date",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM",
+        "aesMen",
+        "aesJE",
+        "aesUIP",
+        "nACY"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "definition",
+      "heading": "Integrated topic connections",
+      "text": "Compare adult neuro-infections, bacterial and tuberculous meningitis, HSV encephalitis, JE, malaria, scrub typhus, dengue and febrile seizures in the linked catalog. Microbiology distinguishes pathogens, anatomy explains focal features, physiology concerns consciousness and raised ICP, pharmacology addresses antimicrobials and antiseizure medicines, paediatrics guides age-specific care, and community medicine addresses surveillance and vaccination. Radiology and laboratory interpretation guide selected diagnostic decisions. The syndrome chapter supports early decisions while cause-specific chapters supply extended management.",
+      "fields": [
+        "16.Microbiology",
+        "16.Anatomy",
+        "16.Physiology",
+        "16.Pharmacology",
+        "16.Pediatrics",
+        "16.PSM",
+        "16.Radiology",
+        "17.Related diseases",
+        "17.Relevant investigations"
+      ],
+      "sources": [
+        "icmrAES",
+        "aesFIM",
+        "aesJE"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

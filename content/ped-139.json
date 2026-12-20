@@ -1,0 +1,505 @@
+{
+  "id": 139,
+  "title": "Dengue in children — clinical phases, fluid decisions and monitoring",
+  "related": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    138,
+    140,
+    143,
+    1308,
+    1309
+  ],
+  "refs": {
+    "icmrPed139": [
+      "ICMR paediatric dengue workflow (2019)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf"
+    ],
+    "pdTest": [
+      "CDC clinical testing for dengue",
+      "https://www.cdc.gov/dengue/hcp/diagnosis-testing/index.html"
+    ],
+    "pdPlatelet": [
+      "WHO 2025 arboviral disease guideline: severe hospitalised patients",
+      "https://www.ncbi.nlm.nih.gov/books/NBK616311/?report=reader"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition, classification and paediatric relevance",
+      "text": "Dengue is an acute infection caused by dengue virus (four antigenically distinct serotypes). In children it may range from asymptomatic infection to fever with warning signs and severe dengue. The current clinical classification distinguishes infection without warning signs, infection with warning signs and severe disease. Severe dengue involves major leakage with shock or respiratory compromise, severe bleeding, or severe organ dysfunction. Historical dengue fever, dengue haemorrhagic fever and dengue shock syndrome terminology may appear in examinations, but bedside decisions now depend heavily on the current phase and danger signs.",
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Natural history",
+        "1.Synonyms"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengWHO",
+        "icmrPed139"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Transmission, risk and epidemiology",
+      "text": "Aedes mosquitoes transmit dengue predominantly during daytime biting. Transmission occurs in many Indian regions, including urban and periurban settings, and outbreaks relate to local mosquito ecology and season. Infection with a different serotype after previous dengue can increase risk of severe disease, but severe disease may occur in primary infections too. Infants and children with comorbidities or limited ability to communicate symptoms require especially careful monitoring. Do not use a previous dengue history or absence of rash as a basis for excluding current infection.",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Demographics",
+        "1.Indian epidemiology",
+        "1.Associated conditions"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Viral biology, immunity and leakage",
+      "text": "Dengue viruses are flaviviruses with an RNA genome. Infection elicits host immune responses; vascular permeability changes can produce movement of plasma from the intravascular compartment to tissues and serosal spaces. Prior antibodies against dengue may under some circumstances participate in enhanced infection, one mechanism contributing to severe disease after heterologous infection. The clinical consequence of leakage is falling effective circulating volume despite possible edema. Children can compensate with tachycardia and vasoconstriction before hypotension develops. Platelet reduction has multiple contributing mechanisms and cannot alone establish bleeding risk.",
+      "fields": [
+        "2.Microbiology",
+        "2.Immunology",
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of complications"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengWHO",
+        "pdPlatelet"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Febrile, critical and recovery phases",
+      "text": "During the febrile phase the child often has systemic symptoms, reduced intake and dehydration. Some patients enter a brief critical phase around defervescence, when capillary leakage may worsen despite a lower temperature. The danger is hypovolaemic shock, bleeding and organ injury. Once vascular permeability improves, extravascular fluid returns to the circulation; continuing previous infusion rates may then precipitate volume overload and respiratory distress. Clinical phase, perfusion, intake/output and serial haematocrit must guide fluid decisions rather than the temperature or platelet count alone.",
+      "fields": [
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms",
+        "2.Mechanism of treatment",
+        "3.Disease progression"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Presentation and warning signs",
+      "text": "Fever, headache, aches, retro-orbital discomfort, nausea, vomiting, rash and minor mucosal bleeding can occur. Small children may instead show poor feeding, irritability, listlessness or unexplained vomiting. Watch carefully around the fall in fever: progressive or severe abdominal pain, repeated vomiting, abnormal drowsiness/restlessness, mucosal bleeding, clinical fluid accumulation, enlarged liver and rising haematocrit with falling platelets indicate increased risk. Caregivers should urgently report reduced urine, cold extremities, breathing difficulty, bleeding or inability to maintain intake.",
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags",
+        "3.Early manifestations"
+      ],
+      "sources": [
+        "indiaDeng",
+        "icmrPed139",
+        "dengCDCfeatures"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Compensated versus hypotensive shock",
+      "text": "Compensated shock may be present while systolic blood pressure is appropriate for age: rapid weak pulse, delayed capillary refill, cool extremities, oliguria, abnormal mental status and narrowing pulse pressure are clues. Later hypotension indicates decompensation. Severe leakage can also cause fluid accumulation with respiratory distress. Severe bleeding, altered consciousness, myocarditis or severe hepatitis can occur even without a prolonged shock history. A platelet value is neither a perfusion assessment nor the only criterion for severe dengue.",
+      "fields": [
+        "3.Late manifestations",
+        "3.Systemic manifestations",
+        "3.Red flags",
+        "7.Risk stratification"
+      ],
+      "sources": [
+        "indiaDeng",
+        "icmrPed139",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "History and detailed paediatric assessment",
+      "text": "Record day of illness, defervescence, intake and vomiting, urine amount, bleeding and pain. Ask about local cases, previous dengue, other infections, medicines (notably NSAIDs), baseline heart/renal/liver disease and recent IV therapy. Assess measured weight, general appearance, hydration, pulse quality, capillary refill, BP and pulse pressure, respiratory effort and oxygenation. Examine abdomen for tenderness, enlarged liver and ascites, inspect skin and mucosa, and look for effusion or cardiac dysfunction. Serial changes are more informative than one isolated visit.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Travel and exposure history",
+        "4.Vital signs",
+        "4.General physical examination",
+        "4.Systemic examination",
+        "4.Clinical assessment"
+      ],
+      "sources": [
+        "indiaDeng",
+        "icmrPed139"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Virological testing according to illness day",
+      "text": "Use local validated dengue tests and interpret by day since onset. During approximately the first seven symptom days, NAAT/RT-PCR or NS1 antigen detection can identify acute infection, supplemented with IgM testing. After the early phase IgM becomes more useful. Negative early tests do not always exclude dengue; repeat/paired samples may be needed. A positive single IgM suggests recent infection but cross-reactivity with other flaviviruses is possible. A single IgG is not a reliable marker of acute infection. Never delay urgent clinical care for confirmation.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Confirmatory test",
+        "5.Serology",
+        "5.Microbiological investigations",
+        "5.False-positive results",
+        "5.False-negative results"
+      ],
+      "sources": [
+        "pdTest",
+        "indiaDeng"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Laboratory and imaging decisions during leakage",
+      "text": "Obtain CBC with haematocrit and platelets as appropriate and interpret trends relative to baseline, recent fluid treatment and symptoms. Rising haematocrit with poor perfusion can suggest ongoing leakage. A falling haematocrit with persistent instability despite adequate fluid replacement raises concern for bleeding, while a fall in a well-perfused recovering child may reflect dilution/reabsorption. Evaluate electrolytes, glucose, renal/liver function, coagulation studies and cardiac assessment as severity indicates. Ultrasound or chest imaging can support evaluation of ascites/effusion; routine invasive sampling is unnecessary and may cause bleeding.",
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Laboratory interpretation",
+        "5.Monitoring investigations",
+        "5.Imaging",
+        "5.Investigations to avoid"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Compare other causes of acute fever and shock",
+      "text": "Malaria, enteric fever, scrub typhus, leptospirosis, chikungunya, bacterial sepsis and other viral infection may overlap with dengue. Evaluate splenic enlargement and malaria testing where indicated; prominent arthralgia may suggest chikungunya, and an eschar may support scrub typhus. Sepsis may coexist with dengue. Shock out of proportion to observed leakage, cardiac dysfunction, persistent fever beyond the expected course or new focal clinical findings warrant reassessment. Do not use thrombocytopenia alone as a disease-specific diagnostic criterion.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Laboratory differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Outpatient and moderate disease pathway",
+      "text": "A child without warning signs who is maintaining oral hydration, has stable status and reliable follow-up can be managed with supportive care under a clinician. Encourage age-appropriate oral fluids and continued feeding, monitor urine and reassess promptly in the critical phase. Warning signs, dehydration with poor intake, high-risk comorbidity or unreliable follow-up favor observation/admission. NCVBDC 2023 describes initial isotonic crystalloid for admitted children with poor intake and dehydration in the moderate group, with repeat clinical and laboratory assessment after the first hour. IV treatment is not routine for all febrile children.",
+      "fields": [
+        "8.Management algorithm",
+        "8.Supportive management",
+        "8.Non-pharmacological treatment",
+        "8.Conservative management",
+        "11.Admission criteria"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Severe dengue: resuscitation and reassessment",
+      "text": "Assess airway, circulation and perfusion urgently, obtain IV access, and use isotonic crystalloid resuscitation with a paediatric dengue-specific monitored protocol. The first goal is restore perfusion without excessive fluid administration. Recheck pulse, pulse pressure, capillary refill, urine, mentation, respiratory effort and haematocrit after each intervention. Persistent shock with rising haematocrit suggests further leakage; shock with falling haematocrit despite appropriate fluid makes occult bleeding concerning. Refractory shock may have mixed causes including myocarditis or sepsis. Escalate to PICU for ventilatory, haemodynamic and transfusion decisions rather than repeating unmonitored boluses.",
+      "fields": [
+        "8.Emergency management",
+        "8.Initial stabilization",
+        "8.Treatment escalation",
+        "8.Treatment endpoints",
+        "11.Resuscitation"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "When blood products and adjuncts are needed",
+      "text": "Clinically significant bleeding, especially with unstable circulation, may warrant blood replacement guided by assessment rather than platelet count alone. WHO 2025 advises against routine prophylactic platelet transfusion in severe arboviral illness with thrombocytopenia and no active bleeding (conditional, low certainty); selected procedures and other indications may differ. The older 2019 ICMR platelet threshold should not be applied automatically. Corticosteroids and antibiotics are not routine dengue therapy, although a separate diagnosed indication can justify them. Suspected complications require cause-directed specialist management.",
+      "fields": [
+        "8.Targeted treatment",
+        "8.Treatment de-escalation",
+        "8.Supportive management"
+      ],
+      "sources": [
+        "indiaDeng",
+        "pdPlatelet",
+        "dengCDCcare",
+        "icmrPed139"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Paracetamol: conservative weight-based fever relief",
+      "text": "Paracetamol is an analgesic/antipyretic, not an antiviral. The general NCVBDC dengue guidance gives 10 mg/kg per dose with intervals of at least six hours. For a 20 kg child this is 200 mg per dose, at most four doses in 24 hours under that conservative schedule (800 mg/day). The paediatric section describes a wider range, so check clinician advice, formulation and age; avoid exceeding the locally approved dose. Review all combination products containing paracetamol. Significant hepatic involvement requires medical review rather than automatic dosing. Avoid aspirin and other NSAIDs in dengue because of bleeding risk.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Indications",
+        "9.Pediatric dosage",
+        "9.Frequency",
+        "9.Route of administration",
+        "9.Maximum dose",
+        "9.Contraindications",
+        "9.Toxicity"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Crystalloid example and monitoring safeguards",
+      "text": "For a moderately ill admitted child with poor oral intake and dehydration but not a severe shock scenario, NCVBDC 2023 paediatric section begins with 5–10 mL/kg of IV isotonic fluid during one hour, then reassesses vital signs and haematocrit. For 20 kg this corresponds to 100–200 mL during that assessment hour. It is not the shock protocol or a maintenance infusion to continue automatically. Reduce or stop infusion based on clinical recovery and careful fluid accounting. Isotonic saline or Ringer lactate are common options; consider cardiac/renal function and electrolytes, and involve critical care for refractory shock.",
+      "fields": [
+        "9.Pediatric dosage",
+        "9.Route of administration",
+        "9.Infusion rate",
+        "9.Monitoring parameters",
+        "11.Fluid management"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Infants, neonates and comorbidities",
+      "text": "Infants may present with poor feeding, irritability, gastrointestinal symptoms or sepsis-like illness; the volume changes of dengue are particularly difficult in small children. Maternal febrile dengue around delivery is an important clue in an ill neonate. Obtain urgent neonatal assessment rather than applying older-child dosing. Heart disease, renal dysfunction, obesity and hepatic disease influence fluid calculation and drug safety. Consider coexisting malnutrition and reduced reserve. Use the institution's weight-selection method and closely monitor any child with comorbidities, especially when IV therapy is necessary.",
+      "fields": [
+        "10.Neonates",
+        "10.Pediatric patients",
+        "10.Renal impairment",
+        "10.Hepatic impairment",
+        "10.Cardiovascular disease",
+        "10.Malnutrition"
+      ],
+      "sources": [
+        "indiaDeng"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Hospital and PICU monitoring",
+      "text": "Urgently refer warning signs or evidence of circulatory compromise; severe dengue requires hospital care and often PICU. Follow vitals, pulse pressure, capillary refill, mentation, oxygenation, urine output and serial haematocrit. NCVBDC advises very frequent initial observations (about every 30 minutes until stable), followed by longer intervals appropriate to status; unstable patients require closer monitoring. Record administered fluids and losses, including oral intake and transfusions, and adjust to phase. Respiratory distress, persistent shock, severe bleeding or impaired consciousness warrants urgent escalation.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.Admission criteria",
+        "11.ICU admission criteria",
+        "11.Referral criteria",
+        "11.Monitoring frequency",
+        "11.Deterioration criteria"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Leakage, bleeding and iatrogenic overload",
+      "text": "Major complications include hypovolaemic shock, bleeding, hepatic failure, acute kidney injury, myocarditis, neurological dysfunction and respiratory compromise. Prolonged poor perfusion contributes to multiorgan injury. Iatrogenic fluid overload can occur from excessive fluid, continuing acute rates into recovery or missing haemorrhage/myocardial dysfunction. Monitor for rising respiratory effort, oedema and abnormal heart findings. Diuretics during active leakage with intravascular depletion may worsen shock; do not use reflexively in a child with effusion. Evaluate refractory or atypical disease for concurrent infection or another complication.",
+      "fields": [
+        "12.Acute complications",
+        "12.Systemic complications",
+        "12.Life-threatening complications",
+        "12.Iatrogenic complications",
+        "12.Early recognition",
+        "12.Prevention"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Discharge and follow-up",
+      "text": "Most uncomplicated dengue resolves with appropriate monitoring and support. Delayed shock recognition and severe organ dysfunction worsen prognosis. Discharge requires sustained clinical stability, adequate oral intake and urine output, improving laboratory trend and stable haematocrit without IV support. The ICMR workflow includes no fever for 48 hours with overall improvement and a rising platelet trend; do not substitute a platelet target alone for clinical recovery. Counsel caregivers on immediate re-evaluation for renewed bleeding, pain, vomiting, reduced urine, drowsiness or breathing difficulty, and follow-up as the treating team advises.",
+      "fields": [
+        "14.Prognosis",
+        "14.Poor prognostic factors",
+        "14.Patient education",
+        "14.Return precautions",
+        "11.Discharge criteria",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "icmrPed139",
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Household and public-health prevention",
+      "text": "Reduce mosquito breeding by draining, covering and regularly cleaning water containers and keeping waste areas free of standing water. Use age-appropriate repellents, screens, protective clothing and mosquito protection during illness to limit transmission. NCVBDC supports vector surveillance and community control. Dengue vaccine indications and national availability differ by product and jurisdiction; do not extrapolate a foreign vaccination schedule to Indian children. Check current approved eligibility, prior infection criteria where relevant and local recommendations. Encourage families to recognise danger signs early.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Patient education",
+        "14.Vaccination",
+        "16.PSM"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "differential",
+      "heading": "Original MCQ — fever falls but perfusion worsens",
+      "text": "A child on illness day five is afebrile but restless with cool extremities, weak pulses and a narrowing pulse pressure. Platelets are falling and the haematocrit has risen. What is the most important consideration?\nA. Recovery because the fever resolved.\nB. Compensated shock from plasma leakage.\nC. Treat platelet count alone with prophylactic transfusion.\nD. Routine discharge.\nAnswer B. Defervescence may mark the leakage phase. Perfusion and haemodynamic reassessment are urgent even before hypotension develops.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Revision and practical comparison",
+      "text": "- Early diagnosis: NAAT/RT-PCR or NS1 with appropriate serology; later IgM supports recent infection.\n- Rising haematocrit with instability: consider continuing leakage.\n- Falling haematocrit with persistent shock: consider occult haemorrhage.\n- Falling haematocrit with better perfusion: may indicate recovery/fluid effect.\n- Avoid routine NSAIDs and prophylactic platelets without a separate indication.\n- A normal BP can coexist with compensated shock.\n- A recovering child needs less fluid as reabsorption occurs.",
+      "fields": [
+        "15.Rapid revision notes",
+        "15.High-yield facts",
+        "15.Flashcards",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "indiaDeng",
+        "pdTest",
+        "dengCDCcare",
+        "pdPlatelet"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "India and international sources — differences",
+      "text": "ICMR 2019 provides a paediatric referral and resuscitation workflow; NCVBDC 2023 expands the Indian chapter on children. WHO 2025 and CDC 2026 emphasise phase-based fluid reassessment and avoiding routine prophylactic platelet transfusion. Distinguish current recommendations from older threshold-based transfusion algorithms. Exact neonatal dosing, full shock rate tables for individual comorbidities, vaccine approvals, licensed images and authenticated PYQs remain separate evidence-review tasks. Sources checked 18 December 2026.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Last reviewed date",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "icmrPed139",
+        "indiaDeng",
+        "pdPlatelet",
+        "dengCDCcare"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "definition",
+      "heading": "Integrate diseases, physiology and paediatric clinical care",
+      "text": "Compare the general dengue chapter for serotypes and detailed evidence, malaria and other Indian fevers for differential diagnosis, paediatric AES for altered consciousness, diarrhoea for dehydration versus leakage, shock and malnutrition for special fluid decisions. Immunology and microbiology explain viral host interactions, physiology explains capillary permeability and haemodynamic compensation, pharmacology establishes antipyretic safety, and community medicine addresses vector control.",
+      "fields": [
+        "16.Microbiology",
+        "16.Physiology",
+        "16.Pharmacology",
+        "16.Pediatrics",
+        "16.PSM",
+        "17.Related diseases",
+        "17.Complications",
+        "17.Relevant investigations"
+      ],
+      "sources": [
+        "indiaDeng",
+        "dengWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

@@ -921,6 +921,29 @@
     "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1bb347d-74f4-4976-8450-a375a271718f": "retrieved",
     "https://pubmed.ncbi.nlm.nih.gov/31541214/": "retrieved",
     "https://www.ilae.org/guidelines/definition-and-classification/updated-classification-of-epileptic-seizures-2025": "retrieved",
-    "https://www.nejm.org/doi/10.1056/NEJMoa1905795": "retrieved"
-  }
+    "https://www.nejm.org/doi/10.1056/NEJMoa1905795": "retrieved",
+    "https://www.who.int/news-room/fact-sheets/detail/stroke": "retrieved",
+    "https://www.merckmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke": "retrieved",
+    "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513": "access restricted",
+    "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage/top-things-to-know": "retrieved",
+    "https://professional.heart.org/en/science-news/2021-guideline-for-the-prevention-of-stroke-in-patients-with-stroke-and-transient-ischemic-attack/top-things-to-know": "retrieved",
+    "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c669f77c-fa48-478b-a14b-80b20a0139c2&type=display": "retrieved",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84": "retrieved",
+    "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Chart-Booklet-2023.pdf": "retrieved",
+    "https://www.who.int/news-room/fact-sheets/detail/japanese-encephalitis/": "retrieved",
+    "https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=2&lid=3761&sublinkid=5927": "retrieved",
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK614844/": "retrieved",
+    "https://www.cdc.gov/dengue/hcp/diagnosis-testing/index.html": "retrieved",
+    "https://www.ncbi.nlm.nih.gov/books/NBK616311/?report=reader": "retrieved",
+    "https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-disease": "retrieved",
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK611549/?report=printable": "retrieved",
+    "https://cdn.who.int/media/docs/default-source/mca-documents/child/imci-integrated-management-of-childhood-illness/imci-in-service-training/imci-in_servicetraining_module_01.pdf": "retrieved",
+    "https://iris.who.int/bitstream/handle/10665/42939/9241546441.pdf": "access restricted",
+    "https://iris.who.int/bitstream/handle/10665/43303/9241593482.pdf?isAllowed=y&sequence=1": "access restricted",
+    "https://www.nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Chart-Booklet-2023.pdf": "retrieved",
+    "https://nhm.gov.in/New-Update-2024-26/English%20-%207%20Posters.pdf": "access restricted",
+    "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/report/National_%20Immunization_Schedule.pdf": "retrieved",
+    "https://iris.who.int/bitstream/handle/10665/380059/9789240103412-eng.pdf": "access restricted"
+  },
+  "lastBatchCheckedOn": "2026-12-20"
 }

@@ -1,0 +1,533 @@
+{
+  "id": 127,
+  "title": "Stroke — acute decisions, localisation and prevention",
+  "related": [
+    95,
+    101,
+    122,
+    125,
+    413,
+    1135,
+    1136,
+    1139
+  ],
+  "refs": {
+    "icmrNeuro127": [
+      "ICMR stroke workflow (2019)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf"
+    ],
+    "sWHO": [
+      "WHO stroke fact sheet",
+      "https://www.who.int/news-room/fact-sheets/detail/stroke"
+    ],
+    "sMerck": [
+      "Merck Manual Professional overview of stroke",
+      "https://www.merckmanuals.com/professional/neurologic-disorders/stroke/overview-of-stroke"
+    ],
+    "sAIS": [
+      "AHA/ASA acute ischaemic stroke guideline (2026)",
+      "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+    ],
+    "sICH": [
+      "AHA/ASA spontaneous intracerebral haemorrhage 2026 summary",
+      "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage/top-things-to-know"
+    ],
+    "sPrev": [
+      "AHA/ASA secondary stroke prevention (2021)",
+      "https://professional.heart.org/en/science-news/2021-guideline-for-the-prevention-of-stroke-in-patients-with-stroke-and-transient-ischemic-attack/top-things-to-know"
+    ],
+    "sAlte": [
+      "DailyMed Activase prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c669f77c-fa48-478b-a14b-80b20a0139c2&type=display"
+    ],
+    "sTNK": [
+      "DailyMed TNKase prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and clinical types",
+      "text": "Stroke is acute neurological dysfunction attributable to vascular injury of the central nervous system. Ischaemic stroke involves infarction due to an interrupted arterial supply, intracerebral haemorrhage (ICH) is non-traumatic bleeding into brain tissue, and subarachnoid haemorrhage (SAH) involves blood in the subarachnoid space. Cerebral venous thrombosis has distinct mechanisms and treatment. TIA involves transient focal ischaemic symptoms without acute infarction; a 24-hour cutoff alone is no longer sufficient. Even symptoms that have resolved need urgent evaluation.",
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Natural history"
+      ],
+      "sources": [
+        "icmrNeuro127",
+        "sMerck"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Causes and risk factors",
+      "text": "Thromboembolism from a diseased large artery or heart, small penetrating-vessel disease, arterial dissection and rarer disorders cause infarction. Hypertension and cerebral amyloid angiopathy are important causes of spontaneous ICH; anticoagulants may aggravate bleeding. Age, prior stroke/TIA, hypertension, diabetes, dyslipidaemia, tobacco exposure, atrial fibrillation and inactivity guide preventive assessment. In India recognition and access to urgent CT and referral are priorities, as well as management of these risks. Stroke can affect children and younger adults; mechanism varies by population.",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Demographics",
+        "1.Associated conditions"
+      ],
+      "sources": [
+        "sWHO",
+        "sMerck",
+        "icmrNeuro127"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Vascular anatomy and localising the injury",
+      "text": "Middle cerebral artery (MCA) branches supply lateral hemispheric cortex and deep pathways. Anterior cerebral artery (ACA) supplies medial frontal and parietal areas. Posterior cerebral artery (PCA) supplies occipital and other posterior structures; vertebrobasilar vessels also supply brainstem and cerebellum. Corticospinal fibres converge in the internal capsule, explaining how small deep lesions can cause substantial contralateral motor deficits. Language, attention, sensation, vision and motor findings together help identify territory.",
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Normal physiology",
+        "2.Mechanism of symptoms"
+      ],
+      "sources": [
+        "sMerck"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Ischaemic core, penumbra and bleeding",
+      "text": "When arterial flow fails, oxygen and glucose deprivation impair ATP-dependent membrane pumps, causing cellular depolarisation and cytotoxic oedema. Surrounding tissue may retain partial perfusion through collaterals and remain salvageable for a variable time. Reperfusion aims to protect this penumbra. In ICH, mass effect, perihaematomal oedema and sometimes ventricular obstruction add injury beyond the initial bleeding. Location, collateral circulation, time, and secondary complications determine disability rather than lesion size alone.",
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Biochemistry",
+        "2.Mechanism of complications",
+        "2.Mechanism of treatment"
+      ],
+      "sources": [
+        "sMerck",
+        "sAIS",
+        "sICH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Anterior and posterior circulation patterns",
+      "text": "- MCA: contralateral face/arm-predominant weakness, sensory or visual field deficit; language impairment in dominant lesions and neglect in non-dominant lesions.\n- ACA: contralateral leg-predominant weakness, possible reduced initiative.\n- PCA: visual field loss or other posterior deficits.\n- Brainstem or cerebellar involvement: ataxia, double vision, dysarthria, swallowing difficulty or crossed neurological signs. Posterior stroke may present without prominent hemiparesis. Territory patterns overlap and imaging is needed.",
+      "fields": [
+        "3.Classical presentation",
+        "3.Symptoms",
+        "3.Signs",
+        "3.Atypical presentation"
+      ],
+      "sources": [
+        "sMerck",
+        "icmrNeuro127"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Recognise dangerous presentations",
+      "text": "Abrupt face weakness, arm drift, loss of speech, visual deficit or balance disturbance warrants emergency stroke evaluation. BE-FAST includes balance and eyes. Rapid loss of consciousness, severe sudden headache, vomiting or seizures raises concern for haemorrhage, but clinical features alone cannot separate bleeding and infarction. New focal deficits need assessment even if they improve, and a small deficit may be highly disabling. A patient with acute isolated speech or vision loss can require the same emergency pathway.",
+      "fields": [
+        "3.Red flags",
+        "3.Early manifestations",
+        "3.Chief complaints"
+      ],
+      "sources": [
+        "icmrNeuro127",
+        "sAIS",
+        "sMerck"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "History and examination for treatment decisions",
+      "text": "Establish last-known-well from the patient or witness, not simply time found. Record baseline mobility and independence, symptom progression, recent trauma/procedures, bleeding, seizures and exact anticoagulant or antiplatelet exposure. Examine airway, vital signs, capillary glucose, gaze and pupils, visual fields, facial symmetry, comprehension and speech, motor drift, sensation, coordination and attention. Distinguish aphasia from dysarthria. NIHSS records selected deficits for baseline and serial review, but low scores do not rule out disabling stroke. Screen swallowing before giving food or oral medication.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "4.Drug history",
+        "4.Vital signs",
+        "4.General physical examination",
+        "4.Systemic examination",
+        "4.Clinical assessment"
+      ],
+      "sources": [
+        "icmrNeuro127",
+        "sAIS"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Emergency investigations and neuroimaging",
+      "text": "Check capillary glucose immediately, stabilise the patient and obtain urgent noncontrast CT or appropriate MRI to identify acute blood and evolving injury. Early noncontrast CT may not demonstrate ischaemic infarction. Vascular imaging identifies large-vessel occlusion and helps plan intervention. Diffusion MRI detects acute injury while perfusion or other advanced imaging can select some later or unknown-onset cases. Do not delay otherwise indicated standard-window thrombolysis for unnecessary advanced imaging. CBC, coagulation studies where indicated, renal/electrolyte tests and ECG help identify exclusions and causes without needless delay.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Initial investigation",
+        "5.Imaging",
+        "5.Point-of-care testing",
+        "5.False-negative results",
+        "5.Laboratory investigations",
+        "5.ECG findings"
+      ],
+      "sources": [
+        "icmrNeuro127",
+        "sAIS"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Identify the mechanism after acute decisions",
+      "text": "Assess arterial disease on head and neck vascular studies and rhythm disturbance on ECG/telemetry. Longer rhythm monitoring may detect intermittent AF when a cause is not identified. Selected patients need echocardiography for a structural cardiac source. Lipids and glucose/HbA1c inform prevention. ICH evaluation includes coagulation, pressure history, location and targeted imaging for structural lesions where appropriate. Investigations for dissection, inflammatory disease or thrombophilia should be selected by clinical context. The NIHSS quantifies deficits; the modified Rankin scale measures functional disability. Neither substitutes for imaging or individual prognosis.",
+      "fields": [
+        "5.Monitoring investigations",
+        "5.Laboratory interpretation",
+        "7.Severity scores",
+        "7.Score interpretation",
+        "7.Limitations"
+      ],
+      "sources": [
+        "sPrev",
+        "sAIS",
+        "sICH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Mimics: separate before selecting therapy",
+      "text": "- Hypoglycaemia: check bedside glucose; may produce focal findings.\n- Todd paresis: transient deficit after a seizure; seizures may also accompany stroke.\n- Migraine aura: often spreading positive sensory/visual phenomena rather than abrupt loss of function, but overlap exists.\n- Peripheral vestibular disorders, toxic/metabolic illness and functional symptoms may mimic stroke. Seek focal central findings and avoid premature closure. Do not classify haemorrhage solely from headache or BP, or deny emergency evaluation solely because the deficit appears small.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Dangerous differential diagnoses",
+        "6.Mimicking conditions",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "sMerck",
+        "icmrNeuro127"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Treatment algorithm: ischaemic reperfusion",
+      "text": "Urgently evaluate onset, disability, imaging and bleeding exclusions. For eligible adult AIS within 4.5 hours, AHA/ASA 2026 endorses either alteplase or tenecteplase. Advanced imaging can select some additional patients later or with uncertain onset. Eligible arterial large-vessel occlusion may be treated by mechanical thrombectomy; selected late-window cases and certain posterior circulation occlusions can benefit. Arrange endovascular assessment promptly rather than waiting for lytic failure. The treatment windows are eligibility limits, not permission to delay therapy. Exact criteria depend on the current stroke centre protocol.",
+      "fields": [
+        "8.Management algorithm",
+        "8.First-line treatment",
+        "8.Definitive management",
+        "8.Interventional management",
+        "8.Treatment escalation"
+      ],
+      "sources": [
+        "sAIS",
+        "pStroke",
+        "icmrNeuro127"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Management of ICH and prevention of recurrence",
+      "text": "ICH requires urgent neuroimaging, stabilization, BP control appropriate to the presentation, reversal of relevant anticoagulation and neurosurgical/neurocritical assessment. AHA/ASA December 2026 identifies systolic target 130–140 mm Hg in selected mild/moderate ICH within six hours with initial SBP 140–220; other cases need individual management. This is not an AIS target. SAH needs a separate specialist pathway. For AIS, antiplatelets follow exclusion of haemorrhage, and anticoagulation for AF or brief dual antiplatelet therapy in specific noncardioembolic populations is decided by indication, timing and bleeding risk.",
+      "fields": [
+        "8.Emergency management",
+        "8.Definitive management",
+        "8.Treatment endpoints",
+        "8.Chronic disease management"
+      ],
+      "sources": [
+        "sICH",
+        "sAIS",
+        "sPrev",
+        "hSAH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Alteplase adult AIS regimen",
+      "text": "Alteplase activates plasminogen to produce plasmin and lyse fibrin. Adult AIS regimen: 0.9 mg/kg IV, capped at 90 mg. Give 10% as a one-minute initial bolus with the remainder delivered over an hour. At 70 kg: 63 mg total (6.3 mg then 56.7 mg infusion). Product-specific reconstitution and compatibility checks are compulsory. The US label specifies treatment within three hours while the 2026 guideline includes eligible adults to 4.5 hours. See current local product approval and stroke pathway, not the myocardial infarction dose.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Maximum dose",
+        "9.Infusion rate",
+        "9.Indications"
+      ],
+      "sources": [
+        "sAIS",
+        "sAlte"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Tenecteplase adult stroke regimen",
+      "text": "Modified tissue plasminogen activator tenecteplase is used by eligible adults in the 2026 guideline at 0.25 mg/kg with a 25 mg dose cap. The cited US TNKase label specifies weight bands: under 60 kg 15 mg, 60 to <70 kg 17.5 mg, 70 to <80 kg 20 mg, 80 to <90 kg 22.5 mg, and 90 kg or more 25 mg IV once over five seconds. Example: 75 kg qualifies for 20 mg on that table. The higher MI regimen is not interchangeable. US label interval is three hours; guideline eligibility differs.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Maximum dose",
+        "9.Route of administration",
+        "9.Indications"
+      ],
+      "sources": [
+        "sTNK",
+        "sAIS"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Fibrinolysis safety and monitoring",
+      "text": "Exclude intracranial haemorrhage, active internal bleeding and protocol-defined recent intracranial surgery/trauma, coagulopathy and uncontrolled hypertension. Exact timing of anticoagulants and renal function matters; a normal INR alone cannot exclude DOAC effects. Potential harms include systemic or intracranial bleeding and angioedema. Follow the complete current eligibility list. AHA stroke-unit protocol uses frequent BP and neurologic checks (every 15 min for the first two hours, every 30 min for six, then hourly until 24 hours), and post-treatment BP no higher than 180/105. Repeat imaging at 24 hours before routine antiplatelets or anticoagulants. New severe headache or deficit requires emergency review.",
+      "fields": [
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Drug interactions",
+        "9.Monitoring parameters",
+        "9.Withholding criteria",
+        "11.Monitoring frequency"
+      ],
+      "sources": [
+        "sAIS",
+        "sAlte",
+        "sTNK"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Special populations and comorbidities",
+      "text": "Paediatric stroke has different causes and treatment criteria; obtain paediatric stroke expertise, not adult regimen extrapolation. Pregnancy/puerperium raises distinct vascular risks, including venous thrombosis and hypertensive syndromes. Coordinate obstetric and specialist management. Older age alone is not a universal exclusion, though frailty and baseline function influence care. Renal impairment influences anticoagulant exposure and diagnostic planning. Hepatic dysfunction and thrombocytopenia can affect bleeding risk. Verify each proposed drug and adjustment using its indication-specific label; there is no single dose adjustment for stroke.",
+      "fields": [
+        "10.Pediatric patients",
+        "10.Pregnancy",
+        "10.Elderly patients",
+        "10.Renal impairment",
+        "10.Hepatic impairment"
+      ],
+      "sources": [
+        "sAIS",
+        "sPrev",
+        "sAlte"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Emergency, admission and stroke-unit care",
+      "text": "Maintain airway and oxygenation; promptly correct hypoglycaemia and support circulation. Arrange rapid transfer with pre-notification to an imaging-capable stroke facility. Do not give oral intake before swallow safety is established. Document baseline neurological status, times and drug doses. Monitor temperature, glucose, BP and neurological changes in a stroke unit. Patients with unstable respiratory or circulatory status, declining consciousness or severe oedema need intensive care. After stabilisation assess swallowing, communication, mobility, cognition and need for aspiration, VTE and pressure injury prevention.",
+      "fields": [
+        "11.ABCDE assessment",
+        "11.Emergency recognition",
+        "11.Immediate interventions",
+        "11.Admission criteria",
+        "11.ICU admission criteria",
+        "11.Referral criteria",
+        "11.Ward management"
+      ],
+      "sources": [
+        "icmrNeuro127",
+        "sAIS",
+        "sICH"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Complications and prevention of secondary injury",
+      "text": "Infarct swelling, haemorrhagic transformation, haematoma expansion, hydrocephalus, seizures and rebleeding can cause sudden deterioration. Aspiration pneumonia, VTE and pressure injuries follow impaired swallowing or mobility. Later problems include spasticity, shoulder pain, falls, mood changes, cognitive impairment and loss of independence. New focal symptoms or reduced consciousness require urgent reassessment. Multidisciplinary nursing, swallow precautions, mobility assessment and rehabilitation reduce avoidable complications. The aim is functional recovery, not just survival or a stable scan.",
+      "fields": [
+        "12.Acute complications",
+        "12.Chronic complications",
+        "12.Life-threatening complications",
+        "12.Early recognition",
+        "12.Long-term sequelae"
+      ],
+      "sources": [
+        "sWHO",
+        "sAIS",
+        "sICH",
+        "icmrNeuro127"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Prognosis and discharge follow-up",
+      "text": "Outcome depends on severity, baseline function, lesion location, treatment access, complications and rehabilitation. Document functional status, nutrition route, medication reconciliation, mobility and caregiver plan before discharge. Review BP, diabetes, lipid control, recurrence and medication effects as well as swallowing, cognition, speech, movement and mood. ICMR suggests follow-up at two weeks, one, three and six months, with earlier review for individual concerns. Arrange physiotherapy, occupational and speech therapy as appropriate. Recurrent acute neurological symptoms need emergency care.",
+      "fields": [
+        "14.Prognosis",
+        "14.Morbidity",
+        "14.Poor prognostic factors",
+        "14.Recurrence risk",
+        "14.Follow-up schedule",
+        "14.Rehabilitation",
+        "14.Return precautions",
+        "11.Discharge criteria"
+      ],
+      "sources": [
+        "icmrNeuro127",
+        "sWHO",
+        "sPrev"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prevention according to stroke subtype",
+      "text": "Manage BP, smoking, diabetes, lipids and inactivity before and after stroke. After ischaemic stroke select secondary treatment by mechanism: antiplatelet for appropriate noncardioembolic disease, anticoagulation for AF when indicated, and specialist evaluation for significant symptomatic carotid stenosis. Combined anticoagulant and antiplatelet therapy is generally not routine for secondary prevention, nor is indefinite dual antiplatelet treatment. Counsel on low-salt balanced diet, safe activity, adherence and prompt recognition of recurrent deficits. Support hypertension detection and referral access in the community.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Tertiary prevention",
+        "14.Lifestyle modifications",
+        "14.Patient education"
+      ],
+      "sources": [
+        "sPrev",
+        "sWHO"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "differential",
+      "heading": "Original MCQ — normal early CT",
+      "text": "A 61-year-old has abrupt aphasia and right arm weakness. Glucose is normal. Early noncontrast CT has no blood or definite infarct. What next?\nA. Exclude stroke because CT is normal.\nB. Continue urgent stroke eligibility assessment.\nC. Diagnose migraine automatically.\nD. Start routine anticoagulation immediately.\nAnswer B. Early CT can be unrevealing in AIS. Excluding acute blood is a critical step, not proof that the brain is uninjured. Eligibility depends on clinical disability, time and exclusions.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "sAIS",
+        "icmrNeuro127"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "pharmacology",
+      "heading": "Rapid revision and original dose exercise",
+      "text": "A 75 kg adult is eligible for AIS treatment with the cited TNKase formulation. A. 20 mg IV once. B. 40 mg IV once. C. 75 mg IV. D. 0.9 mg/kg infused over an hour. Answer A. The 70–<80 kg band uses 20 mg; alteplase has a different regimen.\n- Aphasia and face/arm-predominant weakness: dominant MCA pattern.\n- Ataxia and diplopia: consider posterior circulation.\n- TIA does not require a 24-hour cutoff in the tissue-based definition.\n- Normal early CT does not exclude infarction; swallow check before oral intake.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Flashcards",
+        "15.Rapid revision notes",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "sTNK",
+        "sMerck",
+        "sAIS",
+        "icmrNeuro127"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Guideline comparison and remaining verification",
+      "text": "ICMR 2019 gives the practical Indian referral workflow. AHA/ASA January 2026 updates reperfusion selection and BP management after reperfusion; December 2026 ICH guidance addresses bundled care. Exact drug formulation references are the cited US labels; verify Indian product approval and availability. Full reperfusion exclusion and reversal tables, individual paediatric/obstetric protocols, exact national incidence, licensed images and verified PYQs require additional review. These are original learning cases, not previous-year recalls. Checked 18 December 2026.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Recent advances",
+        "18.Last reviewed date",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "icmrNeuro127",
+        "sAIS",
+        "sICH",
+        "sPrev",
+        "sAlte",
+        "sTNK"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "definition",
+      "heading": "Link the clinical and basic sciences",
+      "text": "Use acute paralysis for neurological localisation, atrial fibrillation and hypertension for risk control, TIA and ICH/SAH for subtype pathways, and image-guided stroke management for procedural learning. Anatomy connects vascular territories to deficits, pathology distinguishes infarction and bleeding, physiology explains perfusion, pharmacology explains lysis and bleeding risk, radiology guides acute care and PSM supports risk reduction. The complete specialty topics and dose tables must be consulted rather than treating all strokes as a single mechanism.",
+      "fields": [
+        "16.Anatomy",
+        "16.Physiology",
+        "16.Pathology",
+        "16.Pharmacology",
+        "16.Radiology",
+        "16.PSM",
+        "17.Related diseases",
+        "17.Relevant investigations",
+        "17.Relevant procedures"
+      ],
+      "sources": [
+        "icmrNeuro127",
+        "sAIS",
+        "sPrev"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
