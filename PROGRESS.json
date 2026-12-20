@@ -20,6 +20,7 @@
     127,
     130,
     132,
+    135,
     138,
     139,
     140,
@@ -51,22 +52,22 @@
     6
   ],
   "summary": {
-    "allReadingSections": 21,
+    "allReadingSections": 22,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 2788,
+    "linkedItems": 2880,
     "topics": 565,
-    "expanded": 66,
-    "short": 499,
+    "expanded": 67,
+    "short": 498,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1175,
+    "referenceSyntaxChecks": 1181,
     "errors": 0,
     "warnings": 357,
-    "missingSections": 4640
+    "missingSections": 4634
   },
   "errors": [],
   "warnings": [
@@ -8151,86 +8152,424 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Synonyms": [
+            0
+          ],
+          "1.ICD classification": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "15.Mnemonics": [
+            1
+          ],
+          "16.Obstetrics and Gynaecology": [
+            1
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "16.Physiology": [
+            2
+          ],
+          "3.Red flags": [
+            3
+          ],
+          "3.Signs": [
+            3
+          ],
+          "11.Emergency recognition": [
+            3
+          ],
+          "4.History of presenting illness": [
+            4
+          ],
+          "4.Vital signs": [
+            4
+          ],
+          "4.Drug history": [
+            4
+          ],
+          "11.Clinical documentation": [
+            4
+          ],
+          "4.Systemic examination": [
+            5
+          ],
+          "4.Relevant negative findings": [
+            5
+          ],
+          "4.Positive findings": [
+            5
+          ],
+          "5.Diagnostic criteria": [
+            6
+          ],
+          "5.Diagnostic approach": [
+            6
+          ],
+          "7.Management implications": [
+            6
+          ],
+          "7.Score calculation": [
+            7
+          ],
+          "7.Score interpretation": [
+            7
+          ],
+          "7.Limitations": [
+            7
+          ],
+          "5.Laboratory investigations": [
+            8
+          ],
+          "5.Monitoring investigations": [
+            8
+          ],
+          "11.Immediate interventions": [
+            8,
+            21
+          ],
+          "6.Dangerous differential diagnoses": [
+            9
+          ],
+          "6.Clinical differentiation": [
+            9
+          ],
+          "6.Diagnostic pitfalls": [
+            9
+          ],
+          "8.Management algorithm": [
+            10
+          ],
+          "8.Initial stabilization": [
+            10
+          ],
+          "8.Emergency management": [
+            10
+          ],
+          "8.Targeted treatment": [
+            11
+          ],
+          "8.Definitive management": [
+            11
+          ],
+          "13.Indications": [
+            11
+          ],
+          "8.Refractory disease": [
+            12
+          ],
+          "8.Interventional management": [
+            12
+          ],
+          "13.Contraindications": [
+            12
+          ],
+          "8.Surgical management": [
+            13
+          ],
+          "13.Surgical options": [
+            13
+          ],
+          "8.Treatment escalation": [
+            13
+          ],
+          "9.Generic name": [
+            14
+          ],
+          "9.Adult dosage": [
+            14,
+            15
+          ],
+          "9.Route of administration": [
+            14
+          ],
+          "9.IV preparation": [
+            14
+          ],
+          "9.Indications": [
+            15
+          ],
+          "9.Infusion rate": [
+            15
+          ],
+          "9.Frequency": [
+            15
+          ],
+          "9.Maximum dose": [
+            15
+          ],
+          "9.Contraindications": [
+            16,
+            19
+          ],
+          "9.Adverse effects": [
+            16
+          ],
+          "9.Withholding criteria": [
+            16
+          ],
+          "16.Anesthesiology": [
+            16
+          ],
+          "9.Drug interactions": [
+            17
+          ],
+          "9.Monitoring parameters": [
+            17
+          ],
+          "9.Drug class": [
+            17
+          ],
+          "10.Renal impairment": [
+            18
+          ],
+          "18.Clinical limitations": [
+            18
+          ],
+          "10.Cardiovascular disease": [
+            19
+          ],
+          "9.Alternative drugs": [
+            19
+          ],
+          "11.Resuscitation": [
+            20
+          ],
+          "11.Fluid management": [
+            20
+          ],
+          "11.Ward management": [
+            20
+          ],
+          "11.Referral criteria": [
+            21
+          ],
+          "11.Monitoring frequency": [
+            22
+          ],
+          "11.Deterioration criteria": [
+            22
+          ],
+          "12.Life-threatening complications": [
+            23
+          ],
+          "12.Management": [
+            23
+          ],
+          "12.Early recognition": [
+            23
+          ],
+          "14.Morbidity": [
+            24
+          ],
+          "14.Monitoring targets": [
+            24
+          ],
+          "16.Psychiatry": [
+            24
+          ],
+          "14.Return precautions": [
+            25
+          ],
+          "14.Patient education": [
+            25
+          ],
+          "11.Follow-up instructions": [
+            25
+          ],
+          "14.Primary prevention": [
+            26
+          ],
+          "16.PSM": [
+            26
+          ],
+          "15.Clinical case scenarios": [
+            27,
+            28
+          ],
+          "15.Practice MCQs": [
+            27,
+            28
+          ],
+          "15.Integrated questions": [
+            27
+          ],
+          "15.Common examination traps": [
+            28
+          ],
+          "18.Indian guidelines": [
+            29
+          ],
+          "18.International guidelines": [
+            29
+          ],
+          "18.Guideline comparison": [
+            29
+          ],
+          "18.Guideline publication date": [
+            29
+          ],
+          "17.Related diseases": [
+            30
+          ],
+          "17.Relevant procedures": [
+            30
+          ],
+          "17.Emergency conditions": [
+            30
+          ],
+          "17.Clinical scoring tools": [
+            30
+          ]
+        },
+        "unmapped": 218
       },
       "id": 135,
       "name": "Post partum haemorrhage(PPH)",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Primary postpartum haemorrhage (PPH)",
+            "The four Ts guide simultaneous checks"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Calculate shock index at the bedside",
+            "Recognise compromise before collapse",
+            "The one-minute handover",
+            "Examine the uterus and birth canal"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why a soft uterus matters"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "WHO 2025 first-response criteria",
+            "Calculate shock index at the bedside",
+            "Send blood while resuscitating",
+            "Original MCQ • 320 mL at 20 minutes"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Persistent blood loss after repair",
+            "Original MCQ • firm fundus",
+            "Connect the acute event to ongoing care"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Send blood while resuscitating",
+            "Match source control to the cause",
+            "After control of atonic bleeding",
+            "Start the first-response bundle together",
+            "When balloon tamponade is appropriate",
+            "Escalate before resources run out",
+            "Coordinate circulation and monitoring",
+            "Transfer from a facility without theatre or blood"
+          ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
+            "Oxytocin in the Indian workflow",
+            "Tranexamic acid • start the clock at birth",
             "Tranexamic acid · diagnosed postpartum haemorrhage"
           ]
         },
         "contraindications": {
           "status": "candidate",
           "candidates": [
+            "Prevent a wrong-route emergency",
+            "When a second uterotonic is unsafe",
             "Tranexamic acid · diagnosed postpartum haemorrhage"
           ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Renal dysfunction needs an explicit plan"
+          ]
         },
         "interactions": {
           "status": "candidate",
           "candidates": [
+            "Reconcile prothrombotic medicines",
             "Tranexamic acid · diagnosed postpartum haemorrhage"
           ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "When shock and coagulopathy coexist"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Recovery after haemostasis"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Coordinate circulation and monitoring",
+            "After control of atonic bleeding",
+            "Before going home",
+            "Prepare before delivery"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Compare the decision rules",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "dose_adjustments",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {

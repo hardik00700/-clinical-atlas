@@ -1,0 +1,557 @@
+{
+  "id": 135,
+  "title": "Postpartum haemorrhage in India",
+  "refs": {
+    "ppIN": [
+      "ICMR December 2025 • PPH",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf"
+    ],
+    "ppDx": [
+      "WHO 2025 • diagnostic criteria",
+      "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab26/"
+    ],
+    "ppTX": [
+      "WHO 2025 • recommendation 27",
+      "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab31/?report=objectonly"
+    ],
+    "ppWHO": [
+      "WHO 2025 • prevention, response and supportive care",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/"
+    ],
+    "ppBalloon": [
+      "WHO 2025 • recommendation 36",
+      "https://www.ncbi.nlm.nih.gov/books/NBK619239/pdf/Bookshelf_NBK619239.pdf#page=70"
+    ],
+    "ppLabel": [
+      "DailyMed • tranexamic acid injection safety",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1553f7eb-d5a8-4274-9762-5bcc5ffcf809"
+    ]
+  },
+  "related": [
+    1308,
+    134,
+    501,
+    130
+  ],
+  "rows": [
+    {
+      "section": "definition",
+      "heading": "Primary postpartum haemorrhage (PPH)",
+      "text": "This chapter addresses acute bleeding in the first 24 hours after birth. ICMR lists ICD-11 JA43 and identifies blood loss above 500 mL or any loss disturbing vital signs. Deterioration with apparently small visible loss warrants an emergency response. Later postpartum bleeding requires a separate workup.",
+      "sources": [
+        "ppIN",
+        "ppDx"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Synonyms",
+        "1.ICD classification",
+        "1.Classification"
+      ],
+      "group": 1,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "heading": "The four Ts guide simultaneous checks",
+      "text": "Tone means failure of uterine contraction. Trauma includes genital tract tears and uterine injury. Tissue refers to undelivered placenta or retained fragments. Thrombin prompts assessment of coagulation. Several mechanisms may coexist, so improvement in tone does not end the examination.",
+      "sources": [
+        "ppIN"
+      ],
+      "fields": [
+        "1.Etiology",
+        "15.Mnemonics",
+        "16.Obstetrics and Gynaecology"
+      ],
+      "group": 1,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "heading": "Why a soft uterus matters",
+      "text": "After placental separation, contraction of myometrial fibres compresses vessels at the placental bed. In atony this mechanical haemostasis is inadequate. Massage and uterotonics target tone. They cannot close a torn cervical vessel. Reassess both consistency and ongoing loss after each intervention.",
+      "sources": [
+        "ppIN",
+        "ppWHO"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "2.Pathophysiology",
+        "16.Physiology"
+      ],
+      "group": 2,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Recognise compromise before collapse",
+      "text": "Track continued flow, increasing pulse, falling blood pressure, oxygen saturation and mental status. ICMR red flags include pulse above 120/min, systolic pressure below 100 mmHg, saturation below 95%, shock index above one and worsening sensorium. These red flags need not all be present to start treatment.",
+      "sources": [
+        "ppIN",
+        "ppDx"
+      ],
+      "fields": [
+        "3.Red flags",
+        "3.Signs",
+        "11.Emergency recognition"
+      ],
+      "group": 3,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "The one-minute handover",
+      "text": "State time and mode of birth, measured cumulative loss and its trajectory, placenta delivery and completeness, fundal tone and suspected injury. Report current and preceding pulse and BP. Check prior uterotonic doses, tranexamic acid timing, relevant disease and blood availability while help mobilises.",
+      "sources": [
+        "ppIN",
+        "ppDx"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Vital signs",
+        "4.Drug history",
+        "11.Clinical documentation"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Examine the uterus and birth canal",
+      "text": "Palpate the fundus while the team quantifies bleeding. Inspect the placenta and membranes for missing tissue. With adequate exposure and appropriate expertise inspect cervix, vagina and perineum. A firm uterus with continued bleeding shifts priority toward injury, retained fragments or impaired coagulation.",
+      "sources": [
+        "ppIN"
+      ],
+      "fields": [
+        "4.Systemic examination",
+        "4.Relevant negative findings",
+        "4.Positive findings"
+      ],
+      "group": 4,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "WHO 2025 first-response criteria",
+      "text": "Within 24 hours, act at measured loss of at least 500 mL or at least 300 mL with any one of pulse over 100/min, shock index above 1, systolic BP below 100 mmHg or diastolic BP below 60 mmHg, whichever occurs first. Be particularly vigilant in the first two hours. Clinical deterioration demands action even if collection is incomplete.",
+      "sources": [
+        "ppDx"
+      ],
+      "fields": [
+        "5.Diagnostic criteria",
+        "5.Diagnostic approach",
+        "7.Management implications"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Calculate shock index at the bedside",
+      "text": "Divide heart rate by systolic pressure. A pulse of 112/min and BP of 96/62 give 112 ÷ 96 = 1.17. This exceeds one. At 350 mL measured loss the WHO trigger is met. A lower ratio cannot exclude ongoing loss. Repeat vital signs and evaluate the source concurrently.",
+      "sources": [
+        "ppIN",
+        "ppDx"
+      ],
+      "fields": [
+        "7.Score calculation",
+        "7.Score interpretation",
+        "7.Limitations"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Send blood while resuscitating",
+      "text": "Draw samples for grouping and crossmatch as wide-bore access is established. Alert the blood bank early. Assess haemoglobin and coagulation with serial clinical findings and cumulative loss. Do not defer haemorrhage control while waiting for results. Follow the local major haemorrhage protocol for components.",
+      "sources": [
+        "ppIN",
+        "ppWHO"
+      ],
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Monitoring investigations",
+        "11.Immediate interventions"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Persistent blood loss after repair",
+      "text": "Reinspect the repaired tear. Persistent bleeding may reflect incomplete haemostasis or deeper injury including uterine rupture or scar dehiscence. Arrange urgent senior operative assessment. If no visible source explains the loss, reassess placental completeness and coagulation in parallel.",
+      "sources": [
+        "ppIN"
+      ],
+      "fields": [
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "group": 5,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Start the first-response bundle together",
+      "text": "Call obstetrics, anaesthesia and blood bank support. Assess airway, breathing and circulation. Assign simultaneous tasks for uterine massage, an appropriate uterotonic, early IV tranexamic acid, IV crystalloid, examination for the source and escalation. A sequential wait for each intervention to fail loses time.",
+      "sources": [
+        "ppIN",
+        "ppWHO"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Initial stabilization",
+        "8.Emergency management"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Match source control to the cause",
+      "text": "For atony continue uterotonic treatment and skilled compression. Arrange manual removal of an undelivered placenta with ongoing haemorrhage by the obstetric team. Address retained fragments and repair bleeding tears. Where haemostasis is impaired, arrange appropriate blood components with specialist support.",
+      "sources": [
+        "ppIN"
+      ],
+      "fields": [
+        "8.Targeted treatment",
+        "8.Definitive management",
+        "13.Indications"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "When balloon tamponade is appropriate",
+      "text": "WHO supports uterine balloon tamponade for refractory atony after vaginal birth when first-line care is routine, trauma and retained tissue have been reasonably excluded, trained staff can monitor continuously and blood and surgery are immediately accessible. Do not let an attempted balloon delay operative control of suspected rupture.",
+      "sources": [
+        "ppIN",
+        "ppBalloon"
+      ],
+      "fields": [
+        "8.Refractory disease",
+        "8.Interventional management",
+        "13.Contraindications"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Escalate before resources run out",
+      "text": "Persistent uncontrolled bleeding may require compression sutures, arterial ligation or hysterectomy. Embolisation is available in selected centres. The decision depends on cause, physiological reserve, time and expertise. Activate theatre and blood support early while temporary measures are underway.",
+      "sources": [
+        "ppIN"
+      ],
+      "fields": [
+        "8.Surgical management",
+        "13.Surgical options",
+        "8.Treatment escalation"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Oxytocin in the Indian workflow",
+      "text": "Check whether oxytocin was already given after delivery. ICMR specifies 10 IU IM if it was omitted and describes an infusion of 20 IU in 500 mL Ringer lactate or normal saline. This gives 0.04 IU/mL. ICMR advises against an IV bolus. Verify the pump setting and cumulative exposure with the local protocol.",
+      "sources": [
+        "ppIN"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.IV preparation"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Tranexamic acid • start the clock at birth",
+      "text": "For diagnosed PPH after vaginal or caesarean birth, give 1 g IV as early as possible within three hours of birth unless contraindicated. At 100 mg/mL this is 10 mL over ten minutes. Give one further 1 g IV dose if bleeding continues after 30 minutes or restarts within 24 hours of completing dose one. Continue source control throughout.",
+      "sources": [
+        "ppTX",
+        "ppIN"
+      ],
+      "fields": [
+        "9.Indications",
+        "9.Adult dosage",
+        "9.Infusion rate",
+        "9.Frequency",
+        "9.Maximum dose"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "Prevent a wrong-route emergency",
+      "text": "Tranexamic acid injection is IV only in this pathway. Separate and label it clearly around spinal anaesthetic medicines. Accidental neuraxial injection has caused seizures, arrhythmias and death. WHO advises avoidance with a clear antifibrinolytic contraindication such as a known thromboembolic event during pregnancy.",
+      "sources": [
+        "ppTX",
+        "ppLabel"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Withholding criteria",
+        "16.Anesthesiology"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "interactions",
+      "heading": "Reconcile prothrombotic medicines",
+      "text": "Tranexamic acid is an antifibrinolytic. The product label advises avoiding concomitant prothrombotic products because thrombotic risk can rise. Flag known exposure immediately to obstetrics, anaesthesia and haematology. The label supplies safety information. WHO and ICMR supply the obstetric indication and timing.",
+      "sources": [
+        "ppLabel",
+        "ppTX"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Monitoring parameters",
+        "9.Drug class"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Renal dysfunction needs an explicit plan",
+      "text": "Renal impairment affects tranexamic acid dosing. The US label’s renal schedule concerns its labelled indication and cannot be transplanted into acute obstetric haemorrhage. Obtain urgent senior and pharmacy guidance for impaired clearance, particularly before repeat exposure. Continue resuscitation and control of bleeding.",
+      "sources": [
+        "ppLabel",
+        "ppTX"
+      ],
+      "fields": [
+        "10.Renal impairment",
+        "18.Clinical limitations"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "contraindications",
+      "heading": "When a second uterotonic is unsafe",
+      "text": "ICMR contraindicates methyl ergometrine in hypertension, severe anaemia or heart disease and carboprost in asthma. Ask about both asthma and hypertensive disease before selecting an additional agent. With both present, escalate for an alternative such as protocol-directed misoprostol while assessing the need for mechanical control.",
+      "sources": [
+        "ppIN"
+      ],
+      "fields": [
+        "10.Cardiovascular disease",
+        "9.Contraindications",
+        "9.Alternative drugs"
+      ],
+      "group": 8,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Coordinate circulation and monitoring",
+      "text": "Establish two wide-bore IV lines, begin isotonic crystalloid and arrange blood early. Monitor oxygenation and provide respiratory support as indicated. Catheterise to track output. Record fluid, blood products, measured loss and urine on one timeline. Persistent instability requires escalation and reassessment of the bleeding source.",
+      "sources": [
+        "ppIN",
+        "ppWHO"
+      ],
+      "fields": [
+        "11.Resuscitation",
+        "11.Fluid management",
+        "11.Ward management"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Transfer from a facility without theatre or blood",
+      "text": "Contact the receiving centre immediately if transfusion or operative control is unavailable. Continue appropriate uterotonic infusion and resuscitation during transfer with skilled support. Communicate loss, vital trends, delivery time and treatment already given. Skilled compression can buy time while definitive help is arranged.",
+      "sources": [
+        "ppIN"
+      ],
+      "fields": [
+        "11.Referral criteria",
+        "11.Immediate interventions"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "After control of atonic bleeding",
+      "text": "ICMR describes vital checks every ten minutes for the first half hour, every fifteen minutes for the next half hour and every thirty minutes for the next three to six hours or until stable. Recheck tone, loss and output. Renewed bleeding or deterioration requires immediate reassessment regardless of the schedule.",
+      "sources": [
+        "ppIN"
+      ],
+      "fields": [
+        "11.Monitoring frequency",
+        "11.Deterioration criteria"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "heading": "When shock and coagulopathy coexist",
+      "text": "Continued loss, declining pressure, worsening awareness and low urine output suggest impaired perfusion. Persistent diffuse bleeding despite a contracted uterus and adequate repair raises concern for coagulopathy. Reassess haemostasis and arrange blood component support while searching for ongoing concealed bleeding.",
+      "sources": [
+        "ppIN",
+        "ppWHO"
+      ],
+      "fields": [
+        "12.Life-threatening complications",
+        "12.Management",
+        "12.Early recognition"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Recovery after haemostasis",
+      "text": "Assess anaemia, fatigue and functional recovery. Arrange haemoglobin follow-up and individualised anaemia treatment. Ask about distress, intrusive memories and fear of another pregnancy. Offer psychological support, especially after emergency surgery or loss of fertility.",
+      "sources": [
+        "ppWHO"
+      ],
+      "fields": [
+        "14.Morbidity",
+        "14.Monitoring targets",
+        "16.Psychiatry"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Before going home",
+      "text": "Explain the likely cause, procedures, transfusions and follow-up plan in plain language. Give a written record for future maternity teams. Recurrent heavy bleeding, faintness or worsening weakness demands urgent assessment. Review persistent fatigue and emotional distress even if bleeding has ceased.",
+      "sources": [
+        "ppWHO",
+        "ppIN"
+      ],
+      "fields": [
+        "14.Return precautions",
+        "14.Patient education",
+        "11.Follow-up instructions"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Prepare before delivery",
+      "text": "Plan access to a quality-assured prophylactic uterotonic, objective loss measurement and a referral route at every birth. WHO recommends oxytocin 10 IU IM or IV for prevention where appropriate. Follow the local route and rate protocol. Record prophylaxis so the emergency team knows what was already given.",
+      "sources": [
+        "ppWHO",
+        "ppIN"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "16.PSM"
+      ],
+      "group": 12,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original MCQ • 320 mL at 20 minutes",
+      "text": "After vaginal birth, measured loss is 320 mL, pulse 108/min and BP 114/72. Choose A wait for 500 mL, B initiate first response, or C wait for haemoglobin. Answer B. Tachycardia alone meets the abnormal-sign criterion at this volume. A shock index below one does not negate another qualifying sign.",
+      "sources": [
+        "ppDx"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Integrated questions"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Original MCQ • firm fundus",
+      "text": "Bleeding persists with a firm uterus and an apparently complete placenta after instrumental delivery. Choose A inspect the birth canal urgently, B repeat uterotonics alone, or C observe. Answer A. A cervical or vaginal tear can bleed despite effective contraction. Continue resuscitation and evaluate deeper injury if repair fails.",
+      "sources": [
+        "ppIN"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Common examination traps",
+        "15.Clinical case scenarios"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "heading": "Compare the decision rules",
+      "text": "ICMR December 2025 flags any bleeding with vital derangement. WHO 2025 specifies objective volume and haemodynamic triggers to initiate care. The two approaches both support early escalation. The WHO thresholds are treatment triggers, not automatic transfusion thresholds. Local blood policies and operative judgement remain essential.",
+      "sources": [
+        "ppIN",
+        "ppDx",
+        "ppTX"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Guideline publication date"
+      ],
+      "group": 14,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "heading": "Connect the acute event to ongoing care",
+      "text": "Review Hypovolaemic shock for impaired perfusion and use shock index as one trend. Hysterectomy covers definitive surgery when bleeding cannot be controlled. Anaemia and Antenatal Diagnosis and Management support recovery planning and discussion before another birth.",
+      "sources": [
+        "ppIN",
+        "ppWHO"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Relevant procedures",
+        "17.Emergency conditions",
+        "17.Clinical scoring tools"
+      ],
+      "group": 15,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
