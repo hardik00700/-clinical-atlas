@@ -1,3 +1,18 @@
+## Current checkpoint • 20 December 2026
+Continue from this tree. Content commit ddc727f follows fever commit fe68e04 and restored handoff 6e52650 on 54985fc. The older queue and counts below are historical. Use git log for the latest documentation commit.
+
+| Topic ID | Passages | Mapped fields out of 310 |
+|---|---:|---:|
+| 4 Leptospirosis | 29 | 61 |
+| 2 Chikungunya | 30 | 65 |
+| 0 Dengue | 26 | 47 |
+| 1 Malaria | 28 | 49 |
+| 135 Postpartum haemorrhage | 31 | 92 |
+
+All five have 15 groups. Of 565 entries, 22 have all groups, 45 have partial expansions and 498 are concise. The 310 fields are an inventory. Check PROGRESS.json for actual mappings. No independent clinician sign-off. Static checks found zero errors, 357 warnings and 4,634 missing validation sections across the catalog. Windows Edge tests passed in both builds alongside validation and guarded intake. No new full live URL audit.
+
+Next expand 131 (D&C as a procedure), 133 and 134, then remaining obstetric and paediatric entries. Continue item-level review of all fever chapters and 135. Verify local drug formulations, renal and paediatric limits, institutional haemorrhage protocols and source accessibility before extending regimens. Preserve the India versus US distinction for severe malaria. Images and authenticated exam questions remain open. Keep deferred ID 3 and 5 drafts outside Git. Never import model output as evidence. No parallel chats or subagents. No push.
+
 **Current batch, 20 Dec 2026.** Read START_HERE.md before older notes below. IDs 3 and 5 have 32 and 28 passages respectively. 17 grouped, 49 partial, 499 concise. Continue at ID 4. Earlier counts and queue positions below are historical.
 
 # Resume Clinical Atlas India after antenatal, gynaecology and paediatrics batch

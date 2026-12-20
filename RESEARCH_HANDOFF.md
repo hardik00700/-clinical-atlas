@@ -1,15 +1,15 @@
 # Clinical Atlas India – research handoff
 
-Catalog snapshot: application-content checkpoint **108ceef**. Generated from the repository catalog and PROGRESS.json, not an estimated disease count. This file is intended for a separate ChatGPT research session. It contains no patient data.
+Catalog snapshot: application-content checkpoint **ddc727f**. Generated from the repository catalog and PROGRESS.json, not an estimated disease count. This file is intended for a separate ChatGPT research session. It contains no patient data.
 
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 17 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
-- 49 other expanded / partial records.
-- 499 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
+- 22 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 45 other expanded / partial records.
+- 498 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 2682 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 2880 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -62,7 +62,11 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 ### Expanded chapters with all 15 groups (still require item-level review)
 | ID | Catalog name | Subject | Explicit groups | Mapped checklist fields | Catalog primary source URL |
 |---:|---|---|---:|---:|---|
+| 0 | Dengue | Fever series | 15/15 | 47/310 | https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue |
+| 1 | Malaria | Fever series | 15/15 | 49/310 | https://www.who.int/news-room/fact-sheets/detail/malaria |
+| 2 | Chikungunya | Fever series | 15/15 | 65/310 | https://www.who.int/news-room/questions-and-answers/item/chikungunya |
 | 3 | Enteric fever | Fever series | 15/15 | 68/310 | https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html |
+| 4 | Leptospirosis | Fever series | 15/15 | 61/310 | https://www.cdc.gov/leptospirosis/hcp/clinical-overview/ |
 | 5 | Scrub typhus | Fever series | 15/15 | 60/310 | https://www.cdc.gov/typhus/hcp/clinical-overview/clinical-overview-of-scrub-typhus.html |
 | 122 | Acute paralysis | Neurology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf |
 | 123 | Dementia | Neurology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf |
@@ -72,6 +76,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 127 | Stroke | Neurology | 15/15 | 119/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf |
 | 130 | Antenatal Diagnosis and Management | Obstetrics & Gynecology | 15/15 | 155/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf |
 | 132 | Fibroids and polyps | Obstetrics & Gynecology | 15/15 | 150/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateduterinefibroidsandpolyps.pdf |
+| 135 | Post partum haemorrhage(PPH) | Obstetrics & Gynecology | 15/15 | 92/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf |
 | 138 | Acute Encephalitis Syndrome(AES) | Paediatrics | 15/15 | 118/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725959608_paediatrics_acute_encephalitis_syndrome.pdf |
 | 139 | Dengue in children | Paediatrics | 15/15 | 118/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf |
 | 140 | Diarrhoea in children | Paediatrics | 15/15 | 119/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf |
@@ -83,10 +88,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 ### Expanded but partial or legacy chapters (preserve and deepen)
 | ID | Catalog name | Subject | Explicit groups | Mapped checklist fields | Catalog primary source URL |
 |---:|---|---|---:|---:|---|
-| 0 | Dengue | Fever series | 0/15 | 14/310 | https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue |
-| 1 | Malaria | Fever series | 0/15 | 14/310 | https://www.who.int/news-room/fact-sheets/detail/malaria |
-| 2 | Chikungunya | Fever series | 0/15 | 45/310 | https://www.who.int/news-room/questions-and-answers/item/chikungunya |
-| 4 | Leptospirosis | Fever series | 0/15 | 43/310 | https://www.cdc.gov/leptospirosis/hcp/clinical-overview/ |
 | 6 | Tuberculosis | Fever series | 0/15 | 95/310 | https://www.who.int/news-room/fact-sheets/detail/tuberculosis |
 | 95 | Atrial Fibrillation | Cardiology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823343_cardiology_1-1.pdf |
 | 96 | Bradyarrhythmias | Cardiology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492063_bradyarrthymia13_2_2.pdf |
@@ -139,7 +140,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 131 | Dilatation & Curettage(D&C) | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateddc.pdf |
 | 133 | Heavy menstrual bleeding | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf |
 | 134 | Hysterectomy | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf |
-| 135 | Post partum haemorrhage(PPH) | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf |
 | 147 | Alcohol Use Disorder | Psychiatry | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952335_psychiatry_alcohol_use_disorders.pdf |
 | 148 | Anxiety and OCD | Psychiatry | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_anxiety_disorder.pdf |
 | 149 | Child and Adolescent Behavioral Disorders | Psychiatry | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_child_behavioral_disorder.pdf |
@@ -1889,7 +1889,7 @@ The deterministic importer checks catalog IDs, modes, structural fields, valid g
 
 ## 9. Representative expanded record (all 15 reading groups, not clinician-signed-off)
 
-This is an actual application record, pedagogical model for structure and level of detail, not a directive to use its medical recommendations for other diseases. Its content checkpoint is 108ceef. In a research submission add mode as explained above. Do not regenerate it.
+This is an actual application record, pedagogical model for structure and level of detail, not a directive to use its medical recommendations for other diseases. Its content checkpoint is ddc727f. In a research submission add mode as explained above. Do not regenerate it.
 
 ```json
 {
