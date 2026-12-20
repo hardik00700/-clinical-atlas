@@ -1,0 +1,722 @@
+{
+  "id": 132,
+  "title": "Uterine fibroids and endometrial polyps — morphology, bleeding, fertility and care",
+  "related": [
+    131,
+    133,
+    134,
+    135,
+    237,
+    600,
+    629,
+    630,
+    1218,
+    1222
+  ],
+  "refs": {
+    "fibICMR": [
+      "ICMR India uterine fibroids and polyps workflow (December 2025)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateduterinefibroidsandpolyps.pdf"
+    ],
+    "fibMerck": [
+      "Merck Manual Professional uterine fibroids (2025)",
+      "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/uterine-fibroids/uterine-fibroids"
+    ],
+    "fibNG88": [
+      "NICE NG88 heavy menstrual bleeding recommendations",
+      "https://www.nice.org.uk/guidance/ng88/chapter/recommendations"
+    ],
+    "fibFIGO": [
+      "FIGO best practice guidance: medical treatment of fibroids (2025)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12553110/"
+    ],
+    "fibPath": [
+      "The epidemiology and pathogenesis of uterine fibroids",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13001707/"
+    ],
+    "fibPolyps": [
+      "Endometrial polyps: pathogenesis, sequelae and treatment",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6501471/"
+    ],
+    "fibAUB": [
+      "Merck Manual Professional abnormal uterine bleeding",
+      "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/abnormal-uterine-bleeding"
+    ],
+    "fibTXA": [
+      "DailyMed tranexamic acid 650 mg oral tablets (2026 label)",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40e3e10f-a787-42f2-a2c0-0ce2cb1ab916"
+    ],
+    "fibLNG": [
+      "DailyMed Mirena levonorgestrel intrauterine system",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcbd6aa2-b3fa-479a-a676-56ea742962fc"
+    ],
+    "fibInf": [
+      "Comparison of national and international guidelines: uterine leiomyomas and infertility",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10802214/"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition, synonyms and distinction",
+      "text": "Uterine fibroids (leiomyomas, myomas) are benign neoplasms of myometrial smooth muscle. Endometrial polyps are localized growths of endometrial glands and stroma projecting into the uterine cavity. A protruding submucosal leiomyoma is not the same pathological lesion as an endometrial polyp, although both may appear as an intracavitary mass. Cervical polyps arise in a different anatomical site. Fibroids and polyps are structural causes of abnormal uterine bleeding (AUB) within the PALM-COEIN approach. An incidental lesion does not establish the cause of every bleeding or infertility complaint.",
+      "fields": [
+        "1.Definition",
+        "1.Synonyms",
+        "1.Classification",
+        "1.Associated conditions"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibMerck",
+        "fibPolyps",
+        "fibAUB"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Demography, risks and natural history",
+      "text": "Fibroids are common during the reproductive years. Prevalence estimates depend on age, ultrasound screening versus symptomatic diagnosis, study population and ethnicity; an overall estimate cannot be treated as an Indian hospital prevalence. Family history, age, obesity and reproductive factors are associated with occurrence. Growth is influenced by ovarian hormones, and many lesions regress after menopause, although persistence is possible. Polyps may occur before or after menopause and can be associated with abnormal hormonal stimulation and tamoxifen exposure. Menopause, symptoms, metabolic factors and individual endometrial risk influence the need for histology. Most lesions are benign; evaluation for separate malignancy remains important.",
+      "fields": [
+        "1.Demographics",
+        "1.Epidemiology",
+        "1.Risk factors",
+        "1.Natural history",
+        "1.Etiology"
+      ],
+      "sources": [
+        "fibPath",
+        "fibPolyps",
+        "fibMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "FIGO fibroid location classification",
+      "text": "Describe number, diameter, wall location and relationship to both cavity and serosa. FIGO type 0 is a stalked entirely intracavitary fibroid; type 1 has less than half its diameter intramural, type 2 at least half intramural. Type 3 is entirely intramural but touches the endometrium; type 4 lies within the wall without contacting either lining or serosa. Type 5 is subserosal with at least half intramural; type 6 has less than half intramural; type 7 is pedunculated subserosal; type 8 includes other sites such as cervical. Some lesions span the cavity-to-serosa axis and require hybrid classification. This anatomical scale is not a cancer stage.",
+      "fields": [
+        "1.Classification",
+        "7.Grading systems",
+        "7.Management implications",
+        "2.Relevant anatomy"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibInf",
+        "fibPath"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Anatomy, physiology and molecular mechanisms",
+      "text": "The uterus comprises endometrium (the cycling mucosa), myometrium (contractile smooth muscle) and outer serosal covering where present. The effects of leiomyoma depend on its relation to these structures and nearby bladder, ureters or bowel. Fibroid biology involves clonal smooth-muscle proliferation, extracellular matrix accumulation and ovarian steroid signaling. Somatic MED12 alterations are frequent in usual fibroids; HMGA2 and other molecular subtypes also exist. Estrogen and progesterone signaling supports growth, accounting for the rationale of hormonal suppression. Genetic alterations in the lesion are not synonymous with an inherited disorder; most patients do not require routine molecular testing.",
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Normal physiology",
+        "2.Pathogenesis",
+        "2.Molecular mechanisms",
+        "2.Genetics",
+        "2.Pathophysiology"
+      ],
+      "sources": [
+        "fibPath",
+        "fibMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Gross and microscopic appearance",
+      "text": "A typical leiomyoma is a discrete, firm, pale, whorled myometrial nodule formed by intersecting fascicles of smooth muscle with collagenous matrix. Hyaline or other degeneration changes its appearance. Histology assesses cell morphology, mitotic activity and necrosis to distinguish usual leiomyoma and variants from neoplasms requiring different management. Rapid clinical growth alone does not diagnose leiomyosarcoma; imaging and pathological assessment have distinct roles. An endometrial polyp contains a focal collection of glands and supportive stroma, often with fibrous tissue and thick-walled vessels, unlike a smooth muscle tumour. Atypia or carcinoma in a polyp requires a separate endometrial neoplasia pathway.",
+      "fields": [
+        "2.Gross pathology",
+        "2.Microscopic pathology",
+        "2.Histology",
+        "5.Histopathology"
+      ],
+      "sources": [
+        "fibPath",
+        "fibPolyps",
+        "fibMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Why bleeding, pressure and infertility occur",
+      "text": "Cavity distortion, altered endometrial vascular and hemostatic function, and abnormal uterine contractility may contribute to prolonged or excessive menstrual blood loss. Submucosal lesions are particularly relevant when assessing cavity-related symptoms, but relationship is not perfectly predictable from location or diameter. Large external or intramural masses can compress neighboring organs, producing urinary frequency, pelvic heaviness or constipation. Cavity abnormalities may disturb implantation and distort anatomy; fertility also depends on age, ovulation, tubal patency, partner factors and other disease. Do not promise fertility improvement after every fibroid removal.",
+      "fields": [
+        "2.Mechanism of symptoms",
+        "2.Mechanism of complications",
+        "2.Pathophysiology"
+      ],
+      "sources": [
+        "fibPath",
+        "fibMerck",
+        "fibInf"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Symptoms and characteristic findings",
+      "text": "Many fibroids are asymptomatic and detected incidentally. Symptomatic patients may describe heavy/prolonged menses, pelvic pressure, dysmenorrhoea, increased abdominal girth, dyspareunia, urinary frequency or bowel pressure. A markedly enlarged irregular uterus may be palpable. Endometrial polyps more commonly present with unexpected bleeding between periods, heavy menses or bleeding after menopause, or remain asymptomatic. A small intracavitary lesion may bleed substantially, whereas a large external lesion may mainly cause pressure. Quantify the impact on daily life rather than relying solely on estimated menstrual millilitres.",
+      "fields": [
+        "3.Classical presentation",
+        "3.Symptoms",
+        "3.Signs",
+        "3.Asymptomatic disease",
+        "3.Chief complaints"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibMerck",
+        "fibPolyps",
+        "fibNG88"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Red flags and diagnostic traps",
+      "text": "Acute heavy bleeding with presyncope, tachycardia, pallor or low blood pressure requires immediate assessment for circulatory compromise. Severe acute pain, fever or acute urinary retention needs urgent evaluation for complications or an alternative diagnosis. Any bleeding after menopause requires assessment, even with an existing fibroid or polyp. Pregnancy-related bleeding must be ruled out when pregnancy is possible. New or enlarging postmenopausal uterine masses and persistent unexplained bleeding require gynecologic review, because a presumed benign lesion cannot reliably exclude another pathology.",
+      "fields": [
+        "3.Red flags",
+        "3.Atypical presentation",
+        "3.Systemic manifestations",
+        "3.Disease progression"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibAUB",
+        "fibMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Targeted clinical history",
+      "text": "Establish age, reproductive plans, cycle regularity, duration and severity of bleeding, intermenstrual or postcoital bleeding, last menstrual period and possibility of pregnancy. Ask about symptoms of anaemia, pain, mass effect, prior surgery, contraception and hormone or anticoagulant medicines. Persistent heavy bleeding from menarche or family bleeding history can suggest a coagulation disorder rather than a solely structural cause. Identify previous endometrial pathology, chronic anovulation and tamoxifen exposure. Discuss the patient's preference regarding uterine preservation separately from current or future desire for pregnancy.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "4.Family history",
+        "4.Drug history",
+        "4.Personal history",
+        "4.Clinical assessment"
+      ],
+      "sources": [
+        "fibNG88",
+        "fibAUB",
+        "fibMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Examination and clinical correlation",
+      "text": "Measure vital signs and evaluate pallor, hydration and symptoms of instability before pelvic examination. If appropriate and consented, abdominal palpation estimates pelvic/abdominal mass, tenderness and uterine size. Speculum examination can identify cervical lesions, vaginal bleeding sources or a prolapsed intracavitary mass. Bimanual examination may reveal a firm, enlarged, irregular uterus with fibroids; a polyp can be present despite a normal bimanual examination. Assess for adnexal findings or tenderness that suggest alternatives. Examination does not establish lesion histology or precisely classify intracavitary extension.",
+      "fields": [
+        "4.Vital signs",
+        "4.General physical examination",
+        "4.Systemic examination",
+        "4.Positive findings",
+        "4.Relevant negative findings"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibMerck",
+        "fibAUB"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Initial laboratory and imaging assessment",
+      "text": "Exclude pregnancy as clinically indicated in reproductive-age patients with bleeding. CBC assesses anaemia and guides urgency; iron status testing may be selected when deficiency or response monitoring needs clarification. Coagulation evaluation is targeted to suggestive bleeding history. Thyroid testing is appropriate when symptoms or findings suggest thyroid disease, not a mandatory explanation for every HMB complaint. Transvaginal ultrasound (with transabdominal imaging where needed or preferred) assesses uterine size, fibroid number/location, cavity appearance and adnexa. MRI is reserved for complex mapping, uncertainty or selected intervention planning and is not a universal first test.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Initial investigation",
+        "5.Laboratory investigations",
+        "5.Imaging",
+        "5.Laboratory interpretation",
+        "5.Investigations to avoid"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibNG88",
+        "fibAUB"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Cavity assessment and histopathology",
+      "text": "When HMB is accompanied by suspicion of an intracavitary polyp, submucosal fibroid or endometrial pathology, NICE favors outpatient hysteroscopy as the initial direct cavity assessment. Ultrasound can identify structural mass effect or suggest focal endometrial thickening. Saline infusion sonography can delineate lesion shape and intracavitary relationship when appropriate, but cannot establish tissue histology. Directed hysteroscopic removal or biopsy permits pathological examination. Blind endometrial sampling may miss focal disease. Select endometrial sampling where bleeding pattern, menopausal status, persistence or risk factors warrant it; evaluate cancer risk independently of an apparent benign lesion.",
+      "fields": [
+        "5.Investigation of choice",
+        "5.Confirmatory test",
+        "5.Histopathology",
+        "5.False-negative results",
+        "5.Imaging"
+      ],
+      "sources": [
+        "fibNG88",
+        "fibPolyps",
+        "fibAUB",
+        "fibICMR"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Separate common and dangerous alternatives",
+      "text": "- Adenomyosis: heavy painful periods and diffuse globular or tender uterus; ultrasound or MRI may support a myometrial diagnosis.\n- Endometrial hyperplasia/cancer: abnormal or postmenopausal bleeding, especially with risk factors; histologic assessment where indicated.\n- Pregnancy-related causes: consider gestational bleeding including ectopic pregnancy when relevant; pregnancy testing changes the care pathway.\n- Ovulatory dysfunction/coagulopathy/medications: structural lesions may coexist; history and targeted tests matter.\n- Adnexal mass: origin must be established on imaging before labeling every pelvic mass a fibroid.\n- Leiomyosarcoma or another uterine neoplasm: uncommon but distinct; suspicious findings require specialist planning.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Radiological differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "fibAUB",
+        "fibMerck",
+        "fibNG88"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Severity and structural classification guide decisions",
+      "text": "Record impact on quality of life, anaemia symptoms and haemoglobin trend, acute haemodynamic stability, imaging dimensions and location, cavity distortion, age, menopausal status and future fertility goals. FIGO subtype helps determine hysteroscopic accessibility and operative planning. No single diameter or blood loss score determines management across all patients. A small lesion can be clinically important if it distorts the cavity; a larger asymptomatic lesion may require observation rather than automatic surgery. Document uncertainty when symptoms are not clearly attributable to the lesion.",
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibNG88",
+        "fibMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Treatment goals and step-by-step selection",
+      "text": "First identify instability or serious alternative causes; stabilize and investigate accordingly. For stable patients, address anaemia, symptoms and fertility/uterine preservation preferences. Observation is suitable for some asymptomatic benign-appearing fibroids; ICMR explicitly supports observation for asymptomatic lesions below 5 cm. NICE's less-than-3-cm non-cavity-distorting category applies to selecting HMB therapy, not a universal intervention threshold. Nonhormonal or hormonal therapy can control bleeding without removing the lesion. Refer for persistent symptoms, cavity lesions needing targeted treatment, pressure complications or uncertainty about malignancy. Define success with symptoms and function, not merely an ultrasound size.",
+      "fields": [
+        "8.Goals of treatment",
+        "8.Management algorithm",
+        "8.Conservative management",
+        "8.First-line treatment",
+        "8.Treatment endpoints",
+        "8.Treatment escalation"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibNG88",
+        "fibFIGO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Nonprocedural therapy and optimization",
+      "text": "Correct iron deficiency or anaemia with an appropriate route of iron replacement and monitor response. Tranexamic acid helps reduce menstrual blood loss without shrinking fibroids; NSAIDs can help menstrual pain/bleeding if appropriate. Hormonal options include suitable combined contraceptive or progestin therapy and LNG-IUS where cavity anatomy permits. GnRH analogues may reduce fibroid size and bleeding temporarily, for example before surgery; hypoestrogenic effects and treatment duration require clinician selection. Modern GnRH antagonist combination products have specific approvals, risks and availability. Escalate persistent bleeding rather than continuing ineffective therapy or overlooking a polyp that needs evaluation.",
+      "fields": [
+        "8.Supportive management",
+        "8.First-line treatment",
+        "8.Second-line treatment",
+        "8.Treatment failure",
+        "8.Treatment de-escalation"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibFIGO",
+        "fibNG88"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Procedural care and fertility preservation",
+      "text": "Hysteroscopic polypectomy is targeted management of suitable intracavitary polyps, with tissue submitted for pathology. Hysteroscopic myomectomy is appropriate for selected submucosal lesions according to size and intramural extension; more complex or deep lesions may need another approach or staging. Laparoscopic/open myomectomy can preserve the uterus for appropriate patients but permits recurrence. Hysterectomy provides definitive fibroid treatment at the cost of fertility and surgery-related risks. Uterine artery embolization, radiofrequency ablation and focused ultrasound are specialist alternatives for selected patients where available; a uterus-preserving intervention is not necessarily fertility-preserving. Discuss evidence uncertainty and reproductive plans.",
+      "fields": [
+        "8.Definitive management",
+        "8.Surgical management",
+        "8.Interventional management",
+        "13.Indications",
+        "13.Surgical options",
+        "13.Procedural principles"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibNG88",
+        "fibInf",
+        "fibMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Tranexamic acid — oral cyclic HMB example",
+      "text": "TXA is an antifibrinolytic lysine analogue which reduces fibrin breakdown and menstrual loss, not fibroid volume. The cited US 650 mg tablet label for cyclic heavy menstrual bleeding in patients with normal renal function uses 1.3 g orally three times daily, for at most five days per menstrual cycle (3.9 g total per day). This means two 650 mg tablets per dose for that particular formulation. Assess endometrial pathology before prescribing and verify local formulation and indication; IV PPH or surgical regimens are different and cannot be inferred from this schedule.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Indications",
+        "9.Adult dosage",
+        "9.Frequency",
+        "9.Duration of treatment",
+        "9.Maximum dose",
+        "9.Route of administration"
+      ],
+      "sources": [
+        "fibTXA",
+        "fibFIGO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "dose_adjustments",
+      "heading": "TXA safety, contraindications and renal function",
+      "text": "The named oral TXA label adjusts dose by serum creatinine: >1.4 to 2.8 mg/dL inclusive, 1.3 g twice daily; >2.8 to 5.7 inclusive, 1.3 g daily; >5.7, 650 mg daily, each for up to five menstrual days. This is a formulation-specific table, not an instruction for every clinical indication. The same label contraindicates combined hormonal contraception, active or prior thrombosis, intrinsic thrombotic risk and known hypersensitivity. Assess medication interactions and symptoms suggesting thrombosis or visual changes; patients need prompt evaluation if they occur. Common adverse effects include gastrointestinal disturbance and headache.",
+      "fields": [
+        "9.Renal dose adjustment",
+        "9.Contraindications",
+        "9.Drug interactions",
+        "9.Adverse effects",
+        "9.Monitoring parameters",
+        "9.Withholding criteria"
+      ],
+      "sources": [
+        "fibTXA",
+        "fibFIGO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "LNG-IUS: device rather than interchangeable oral dose",
+      "text": "Levonorgestrel delivered locally within the uterus suppresses endometrial proliferation and reduces menstrual loss. The cited Mirena device contains 52 mg LNG; its US HMB indication lasts up to five years in patients choosing intrauterine contraception, separate from its longer contraceptive indication. Do not substitute another device's dose/duration without approval. NICE considers it first-line for HMB with small non-distorting fibroids; use only after assessing uterine cavity and contraindications. Pregnancy, unexplained bleeding, cavity distortion, certain infections and hormone-sensitive malignancy require review against label. Warn about initially irregular bleeding, expulsion, pain and rare perforation; significant changes require evaluation.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Indications",
+        "9.Duration of treatment",
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Patient counselling"
+      ],
+      "sources": [
+        "fibLNG",
+        "fibNG88",
+        "fibFIGO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Hormonal therapy and other drug safeguards",
+      "text": "Oral progestins and combined hormonal therapy may reduce bleeding; efficacy and safe dosing depend on regimen, comorbidities, contraception needs and the local formulation. ICMR 2025 describes cyclic oral progestin treatment but maximum amounts alone are not a safe universal starting prescription. Combined estrogen-progestin drugs require thrombotic and cardiovascular risk assessment. GnRH agonists/antagonists suppress gonadal hormone signaling; hot flushes and bone loss limit some regimens, with add-back therapy depending on the product. Ulipristal acetate has important liver-safety restrictions in NICE guidance and should not be treated as a routine fibroid option. Separate topical, uterine-device and systemic formulations.",
+      "fields": [
+        "9.Drug class",
+        "9.Alternative drugs",
+        "9.Adverse effects",
+        "9.Drug interactions",
+        "9.Monitoring parameters",
+        "9.Contraindications"
+      ],
+      "sources": [
+        "fibFIGO",
+        "fibNG88",
+        "fibICMR"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Special populations, pregnancy and malignancy risk",
+      "text": "Fibroid treatment in adolescents and nulliparous patients requires particular attention to the source of bleeding, potential future fertility and alternative causes. During pregnancy, reassess bleeding and pain through obstetric pathways rather than using routine nonpregnant HMB medicines. Fibroids may complicate pregnancy, including symptoms from degeneration or mechanical effects; not every lesion needs intervention. Postmenopausal bleeding requires investigation even if fibroids are longstanding. Renal disease changes TXA dosing and NSAID safety; hepatic or thromboembolic disease can restrict selected hormonal agents. Correct anaemia and consider comorbidities before elective intervention. Use specialist pregnancy/lactation and organ-adjustment sources for each drug.",
+      "fields": [
+        "10.Pediatric patients",
+        "10.Pregnancy",
+        "10.Elderly patients",
+        "10.Renal impairment",
+        "10.Hepatic impairment",
+        "10.Cardiovascular disease"
+      ],
+      "sources": [
+        "fibMerck",
+        "fibNG88",
+        "fibTXA",
+        "fibICMR"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Emergency presentation and admission/referral",
+      "text": "Treat active heavy uterine bleeding and haemodynamic compromise as an emergency: assess airway and circulation, obtain access, vital signs and appropriate blood tests, including pregnancy evaluation and blood group/crossmatch when indicated. Arrange urgent gynecologic review and clinician-directed haemostatic therapy/resuscitation. Decisions about transfusion, emergency procedures or medical stabilization depend on clinical status and cause. Admit or transfer for ongoing major bleeding, symptomatic severe anemia, instability, suspected malignancy needing urgent assessment where appropriate, acute severe pain with concerning signs or urinary obstruction. Stable uncomplicated outpatient management requires clear review and return instructions.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.ABCDE assessment",
+        "11.Immediate interventions",
+        "11.Resuscitation",
+        "11.Admission criteria",
+        "11.Referral criteria"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibAUB"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Perioperative evaluation and hospital monitoring",
+      "text": "For planned intervention clarify imaging and cavity anatomy, CBC and anemia treatment, relevant pregnancy testing, medication and thrombosis risks, anaesthesia suitability and consent. Review specimen plans and whether malignancy risk changes operative approach. Following intervention monitor pain, bleeding, vital signs, urinary function and signs of infection or surgical injury. Hysteroscopy requires appropriate fluid-balance monitoring. Discharge depends on stable clinical status, adequate pain control, ability to manage at home and arrangements to review histopathology where obtained. Explain when urgent evaluation is required and which medication regimen to continue or stop.",
+      "fields": [
+        "13.Preoperative evaluation",
+        "13.Anesthesia considerations",
+        "13.Postoperative management",
+        "11.Ward management",
+        "11.Discharge criteria",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibNG88",
+        "fibMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Disease-related and iatrogenic complications",
+      "text": "Prolonged blood loss can cause iron deficiency and clinically significant anaemia. Large fibroids can produce pain, pelvic organ compression, urinary retention or, less commonly, other obstruction. Degeneration and stalk torsion are possible acute painful complications; pregnancy-associated risks require obstetric assessment. A polyp can harbor atypia or malignancy despite a benign clinical appearance. Procedures may cause bleeding, infection, adhesions or injury; hysteroscopic fluid absorption and perforation are specific concerns. Medical complications include hormone-specific adverse effects or inappropriate TXA exposure. Recurrence can occur after uterus-preserving strategies. Monitor relevant symptoms and pathology rather than considering symptom suppression curative.",
+      "fields": [
+        "12.Acute complications",
+        "12.Chronic complications",
+        "12.Local complications",
+        "12.Treatment-related complications",
+        "12.Surgical complications",
+        "12.Mechanism of complications",
+        "12.Long-term sequelae"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibMerck",
+        "fibPolyps",
+        "fibLNG",
+        "fibTXA"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Prognosis, recurrence and practical follow-up",
+      "text": "Most usual leiomyomas and endometrial polyps are benign. Recovery depends on lesion type, symptom burden, anaemia, fertility objectives, treatment and pathology findings. Medical treatment may suppress symptoms only while used; new fibroids or symptoms may recur after myomectomy and polyps can recur after removal. Schedule review to assess bleeding pattern, pain, function and response of blood counts/iron where relevant. Review pathology promptly after tissue removal and act on atypia or malignancy. Imaging follow-up should answer clinical questions, not automatic scans for every stable asymptomatic patient. Seek urgent care for faintness, major bleeding, fever or severe worsening pain.",
+      "fields": [
+        "14.Prognosis",
+        "14.Morbidity",
+        "14.Recurrence risk",
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibNG88",
+        "fibMerck",
+        "fibPolyps"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prevention and communication in community practice",
+      "text": "There is no established routine drug, vaccine or population imaging programme that prevents all fibroids or polyps. Earlier recognition of HMB, anaemia and postmenopausal bleeding supports timely treatment. Counsel patients that common benign lesions generally do not imply cancer, but persistent atypical symptoms still need evaluation. Discuss the practical burden of bleeding on work and daily life, correct iron deficiency, encourage access to gynecologic services and avoid unnecessary hysterectomy in young patients when safe alternatives fit their goals. Support informed decision-making for all interventions and appropriate referral in India's tiered care system.",
+      "fields": [
+        "14.Secondary prevention",
+        "14.Tertiary prevention",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibNG88",
+        "fibMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "differential",
+      "heading": "Original case — cavity lesion and HMB",
+      "text": "A 34-year-old considering future pregnancy has heavy menses. Ultrasound suggests a lesion projecting into the uterine cavity; she is stable. What next?\nA. Assume cancer from the ultrasound.\nB. Targeted cavity evaluation with hysteroscopy, with appropriate tissue evaluation and fertility-aware planning.\nC. Hysterectomy without discussion.\nD. LNG-IUS regardless of cavity distortion and active fertility plans.\nAnswer B. Direct cavity evaluation distinguishes lesions and can permit treatment. The choice accounts for symptoms and reproductive goals; ultrasound alone cannot replace histology when indicated.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "fibNG88",
+        "fibICMR",
+        "fibInf"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "pharmacology",
+      "heading": "Original case — antifibrinolytic safety",
+      "text": "A patient with cyclic HMB taking a combined hormonal contraceptive asks for oral tranexamic acid from the cited US formulation. Which statement is correct?\nA. Automatically combine them.\nB. Review safety: the cited oral product label contraindicates simultaneous combined hormonal contraceptive use.\nC. Treat with the IV PPH regimen.\nD. Prescribe indefinitely every day.\nAnswer B. Check thromboembolic risk and medication interactions before use. The labeled cyclic oral regimen and other clinical indications differ; alternatives should be discussed with the treating clinician.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "fibTXA",
+        "fibFIGO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "presentation",
+      "heading": "Rapid revision and integrated distinctions",
+      "text": "- Fibroid: benign myometrial smooth muscle tumour, classically firm/whorled; polyp: localized endometrial gland-stromal proliferation.\n- FIGO type 0: entirely intracavitary/stalked; type 4: intramural; type 7: pedunculated subserosal.\n- Submucosal location: cavity-related bleeding and fertility concerns.\n- Direct hysteroscopy when focal cavity lesion suspected; tissue histology when indicated.\n- TXA reduces bleeding, not fibroid size; LNG-IUS requires suitable cavity.\n- Myomectomy preserves uterus, hysterectomy is definitive but eliminates future pregnancy.\n- Postmenopausal bleeding always merits evaluation; incidental fibroid does not establish cause.",
+      "fields": [
+        "15.High-yield facts",
+        "15.Rapid revision notes",
+        "15.Flashcards",
+        "15.Classical associations"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibMerck",
+        "fibNG88",
+        "fibFIGO",
+        "fibPolyps"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Source reconciliation and limitations",
+      "text": "ICMR December 2025 workflow addresses Indian care levels and uses clinical size/symptom categories. NICE NG88 provides HMB investigation and treatment decisions, including the separate 3-cm category. FIGO best-practice guidance discusses modern medical options; the cited product labels support formulation-specific examples. Histological and fertility reviews clarify the anatomical issues. Exact Indian prevalence, full contraceptive/GnRH/progestin tables, procedures and fertility outcomes by subtype, individualized menopause evaluation, current licensing and cost, authenticated PYQs and licensed teaching images require further review. These are source-reviewed learning passages, not clinician-approved prescribing or surgical instructions. Checked 20 December 2026.",
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Last reviewed date",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibNG88",
+        "fibFIGO",
+        "fibTXA",
+        "fibLNG",
+        "fibPath",
+        "fibInf"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "definition",
+      "heading": "Cross-topic and subject links",
+      "text": "Use heavy menstrual bleeding for the broader PALM-COEIN differential, anaemia for iron evaluation and replacement, endometriosis and adenomyosis for overlapping pelvic pain, endometrial cancer for abnormal bleeding risk, infertility for reproductive evaluation, and D&C/hysterectomy chapters for procedures. Anatomy links cavity and wall to symptoms; physiology concerns cyclic endometrium and uterine contractility; pathology distinguishes smooth-muscle and endometrial lesions; pharmacology links hemostasis and endocrine therapy; radiology maps location; obstetrics/gynaecology organizes fertility-aware care and operative selection. Link emergency bleeding pathways without transferring pregnancy regimens to nonpregnant HMB.",
+      "fields": [
+        "16.Anatomy",
+        "16.Physiology",
+        "16.Pathology",
+        "16.Pharmacology",
+        "16.Radiology",
+        "16.Obstetrics and Gynaecology",
+        "16.PSM",
+        "17.Related diseases",
+        "17.Relevant investigations",
+        "17.Relevant procedures"
+      ],
+      "sources": [
+        "fibICMR",
+        "fibNG88",
+        "fibMerck",
+        "fibFIGO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

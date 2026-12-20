@@ -18,9 +18,15 @@
     125,
     126,
     127,
+    130,
+    132,
     138,
     139,
     140,
+    141,
+    142,
+    143,
+    144,
     172,
     173,
     174,
@@ -45,22 +51,22 @@
     6
   ],
   "summary": {
-    "allReadingSections": 9,
+    "allReadingSections": 15,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 1517,
+    "linkedItems": 2626,
     "topics": 565,
-    "expanded": 60,
-    "short": 505,
+    "expanded": 66,
+    "short": 499,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1083,
+    "referenceSyntaxChecks": 1156,
     "errors": 0,
     "warnings": 357,
-    "missingSections": 4686
+    "missingSections": 4640
   },
   "errors": [],
   "warnings": [
@@ -6594,82 +6600,698 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Natural history": [
+            0
+          ],
+          "1.Associated conditions": [
+            0
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Predisposing factors": [
+            1
+          ],
+          "1.Protective factors": [
+            1
+          ],
+          "14.Follow-up schedule": [
+            1,
+            28
+          ],
+          "16.PSM": [
+            1,
+            30,
+            35
+          ],
+          "2.Relevant anatomy": [
+            2
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Biochemistry": [
+            2
+          ],
+          "2.Mechanism of symptoms": [
+            2
+          ],
+          "2.Mechanism of complications": [
+            2,
+            3
+          ],
+          "16.Physiology": [
+            2,
+            35
+          ],
+          "2.Pathogenesis": [
+            3
+          ],
+          "2.Pathophysiology": [
+            3
+          ],
+          "2.Immunology": [
+            3
+          ],
+          "2.Mechanism of treatment": [
+            3
+          ],
+          "3.Early manifestations": [
+            4
+          ],
+          "3.Late manifestations": [
+            4,
+            5
+          ],
+          "3.Symptoms": [
+            4
+          ],
+          "3.Signs": [
+            4
+          ],
+          "3.Red flags": [
+            4,
+            5
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "3.Disease progression": [
+            5
+          ],
+          "6.Dangerous differential diagnoses": [
+            5
+          ],
+          "4.History of presenting illness": [
+            6
+          ],
+          "4.Past medical history": [
+            6
+          ],
+          "4.Drug history": [
+            6
+          ],
+          "4.Family history": [
+            6
+          ],
+          "4.Personal history": [
+            6
+          ],
+          "4.Travel and exposure history": [
+            6
+          ],
+          "4.Clinical assessment": [
+            6,
+            8
+          ],
+          "4.General physical examination": [
+            7
+          ],
+          "4.Vital signs": [
+            7
+          ],
+          "4.Systemic examination": [
+            7
+          ],
+          "4.Special clinical tests": [
+            7,
+            8
+          ],
+          "4.Positive findings": [
+            7
+          ],
+          "4.Relevant negative findings": [
+            7
+          ],
+          "5.Imaging": [
+            8,
+            9,
+            13
+          ],
+          "5.Monitoring investigations": [
+            8,
+            11,
+            12,
+            14
+          ],
+          "6.Diagnostic pitfalls": [
+            8,
+            9,
+            12
+          ],
+          "5.Diagnostic approach": [
+            9
+          ],
+          "5.Initial investigation": [
+            9
+          ],
+          "5.Screening test": [
+            9,
+            10,
+            12,
+            13
+          ],
+          "5.False-negative results": [
+            9,
+            13
+          ],
+          "5.Laboratory investigations": [
+            10,
+            11
+          ],
+          "5.Serology": [
+            10
+          ],
+          "5.Genetic testing": [
+            10,
+            13
+          ],
+          "5.Laboratory interpretation": [
+            10,
+            11,
+            12
+          ],
+          "14.Screening recommendations": [
+            10,
+            30
+          ],
+          "5.Microbiological investigations": [
+            11
+          ],
+          "7.Grading systems": [
+            11
+          ],
+          "7.Management implications": [
+            11,
+            12,
+            14
+          ],
+          "5.Diagnostic criteria": [
+            12
+          ],
+          "5.Confirmatory test": [
+            13
+          ],
+          "5.False-positive results": [
+            13
+          ],
+          "13.Indications": [
+            13
+          ],
+          "13.Procedural principles": [
+            13
+          ],
+          "7.Risk stratification": [
+            14,
+            24
+          ],
+          "7.Limitations": [
+            14
+          ],
+          "6.Rule-in and rule-out findings": [
+            14
+          ],
+          "8.Goals of treatment": [
+            15
+          ],
+          "8.Management algorithm": [
+            15
+          ],
+          "8.First-line treatment": [
+            15
+          ],
+          "8.Supportive management": [
+            15,
+            16
+          ],
+          "8.Treatment endpoints": [
+            15,
+            17
+          ],
+          "8.Non-pharmacological treatment": [
+            16
+          ],
+          "8.Treatment escalation": [
+            16,
+            17
+          ],
+          "14.Lifestyle modifications": [
+            16
+          ],
+          "14.Patient education": [
+            16,
+            28,
+            29,
+            30
+          ],
+          "8.Targeted treatment": [
+            17
+          ],
+          "8.Definitive management": [
+            17
+          ],
+          "8.Interventional management": [
+            17
+          ],
+          "8.Treatment failure": [
+            17
+          ],
+          "9.Generic name": [
+            18,
+            20,
+            21,
+            22,
+            23
+          ],
+          "9.Drug class": [
+            18,
+            21,
+            22,
+            23
+          ],
+          "9.Mechanism of action": [
+            18,
+            20,
+            21,
+            22,
+            23
+          ],
+          "9.Indications": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "9.Adult dosage": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "9.Route of administration": [
+            18,
+            19,
+            20,
+            21,
+            23
+          ],
+          "9.Frequency": [
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "9.Duration of treatment": [
+            18,
+            20,
+            22
+          ],
+          "9.Adverse effects": [
+            18,
+            19,
+            22,
+            23
+          ],
+          "9.Food interactions": [
+            18,
+            20
+          ],
+          "9.Patient counselling": [
+            18,
+            20
+          ],
+          "9.Maximum dose": [
+            19
+          ],
+          "9.Monitoring parameters": [
+            19,
+            23
+          ],
+          "9.Contraindications": [
+            19,
+            21,
+            22,
+            23
+          ],
+          "9.Withholding criteria": [
+            19
+          ],
+          "9.Pregnancy considerations": [
+            20,
+            21,
+            29
+          ],
+          "9.Drug interactions": [
+            22,
+            23
+          ],
+          "9.Discontinuation criteria": [
+            22
+          ],
+          "10.Pregnancy": [
+            24
+          ],
+          "10.Lactation": [
+            24
+          ],
+          "10.Renal impairment": [
+            24
+          ],
+          "10.Hepatic impairment": [
+            24
+          ],
+          "10.Diabetes mellitus": [
+            24
+          ],
+          "10.Cardiovascular disease": [
+            24
+          ],
+          "10.Immunocompromised patients": [
+            24
+          ],
+          "10.Obesity": [
+            24
+          ],
+          "10.Malnutrition": [
+            24
+          ],
+          "11.Emergency recognition": [
+            25
+          ],
+          "11.ABCDE assessment": [
+            25
+          ],
+          "11.Immediate interventions": [
+            25
+          ],
+          "11.Resuscitation": [
+            25
+          ],
+          "11.Referral criteria": [
+            25,
+            26
+          ],
+          "11.Deterioration criteria": [
+            25
+          ],
+          "11.Clinical documentation": [
+            25,
+            26,
+            30
+          ],
+          "11.Admission criteria": [
+            26
+          ],
+          "11.Ward management": [
+            26
+          ],
+          "11.Discharge criteria": [
+            26
+          ],
+          "11.Follow-up instructions": [
+            26
+          ],
+          "12.Acute complications": [
+            27
+          ],
+          "12.Chronic complications": [
+            27
+          ],
+          "12.Systemic complications": [
+            27
+          ],
+          "12.Life-threatening complications": [
+            27
+          ],
+          "12.Treatment-related complications": [
+            27
+          ],
+          "12.Early recognition": [
+            27
+          ],
+          "12.Prevention": [
+            27
+          ],
+          "12.Management": [
+            27
+          ],
+          "14.Prognosis": [
+            28
+          ],
+          "14.Morbidity": [
+            28
+          ],
+          "14.Poor prognostic factors": [
+            28
+          ],
+          "14.Monitoring targets": [
+            28
+          ],
+          "14.Return precautions": [
+            28
+          ],
+          "14.Vaccination": [
+            29
+          ],
+          "14.Primary prevention": [
+            29,
+            30
+          ],
+          "14.Secondary prevention": [
+            29,
+            30
+          ],
+          "16.Forensic Medicine": [
+            30
+          ],
+          "15.Clinical case scenarios": [
+            31,
+            32
+          ],
+          "15.Practice MCQs": [
+            31,
+            32
+          ],
+          "15.Common examination traps": [
+            31,
+            33
+          ],
+          "15.Important exceptions": [
+            32,
+            33
+          ],
+          "15.High-yield facts": [
+            33
+          ],
+          "15.Rapid revision notes": [
+            33
+          ],
+          "15.Flashcards": [
+            33
+          ],
+          "18.Indian guidelines": [
+            34
+          ],
+          "18.International guidelines": [
+            34
+          ],
+          "18.Guideline comparison": [
+            34
+          ],
+          "18.Guideline publication date": [
+            34
+          ],
+          "18.Last reviewed date": [
+            34
+          ],
+          "18.Clinical limitations": [
+            34
+          ],
+          "18.References": [
+            34
+          ],
+          "16.Anatomy": [
+            35
+          ],
+          "16.Pathology": [
+            35
+          ],
+          "16.Medicine": [
+            35
+          ],
+          "16.Obstetrics and Gynaecology": [
+            35
+          ],
+          "16.Pediatrics": [
+            35
+          ],
+          "16.Radiology": [
+            35
+          ],
+          "16.Pharmacology": [
+            35
+          ],
+          "17.Related diseases": [
+            35
+          ],
+          "17.Relevant investigations": [
+            35
+          ],
+          "17.Management guidelines": [
+            35
+          ]
+        },
+        "unmapped": 155
       },
       "id": 130,
       "name": "Antenatal Diagnosis and Management",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "What antenatal care aims to achieve",
+            "Indian care framework and contact schedule",
+            "Rapid revision: antenatal checkpoints",
+            "Integrated connections for learning and practice"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Time-sensitive presentations by trimester",
+            "Booking history and risk assessment",
+            "Examination at booking and follow-up",
+            "Urgent recognition and referral pathway",
+            "Expected symptoms versus concerning findings",
+            "Gestational age, fetal growth and movements"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Maternal physiology across gestation",
+            "Placental function, immunity and fetal risk"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Booking history and risk assessment",
+            "Confirm pregnancy and establish location when needed",
+            "Booking laboratory panel and infectious screening",
+            "Anaemia and urine tests: interpret the result",
+            "Ultrasound, anomaly and genetic screening",
+            "Screen for preventable maternal and fetal morbidity",
+            "Gestational diabetes: Indian and WHO thresholds",
+            "Hypertensive and other referral risk stratification",
+            "Original MCQ — Indian glucose protocol",
+            "Original MCQ — new severe hypertension"
+          ]
         },
         "differential": {
           "status": "missing",
           "candidates": []
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Nutrition, wellbeing and symptom management",
+            "Abnormal findings: targeted disease management rather than general prescriptions",
+            "Iron treatment and escalation safeguards",
+            "Routine antenatal pathway by trimester",
+            "Urgent recognition and referral pathway",
+            "Referral, admission and delivery preparedness"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Folic acid and iron: preventive doses, rationale and counselling",
+            "Iron treatment and escalation safeguards",
+            "Calcium and vitamin D programme",
+            "Deworming: appropriate timing",
+            "Low-dose aspirin in selected pre-eclampsia risk",
+            "Anti-D immunoglobulin: prophylaxis restricted to indicated patients"
+          ]
         },
         "contraindications": {
           "status": "missing",
           "candidates": []
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Special groups needing tailored obstetric plans"
+          ]
         },
         "interactions": {
           "status": "missing",
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Screen for preventable maternal and fetal morbidity"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Follow-up, results review and transition to postpartum care"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Examination at booking and follow-up",
+            "Follow-up, results review and transition to postpartum care",
+            "Immunisation and prevention in Indian ANC",
+            "Community medicine, dignified care and documentation"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Evidence, setting differences and remaining detail",
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
         "differential",
-        "pharmacology",
         "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "interactions"
       ],
       "reviewStatus": "not signed off"
     },
@@ -6754,82 +7376,617 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Synonyms": [
+            0
+          ],
+          "1.Classification": [
+            0,
+            2
+          ],
+          "1.Associated conditions": [
+            0
+          ],
+          "1.Demographics": [
+            1
+          ],
+          "1.Epidemiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Natural history": [
+            1
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "7.Grading systems": [
+            2
+          ],
+          "7.Management implications": [
+            2,
+            13
+          ],
+          "2.Relevant anatomy": [
+            2,
+            3
+          ],
+          "2.Normal physiology": [
+            3
+          ],
+          "2.Pathogenesis": [
+            3
+          ],
+          "2.Molecular mechanisms": [
+            3
+          ],
+          "2.Genetics": [
+            3
+          ],
+          "2.Pathophysiology": [
+            3,
+            5
+          ],
+          "2.Gross pathology": [
+            4
+          ],
+          "2.Microscopic pathology": [
+            4
+          ],
+          "2.Histology": [
+            4
+          ],
+          "5.Histopathology": [
+            4,
+            11
+          ],
+          "2.Mechanism of symptoms": [
+            5
+          ],
+          "2.Mechanism of complications": [
+            5
+          ],
+          "3.Classical presentation": [
+            6
+          ],
+          "3.Symptoms": [
+            6
+          ],
+          "3.Signs": [
+            6
+          ],
+          "3.Asymptomatic disease": [
+            6
+          ],
+          "3.Chief complaints": [
+            6
+          ],
+          "3.Red flags": [
+            7
+          ],
+          "3.Atypical presentation": [
+            7
+          ],
+          "3.Systemic manifestations": [
+            7
+          ],
+          "3.Disease progression": [
+            7
+          ],
+          "4.History of presenting illness": [
+            8
+          ],
+          "4.Past medical history": [
+            8
+          ],
+          "4.Family history": [
+            8
+          ],
+          "4.Drug history": [
+            8
+          ],
+          "4.Personal history": [
+            8
+          ],
+          "4.Clinical assessment": [
+            8
+          ],
+          "4.Vital signs": [
+            9
+          ],
+          "4.General physical examination": [
+            9
+          ],
+          "4.Systemic examination": [
+            9
+          ],
+          "4.Positive findings": [
+            9
+          ],
+          "4.Relevant negative findings": [
+            9
+          ],
+          "5.Diagnostic approach": [
+            10
+          ],
+          "5.Initial investigation": [
+            10
+          ],
+          "5.Laboratory investigations": [
+            10
+          ],
+          "5.Imaging": [
+            10,
+            11
+          ],
+          "5.Laboratory interpretation": [
+            10
+          ],
+          "5.Investigations to avoid": [
+            10
+          ],
+          "5.Investigation of choice": [
+            11
+          ],
+          "5.Confirmatory test": [
+            11
+          ],
+          "5.False-negative results": [
+            11
+          ],
+          "6.Common differential diagnoses": [
+            12
+          ],
+          "6.Dangerous differential diagnoses": [
+            12
+          ],
+          "6.Clinical differentiation": [
+            12
+          ],
+          "6.Radiological differentiation": [
+            12
+          ],
+          "6.Diagnostic pitfalls": [
+            12
+          ],
+          "7.Risk stratification": [
+            13
+          ],
+          "7.Limitations": [
+            13
+          ],
+          "8.Goals of treatment": [
+            14
+          ],
+          "8.Management algorithm": [
+            14
+          ],
+          "8.Conservative management": [
+            14
+          ],
+          "8.First-line treatment": [
+            14,
+            15
+          ],
+          "8.Treatment endpoints": [
+            14
+          ],
+          "8.Treatment escalation": [
+            14
+          ],
+          "8.Supportive management": [
+            15
+          ],
+          "8.Second-line treatment": [
+            15
+          ],
+          "8.Treatment failure": [
+            15
+          ],
+          "8.Treatment de-escalation": [
+            15
+          ],
+          "8.Definitive management": [
+            16
+          ],
+          "8.Surgical management": [
+            16
+          ],
+          "8.Interventional management": [
+            16
+          ],
+          "13.Indications": [
+            16
+          ],
+          "13.Surgical options": [
+            16
+          ],
+          "13.Procedural principles": [
+            16
+          ],
+          "9.Generic name": [
+            17,
+            19
+          ],
+          "9.Drug class": [
+            17,
+            19,
+            20
+          ],
+          "9.Mechanism of action": [
+            17,
+            19
+          ],
+          "9.Indications": [
+            17,
+            19
+          ],
+          "9.Adult dosage": [
+            17
+          ],
+          "9.Frequency": [
+            17
+          ],
+          "9.Duration of treatment": [
+            17,
+            19
+          ],
+          "9.Maximum dose": [
+            17
+          ],
+          "9.Route of administration": [
+            17
+          ],
+          "9.Renal dose adjustment": [
+            18
+          ],
+          "9.Contraindications": [
+            18,
+            19,
+            20
+          ],
+          "9.Drug interactions": [
+            18,
+            20
+          ],
+          "9.Adverse effects": [
+            18,
+            19,
+            20
+          ],
+          "9.Monitoring parameters": [
+            18,
+            20
+          ],
+          "9.Withholding criteria": [
+            18
+          ],
+          "9.Patient counselling": [
+            19
+          ],
+          "9.Alternative drugs": [
+            20
+          ],
+          "10.Pediatric patients": [
+            21
+          ],
+          "10.Pregnancy": [
+            21
+          ],
+          "10.Elderly patients": [
+            21
+          ],
+          "10.Renal impairment": [
+            21
+          ],
+          "10.Hepatic impairment": [
+            21
+          ],
+          "10.Cardiovascular disease": [
+            21
+          ],
+          "11.Emergency recognition": [
+            22
+          ],
+          "11.ABCDE assessment": [
+            22
+          ],
+          "11.Immediate interventions": [
+            22
+          ],
+          "11.Resuscitation": [
+            22
+          ],
+          "11.Admission criteria": [
+            22
+          ],
+          "11.Referral criteria": [
+            22
+          ],
+          "13.Preoperative evaluation": [
+            23
+          ],
+          "13.Anesthesia considerations": [
+            23
+          ],
+          "13.Postoperative management": [
+            23
+          ],
+          "11.Ward management": [
+            23
+          ],
+          "11.Discharge criteria": [
+            23
+          ],
+          "11.Follow-up instructions": [
+            23
+          ],
+          "12.Acute complications": [
+            24
+          ],
+          "12.Chronic complications": [
+            24
+          ],
+          "12.Local complications": [
+            24
+          ],
+          "12.Treatment-related complications": [
+            24
+          ],
+          "12.Surgical complications": [
+            24
+          ],
+          "12.Mechanism of complications": [
+            24
+          ],
+          "12.Long-term sequelae": [
+            24
+          ],
+          "14.Prognosis": [
+            25
+          ],
+          "14.Morbidity": [
+            25
+          ],
+          "14.Recurrence risk": [
+            25
+          ],
+          "14.Follow-up schedule": [
+            25
+          ],
+          "14.Monitoring targets": [
+            25
+          ],
+          "14.Return precautions": [
+            25
+          ],
+          "14.Secondary prevention": [
+            26
+          ],
+          "14.Tertiary prevention": [
+            26
+          ],
+          "14.Patient education": [
+            26
+          ],
+          "16.PSM": [
+            26,
+            31
+          ],
+          "15.Practice MCQs": [
+            27,
+            28
+          ],
+          "15.Clinical case scenarios": [
+            27,
+            28
+          ],
+          "15.Common examination traps": [
+            27
+          ],
+          "15.Important exceptions": [
+            28
+          ],
+          "15.High-yield facts": [
+            29
+          ],
+          "15.Rapid revision notes": [
+            29
+          ],
+          "15.Flashcards": [
+            29
+          ],
+          "15.Classical associations": [
+            29
+          ],
+          "18.Current clinical guidelines": [
+            30
+          ],
+          "18.Indian guidelines": [
+            30
+          ],
+          "18.International guidelines": [
+            30
+          ],
+          "18.Guideline comparison": [
+            30
+          ],
+          "18.Last reviewed date": [
+            30
+          ],
+          "18.Clinical limitations": [
+            30
+          ],
+          "16.Anatomy": [
+            31
+          ],
+          "16.Physiology": [
+            31
+          ],
+          "16.Pathology": [
+            31
+          ],
+          "16.Pharmacology": [
+            31
+          ],
+          "16.Radiology": [
+            31
+          ],
+          "16.Obstetrics and Gynaecology": [
+            31
+          ],
+          "17.Related diseases": [
+            31
+          ],
+          "17.Relevant investigations": [
+            31
+          ],
+          "17.Relevant procedures": [
+            31
+          ]
+        },
+        "unmapped": 160
       },
       "id": 132,
       "name": "Fibroids and polyps",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition, synonyms and distinction",
+            "FIGO fibroid location classification",
+            "Severity and structural classification guide decisions",
+            "Demography, risks and natural history",
+            "Cross-topic and subject links"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Demography, risks and natural history",
+            "Targeted clinical history",
+            "Examination and clinical correlation",
+            "Emergency presentation and admission/referral",
+            "Symptoms and characteristic findings",
+            "Red flags and diagnostic traps",
+            "Rapid revision and integrated distinctions"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Anatomy, physiology and molecular mechanisms",
+            "Why bleeding, pressure and infertility occur",
+            "Gross and microscopic appearance"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Red flags and diagnostic traps",
+            "Initial laboratory and imaging assessment",
+            "Cavity assessment and histopathology",
+            "Severity and structural classification guide decisions"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Separate common and dangerous alternatives",
+            "Original case — cavity lesion and HMB"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Treatment goals and step-by-step selection",
+            "Nonprocedural therapy and optimization",
+            "Hormonal therapy and other drug safeguards",
+            "Procedural care and fertility preservation",
+            "Emergency presentation and admission/referral",
+            "Perioperative evaluation and hospital monitoring"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Tranexamic acid — oral cyclic HMB example",
+            "LNG-IUS: device rather than interchangeable oral dose",
+            "Original case — antifibrinolytic safety"
+          ]
         },
         "contraindications": {
           "status": "missing",
           "candidates": []
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "TXA safety, contraindications and renal function",
+            "Special populations, pregnancy and malignancy risk"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Hormonal therapy and other drug safeguards"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Disease-related and iatrogenic complications"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Demography, risks and natural history",
+            "Prognosis, recurrence and practical follow-up"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Perioperative evaluation and hospital monitoring",
+            "Prognosis, recurrence and practical follow-up",
+            "Prevention and communication in community practice"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Source reconciliation and limitations",
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "contraindications"
       ],
       "reviewStatus": "not signed off"
     },
@@ -8573,202 +9730,2123 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Synonyms": [
+            0
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Demographics": [
+            1
+          ],
+          "1.Natural history": [
+            1
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Biochemistry": [
+            2
+          ],
+          "2.Immunology": [
+            2
+          ],
+          "2.Pathogenesis": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2,
+            3
+          ],
+          "2.Mechanism of treatment": [
+            2
+          ],
+          "2.Mechanism of symptoms": [
+            3
+          ],
+          "6.Dangerous differential diagnoses": [
+            3,
+            13,
+            14
+          ],
+          "3.Classical presentation": [
+            4
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "3.Chief complaints": [
+            4
+          ],
+          "3.Symptoms": [
+            4
+          ],
+          "3.Signs": [
+            4
+          ],
+          "3.Red flags": [
+            4,
+            5
+          ],
+          "3.Systemic manifestations": [
+            5
+          ],
+          "11.Emergency recognition": [
+            5,
+            22
+          ],
+          "12.Early recognition": [
+            5,
+            24
+          ],
+          "4.History of presenting illness": [
+            6
+          ],
+          "4.Past medical history": [
+            6
+          ],
+          "4.Drug history": [
+            6
+          ],
+          "4.Travel and exposure history": [
+            6
+          ],
+          "4.Personal history": [
+            6
+          ],
+          "4.Clinical assessment": [
+            6,
+            7
+          ],
+          "4.General physical examination": [
+            7
+          ],
+          "4.Vital signs": [
+            7
+          ],
+          "4.Systemic examination": [
+            7
+          ],
+          "4.Positive findings": [
+            7
+          ],
+          "4.Relevant negative findings": [
+            7
+          ],
+          "5.Diagnostic approach": [
+            8,
+            11,
+            12
+          ],
+          "5.Initial investigation": [
+            8
+          ],
+          "7.Risk stratification": [
+            8,
+            9
+          ],
+          "7.Management implications": [
+            8
+          ],
+          "5.Diagnostic criteria": [
+            9
+          ],
+          "7.Limitations": [
+            9
+          ],
+          "11.Referral criteria": [
+            9,
+            22
+          ],
+          "5.Laboratory investigations": [
+            10,
+            11
+          ],
+          "5.Microbiological investigations": [
+            10,
+            11,
+            12
+          ],
+          "5.Biomarkers": [
+            10
+          ],
+          "5.Laboratory interpretation": [
+            10
+          ],
+          "5.Point-of-care testing": [
+            10
+          ],
+          "5.False-negative results": [
+            10
+          ],
+          "5.Imaging": [
+            11
+          ],
+          "5.Investigations to avoid": [
+            11
+          ],
+          "5.Confirmatory test": [
+            12
+          ],
+          "5.Serology": [
+            12
+          ],
+          "5.False-positive results": [
+            12
+          ],
+          "6.Common differential diagnoses": [
+            13,
+            14
+          ],
+          "6.Clinical differentiation": [
+            13,
+            14
+          ],
+          "6.Mimicking conditions": [
+            13
+          ],
+          "6.Diagnostic pitfalls": [
+            14
+          ],
+          "8.Management algorithm": [
+            15
+          ],
+          "8.Initial stabilization": [
+            15
+          ],
+          "8.First-line treatment": [
+            15
+          ],
+          "8.Supportive management": [
+            15,
+            17
+          ],
+          "8.Treatment endpoints": [
+            15
+          ],
+          "8.Empirical treatment": [
+            16
+          ],
+          "8.Targeted treatment": [
+            16
+          ],
+          "8.Treatment escalation": [
+            16
+          ],
+          "8.Treatment de-escalation": [
+            16
+          ],
+          "8.Treatment failure": [
+            16
+          ],
+          "8.Non-pharmacological treatment": [
+            17
+          ],
+          "15.Important exceptions": [
+            17,
+            29
+          ],
+          "9.Patient counselling": [
+            17,
+            19,
+            20
+          ],
+          "9.Generic name": [
+            18,
+            20
+          ],
+          "9.Drug class": [
+            18,
+            20
+          ],
+          "9.Mechanism of action": [
+            18,
+            20
+          ],
+          "9.Pediatric dosage": [
+            18
+          ],
+          "9.Frequency": [
+            18
+          ],
+          "9.Maximum dose": [
+            18
+          ],
+          "9.Route of administration": [
+            18
+          ],
+          "9.Contraindications": [
+            19,
+            20
+          ],
+          "9.Monitoring parameters": [
+            19
+          ],
+          "9.Adverse effects": [
+            19,
+            20
+          ],
+          "9.Toxicity": [
+            19
+          ],
+          "10.Hepatic impairment": [
+            19,
+            21
+          ],
+          "10.Renal impairment": [
+            19,
+            21
+          ],
+          "9.Indications": [
+            20
+          ],
+          "9.Alternative drugs": [
+            20
+          ],
+          "10.Neonates": [
+            21
+          ],
+          "10.Pediatric patients": [
+            21
+          ],
+          "10.Immunocompromised patients": [
+            21
+          ],
+          "10.Malnutrition": [
+            21
+          ],
+          "10.Cardiovascular disease": [
+            21
+          ],
+          "11.ABCDE assessment": [
+            22
+          ],
+          "11.Immediate interventions": [
+            22
+          ],
+          "11.Resuscitation": [
+            22
+          ],
+          "11.Admission criteria": [
+            23
+          ],
+          "11.ICU admission criteria": [
+            23
+          ],
+          "11.Ward management": [
+            23
+          ],
+          "11.Deterioration criteria": [
+            23
+          ],
+          "11.Discharge criteria": [
+            23
+          ],
+          "11.Clinical documentation": [
+            23
+          ],
+          "12.Acute complications": [
+            24
+          ],
+          "12.Systemic complications": [
+            24
+          ],
+          "12.Life-threatening complications": [
+            24
+          ],
+          "12.Iatrogenic complications": [
+            24
+          ],
+          "12.Mechanism of complications": [
+            24
+          ],
+          "14.Prognosis": [
+            25
+          ],
+          "14.Poor prognostic factors": [
+            25
+          ],
+          "14.Follow-up schedule": [
+            25
+          ],
+          "14.Monitoring targets": [
+            25
+          ],
+          "14.Patient education": [
+            25,
+            26
+          ],
+          "14.Return precautions": [
+            25
+          ],
+          "14.Primary prevention": [
+            26
+          ],
+          "14.Secondary prevention": [
+            26
+          ],
+          "14.Vaccination": [
+            26
+          ],
+          "16.PSM": [
+            26,
+            31
+          ],
+          "15.Clinical case scenarios": [
+            27,
+            28
+          ],
+          "15.Practice MCQs": [
+            27,
+            28
+          ],
+          "15.Common examination traps": [
+            27
+          ],
+          "15.Integrated questions": [
+            28
+          ],
+          "15.High-yield facts": [
+            29
+          ],
+          "15.Rapid revision notes": [
+            29
+          ],
+          "15.Flashcards": [
+            29
+          ],
+          "18.Indian guidelines": [
+            30
+          ],
+          "18.International guidelines": [
+            30
+          ],
+          "18.Guideline comparison": [
+            30
+          ],
+          "18.Last reviewed date": [
+            30
+          ],
+          "18.Clinical limitations": [
+            30
+          ],
+          "18.Outdated practices": [
+            30
+          ],
+          "16.Anatomy": [
+            31
+          ],
+          "16.Physiology": [
+            31
+          ],
+          "16.Microbiology": [
+            31
+          ],
+          "16.Pharmacology": [
+            31
+          ],
+          "16.Pediatrics": [
+            31
+          ],
+          "17.Related diseases": [
+            31
+          ],
+          "17.Relevant investigations": [
+            31
+          ],
+          "17.Differential diagnoses": [
+            31
+          ]
+        },
+        "unmapped": 174
       },
       "id": 141,
       "name": "Fever in Children",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and measurement conventions",
+            "Time course, common causes and risk",
+            "Integrated disease and subject links"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "History that changes investigation and disposition",
+            "Examination in a stable child",
+            "Emergency recognition and pre-referral care",
+            "Clinical patterns and important age-related differences",
+            "Danger signs requiring urgent action"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Pyrogens and hypothalamic set-point physiology",
+            "Distinguish fever from dangerous hyperthermia"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "History that changes investigation and disposition",
+            "Laboratory testing for suspected serious infection",
+            "Focused testing in older stable children",
+            "Epidemiology-directed tests for Indian febrile illness",
+            "Special populations with lower assessment thresholds",
+            "Expected recovery, reassessment and return precautions",
+            "Original MCQ — calculate dose and assess illness",
+            "Age and appearance determine the initial pathway",
+            "Young infant: identify possible serious bacterial infection",
+            "High-yield comparison and rapid revision"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Distinguish fever from dangerous hyperthermia",
+            "Fever with localising symptoms: clinical distinctions",
+            "Fever with rash, neurological signs or prolonged illness",
+            "Original MCQ — young infant risk"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Clinical management algorithm",
+            "Antimicrobial stewardship and escalation",
+            "Comfort, feeding and physical measures",
+            "Emergency recognition and pre-referral care",
+            "Admission, observation and safe discharge"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Paracetamol: weight-based oral dose example",
+            "Ibuprofen and other NSAID precautions",
+            "Original MCQ — calculate dose and assess illness"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Paracetamol: formulation, organ function and overdose safeguards"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Special populations with lower assessment thresholds"
+          ]
         },
         "interactions": {
           "status": "missing",
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Complications of cause versus fever itself"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Expected recovery, reassessment and return precautions"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Admission, observation and safe discharge",
+            "Expected recovery, reassessment and return precautions",
+            "Prevention and community measures"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Practical guideline comparison and limitations",
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "interactions"
       ],
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Synonyms": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Natural history": [
+            0
+          ],
+          "1.Epidemiology": [
+            1
+          ],
+          "1.Demographics": [
+            1
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Protective factors": [
+            1
+          ],
+          "1.Etiology": [
+            2
+          ],
+          "1.Associated conditions": [
+            2
+          ],
+          "1.Predisposing factors": [
+            2
+          ],
+          "2.Microbiology": [
+            2
+          ],
+          "2.Normal physiology": [
+            3
+          ],
+          "2.Pathophysiology": [
+            3,
+            4
+          ],
+          "2.Mechanism of symptoms": [
+            3
+          ],
+          "16.Physiology": [
+            3,
+            32
+          ],
+          "2.Immunology": [
+            4
+          ],
+          "2.Molecular mechanisms": [
+            4
+          ],
+          "2.Pathogenesis": [
+            4
+          ],
+          "2.Biochemistry": [
+            4
+          ],
+          "2.Mechanism of complications": [
+            4
+          ],
+          "3.Chief complaints": [
+            5
+          ],
+          "3.Classical presentation": [
+            5
+          ],
+          "3.Atypical presentation": [
+            5
+          ],
+          "3.Symptoms": [
+            5
+          ],
+          "3.Signs": [
+            5
+          ],
+          "3.Systemic manifestations": [
+            5
+          ],
+          "3.Early manifestations": [
+            5
+          ],
+          "3.Late manifestations": [
+            5
+          ],
+          "3.Red flags": [
+            5
+          ],
+          "4.History of presenting illness": [
+            6
+          ],
+          "4.Past medical history": [
+            6
+          ],
+          "4.Drug history": [
+            6
+          ],
+          "4.Travel and exposure history": [
+            6
+          ],
+          "4.General physical examination": [
+            6
+          ],
+          "4.Vital signs": [
+            6
+          ],
+          "4.Systemic examination": [
+            6
+          ],
+          "4.Positive findings": [
+            6
+          ],
+          "4.Relevant negative findings": [
+            6
+          ],
+          "4.Clinical assessment": [
+            6
+          ],
+          "5.Diagnostic approach": [
+            7,
+            10
+          ],
+          "5.Diagnostic criteria": [
+            7
+          ],
+          "7.Diagnostic scores": [
+            7
+          ],
+          "7.Severity scores": [
+            7
+          ],
+          "7.Score interpretation": [
+            7,
+            8
+          ],
+          "7.Limitations": [
+            7
+          ],
+          "7.Score calculation": [
+            8
+          ],
+          "7.Management implications": [
+            8
+          ],
+          "7.Risk stratification": [
+            8
+          ],
+          "5.Initial investigation": [
+            9
+          ],
+          "5.Laboratory investigations": [
+            9
+          ],
+          "5.Laboratory interpretation": [
+            9
+          ],
+          "5.Biomarkers": [
+            9
+          ],
+          "5.Microbiological investigations": [
+            9,
+            10
+          ],
+          "5.Point-of-care testing": [
+            9,
+            10
+          ],
+          "5.False-negative results": [
+            9
+          ],
+          "5.False-positive results": [
+            9
+          ],
+          "5.Monitoring investigations": [
+            9
+          ],
+          "5.Imaging": [
+            10
+          ],
+          "5.Investigations to avoid": [
+            10
+          ],
+          "6.Common differential diagnoses": [
+            11
+          ],
+          "6.Dangerous differential diagnoses": [
+            11
+          ],
+          "6.Clinical differentiation": [
+            11
+          ],
+          "6.Laboratory differentiation": [
+            11
+          ],
+          "6.Diagnostic pitfalls": [
+            11
+          ],
+          "6.Mimicking conditions": [
+            11
+          ],
+          "8.Goals of treatment": [
+            12
+          ],
+          "8.Management algorithm": [
+            12,
+            13
+          ],
+          "8.Initial stabilization": [
+            12
+          ],
+          "8.Emergency management": [
+            12,
+            13
+          ],
+          "8.Empirical treatment": [
+            12,
+            14
+          ],
+          "11.ABCDE assessment": [
+            12
+          ],
+          "11.Immediate interventions": [
+            12
+          ],
+          "11.Resuscitation": [
+            12,
+            13
+          ],
+          "8.First-line treatment": [
+            13
+          ],
+          "8.Supportive management": [
+            13,
+            15,
+            22
+          ],
+          "11.Fluid management": [
+            13,
+            22
+          ],
+          "8.Definitive management": [
+            14
+          ],
+          "8.Targeted treatment": [
+            14
+          ],
+          "8.Surgical management": [
+            14
+          ],
+          "8.Interventional management": [
+            14
+          ],
+          "8.Treatment escalation": [
+            14,
+            15
+          ],
+          "8.Treatment de-escalation": [
+            14
+          ],
+          "8.Treatment failure": [
+            14
+          ],
+          "8.Treatment endpoints": [
+            14
+          ],
+          "13.Indications": [
+            14
+          ],
+          "13.Procedural principles": [
+            14
+          ],
+          "8.Second-line treatment": [
+            15
+          ],
+          "8.Refractory disease": [
+            15
+          ],
+          "9.Generic name": [
+            16
+          ],
+          "9.Drug class": [
+            16,
+            18
+          ],
+          "9.Mechanism of action": [
+            16,
+            18
+          ],
+          "9.Indications": [
+            16
+          ],
+          "9.Pediatric dosage": [
+            16,
+            18
+          ],
+          "9.Loading dose": [
+            16
+          ],
+          "9.Maintenance dose": [
+            16
+          ],
+          "9.Maximum dose": [
+            16
+          ],
+          "9.Route of administration": [
+            16,
+            18
+          ],
+          "9.Frequency": [
+            16
+          ],
+          "9.IV preparation": [
+            17
+          ],
+          "9.Infusion rate": [
+            17,
+            18
+          ],
+          "9.Contraindications": [
+            17
+          ],
+          "9.Adverse effects": [
+            17,
+            18
+          ],
+          "9.Drug interactions": [
+            17,
+            19
+          ],
+          "9.Renal dose adjustment": [
+            17
+          ],
+          "9.Hepatic dose adjustment": [
+            17
+          ],
+          "9.Monitoring parameters": [
+            17,
+            18
+          ],
+          "9.Toxicity": [
+            17,
+            18,
+            19
+          ],
+          "9.Discontinuation criteria": [
+            17
+          ],
+          "9.Pharmacodynamics": [
+            18
+          ],
+          "9.Tapering schedule": [
+            18
+          ],
+          "9.Pharmacokinetics": [
+            19
+          ],
+          "9.Half-life": [
+            19
+          ],
+          "9.Resistance mechanisms": [
+            19
+          ],
+          "10.Neonates": [
+            20
+          ],
+          "10.Pediatric patients": [
+            20
+          ],
+          "10.Renal impairment": [
+            20
+          ],
+          "10.Hepatic impairment": [
+            20
+          ],
+          "10.Immunocompromised patients": [
+            20
+          ],
+          "10.Cardiovascular disease": [
+            20
+          ],
+          "10.Malnutrition": [
+            20
+          ],
+          "10.Critically ill patients": [
+            20
+          ],
+          "10.Patients with drug allergies": [
+            20
+          ],
+          "11.Emergency recognition": [
+            21
+          ],
+          "11.Admission criteria": [
+            21
+          ],
+          "11.ICU admission criteria": [
+            21
+          ],
+          "11.Referral criteria": [
+            21
+          ],
+          "11.Ward management": [
+            21,
+            22
+          ],
+          "11.Clinical documentation": [
+            21,
+            23
+          ],
+          "11.Deterioration criteria": [
+            21,
+            22
+          ],
+          "11.Oxygen therapy": [
+            22
+          ],
+          "11.Monitoring frequency": [
+            22
+          ],
+          "11.Electrolyte correction": [
+            22
+          ],
+          "11.Discharge criteria": [
+            23
+          ],
+          "11.Discharge medications": [
+            23
+          ],
+          "11.Follow-up instructions": [
+            23
+          ],
+          "12.Acute complications": [
+            24
+          ],
+          "12.Systemic complications": [
+            24
+          ],
+          "12.Life-threatening complications": [
+            24
+          ],
+          "12.Treatment-related complications": [
+            24
+          ],
+          "12.Iatrogenic complications": [
+            24
+          ],
+          "12.Early recognition": [
+            24
+          ],
+          "12.Prevention": [
+            24
+          ],
+          "12.Management": [
+            24
+          ],
+          "14.Prognosis": [
+            25
+          ],
+          "14.Mortality": [
+            25
+          ],
+          "14.Morbidity": [
+            25
+          ],
+          "14.Poor prognostic factors": [
+            25
+          ],
+          "14.Recurrence risk": [
+            25
+          ],
+          "14.Rehabilitation": [
+            25
+          ],
+          "14.Follow-up schedule": [
+            25
+          ],
+          "14.Monitoring targets": [
+            25
+          ],
+          "14.Patient education": [
+            25,
+            26
+          ],
+          "14.Return precautions": [
+            25
+          ],
+          "12.Long-term sequelae": [
+            25
+          ],
+          "14.Primary prevention": [
+            26
+          ],
+          "14.Secondary prevention": [
+            26
+          ],
+          "14.Tertiary prevention": [
+            26
+          ],
+          "14.Vaccination": [
+            26
+          ],
+          "16.PSM": [
+            26,
+            32
+          ],
+          "15.Clinical case scenarios": [
+            27
+          ],
+          "15.Practice MCQs": [
+            27,
+            28
+          ],
+          "15.Common examination traps": [
+            27,
+            28,
+            29
+          ],
+          "15.Important exceptions": [
+            27,
+            28
+          ],
+          "15.Integrated questions": [
+            27,
+            28
+          ],
+          "15.High-yield facts": [
+            28,
+            29
+          ],
+          "15.Flashcards": [
+            29
+          ],
+          "15.Rapid revision notes": [
+            29
+          ],
+          "18.Current clinical guidelines": [
+            30
+          ],
+          "18.Indian guidelines": [
+            30
+          ],
+          "18.International guidelines": [
+            30
+          ],
+          "18.Guideline comparison": [
+            30
+          ],
+          "18.Strength of recommendation": [
+            30
+          ],
+          "18.Quality of evidence": [
+            30
+          ],
+          "18.Landmark clinical trials": [
+            30
+          ],
+          "18.Recent advances": [
+            30
+          ],
+          "18.Outdated practices": [
+            30
+          ],
+          "18.References": [
+            31
+          ],
+          "18.Guideline publication date": [
+            31
+          ],
+          "18.Last reviewed date": [
+            31
+          ],
+          "18.Clinical limitations": [
+            31
+          ],
+          "16.Pediatrics": [
+            32
+          ],
+          "16.Biochemistry": [
+            32
+          ],
+          "16.Microbiology": [
+            32
+          ],
+          "16.Pathology": [
+            32
+          ],
+          "16.Pharmacology": [
+            32
+          ],
+          "16.Medicine": [
+            32
+          ],
+          "16.Surgery": [
+            32
+          ],
+          "16.Radiology": [
+            32
+          ],
+          "16.Anesthesiology": [
+            32
+          ],
+          "17.Related diseases": [
+            32
+          ],
+          "17.Complications": [
+            32
+          ],
+          "17.Emergency conditions": [
+            32
+          ],
+          "17.Differential diagnoses": [
+            32
+          ],
+          "17.Associated medications": [
+            32
+          ],
+          "17.Relevant investigations": [
+            32
+          ],
+          "17.Relevant physiology": [
+            32
+          ],
+          "17.Relevant procedures": [
+            32
+          ],
+          "17.Clinical scoring tools": [
+            32
+          ],
+          "17.Management guidelines": [
+            32
+          ]
+        },
+        "unmapped": 109
       },
       "id": 142,
       "name": "Paediatric sepsis",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition, classification and clinical boundaries",
+            "Symptoms, clinical phenotype and early warning signs",
+            "Epidemiology and vulnerability in India",
+            "Sources and organisms",
+            "Integrated learning and related clinical concepts"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Focused history and examination without delaying treatment",
+            "First hour: emergency recognition and treatment sequence",
+            "Prevention, community recognition and India's care pathways",
+            "Symptoms, clinical phenotype and early warning signs"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Normal circulatory physiology and loss of perfusion",
+            "Immune dysregulation and organ injury"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Diagnosis is clinical; modern Phoenix framework",
+            "Initial testing and interpretation",
+            "Source-specific tests, imaging and procedure timing",
+            "Antimicrobials, source control and reassessment",
+            "Phoenix calculation: worked example"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Dangerous mimics and coexisting conditions",
+            "Original exam vignette — compensated shock",
+            "Flashcards — rapidly revise the clinical distinctions"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Focused history and examination without delaying treatment",
+            "First hour: emergency recognition and treatment sequence",
+            "Fluid resuscitation by context — avoid automatic large boluses",
+            "Antimicrobials, source control and reassessment",
+            "Acute organ failure and treatment-related hazards",
+            "Vasoactive support and refractory shock",
+            "Admission, transfer and intensive care",
+            "Clinical monitoring and supportive intensive care",
+            "Discharge and handover"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Ceftriaxone — selected susceptible bacterial infection, dose example",
+            "Catecholamines and safe infusion practice",
+            "Original exam vignette — calculation and resource limitation"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Ceftriaxone administration, monitoring and safety"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Age-specific adjustments and high-risk comorbidities"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Ceftriaxone disposition, resistance and line compatibility"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Acute organ failure and treatment-related hazards"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Survival, post-sepsis morbidity and follow-up"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Antimicrobials, source control and reassessment",
+            "Ceftriaxone administration, monitoring and safety",
+            "Clinical monitoring and supportive intensive care",
+            "Discharge and handover",
+            "Survival, post-sepsis morbidity and follow-up",
+            "Prevention, community recognition and India's care pathways"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Guideline comparison and landmark evidence",
+            "Evidence limits and date of review",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Synonyms": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Disease staging": [
+            0
+          ],
+          "1.Associated conditions": [
+            0,
+            1
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "1.Epidemiology": [
+            1
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Demographics": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Predisposing factors": [
+            1
+          ],
+          "1.Natural history": [
+            1
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Biochemistry": [
+            2
+          ],
+          "2.Pathogenesis": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2,
+            3
+          ],
+          "2.Mechanism of symptoms": [
+            2,
+            3
+          ],
+          "2.Mechanism of complications": [
+            2,
+            3
+          ],
+          "2.Mechanism of treatment": [
+            2
+          ],
+          "2.Gross pathology": [
+            3
+          ],
+          "2.Immunology": [
+            3
+          ],
+          "3.Chief complaints": [
+            4
+          ],
+          "3.Classical presentation": [
+            4
+          ],
+          "3.Atypical presentation": [
+            4,
+            5
+          ],
+          "3.Symptoms": [
+            4
+          ],
+          "3.Signs": [
+            4
+          ],
+          "3.Systemic manifestations": [
+            4
+          ],
+          "3.Early manifestations": [
+            4
+          ],
+          "3.Late manifestations": [
+            4,
+            5
+          ],
+          "3.Red flags": [
+            5
+          ],
+          "3.Disease progression": [
+            5
+          ],
+          "4.History of presenting illness": [
+            6
+          ],
+          "4.Past medical history": [
+            6
+          ],
+          "4.Personal history": [
+            6
+          ],
+          "4.Drug history": [
+            6
+          ],
+          "4.Travel and exposure history": [
+            6
+          ],
+          "4.Family history": [
+            6
+          ],
+          "4.Clinical assessment": [
+            6,
+            7
+          ],
+          "4.General physical examination": [
+            7
+          ],
+          "4.Vital signs": [
+            7
+          ],
+          "4.Systemic examination": [
+            7
+          ],
+          "4.Special clinical tests": [
+            7
+          ],
+          "4.Positive findings": [
+            7
+          ],
+          "5.Diagnostic approach": [
+            8
+          ],
+          "5.Diagnostic criteria": [
+            8
+          ],
+          "5.Screening test": [
+            8
+          ],
+          "5.Initial investigation": [
+            8
+          ],
+          "5.Investigations to avoid": [
+            8
+          ],
+          "5.Sensitivity and specificity": [
+            8
+          ],
+          "5.False-positive results": [
+            8
+          ],
+          "5.False-negative results": [
+            8
+          ],
+          "5.Point-of-care testing": [
+            9
+          ],
+          "5.Laboratory investigations": [
+            9
+          ],
+          "5.Laboratory interpretation": [
+            9
+          ],
+          "5.Microbiological investigations": [
+            9
+          ],
+          "5.Imaging": [
+            9
+          ],
+          "5.ECG findings": [
+            9
+          ],
+          "5.Monitoring investigations": [
+            9
+          ],
+          "5.Biomarkers": [
+            9
+          ],
+          "6.Common differential diagnoses": [
+            10
+          ],
+          "6.Dangerous differential diagnoses": [
+            10
+          ],
+          "6.Mimicking conditions": [
+            10
+          ],
+          "6.Clinical differentiation": [
+            10
+          ],
+          "6.Laboratory differentiation": [
+            10
+          ],
+          "6.Diagnostic pitfalls": [
+            10
+          ],
+          "7.Risk stratification": [
+            11
+          ],
+          "7.Grading systems": [
+            11
+          ],
+          "7.Management implications": [
+            11
+          ],
+          "7.Limitations": [
+            11
+          ],
+          "8.Goals of treatment": [
+            12
+          ],
+          "8.Management algorithm": [
+            12
+          ],
+          "8.Initial stabilization": [
+            12,
+            13
+          ],
+          "8.Definitive management": [
+            12,
+            14
+          ],
+          "8.First-line treatment": [
+            12,
+            13
+          ],
+          "8.Supportive management": [
+            12,
+            13
+          ],
+          "8.Non-pharmacological treatment": [
+            12,
+            13,
+            14
+          ],
+          "8.Treatment escalation": [
+            12
+          ],
+          "8.Treatment endpoints": [
+            12,
+            13,
+            14
+          ],
+          "8.Treatment de-escalation": [
+            14
+          ],
+          "8.Treatment failure": [
+            14
+          ],
+          "8.Refractory disease": [
+            14
+          ],
+          "8.Recurrent disease": [
+            14
+          ],
+          "9.Generic name": [
+            15,
+            16,
+            17,
+            18
+          ],
+          "9.Drug class": [
+            15,
+            16
+          ],
+          "9.Indications": [
+            15,
+            18
+          ],
+          "9.Pediatric dosage": [
+            15,
+            18
+          ],
+          "9.Route of administration": [
+            15
+          ],
+          "9.Frequency": [
+            15,
+            18
+          ],
+          "9.Duration of treatment": [
+            15
+          ],
+          "9.Alternative drugs": [
+            15
+          ],
+          "9.Mechanism of action": [
+            16,
+            17
+          ],
+          "9.Pharmacodynamics": [
+            16,
+            17
+          ],
+          "9.Pharmacokinetics": [
+            16,
+            17
+          ],
+          "9.Renal dose adjustment": [
+            16,
+            17
+          ],
+          "9.Contraindications": [
+            16,
+            17
+          ],
+          "9.Adverse effects": [
+            16,
+            17,
+            18
+          ],
+          "9.Drug interactions": [
+            16,
+            17
+          ],
+          "9.Resistance mechanisms": [
+            16
+          ],
+          "9.Discontinuation criteria": [
+            16
+          ],
+          "9.Monitoring parameters": [
+            17,
+            18
+          ],
+          "9.Therapeutic drug monitoring": [
+            17
+          ],
+          "9.Toxicity": [
+            17,
+            18
+          ],
+          "9.Antidote": [
+            17
+          ],
+          "9.Withholding criteria": [
+            17,
+            18
+          ],
+          "9.Patient counselling": [
+            18
+          ],
+          "10.Neonates": [
+            19
+          ],
+          "10.Pediatric patients": [
+            19,
+            20
+          ],
+          "10.Lactation": [
+            19
+          ],
+          "10.Malnutrition": [
+            19
+          ],
+          "10.Renal impairment": [
+            20
+          ],
+          "10.Hepatic impairment": [
+            20
+          ],
+          "10.Immunocompromised patients": [
+            20
+          ],
+          "10.Cardiovascular disease": [
+            20
+          ],
+          "10.Patients with drug allergies": [
+            20
+          ],
+          "10.Critically ill patients": [
+            20
+          ],
+          "11.Emergency recognition": [
+            21,
+            22
+          ],
+          "11.ABCDE assessment": [
+            21
+          ],
+          "11.Immediate interventions": [
+            21
+          ],
+          "11.Emergency medications": [
+            21
+          ],
+          "11.Oxygen therapy": [
+            21
+          ],
+          "11.Monitoring frequency": [
+            21,
+            23,
+            24
+          ],
+          "11.Deterioration criteria": [
+            21,
+            22,
+            23,
+            24
+          ],
+          "11.Fluid management": [
+            22,
+            23
+          ],
+          "11.Resuscitation": [
+            22,
+            23
+          ],
+          "11.Electrolyte correction": [
+            22
+          ],
+          "11.ICU admission criteria": [
+            23
+          ],
+          "11.Referral criteria": [
+            23
+          ],
+          "11.Ward management": [
+            24
+          ],
+          "11.Admission criteria": [
+            24
+          ],
+          "11.Discharge criteria": [
+            24
+          ],
+          "11.Discharge medications": [
+            24
+          ],
+          "11.Clinical documentation": [
+            24
+          ],
+          "11.Follow-up instructions": [
+            24
+          ],
+          "12.Acute complications": [
+            25
+          ],
+          "12.Chronic complications": [
+            25
+          ],
+          "12.Systemic complications": [
+            25
+          ],
+          "12.Life-threatening complications": [
+            25
+          ],
+          "12.Treatment-related complications": [
+            25,
+            26
+          ],
+          "12.Iatrogenic complications": [
+            25,
+            26
+          ],
+          "12.Early recognition": [
+            25,
+            26
+          ],
+          "12.Prevention": [
+            25
+          ],
+          "12.Management": [
+            25,
+            26
+          ],
+          "12.Long-term sequelae": [
+            25
+          ],
+          "12.Mechanism of complications": [
+            26
+          ],
+          "14.Prognosis": [
+            27
+          ],
+          "14.Morbidity": [
+            27
+          ],
+          "14.Poor prognostic factors": [
+            27
+          ],
+          "14.Good prognostic factors": [
+            27
+          ],
+          "14.Monitoring targets": [
+            27
+          ],
+          "14.Follow-up schedule": [
+            27,
+            28
+          ],
+          "14.Recurrence risk": [
+            27
+          ],
+          "14.Rehabilitation": [
+            28
+          ],
+          "14.Patient education": [
+            28,
+            29
+          ],
+          "14.Return precautions": [
+            28
+          ],
+          "14.Tertiary prevention": [
+            28,
+            29
+          ],
+          "14.Primary prevention": [
+            29
+          ],
+          "14.Secondary prevention": [
+            29
+          ],
+          "14.Vaccination": [
+            29
+          ],
+          "14.Screening recommendations": [
+            29
+          ],
+          "16.PSM": [
+            29,
+            34
+          ],
+          "15.High-yield facts": [
+            30
+          ],
+          "15.Classical associations": [
+            30
+          ],
+          "15.Buzzwords": [
+            30
+          ],
+          "15.Common examination traps": [
+            30,
+            31
+          ],
+          "15.Important exceptions": [
+            30,
+            32
+          ],
+          "15.Rapid revision notes": [
+            30
+          ],
+          "15.Flashcards": [
+            30
+          ],
+          "15.Mnemonics": [
+            30
+          ],
+          "15.Practice MCQs": [
+            31,
+            32
+          ],
+          "15.Clinical case scenarios": [
+            31,
+            32
+          ],
+          "15.Integrated questions": [
+            31
+          ],
+          "15.Image-based questions": [
+            32
+          ],
+          "18.Current clinical guidelines": [
+            33
+          ],
+          "18.Indian guidelines": [
+            33
+          ],
+          "18.International guidelines": [
+            33
+          ],
+          "18.Guideline comparison": [
+            33
+          ],
+          "18.Strength of recommendation": [
+            33
+          ],
+          "18.Quality of evidence": [
+            33
+          ],
+          "18.Outdated practices": [
+            33
+          ],
+          "18.References": [
+            33
+          ],
+          "18.Guideline publication date": [
+            33
+          ],
+          "18.Last reviewed date": [
+            33
+          ],
+          "18.Clinical limitations": [
+            33
+          ],
+          "16.Pediatrics": [
+            34
+          ],
+          "16.Physiology": [
+            34
+          ],
+          "16.Biochemistry": [
+            34
+          ],
+          "16.Pathology": [
+            34
+          ],
+          "16.Pharmacology": [
+            34
+          ],
+          "16.Microbiology": [
+            34
+          ],
+          "16.Medicine": [
+            34
+          ],
+          "16.Surgery": [
+            34
+          ],
+          "16.Anesthesiology": [
+            34
+          ],
+          "16.Obstetrics and Gynaecology": [
+            34
+          ],
+          "16.Dermatology": [
+            34
+          ],
+          "16.Ophthalmology": [
+            34
+          ],
+          "17.Related diseases": [
+            34
+          ],
+          "17.Complications": [
+            34
+          ],
+          "17.Emergency conditions": [
+            34
+          ],
+          "17.Relevant investigations": [
+            34
+          ],
+          "17.Relevant physiology": [
+            34
+          ],
+          "17.Management guidelines": [
+            34
+          ]
+        },
+        "unmapped": 109
       },
       "id": 143,
       "name": "Severe Acute Malnutrition(SAM)",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and age-specific classification",
+            "Recognise the phenotypes at the bedside",
+            "Causes, Indian burden and associated conditions"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Recognise the phenotypes at the bedside",
+            "History: establish trajectory and feeding barriers",
+            "Examination: standardized measurements and oedema grading",
+            "Emergency recognition: hypoglycaemia and hypothermia",
+            "Danger signs and deceptively subtle complications"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Metabolic adaptation and loss of physiological reserve",
+            "Beta-lactams: mechanism, cautions and antimicrobial stewardship",
+            "Tissue, immune and gut changes in wasting and nutritional oedema"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Diagnostic algorithm: anthropometry first, then complication assessment",
+            "Investigations in complicated SAM",
+            "Differential diagnosis and redirection clues",
+            "Original practice MCQs: diagnosis and treatment stages",
+            "Severity pathway and limitations"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Differential diagnosis and redirection clues",
+            "Iatrogenic harm: distinguish refeeding from recovery"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Management algorithm — stabilization then rehabilitation",
+            "Initial stabilization: prescribed therapeutic feeds in a facility",
+            "Transition, catch-up growth and supervised outpatient therapy",
+            "Empiric antibacterial therapy: setting determines the regimen",
+            "Original practice MCQs: diagnosis and treatment stages",
+            "Infants under 6 months and breastfeeding dyads",
+            "Comorbidities and altered drug/feeding tolerance",
+            "Emergency recognition: hypoglycaemia and hypothermia",
+            "Dehydration and shock: SAM is not routine Plan C",
+            "Shock and inpatient escalation — monitored emergency care only",
+            "Ward observations, transfer and handover",
+            "Prevention and the Indian community–facility interface"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Empiric antibacterial therapy: setting determines the regimen",
+            "Beta-lactams: mechanism, cautions and antimicrobial stewardship",
+            "Gentamicin: therapeutic monitoring and safety",
+            "Micronutrients and stage-specific iron precautions"
+          ]
         },
         "contraindications": {
           "status": "missing",
@@ -8783,113 +11861,1008 @@
           "candidates": []
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Danger signs and deceptively subtle complications",
+            "Diagnostic algorithm: anthropometry first, then complication assessment",
+            "Acute life-threatening and chronic complications",
+            "Iatrogenic harm: distinguish refeeding from recovery"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Iatrogenic harm: distinguish refeeding from recovery",
+            "Prognosis, monitoring and recovery criteria"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Gentamicin: therapeutic monitoring and safety",
+            "Shock and inpatient escalation — monitored emergency care only",
+            "Prognosis, monitoring and recovery criteria",
+            "Prevention and the Indian community–facility interface",
+            "Counselling and rehabilitation after stable transfer"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "NEET PG rapid review — decisive distinctions",
+            "Original practice MCQs: diagnosis and treatment stages",
+            "Original image-style/clinical reasoning exercise",
+            "Evidence hierarchy, discrepancy and update notes",
+            "Cross-links across pediatrics and other subjects",
+            "Chapter row citation keys"
+          ]
         }
       },
       "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
         "contraindications",
         "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
+        "interactions"
       ],
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Synonyms": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Natural history": [
+            0
+          ],
+          "1.Disease staging": [
+            0
+          ],
+          "1.Epidemiology": [
+            1
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Demographics": [
+            1
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Predisposing factors": [
+            1
+          ],
+          "1.Protective factors": [
+            1
+          ],
+          "1.Associated conditions": [
+            1
+          ],
+          "2.Relevant anatomy": [
+            2
+          ],
+          "2.Histology": [
+            2
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "2.Immunology": [
+            2
+          ],
+          "2.Biochemistry": [
+            2
+          ],
+          "2.Mechanism of symptoms": [
+            2
+          ],
+          "2.Mechanism of treatment": [
+            2
+          ],
+          "2.Pathogenesis": [
+            3
+          ],
+          "2.Molecular mechanisms": [
+            3
+          ],
+          "2.Microbiology": [
+            3
+          ],
+          "2.Gross pathology": [
+            3
+          ],
+          "2.Microscopic pathology": [
+            3
+          ],
+          "2.Genetics": [
+            3
+          ],
+          "2.Mechanism of complications": [
+            3
+          ],
+          "3.Incubation period": [
+            4
+          ],
+          "3.Prodromal symptoms": [
+            4
+          ],
+          "3.Chief complaints": [
+            4
+          ],
+          "3.Classical presentation": [
+            4
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "3.Symptoms": [
+            4
+          ],
+          "3.Signs": [
+            4
+          ],
+          "3.Pathognomonic findings": [
+            4
+          ],
+          "3.Early manifestations": [
+            4
+          ],
+          "3.Systemic manifestations": [
+            4
+          ],
+          "3.Late manifestations": [
+            5
+          ],
+          "3.Red flags": [
+            5
+          ],
+          "3.Disease progression": [
+            5
+          ],
+          "4.History of presenting illness": [
+            6
+          ],
+          "4.Past medical history": [
+            6
+          ],
+          "4.Drug history": [
+            6
+          ],
+          "4.Family history": [
+            6
+          ],
+          "4.Personal history": [
+            6
+          ],
+          "4.Travel and exposure history": [
+            6
+          ],
+          "4.Clinical assessment": [
+            6
+          ],
+          "4.General physical examination": [
+            7
+          ],
+          "4.Vital signs": [
+            7
+          ],
+          "4.Systemic examination": [
+            7
+          ],
+          "4.Special clinical tests": [
+            7
+          ],
+          "4.Positive findings": [
+            7
+          ],
+          "4.Relevant negative findings": [
+            7
+          ],
+          "5.Diagnostic approach": [
+            8
+          ],
+          "5.Diagnostic criteria": [
+            8
+          ],
+          "5.Screening test": [
+            8
+          ],
+          "5.Initial investigation": [
+            8
+          ],
+          "5.Point-of-care testing": [
+            8
+          ],
+          "7.Severity scores": [
+            8
+          ],
+          "7.Risk stratification": [
+            8
+          ],
+          "7.Score interpretation": [
+            8
+          ],
+          "7.Management implications": [
+            8
+          ],
+          "7.Limitations": [
+            8
+          ],
+          "5.Investigation of choice": [
+            9
+          ],
+          "5.Gold standard investigation": [
+            9
+          ],
+          "5.Confirmatory test": [
+            9
+          ],
+          "5.Laboratory investigations": [
+            9
+          ],
+          "5.Laboratory interpretation": [
+            9
+          ],
+          "5.Biomarkers": [
+            9
+          ],
+          "5.Microbiological investigations": [
+            9
+          ],
+          "5.Sensitivity and specificity": [
+            9
+          ],
+          "5.False-positive results": [
+            9
+          ],
+          "5.False-negative results": [
+            9
+          ],
+          "5.Monitoring investigations": [
+            9
+          ],
+          "5.Imaging": [
+            10
+          ],
+          "5.ECG findings": [
+            10
+          ],
+          "5.Histopathology": [
+            10
+          ],
+          "5.Serology": [
+            10
+          ],
+          "5.Genetic testing": [
+            10
+          ],
+          "5.Investigations to avoid": [
+            10
+          ],
+          "6.Radiological differentiation": [
+            10
+          ],
+          "6.Common differential diagnoses": [
+            11
+          ],
+          "6.Dangerous differential diagnoses": [
+            11
+          ],
+          "6.Clinical differentiation": [
+            11
+          ],
+          "6.Laboratory differentiation": [
+            11
+          ],
+          "6.Diagnostic pitfalls": [
+            11
+          ],
+          "6.Mimicking conditions": [
+            11
+          ],
+          "6.Rule-in and rule-out findings": [
+            11
+          ],
+          "8.Goals of treatment": [
+            12
+          ],
+          "8.Management algorithm": [
+            12
+          ],
+          "8.Initial stabilization": [
+            12
+          ],
+          "8.Emergency management": [
+            12
+          ],
+          "8.Definitive management": [
+            12
+          ],
+          "8.Empirical treatment": [
+            12
+          ],
+          "8.Supportive management": [
+            12
+          ],
+          "8.Non-pharmacological treatment": [
+            12
+          ],
+          "8.Treatment endpoints": [
+            12,
+            14
+          ],
+          "8.First-line treatment": [
+            13,
+            14
+          ],
+          "8.Conservative management": [
+            13
+          ],
+          "9.Patient counselling": [
+            13
+          ],
+          "11.Follow-up instructions": [
+            13,
+            22
+          ],
+          "8.Second-line treatment": [
+            14
+          ],
+          "8.Third-line treatment": [
+            14
+          ],
+          "8.Targeted treatment": [
+            14
+          ],
+          "8.Refractory disease": [
+            14
+          ],
+          "8.Treatment escalation": [
+            14
+          ],
+          "8.Treatment de-escalation": [
+            14
+          ],
+          "8.Treatment failure": [
+            14
+          ],
+          "8.Surgical management": [
+            15
+          ],
+          "8.Interventional management": [
+            15
+          ],
+          "13.Indications": [
+            15
+          ],
+          "13.Contraindications": [
+            15
+          ],
+          "13.Preoperative evaluation": [
+            15
+          ],
+          "13.Procedural principles": [
+            15
+          ],
+          "13.Surgical options": [
+            15
+          ],
+          "9.Generic name": [
+            16,
+            17
+          ],
+          "9.Drug class": [
+            16,
+            17
+          ],
+          "9.Mechanism of action": [
+            16,
+            17
+          ],
+          "9.Pharmacodynamics": [
+            16,
+            17
+          ],
+          "9.Pharmacokinetics": [
+            16
+          ],
+          "9.Bioavailability": [
+            16
+          ],
+          "9.Indications": [
+            16
+          ],
+          "9.Pediatric dosage": [
+            16,
+            17
+          ],
+          "9.Route of administration": [
+            16,
+            17
+          ],
+          "9.Frequency": [
+            16,
+            17
+          ],
+          "9.Duration of treatment": [
+            16
+          ],
+          "9.Maintenance dose": [
+            16
+          ],
+          "9.Renal dose adjustment": [
+            17,
+            18
+          ],
+          "9.Monitoring parameters": [
+            17
+          ],
+          "9.Therapeutic drug monitoring": [
+            17
+          ],
+          "9.Toxicity": [
+            17
+          ],
+          "9.Antidote": [
+            17
+          ],
+          "9.Withholding criteria": [
+            17
+          ],
+          "9.Adverse effects": [
+            17,
+            18
+          ],
+          "9.Contraindications": [
+            18
+          ],
+          "9.Drug interactions": [
+            18
+          ],
+          "9.Alternative drugs": [
+            18
+          ],
+          "9.IV preparation": [
+            18
+          ],
+          "9.Infusion rate": [
+            18
+          ],
+          "9.Maximum dose": [
+            18
+          ],
+          "9.Loading dose": [
+            18
+          ],
+          "9.Discontinuation criteria": [
+            18
+          ],
+          "9.Tapering schedule": [
+            18
+          ],
+          "9.Resistance mechanisms": [
+            18
+          ],
+          "10.Neonates": [
+            19
+          ],
+          "10.Pediatric patients": [
+            19
+          ],
+          "10.Malnutrition": [
+            19
+          ],
+          "10.Cardiovascular disease": [
+            19
+          ],
+          "10.Critically ill patients": [
+            19
+          ],
+          "10.Immunocompromised patients": [
+            20
+          ],
+          "10.Renal impairment": [
+            20
+          ],
+          "10.Hepatic impairment": [
+            20
+          ],
+          "10.Patients with drug allergies": [
+            20
+          ],
+          "10.Pregnancy": [
+            20
+          ],
+          "10.Lactation": [
+            20
+          ],
+          "10.Elderly patients": [
+            20
+          ],
+          "11.Emergency recognition": [
+            21
+          ],
+          "11.ABCDE assessment": [
+            21
+          ],
+          "11.Immediate interventions": [
+            21
+          ],
+          "11.Resuscitation": [
+            21
+          ],
+          "11.Oxygen therapy": [
+            21
+          ],
+          "11.Fluid management": [
+            21
+          ],
+          "11.Electrolyte correction": [
+            21
+          ],
+          "11.Emergency medications": [
+            21
+          ],
+          "11.Admission criteria": [
+            21
+          ],
+          "11.ICU admission criteria": [
+            21
+          ],
+          "11.Referral criteria": [
+            21
+          ],
+          "11.Ward management": [
+            22
+          ],
+          "11.Monitoring frequency": [
+            22
+          ],
+          "11.Deterioration criteria": [
+            22
+          ],
+          "11.Discharge criteria": [
+            22
+          ],
+          "11.Discharge medications": [
+            22
+          ],
+          "11.Clinical documentation": [
+            22
+          ],
+          "12.Acute complications": [
+            23
+          ],
+          "12.Local complications": [
+            23
+          ],
+          "12.Systemic complications": [
+            23
+          ],
+          "12.Life-threatening complications": [
+            23
+          ],
+          "12.Treatment-related complications": [
+            23
+          ],
+          "12.Mechanism of complications": [
+            23
+          ],
+          "12.Early recognition": [
+            23
+          ],
+          "12.Management": [
+            23
+          ],
+          "12.Iatrogenic complications": [
+            23
+          ],
+          "12.Chronic complications": [
+            24
+          ],
+          "12.Long-term sequelae": [
+            24
+          ],
+          "12.Prevention": [
+            24
+          ],
+          "14.Prognosis": [
+            25
+          ],
+          "14.Mortality": [
+            25
+          ],
+          "14.Morbidity": [
+            25
+          ],
+          "14.Good prognostic factors": [
+            25
+          ],
+          "14.Poor prognostic factors": [
+            25
+          ],
+          "14.Recurrence risk": [
+            25
+          ],
+          "14.Follow-up schedule": [
+            25
+          ],
+          "14.Monitoring targets": [
+            25
+          ],
+          "14.Patient education": [
+            25
+          ],
+          "14.Return precautions": [
+            25
+          ],
+          "14.Rehabilitation": [
+            25
+          ],
+          "14.Primary prevention": [
+            26
+          ],
+          "14.Secondary prevention": [
+            26
+          ],
+          "14.Tertiary prevention": [
+            26
+          ],
+          "14.Vaccination": [
+            26
+          ],
+          "14.Chemoprophylaxis": [
+            26
+          ],
+          "14.Screening recommendations": [
+            26
+          ],
+          "14.Lifestyle modifications": [
+            26
+          ],
+          "16.PSM": [
+            26,
+            31
+          ],
+          "15.High-yield facts": [
+            27
+          ],
+          "15.Most common cause": [
+            27
+          ],
+          "15.Most common presentation": [
+            27
+          ],
+          "15.Most common organism": [
+            27
+          ],
+          "15.Investigation of choice": [
+            27
+          ],
+          "15.Drug of choice": [
+            27
+          ],
+          "15.Treatment of choice": [
+            27
+          ],
+          "15.Classical associations": [
+            27
+          ],
+          "15.Buzzwords": [
+            27
+          ],
+          "15.Common examination traps": [
+            27,
+            28
+          ],
+          "15.Important exceptions": [
+            27,
+            29
+          ],
+          "15.Mnemonics": [
+            27
+          ],
+          "15.Rapid revision notes": [
+            27,
+            29
+          ],
+          "15.Clinical case scenarios": [
+            28
+          ],
+          "15.Practice MCQs": [
+            28
+          ],
+          "15.Integrated questions": [
+            28
+          ],
+          "15.Image-based questions": [
+            29
+          ],
+          "15.Flashcards": [
+            29
+          ],
+          "18.Current clinical guidelines": [
+            30
+          ],
+          "18.Indian guidelines": [
+            30
+          ],
+          "18.International guidelines": [
+            30
+          ],
+          "18.Guideline comparison": [
+            30
+          ],
+          "18.Strength of recommendation": [
+            30
+          ],
+          "18.Quality of evidence": [
+            30
+          ],
+          "18.Recent advances": [
+            30
+          ],
+          "18.Outdated practices": [
+            30
+          ],
+          "18.References": [
+            30
+          ],
+          "18.Guideline publication date": [
+            30
+          ],
+          "18.Last reviewed date": [
+            30
+          ],
+          "18.Clinical limitations": [
+            30
+          ],
+          "16.Anatomy": [
+            31
+          ],
+          "16.Physiology": [
+            31
+          ],
+          "16.Biochemistry": [
+            31
+          ],
+          "16.Pathology": [
+            31
+          ],
+          "16.Pharmacology": [
+            31
+          ],
+          "16.Microbiology": [
+            31
+          ],
+          "16.Forensic Medicine": [
+            31
+          ],
+          "16.Medicine": [
+            31
+          ],
+          "16.Surgery": [
+            31
+          ],
+          "16.Obstetrics and Gynaecology": [
+            31
+          ],
+          "16.Pediatrics": [
+            31
+          ],
+          "16.Orthopedics": [
+            31
+          ],
+          "16.ENT": [
+            31
+          ],
+          "16.Ophthalmology": [
+            31
+          ],
+          "16.Dermatology": [
+            31
+          ],
+          "16.Psychiatry": [
+            31
+          ],
+          "16.Radiology": [
+            31
+          ],
+          "16.Anesthesiology": [
+            31
+          ],
+          "17.Related diseases": [
+            31
+          ],
+          "17.Etiological conditions": [
+            31
+          ],
+          "17.Risk factors": [
+            31
+          ],
+          "17.Complications": [
+            31
+          ],
+          "17.Emergency conditions": [
+            31
+          ],
+          "17.Differential diagnoses": [
+            31
+          ],
+          "17.Associated medications": [
+            31
+          ],
+          "17.Relevant investigations": [
+            31
+          ],
+          "17.Relevant anatomy": [
+            31
+          ],
+          "17.Relevant physiology": [
+            31
+          ],
+          "17.Relevant procedures": [
+            31
+          ],
+          "17.Clinical scoring tools": [
+            31
+          ],
+          "17.Management guidelines": [
+            31
+          ]
+        },
+        "unmapped": 44
       },
       "id": 144,
       "name": "Severe pneumonia in children",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and severity classification",
+            "NEET PG rapid review: classification and treatment traps",
+            "Burden, causes and vulnerability"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Recognize deterioration before respiratory arrest",
+            "Targeted history for acute assessment",
+            "Examination and physiologic assessment",
+            "Age-based diagnosis and triage at first contact",
+            "Clinical manifestations by age",
+            "NEET PG rapid review: classification and treatment traps",
+            "Original practice cases and reasoning (not verified PYQs)",
+            "Image interpretation and active recall flashcards"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Respiratory anatomy, gas exchange and hypoxaemia",
+            "Microbiology, patterns and complications"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Targeted history for acute assessment",
+            "Examination and physiologic assessment",
+            "Age-based diagnosis and triage at first contact",
+            "Imaging and limits of ancillary testing",
+            "Hospital antimicrobial pathway and reassessment",
+            "Pulse oximetry, laboratory evaluation and microbiology"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Clinical differentiators and high-risk mimics",
+            "Prescribing safeguards and alternative agents"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Stabilization algorithm and definitive treatment",
+            "Pleural drainage and procedural treatment",
+            "Oxygen, resuscitation and level of care",
+            "NEET PG rapid review: classification and treatment traps",
+            "Non-severe disease is a separate outpatient pathway",
+            "Hospital antimicrobial pathway and reassessment",
+            "Young infant, older child and severe malnutrition",
+            "Ward monitoring, step-down and discharge"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Aminopenicillins: agent, dose and route"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Prescribing safeguards and alternative agents"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Immunocompromise and organ dysfunction"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Gentamicin: dose, renal clearance and safety"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Microbiology, patterns and complications",
+            "Acute local and systemic complications",
+            "Delayed consequences and prevention of recurrence"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Prognosis and follow-up"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Hospital antimicrobial pathway and reassessment",
+            "Ward monitoring, step-down and discharge",
+            "Delayed consequences and prevention of recurrence",
+            "Prognosis and follow-up",
+            "Prevention and Indian community care"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Evidence hierarchy, differing guideline scope and limits",
+            "Knowledge map and integrated subject links",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {

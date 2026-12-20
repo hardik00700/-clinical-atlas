@@ -1,0 +1,902 @@
+{
+  "id": 130,
+  "title": "Antenatal diagnosis and management — routine care, screening, prevention and referral",
+  "related": [
+    135,
+    213,
+    214,
+    501,
+    600,
+    630,
+    631,
+    632,
+    633,
+    1200,
+    1204,
+    1206,
+    1207
+  ],
+  "refs": {
+    "ob130ICMR": [
+      "ICMR STW ante-natal management of normal pregnancy (December 2025)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf"
+    ],
+    "ob130CEM": [
+      "MoHFW Revised CEmONC Curriculum 2024 Part 1, chapter 2 and hypertensive disorders chapter",
+      "https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_1.pdf"
+    ],
+    "ob130WHO": [
+      "WHO maternal health programme manager handbook: antenatal interventions",
+      "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/handbooks/programme-manager-s-handbook-mncah/recommendations-on-interventions-along-life-course/maternal"
+    ],
+    "ob130ANC": [
+      "WHO eight-contact antenatal model (2016)",
+      "https://www.who.int/news-room/detail/07-11-2016-pregnant-women-must-be-able-to-access-the-right-care-at-the-right-time-says-who"
+    ],
+    "ob130NHM": [
+      "NHM maternal health programmes and ANC package",
+      "https://www.nhm.gov.in/index1.php?lang=1&level=2&lid=218&sublinkid=822"
+    ],
+    "ob130AMB": [
+      "NHM Anaemia Mukt Bharat strategy",
+      "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=797&sublinkid=1448"
+    ],
+    "ob130GDM": [
+      "MoHFW GDM technical and operational guidelines (2018)",
+      "https://www.nhm.gov.in/New_Updates_2018/NHM_Components/RMNCH_MH_Guidelines/Gestational-Diabetes-Mellitus.pdf"
+    ],
+    "ob130GDMWHO": [
+      "WHO assessment for nutrition-related disorders in pregnancy: anaemia and hyperglycaemia",
+      "https://www.who.int/tools/elena/interventions/assessment-methods-pregnancy"
+    ],
+    "ob130IRON": [
+      "WHO daily iron and folic acid supplementation during pregnancy (updated 2024)",
+      "https://www.who.int/tools/elena/interventions/daily-iron-pregnancy"
+    ],
+    "ob130Hb": [
+      "WHO haemoglobin cutoffs (2024), table 3",
+      "https://www.ncbi.nlm.nih.gov/books/NBK602183/table/fm-ch1.tab2/"
+    ],
+    "ob130Ca": [
+      "WHO calcium supplementation in pregnancy to reduce pre-eclampsia risk",
+      "https://www.who.int/tools/elena/interventions/calcium-pregnancy"
+    ],
+    "ob130DEW": [
+      "WHO deworming in pregnant women",
+      "https://www.who.int/tools/elena/interventions/deworming-pregnancy"
+    ],
+    "ob130NICE": [
+      "NICE NG201 antenatal care recommendations (UK)",
+      "https://www.nice.org.uk/guidance/ng201/chapter/Recommendations"
+    ],
+    "ob130HTN": [
+      "NICE NG133 hypertension in pregnancy recommendations (UK)",
+      "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations"
+    ],
+    "ob130US": [
+      "WHO antenatal imaging ultrasound update (2022)",
+      "https://www.who.int/publications/i/item/9789240046009"
+    ],
+    "ob130Rh": [
+      "DailyMed RhoGAM prescribing information (July 2025 US product)",
+      "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d87e4d0b-2442-4135-b3f9-5c4f74845b87"
+    ],
+    "ob130ASB": [
+      "WHO consolidated maternal health recommendations (2025), asymptomatic bacteriuria diagnosis",
+      "https://www.ncbi.nlm.nih.gov/books/NBK615641/table/part1.tab13/"
+    ],
+    "ob130ASA": [
+      "WHO antiplatelet prevention of pre-eclampsia (2021)",
+      "https://www.who.int/publications/b/60572"
+    ],
+    "ob130Phys": [
+      "Merck Manual Professional physiology of pregnancy (2024)",
+      "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/physiology-of-pregnancy"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "What antenatal care aims to achieve",
+      "text": "Antenatal care (ANC) is planned preventive and clinical care from pregnancy recognition until birth. Its objectives are maternal wellbeing, accurate gestational dating, detection and management of maternal and fetal risk, preparation for delivery and early newborn care. Antenatal diagnosis includes confirmation of pregnancy as well as investigation of suspected fetal anomalies, infection, placental disorders or maternal disease. Normal pregnancy is not a disease and ANC is not a single treatment. Even a currently healthy woman may develop hypertension, anaemia, diabetes or growth restriction later; risk classification must be repeated, not assigned once.",
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Natural history",
+        "1.Associated conditions"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130WHO",
+        "ob130ANC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Indian care framework and contact schedule",
+      "text": "Register early, preferably before 12 weeks. India's NHM package provides a minimum of four antenatal contacts: first trimester, second trimester, approximately 28–34 weeks and 36–40 weeks in the ICMR workflow. WHO recommends at least eight quality contacts: by 12 weeks, then around 20, 26, 30, 34, 36, 38 and 40 weeks. Both schedules describe routine care, not a ceiling on visits; any complication or concern requires additional contact. In India Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) offers comprehensive second- and third-trimester services on the ninth day of each month, with additional high-risk follow-up. Access barriers and distance to maternity facilities are clinical considerations.",
+      "fields": [
+        "1.Indian epidemiology",
+        "1.Predisposing factors",
+        "1.Protective factors",
+        "14.Follow-up schedule",
+        "16.PSM"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130NHM",
+        "ob130ANC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Maternal physiology across gestation",
+      "text": "The enlarging uterus supports fetus and placenta and changes abdominal examination. Placental hormonal activity, particularly early hCG production, supports corpus luteal progesterone and underlies the pregnancy test. Maternal plasma volume rises more than red-cell mass, producing dilution of haemoglobin; this must be distinguished from true nutrient deficiency. Cardiac output and renal filtration rise, systemic vascular resistance may initially fall, and plasma creatinine typically falls. Placental hormones promote later insulin resistance, explaining why an initial normal glucose test does not exclude later GDM. Venous stasis and physiological coagulation changes increase thrombotic risk. Interpret symptoms and laboratory values in gestational context.",
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Normal physiology",
+        "2.Biochemistry",
+        "2.Mechanism of symptoms",
+        "2.Mechanism of complications",
+        "16.Physiology"
+      ],
+      "sources": [
+        "ob130Phys",
+        "ob130WHO",
+        "ob130GDM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Placental function, immunity and fetal risk",
+      "text": "Placenta mediates oxygen, nutrients, hormonal signalling and waste exchange. Poor placentation may contribute to pre-eclampsia and fetal growth restriction. Maternal glucose crosses the placenta and fetal insulin responses can increase growth and neonatal hypoglycaemia risk in poorly controlled maternal hyperglycaemia. Maternal anti-D IgG formed after sensitisation to Rh-positive fetal erythrocytes may cross the placenta and cause fetal haemolysis in an antigen-positive pregnancy. Passive anti-D prophylaxis reduces sensitisation risk before antibody formation; it cannot remove existing immune anti-D. Screening thus combines maternal health, placental function and fetal growth rather than focusing solely on fetal size.",
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Immunology",
+        "2.Mechanism of complications",
+        "2.Mechanism of treatment"
+      ],
+      "sources": [
+        "ob130GDMWHO",
+        "ob130CEM",
+        "ob130Rh",
+        "ob130HTN"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Expected symptoms versus concerning findings",
+      "text": "Missed period, breast changes, nausea, urinary frequency and fatigue can occur early; later pregnancy can include mechanical back discomfort, reflux and mild dependent ankle swelling. These features do not confirm a healthy intrauterine pregnancy. Severe or persistent vomiting with dehydration, inability to eat, weight loss, fever, dysuria, abnormal vaginal discharge, dyspnoea at rest, painful asymmetric leg swelling or new severe headache need assessment. Bleeding, sustained abdominal pain, rupture-of-membranes symptoms, seizures and reduced or absent usual fetal movements are urgent warning signs. Do not dismiss headache, epigastric discomfort or visual disturbance as physiological after 20 weeks.",
+      "fields": [
+        "3.Early manifestations",
+        "3.Late manifestations",
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags",
+        "3.Atypical presentation"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130Phys",
+        "ob130CEM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Time-sensitive presentations by trimester",
+      "text": "Early pain or bleeding can indicate ectopic pregnancy or miscarriage even without dramatic shock; syncope with pain raises concern for haemorrhage. In the second or third trimester, new hypertension or severe headache, visual symptoms and upper abdominal pain suggest a hypertensive complication. Later painless bleeding may indicate placenta praevia while bleeding with pain and uterine tenderness can indicate abruption; either needs urgent assessment, and their features may overlap. Preterm contractions or leaking fluid require obstetric triage rather than routine reassurance. A change in established fetal movement pattern should prompt contact with maternity care; do not wait for the next scheduled visit.",
+      "fields": [
+        "3.Disease progression",
+        "3.Late manifestations",
+        "3.Red flags",
+        "6.Dangerous differential diagnoses"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130CEM",
+        "ob130HTN",
+        "ob130NICE"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Booking history and risk assessment",
+      "text": "Take a respectful private history: first day of last menstrual period and cycle regularity, prior ultrasound, Gravida/Para and previous miscarriage, stillbirth, prematurity, caesarean section, postpartum haemorrhage or hypertensive disease. Ask about chronic diabetes, hypertension, cardiac or renal disease, epilepsy, thyroid disease, tuberculosis and thromboembolism; reconcile medicines and supplements before changing essential treatment. Record transfusions, Rh status, known familial genetic disease, tobacco, alcohol and other exposures, dietary and psychosocial difficulties, immunisation and domestic safety. Confirm contact information and ability to reach emergency obstetric care. Discuss and document consent for screening and examinations.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "4.Drug history",
+        "4.Family history",
+        "4.Personal history",
+        "4.Travel and exposure history",
+        "4.Clinical assessment"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130NICE",
+        "ob130WHO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Examination at booking and follow-up",
+      "text": "Record height and initial weight, calculate BMI in kg/m², use an appropriate cuff for seated blood pressure, and measure pulse and other vital signs as indicated. Assess pallor, hydration, jaundice, oedema, thyroid enlargement, general nutrition and cardiopulmonary findings. On subsequent contacts record weight trend, blood pressure, fetal growth and heart activity when appropriate for gestation. Abdominal assessment includes fundal level, uterine tenderness and later lie/presentation. Pelvic or speculum examination is indication-based, with explanation, permission and a chaperone as appropriate. Avoid digital vaginal examination with unexplained later-pregnancy bleeding until previa has been excluded in an obstetric setting.",
+      "fields": [
+        "4.General physical examination",
+        "4.Vital signs",
+        "4.Systemic examination",
+        "4.Special clinical tests",
+        "4.Positive findings",
+        "4.Relevant negative findings"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130CEM",
+        "ob130NICE"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Gestational age, fetal growth and movements",
+      "text": "For a reliable 28-day cycle, EDD is about 280 days after day one of the LMP (Naegele method: add seven days, subtract three months, adjust the year). Earlier ultrasound dating is preferred when dates are uncertain. Early uterine landmarks provide approximate maturity only; serial symphysis–fundal height from around 24 weeks assesses growth. Interpret discordance in context of incorrect dates, multiple pregnancy, fibroids, fluid volume, fetal growth restriction or large size; obtain a targeted scan if indicated. Do not re-date an established pregnancy just because the late fetus is small. Quickening is usually noticed around 18–20 weeks, with individual variation. Ask about usual fetal movements and changes thereafter.",
+      "fields": [
+        "4.Special clinical tests",
+        "4.Clinical assessment",
+        "5.Imaging",
+        "5.Monitoring investigations",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "ob130Phys",
+        "ob130WHO",
+        "ob130CEM",
+        "ob130ICMR"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Confirm pregnancy and establish location when needed",
+      "text": "Urinary hCG testing helps confirm suspected pregnancy. A positive test identifies trophoblastic activity but does not establish the location, viability or exact age. When pain, bleeding, uncertain dates or ectopic risk is present, use clinical assessment and ultrasound (usually transvaginal when early location is the question); specialist serial quantitative hCG and repeat imaging may be required when location is uncertain. A nondiagnostic scan must not exclude ectopic pregnancy. Maternal instability takes priority over laboratory follow-up. Once dates and normal intrauterine pregnancy are established, routine repeated hCG is not a normal ANC requirement.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Initial investigation",
+        "5.Screening test",
+        "5.Imaging",
+        "5.False-negative results",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130CEM",
+        "ob130US"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Booking laboratory panel and infectious screening",
+      "text": "Offer early Hb/full blood count, ABO and RhD type and antibody assessment as locally available, urinalysis and appropriate glucose screening. HIV, syphilis and hepatitis B surface antigen screening should be offered early with suitable consent and counselling; positive findings require confirmatory pathways and maternal treatment or prophylaxis plus infant prevention planning. Do not treat a screening result as a fully confirmed diagnosis. Consider testing for haemoglobinopathies according to family/ethnic risk and local programme, TSH according to local screening policy and risk (ICMR STW lists TSH particularly in high-risk women), and other tests for symptoms, exposure or comorbidity. India NHM packages include thyroid screening; availability and protocols vary.",
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Screening test",
+        "5.Serology",
+        "5.Genetic testing",
+        "5.Laboratory interpretation",
+        "14.Screening recommendations"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130NHM",
+        "ob130WHO",
+        "ob130NICE"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Anaemia and urine tests: interpret the result",
+      "text": "Hb is checked at booking and subsequent ANC; low Hb needs assessment of symptoms, severity, dietary deficiency, red-cell indices and selected ferritin, haemoglobinopathy or other tests. Do not attribute every anaemia to iron deficiency. The Indian ICMR workflow uses approximately 11 g/dL for IFA escalation, and Hb below 7 g/dL requires higher-centre referral. WHO 2024 defines anaemia below 11 g/dL in first and third trimester and below 10.5 g/dL in second; severe is below 7 g/dL in all trimesters. Midstream urine culture is WHO's preferred test for asymptomatic bacteriuria, where feasible, even if no dysuria. Urine albumin/protein screening is different: hypertension or positive protein requires obstetric assessment and confirmatory quantification as indicated.",
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Laboratory interpretation",
+        "5.Microbiological investigations",
+        "5.Monitoring investigations",
+        "7.Grading systems",
+        "7.Management implications"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130Hb",
+        "ob130ASB",
+        "ob130GDMWHO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Gestational diabetes: Indian and WHO thresholds",
+      "text": "India's national 2018 operational pathway offers testing to all women at first ANC and repeats testing at 24–28 weeks if negative: give a 75 g oral glucose load irrespective of prior meal, and interpret two-hour glucose ≥140 mg/dL as positive according to the national flowchart. Use approved testing and ensure laboratory/sampling quality. WHO 2013 uses a fasting 75 g OGTT with GDM diagnosed by any one: fasting 92–125 mg/dL, one-hour ≥180 mg/dL, or two-hour 153–199 mg/dL. Separate overt diabetes in pregnancy (e.g. fasting ≥126 mg/dL or two-hour ≥200 mg/dL, with appropriate diagnostic confirmation/context). Protocols are not interchangeable; document which was used and refer abnormal results for counselling, nutritional management and glycaemic treatment.",
+      "fields": [
+        "5.Diagnostic criteria",
+        "5.Screening test",
+        "5.Laboratory interpretation",
+        "5.Monitoring investigations",
+        "7.Management implications",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "ob130GDM",
+        "ob130GDMWHO",
+        "ob130ICMR"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Ultrasound, anomaly and genetic screening",
+      "text": "WHO recommends at least one scan before 24 weeks; ICMR's routine pathway emphasises a detailed structural scan at 18–20 weeks. A dating/early scan is useful when availability and indications permit; NICE routinely offers an early scan 11+2 to 14+1 weeks and an anomaly scan 18+0 to 20+6 weeks. Assess fetal number, dating/biometry, chorionicity when multiple, structural anatomy, placenta and fluid. Screening for aneuploidy may combine first-trimester ultrasound/serum markers, later serum markers or cell-free DNA where locally available; tests estimate risk, not diagnosis. Refer screen-positive or anomalous cases to fetal medicine for counselling about diagnostic CVS/amniocentesis where appropriate. An unremarkable scan does not exclude all anomalies. Comply with Indian prenatal diagnostic law and ethical counselling, without fetal-sex disclosure.",
+      "fields": [
+        "5.Imaging",
+        "5.Genetic testing",
+        "5.Screening test",
+        "5.Confirmatory test",
+        "5.False-positive results",
+        "5.False-negative results",
+        "13.Indications",
+        "13.Procedural principles"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130US",
+        "ob130NICE",
+        "ob130CEM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Hypertensive and other referral risk stratification",
+      "text": "After 20 weeks assess BP and proteinuria at contacts; a new ≥140 systolic or ≥90 diastolic mmHg reading requires proper repeat measurement and clinical assessment. Severe-range values (around ≥160 systolic or ≥110 diastolic), seizures or severe-feature symptoms require urgent obstetric management without waiting for routine repeat intervals. Pre-eclampsia may have significant organ dysfunction even without proteinuria. Review history and serial results for age under 19 or over 35, parity >4, previous caesarean or obstetric loss, chronic disease, prior PPH, malnutrition or obesity, multifetal pregnancy, Hb <7 g/dL, bleeding, malpresentation at term and major growth-date differences as ICMR high-risk flags. Clinical findings supersede any one risk score.",
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations",
+        "5.Monitoring investigations",
+        "6.Rule-in and rule-out findings"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130HTN",
+        "ob130CEM",
+        "ob130WHO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Routine antenatal pathway by trimester",
+      "text": "At booking establish gestation, document history/exam and screening choices, initiate preventive supplementation/counselling and assign risk. In the second trimester review all results, check BP, weight and laboratory trends, arrange the detailed anomaly scan and GDM repeat testing, start programme iron/calcium and deworming as appropriate and ensure immunisation schedule. In the third trimester continue growth, movement and maternal surveillance; review fetal presentation and placental location if previously abnormal, identify risk and organise delivery setting, transport and emergency support. Continue extra contacts for new abnormal results and missed visits. A routine schedule is not a substitute for specialty surveillance in high-risk patients.",
+      "fields": [
+        "8.Goals of treatment",
+        "8.Management algorithm",
+        "8.First-line treatment",
+        "8.Supportive management",
+        "8.Treatment endpoints"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130WHO",
+        "ob130NHM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Nutrition, wellbeing and symptom management",
+      "text": "Encourage adequate varied food, protein and micronutrient intake, safe hydration, activity appropriate to pregnancy and rest without routine prolonged bed rest. Tailor counselling to starting BMI, weight gain, comorbidities, resources and local diet. Review tobacco, alcohol and unsafe medicines; avoid self-prescribed drugs and unnecessary supplements, particularly unreviewed herbal products or excessive retinol. Manage minor nausea with small frequent meals and clinical review as needed; persistent vomiting, dehydration, ketone/electrolyte concerns or weight loss warrants assessment and escalation. Persistent dysuria, fever or severe symptoms must be investigated rather than treated as routine discomfort. Discuss emotional wellbeing, depression risk, interpersonal safety and assistance accessing maternity care.",
+      "fields": [
+        "8.Non-pharmacological treatment",
+        "8.Supportive management",
+        "8.Treatment escalation",
+        "14.Lifestyle modifications",
+        "14.Patient education"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130ANC",
+        "ob130NICE"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Abnormal findings: targeted disease management rather than general prescriptions",
+      "text": "Early screening permits intervention: investigate anaemia cause and treat confirmed deficiency, manage GDM with medical nutrition therapy and glucose surveillance plus indicated medication, assess hypertensive disease promptly and plan safe delivery, and arrange targeted treatment for infection. Refer positive fetal screening to fetal medicine before deciding management. A previous caesarean requires documented consultation about delivery options and appropriate surgical access; low-lying placenta, growth concerns and multiple pregnancy require specialist plans. Management endpoints are sustained maternal stability, appropriate fetal assessment, completion of prevention and delivery preparedness. Uptake of prescribed therapy and missed follow-up should be checked rather than presumed.",
+      "fields": [
+        "8.Targeted treatment",
+        "8.Definitive management",
+        "8.Interventional management",
+        "8.Treatment escalation",
+        "8.Treatment endpoints",
+        "8.Treatment failure"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130GDM",
+        "ob130NHM",
+        "ob130CEM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Folic acid and iron: preventive doses, rationale and counselling",
+      "text": "Folate supports nucleotide synthesis and early neural tube development; start usual-risk folic acid 400 micrograms (0.4 mg) orally daily before conception through the first trimester under AMB. High-risk neural tube defect prevention needs a specialist high-dose plan. India AMB then provides daily oral IFA from the fourth month: 60 mg elemental iron plus 500 micrograms folic acid for at least 180 antenatal days and another 180 postpartum days. WHO recommends 30–60 mg elemental iron plus 400 micrograms folic acid daily throughout pregnancy and starting folic acid early. Confirm elemental iron rather than salt weight. Counsel regarding nausea, constipation and dark stool; separate calcium and IFA dosing to avoid reduced absorption. Review adherence and Hb response.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Indications",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Duration of treatment",
+        "9.Adverse effects",
+        "9.Food interactions",
+        "9.Patient counselling"
+      ],
+      "sources": [
+        "ob130AMB",
+        "ob130IRON",
+        "ob130ICMR"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Iron treatment and escalation safeguards",
+      "text": "Preventive IFA differs from treatment of diagnosed anaemia. ICMR's December 2025 pathway uses twice-daily IFA if Hb is below 11 g/dL and sends nonresponders for assessment after approximately four weeks. Determine cause, actual elemental iron dose, symptoms, gestation, response and urgency; oral failure, intolerance or late moderate anaemia may require specialist IV iron after the first trimester. The workflow describes iron sucrose, with institutional maximum 200 mg per administration and no more than three administrations in a week, but the total replacement, dilution and rate depend on product label and measured deficit. IV iron needs allergy-capable monitoring. Hb below 7 g/dL, symptoms or circulatory compromise need urgent referral and individualized obstetric/transfusion assessment rather than automatic infusion. Do not give additional iron if overload is suspected.",
+      "fields": [
+        "9.Indications",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Maximum dose",
+        "9.Monitoring parameters",
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Withholding criteria"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130AMB",
+        "ob130CEM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Calcium and vitamin D programme",
+      "text": "Calcium supports maternal/fetal skeletal requirements and supplementation reduces pre-eclampsia risk in populations with low intake. India's 2024 CEmONC curriculum provides 500 mg elemental calcium with 250 IU vitamin D3 per tablet orally twice daily with meals, starting at 14 weeks and continuing through six months after birth. WHO's context-specific low-calcium-intake recommendation is 1.5–2 g/day elemental calcium, generally divided; do not stack WHO and Indian regimens. Confirm elemental content and concurrent products, not calcium carbonate salt weight alone. Give several hours apart from iron and review renal disease, hypercalcaemia or stone history before individual prescription. Consider dietary calcium, tolerance and adherence; this is prevention, not treatment of acute hypertension.",
+      "fields": [
+        "9.Generic name",
+        "9.Mechanism of action",
+        "9.Indications",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Duration of treatment",
+        "9.Food interactions",
+        "9.Pregnancy considerations",
+        "9.Patient counselling"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130CEM",
+        "ob130Ca"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Deworming: appropriate timing",
+      "text": "The Indian ICMR ANC workflow gives albendazole 400 mg orally once in the second trimester for programme deworming; avoid routine first-trimester administration. Albendazole impairs helminth microtubule function. WHO recommends preventive deworming after the first trimester in settings where hookworm or Trichuris prevalence is at least 20% and maternal anaemia prevalence at least 40%; this is contextual population prevention, not universal treatment of every woman's abdominal symptom. Consider individual contraindications, allergy, comorbidity and concurrent medicines. Suspected other parasites or severe illness needs species-specific assessment and therapy, not repeated unsupervised 400 mg doses.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Indications",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Pregnancy considerations",
+        "9.Contraindications"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130AMB",
+        "ob130DEW"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Low-dose aspirin in selected pre-eclampsia risk",
+      "text": "Low-dose aspirin irreversibly inhibits platelet cyclooxygenase, reducing thromboxane-mediated aggregation. WHO 2021 recommends 75 mg daily for appropriately selected moderate/high-risk women, preferably started early and by 20 weeks; NICE uses 75–150 mg daily from 12 weeks until birth in high-risk women or more than one specified moderate risk factor. Prior pre-eclampsia, chronic hypertension, renal disease, autoimmune disease and pregestational diabetes are examples of important risk factors. Local risk definitions and stopping policies differ; obstetric prescription should assess aspirin hypersensitivity, aspirin-triggered asthma, active bleeding and concomitant anticoagulants. It is prophylaxis, not management of severe BP, and high analgesic doses are not interchangeable. Counsel about bleeding and reassess before delivery/procedures.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Indications",
+        "9.Adult dosage",
+        "9.Frequency",
+        "9.Duration of treatment",
+        "9.Contraindications",
+        "9.Drug interactions",
+        "9.Adverse effects",
+        "9.Discontinuation criteria"
+      ],
+      "sources": [
+        "ob130ASA",
+        "ob130HTN"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Anti-D immunoglobulin: prophylaxis restricted to indicated patients",
+      "text": "Check maternal RhD and antibody status. The reviewed Indian curriculum describes polyclonal anti-D 300 micrograms at 28 weeks for an unsensitised RhD-negative woman at risk, and postpartum prophylaxis if the baby is RhD-positive according to the delivery protocol. The cited US RhoGAM 300 microgram/1500 IU IM product labels antenatal dosing at 26–28 weeks and maternal postpartum administration within 72 hours of delivery of an Rh-positive infant. Sensitising events (bleeding, abdominal trauma, invasive procedure or pregnancy loss) require prompt clinician evaluation; dose/testing vary by event, gestation and fetomaternal haemorrhage volume. Do not give this product to Rh-positive individuals or the newborn, and avoid if prior severe immune-globulin reactions. Existing immune anti-D needs specialist fetal surveillance rather than routine prophylaxis. Passive anti-D can alter antibody-screen interpretation; record date and product.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Indications",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Monitoring parameters",
+        "9.Drug interactions"
+      ],
+      "sources": [
+        "ob130CEM",
+        "ob130Rh",
+        "ob130WHO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Special groups needing tailored obstetric plans",
+      "text": "Adolescents, advanced maternal age, severe obesity/undernutrition, multifetal pregnancy, chronic kidney disease, hypertension, cardiac disease, diabetes, epilepsy, HIV/TB and thyroid disorders require individualized maternal/fetal assessment. Do not stop antiepileptic, antiretroviral, insulin or other essential medicines abruptly after pregnancy confirmation. Review for pregnancy-incompatible agents and ensure safe transitions with the responsible clinician. Assess renal/hepatic impairment and supplement interactions before adjusting dose. Previous bariatric surgery or restrictive eating may warrant targeted micronutrient review. High-risk patients need coordinated obstetric and medical specialist care and more frequent contacts rather than the ordinary four/eight-contact schedule. Discuss postpartum/lactation safety of long-term medications during antenatal planning.",
+      "fields": [
+        "10.Pregnancy",
+        "10.Lactation",
+        "10.Renal impairment",
+        "10.Hepatic impairment",
+        "10.Diabetes mellitus",
+        "10.Cardiovascular disease",
+        "10.Immunocompromised patients",
+        "10.Obesity",
+        "10.Malnutrition",
+        "7.Risk stratification"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130CEM",
+        "ob130NHM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Urgent recognition and referral pathway",
+      "text": "Bleeding, collapse, severe breathlessness or chest pain, convulsions, acute severe hypertension, severe headache/visual symptoms, intense abdominal pain, fever with systemic illness, leaking fluid, labour symptoms prematurely or substantially reduced fetal movements require immediate maternity assessment. Begin maternal ABCDE, summon obstetric/emergency help, obtain appropriate vital signs, assess perfusion, record pregnancy age and events, and arrange rapid referral to a capable facility while treating obvious life-threatening compromise under local protocols. Consider left uterine displacement in advanced pregnancy when supine haemodynamic compromise occurs. Maternal stabilization takes priority and fetal assessment follows as soon as feasible. Do not delay transfer for elective routine ANC tests or a nonessential ultrasound.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.ABCDE assessment",
+        "11.Immediate interventions",
+        "11.Resuscitation",
+        "11.Referral criteria",
+        "11.Deterioration criteria",
+        "11.Clinical documentation"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130CEM",
+        "ob130HTN"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Referral, admission and delivery preparedness",
+      "text": "High-risk pregnancy should be assessed at a district hospital or medical college/first referral facility when feasible. Admission depends on maternal and fetal stability, severe hypertension, bleeding, systemic infection, uncontrolled symptoms and ability to ensure safe monitoring. Determine planned facility, emergency transport and contact numbers, family support and blood availability arrangements through the health system. At late ANC review placental findings, fetal presentation, previous surgeries and specialist recommendations. Provide documented test results, current medicines, Rh/antibody information, immunisation, estimated gestation and reasons for referral. Discharge or return to routine follow-up only with a documented stable assessment, clear instructions, accessible contact and review of pending investigations.",
+      "fields": [
+        "11.Admission criteria",
+        "11.Referral criteria",
+        "11.Ward management",
+        "11.Discharge criteria",
+        "11.Follow-up instructions",
+        "11.Clinical documentation"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130NHM",
+        "ob130CEM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Screen for preventable maternal and fetal morbidity",
+      "text": "Key maternal complications are severe anaemia, hypertensive disorders, diabetes, thromboembolism, infection, antepartum bleeding and hyperemesis-related dehydration. Placental dysfunction, fetal growth restriction, anomalies, preterm birth, stillbirth and neonatal infection or metabolic complications may coexist. Detect hypertension and fetal growth discordance early, check glucose and treat anaemia, arrange infectious disease care and evaluate bleeding. Screening and prophylaxis also have harms: false-positive results may cause anxiety or unnecessary intervention, invasive diagnosis carries procedure-related risk, iron/calcium may cause gastrointestinal effects, aspirin bleeding and immune globulin hypersensitivity. Counsel transparently and interpret results before escalation. ANC reduces preventable risk but cannot guarantee an uncomplicated birth.",
+      "fields": [
+        "12.Acute complications",
+        "12.Chronic complications",
+        "12.Systemic complications",
+        "12.Life-threatening complications",
+        "12.Treatment-related complications",
+        "12.Early recognition",
+        "12.Prevention",
+        "12.Management"
+      ],
+      "sources": [
+        "ob130WHO",
+        "ob130ANC",
+        "ob130ICMR",
+        "ob130NICE",
+        "ob130Rh"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Follow-up, results review and transition to postpartum care",
+      "text": "Most low-risk pregnancies remain suitable for routine ANC, but risk changes with gestation and even women without identified risk may develop emergencies. Review symptoms, fetal movements, BP, growth and test results at appropriate contacts, confirm adherence, track unreturned results and missed appointments and escalate abnormal findings. Plan continued IFA and calcium according to the Indian programme; discuss breastfeeding and postpartum contraceptive preferences without coercion. Women with GDM require postpartum glucose reassessment (Indian operational protocol specifies an OGTT at six weeks), and hypertension, anaemia or other chronic disease require disease-specific follow-up. Return precautions should include antenatal warning signs and postpartum heavy bleeding, severe headache, fever or dyspnoea.",
+      "fields": [
+        "14.Prognosis",
+        "14.Morbidity",
+        "14.Poor prognostic factors",
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "14.Patient education",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130GDM",
+        "ob130NHM",
+        "ob130AMB",
+        "ob130CEM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Immunisation and prevention in Indian ANC",
+      "text": "Under India's UIP, use tetanus-diphtheria (Td) vaccination: first dose early, second at least four weeks later, or a booster if documented complete previous vaccination within the applicable three-year interval. Check history and the current programme for missed doses; prevention is still valuable late in pregnancy. The programme's Td schedule differs from other settings' routine Tdap recommendations. Other inactivated vaccines may be indicated under applicable local recommendations, maternal risks and product guidance; do not give live rubella or varicella vaccine during pregnancy, arranging postpartum catch-up if suitable. Birth preparedness, infection screening/treatment, safe nutrition and anaemia prophylaxis complement vaccination.",
+      "fields": [
+        "14.Vaccination",
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Patient education",
+        "9.Pregnancy considerations"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130CEM",
+        "ob130NHM",
+        "ob130WHO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Community medicine, dignified care and documentation",
+      "text": "Early registration, Mother and Child Protection card, RCH portal records and return visits connect women to routine ANC and risk referral. PMSMA and the extended high-risk follow-up programme complement regular contacts; ASHA/ANM staff and the linked facility help overcome travel and information gaps. Encourage institutional delivery, emergency-readiness, good nutrition, early breastfeeding and safe postpartum follow-up. Document gestation, exam, test, counselling and patient choice. Maintain privacy, respect consent and follow applicable Indian prenatal diagnostic and confidentiality rules. Do not confuse the national minimum contact package with WHO's eight-contact recommendation or specialist care needs.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Screening recommendations",
+        "14.Secondary prevention",
+        "14.Patient education",
+        "16.PSM",
+        "16.Forensic Medicine",
+        "11.Clinical documentation"
+      ],
+      "sources": [
+        "ob130NHM",
+        "ob130ICMR",
+        "ob130ANC",
+        "ob130CEM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — Indian glucose protocol",
+      "text": "A woman attends her first ANC at 10 weeks. Under India's 2018 universal screening pathway, two-hour glucose after the 75 g nonfasting load is 120 mg/dL. What is the next planned screening action? A. No further screening in pregnancy. B. Repeat at 24–28 weeks. C. Diagnose GDM by WHO fasting criterion. D. Start insulin immediately.\nAnswer B. The first test is below India's 140 mg/dL threshold, but later pregnancy insulin resistance can uncover GDM. WHO fasting OGTT is a different diagnostic protocol and its individual values must not be applied to this nonfasting result.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "ob130GDM",
+        "ob130GDMWHO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ — new severe hypertension",
+      "text": "At 31 weeks a woman reports severe headache and visual blurring; BP is 166/112 mmHg. Urine protein dipstick is negative. Best next action? A. Reassure because proteinuria is absent. B. Wait six hours at home for repeat BP. C. Urgent monitored obstetric assessment and management. D. Begin folic acid only.\nAnswer C. Severe-range pressure and neurological symptoms may indicate severe hypertensive disease even without proteinuria. Confirm and treat urgently under an emergency protocol; routine visit timing or lack of urine protein does not justify delay.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130HTN",
+        "ob130CEM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "definition",
+      "heading": "Rapid revision: antenatal checkpoints",
+      "text": "- India: early registration and at least four ANC contacts; WHO: eight contacts by 12, then 20, 26, 30, 34, 36, 38, 40 weeks.\n- Naegele rule applies to a reliable LMP and approximately 28-day cycle; early ultrasound helps establish dates.\n- Indian detailed structural ultrasound generally 18–20 weeks; WHO at least one before 24 weeks.\n- India 75 g glucose test: two-hour ≥140 mg/dL, repeat 24–28 weeks when initially negative. Do not mix with fasting WHO OGTT cutoffs.\n- Anaemia severe below 7 g/dL; pregnant second-trimester WHO threshold differs from Indian IFA algorithm.\n- Prevention: early folate, IFA, calcium and Td per schedule; risk-selected aspirin or anti-D when indicated.\n- Any danger sign becomes an obstetric triage problem, not the next routine ANC visit.",
+      "fields": [
+        "15.High-yield facts",
+        "15.Rapid revision notes",
+        "15.Flashcards",
+        "15.Common examination traps",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130ANC",
+        "ob130GDM",
+        "ob130Hb",
+        "ob130AMB",
+        "ob130US"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Evidence, setting differences and remaining detail",
+      "text": "Reviewed 20 December 2026. Main anchor: ICMR December 2025 workflow for normal pregnancy, MoHFW revised CEmONC curriculum 2024, NHM programmes and India GDM 2018. WHO sources cover eight contacts, iron/folate, glucose diagnosis, anaemia 2024 definitions, bacteriuria, calcium and 2022 ultrasound guidance. NICE is a UK comparator for scan timing and hypertension prevention. Dose statements for anti-D identify the US brand label and Indian practice; individual product and local prophylaxis protocol must be checked. Direct retrieval of some PDFs and NICE pages was restricted by the web tool; indexed content was available, so audit those destinations separately. This review is not full clinical approval; fetal medicine procedures, disease-specific prescriptions, individual high-risk surveillance, exact regional epidemiology, transfusion and specialised emergency regimens require related chapters. No MCQ is represented as a verified previous-year question.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Guideline publication date",
+        "18.Last reviewed date",
+        "18.Clinical limitations",
+        "18.References"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130CEM",
+        "ob130NHM",
+        "ob130WHO",
+        "ob130GDM",
+        "ob130Hb",
+        "ob130NICE",
+        "ob130HTN",
+        "ob130Rh"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "definition",
+      "heading": "Integrated connections for learning and practice",
+      "text": "Relate gestational diabetes and pre-existing diabetes to placental hormonal physiology, maternal hyperglycaemia and neonatal outcomes. Anaemia links haematological physiology, nutrition and delivery safety; blood group/antibodies link immunology and fetal medicine. Pre-eclampsia links placental dysfunction, renal/cardiovascular medicine and emergency obstetrics. Ectopic pregnancy, miscarriage, placenta praevia, abruption, preterm labour and postpartum haemorrhage are important linked obstetric pathways rather than normal-ANC medications. Obstetric ultrasound is a radiological assessment of fetal and placental anatomy; preventive programmes connect PSM to safe hospital referral, consent and continuity. Use these dedicated chapters for condition-specific treatment and escalation.",
+      "fields": [
+        "16.Anatomy",
+        "16.Physiology",
+        "16.Pathology",
+        "16.PSM",
+        "16.Medicine",
+        "16.Obstetrics and Gynaecology",
+        "16.Pediatrics",
+        "16.Radiology",
+        "16.Pharmacology",
+        "17.Related diseases",
+        "17.Relevant investigations",
+        "17.Management guidelines"
+      ],
+      "sources": [
+        "ob130ICMR",
+        "ob130WHO",
+        "ob130GDM",
+        "ob130NHM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

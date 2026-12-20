@@ -1,0 +1,858 @@
+{
+  "id": 144,
+  "title": "Severe pneumonia in children",
+  "related": [
+    141,
+    142,
+    143,
+    157,
+    158,
+    160,
+    249,
+    388,
+    613,
+    1050,
+    1051,
+    1053,
+    1063,
+    1175
+  ],
+  "refs": {
+    "icmr144": [
+      "ICMR standard treatment workflow: severe pneumonia in children",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf"
+    ],
+    "fim144": [
+      "India MoHFW F-IMNCI chart booklet (2023), charts 3.1–3.4",
+      "https://www.nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Chart-Booklet-2023.pdf#page=13"
+    ],
+    "who144": [
+      "WHO guideline on management of pneumonia and diarrhoea in children up to 10 years (2024), recommendations",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK611550/"
+    ],
+    "whoBurden144": [
+      "WHO pneumonia in children fact sheet (2022)",
+      "https://www.who.int/en/news-room/fact-sheets/detail/pneumonia"
+    ],
+    "saans144": [
+      "NHM India SAANS 2024–25 guidance note, including UIP PCV schedule",
+      "https://www.nhm.gov.in/New-Update-2024-26/SAANS%202024-25%20Guidance%20Note_08112024.pdf#page=11"
+    ],
+    "cps144": [
+      "Canadian Paediatric Society: uncomplicated pneumonia practice point (updated 2024)",
+      "https://cps.ca/en/documents/position/pneumonia-management-children-youth"
+    ],
+    "nch144": [
+      "Nationwide Children's Hospital (2023) pediatric CAP clinical pathway/etiologies",
+      "https://www.nationwidechildrens.org/-/media/nch/for-medical-professionals/clinical-pathways/ed-community-acquired-pneumonia_clinical-pathway.pdf#page=5"
+    ],
+    "calgary144": [
+      "University of Calgary Guide: pediatric pneumonia pathogenesis (2024)",
+      "https://calgaryguide.ucalgary.ca/pediatric-pneumonia-pathogenesis-and-clinical-findings/pediatric-pneumonia-pathogenesis-and-clinical-findings-2024/"
+    ],
+    "idsa144": [
+      "IDSA/PIDS pediatric CAP guidance (2026): parapneumonic effusion and empyema",
+      "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-in-infants-and-children"
+    ],
+    "ampi144": [
+      "DailyMed: ampicillin sodium for injection prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=78988f6a-a73b-4d3b-9a76-d61a748c3c16"
+    ],
+    "amox144": [
+      "DailyMed: amoxicillin oral suspension prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=575f97d5-ea44-481f-977d-7a28300b2a5f"
+    ],
+    "gent144": [
+      "DailyMed: gentamicin injection prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84f6eb1c-a287-489a-8c3e-aa5954cf1992"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and severity classification",
+      "text": "Pneumonia is an infection involving the pulmonary parenchyma, including alveoli and adjacent interstitium. Community-acquired pneumonia (CAP) occurs outside hospital or is already present on admission; hospital-acquired pneumonia, aspiration syndromes and infection in immunocompromised hosts need separate antimicrobial reasoning. Severe childhood pneumonia is a clinical triage category requiring urgent supportive care because hypoxaemia, exhaustion, sepsis or other danger signs threaten vital function. Distinguish pneumonia without danger signs, severe pneumonia, and complicated pneumonia (e.g. empyema or necrosis); complications may coexist with severity. Infection may resolve with treatment, progress to respiratory failure or leave residual structural lung disease. The age-specific classification below principally addresses infants and children 2–59 months; young infants and older children require their own pathways.",
+      "fields": [
+        "1.Definition",
+        "1.Synonyms",
+        "1.Classification",
+        "1.Natural history",
+        "1.Disease staging"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "who144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Burden, causes and vulnerability",
+      "text": "In the WHO fact sheet published in 2022, pneumonia accounted for approximately 740,180 deaths among children under five worldwide in 2019; this is a historical global estimate, not a current Indian statistic. India prioritizes childhood pneumonia under SAANS. Pneumococcus is a leading bacterial cause of severe CAP; Hib is important in undervaccinated children. RSV, influenza, human metapneumovirus and other viruses commonly cause disease, especially in younger children. Coinfection is possible. Staphylococcus aureus can follow influenza or measles; Mycoplasma is more typical among school-age children. Risks include young age, prematurity, undernutrition, inadequate breastfeeding, immunodeficiency, chronic cardiac/lung disease, crowded dwellings, biomass smoke and tobacco exposure. Repeated aspiration also raises risk; recurrent infection in the same lobe suggests an underlying obstructive or structural lesion.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "1.Demographics",
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Predisposing factors",
+        "1.Protective factors",
+        "1.Associated conditions"
+      ],
+      "sources": [
+        "whoBurden144",
+        "saans144",
+        "nch144",
+        "calgary144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Respiratory anatomy, gas exchange and hypoxaemia",
+      "text": "Type I alveolar epithelial cells form the thin diffusion interface; type II cells synthesize surfactant and regenerate epithelial lining. Alveolar macrophages and mucociliary clearance help protect the distal airspaces. In pneumonia, cytokine signaling recruits inflammatory leukocytes and increases alveolar-capillary permeability. Inflammatory fluid and cellular material displace air within airspaces, lower compliance and produce regions of low ventilation/perfusion or shunt. Increased work of breathing, tachypnoea and hypoxaemia result; severe disease can exhaust respiratory muscles. Hypercapnia or acidaemia in a tiring child is ominous. Oxygen improves gas delivery but severe shunt may need positive-pressure respiratory support. The compliant chest wall in infancy makes retractions particularly conspicuous.",
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Histology",
+        "2.Normal physiology",
+        "2.Pathophysiology",
+        "2.Immunology",
+        "2.Biochemistry",
+        "2.Mechanism of symptoms",
+        "2.Mechanism of treatment"
+      ],
+      "sources": [
+        "calgary144",
+        "cps144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Microbiology, patterns and complications",
+      "text": "Organisms access lower airways by inhalation, microaspiration or, less commonly, haematogenous spread. Bacterial infection often evokes alveolar neutrophilic exudation and consolidation; viral injury can be airway-centered or interstitial, although both patterns overlap. Classic bacterial lobar pneumonia progresses through congestion, red hepatization, grey hepatization and resolution in textbook pathology; this sequence is neither universal nor a bedside staging method. Bronchopneumonia characteristically involves patchy bronchiolocentric foci. Necrotizing infection can destroy parenchyma, form pneumatoceles or rupture into the pleural space. Defective ciliary clearance or humoral immunity predisposes to recurrent bacterial infections; routine genetic testing does not establish the diagnosis of an acute episode.",
+      "fields": [
+        "2.Pathogenesis",
+        "2.Molecular mechanisms",
+        "2.Microbiology",
+        "2.Gross pathology",
+        "2.Microscopic pathology",
+        "2.Genetics",
+        "2.Mechanism of complications"
+      ],
+      "sources": [
+        "calgary144",
+        "cps144",
+        "nch144",
+        "idsa144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Clinical manifestations by age",
+      "text": "Recognize fever, cough, increased breathing rate, laboured breathing, decreased feeding and reduced activity. The history may start with an upper respiratory prodrome; incubation depends on organism and cannot classify all pneumonias. Babies may instead have poor sucking, irritability, apnoea or temperature instability; febrile respiratory disease in early infancy needs urgent assessment. Older children may describe pleuritic pain or abdominal pain, especially with lower-lobe disease. Bronchial breathing, focal crackles, reduced breath sounds, dull percussion and hypoxaemia support parenchymal or pleural disease, but none alone identifies the organism. Viral and bacterial disease share signs; even absence of high fever does not exclude serious pneumonia in a malnourished or immunosuppressed child. No universal pathognomonic sign or diagnostic triad exists.",
+      "fields": [
+        "3.Incubation period",
+        "3.Prodromal symptoms",
+        "3.Chief complaints",
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Symptoms",
+        "3.Signs",
+        "3.Pathognomonic findings",
+        "3.Early manifestations",
+        "3.Systemic manifestations"
+      ],
+      "sources": [
+        "fim144",
+        "nch144",
+        "cps144",
+        "calgary144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Recognize deterioration before respiratory arrest",
+      "text": "Examine immediately for cyanosed tongue/lips, grunting, marked recession, head bobbing, apnoea or gasping, inadequate oral intake, repeated vomiting preventing hydration, altered alertness, seizure, shock or poor peripheral perfusion. A child in impending failure may breathe less rapidly as fatigue develops; a falling respiratory rate without improved oxygenation and effort is not necessarily recovery. Persistent focal pain or breakthrough fever after an initial response suggests an evolving parapneumonic complication. Beware silent hypoxaemia and signs that are blunted by severe acute malnutrition. Danger signs should override an apparently reassuring single test.",
+      "fields": [
+        "3.Late manifestations",
+        "3.Red flags",
+        "3.Disease progression"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "cps144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Targeted history for acute assessment",
+      "text": "Establish age, exact duration and sequence of fever, respiratory symptoms, poor intake, vomiting, urine output, activity and breathing effort. Ask about recent choking, aspiration while feeding, household TB, contacts with influenza or measles, travel/exposures, immunization status, birth/prematurity history, previous respiratory admissions, recurrent same-site illness and antibiotics or bronchodilators already taken. Document allergy reaction details before antibiotics. Evaluate feeding, faltering growth, indoor smoke, overcrowding, prior cardiac/lung or neuromuscular disease, HIV exposure/status when relevant, and relatives with recurrent infections. Ask about access to transport, reliable supervision and ability to return early. Delayed presentation or ineffective prior therapy may increase risk, but prior antibiotics alone do not prove resistance.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "4.Drug history",
+        "4.Family history",
+        "4.Personal history",
+        "4.Travel and exposure history",
+        "4.Clinical assessment"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "whoBurden144",
+        "cps144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Examination and physiologic assessment",
+      "text": "Observe the undisturbed child first; count breaths over a full minute when calm. Measure temperature, pulse, SpO2 with suitable probe and reliable signal, blood pressure where indicated, capillary refill, hydration, mental status and anthropometry. Look for retractions, nasal flaring, grunting, accessory muscle use, audible stridor and symmetrical expansion. Auscultate air entry, crackles, focal tubular breath sounds and wheezing; examine percussion asymmetry if feasible. Dullness plus impaired air entry suggests effusion; markedly reduced unilateral air entry with acute distress suggests possible air leak or foreign body. Assess cardiovascular findings including hepatomegaly for heart failure; assess nutrition, pallor and any purulent skin focus. Document any absent danger signs; repeat after initial stabilization or after bronchodilator trial if clinically wheezing. Do not postpone oxygen to complete examination.",
+      "fields": [
+        "4.General physical examination",
+        "4.Vital signs",
+        "4.Systemic examination",
+        "4.Special clinical tests",
+        "4.Positive findings",
+        "4.Relevant negative findings"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "cps144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Age-based diagnosis and triage at first contact",
+      "text": "India F-IMNCI 2023 uses fast respiration thresholds: birth to <2 months, ≥60/min (young-infant pathway); 2–11 months, ≥50/min; 12–59 months, ≥40/min. Fever, crying and agitation can raise RR, so use a calm count. For the 2–59 month classification, cough or difficult breathing plus central cyanosis, SpO2 <90%, severe respiratory distress (e.g. RR >70/min or marked indrawing, grunting, head bobbing or stridor), or a general emergency/danger sign means severe pneumonia. Fast breathing or lower chest indrawing without these signs falls in the non-severe pneumonia category. Mild upper-airway symptoms without pneumonia findings do not warrant an antibiotic merely for cough. Thresholds do not directly extend to age 5–9 years; use age-appropriate hospital assessment. No numeric score should delay escalation.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria",
+        "5.Screening test",
+        "5.Initial investigation",
+        "5.Point-of-care testing",
+        "7.Severity scores",
+        "7.Risk stratification",
+        "7.Score interpretation",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "sources": [
+        "fim144",
+        "who144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Pulse oximetry, laboratory evaluation and microbiology",
+      "text": "Pulse oximetry is essential for triage and trends; poor perfusion, movement or wrong probe may distort readings and warrant a repeat with satisfactory waveform. Oxygen should not wait for a perfect reading in an unstable child. Obtain chest radiography in severe/hospitalized disease when stabilization permits. For serious suspected bacterial infection, collect blood culture before antibiotics if feasible without delay; pleural fluid for Gram stain and culture when clinically drained. Nasopharyngeal viral NAAT can inform isolation or antiviral decisions but does not exclude bacterial coinfection. CBC with differential and inflammatory markers may support reassessment but cannot reliably separate viral from bacterial cases alone. Check glucose, renal function, electrolytes and blood gas when indicated by severity, perfusion, feeding issues or respiratory failure. No universal diagnostic sensitivity/specificity or single etiologic gold-standard test applies across these syndromes; sterile-site isolation is strong evidence of bacterial infection, with limited sensitivity, especially after antibiotics.",
+      "fields": [
+        "5.Investigation of choice",
+        "5.Gold standard investigation",
+        "5.Confirmatory test",
+        "5.Laboratory investigations",
+        "5.Laboratory interpretation",
+        "5.Biomarkers",
+        "5.Microbiological investigations",
+        "5.Sensitivity and specificity",
+        "5.False-positive results",
+        "5.False-negative results",
+        "5.Monitoring investigations"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "who144",
+        "cps144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Imaging and limits of ancillary testing",
+      "text": "A radiograph may show focal air-space opacity or air bronchograms, patchy infiltrates, collapse, effusion, lucent pneumatoceles or pneumothorax; distribution is not a reliable species-level identifier. WHO 2024 found insufficient evidence to recommend lung ultrasound as a standalone initial diagnostic method for childhood pneumonia. This does not contradict IDSA/PIDS 2026 advice to use ultrasound to characterize a moderate/large parapneumonic effusion already identified in a child with CAP. Reserve CT for selected complex or unresolved disease after specialist evaluation. Routine chest X-ray is not needed for every well outpatient; routine radiographic proof of cure is also not needed after uncomplicated recovery. ECG is appropriate for suspected myocarditis, arrhythmia or cardiac mimic, not a pneumonia confirmation test. Lung biopsy, indiscriminate serology and broad genomic testing are not routine investigations of acute CAP.",
+      "fields": [
+        "5.Imaging",
+        "5.ECG findings",
+        "5.Histopathology",
+        "5.Serology",
+        "5.Genetic testing",
+        "5.Investigations to avoid",
+        "6.Radiological differentiation"
+      ],
+      "sources": [
+        "who144",
+        "cps144",
+        "idsa144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Clinical differentiators and high-risk mimics",
+      "text": "Bronchiolitis typically affects infants with a coryzal prodrome, bilateral wheeze/crackles and feeding difficulty; asthma often presents with recurrent wheeze and improvement after appropriate bronchodilator. Neither improvement nor wheezing eliminates the possibility of pneumonia. Choking followed abruptly by persistent focal wheeze or unilateral reduced air entry suggests aspirated foreign body; a normal radiograph cannot exclude it. TB is favored by prolonged symptoms, poor weight gain and contact history, but acute severe presentations occur. Heart failure may add sweating with feeds, hepatomegaly or gallop rhythm; myocarditis should be considered with disproportionate tachycardia or shock. Deep breathing from metabolic acidosis can mimic respiratory tachypnoea. Acute unilateral deterioration suggests pneumothorax; shock with severe pneumonia may represent sepsis. These diagnoses can coexist, so do not use any one sign as a rule-out criterion.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Laboratory differentiation",
+        "6.Diagnostic pitfalls",
+        "6.Mimicking conditions",
+        "6.Rule-in and rule-out findings"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "cps144",
+        "nch144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Stabilization algorithm and definitive treatment",
+      "text": "Severe disease: assess airway, breathing, circulation, disability and exposure; deliver indicated oxygen, check perfusion/glucose and treat emergency derangements, obtain IV access and appropriate cultures if this does not delay antibiotics. Arrange admission with monitoring and prompt parenteral antimicrobials for suspected severe bacterial CAP. Escalate respiratory support and sepsis treatment early when needed. Review local antibiogram, prior antibiotic exposure, vaccination and allergy, and distinguish community-acquired disease from nosocomial or aspiration infection. Address safe feeding, hydration, nutrition, pain and fever; use bronchodilator only for clinically relevant bronchospasm rather than routinely for all pneumonia. Avoid unproven cough suppressants in young children and unnecessary corticosteroids unless a separate indication exists, such as asthma. The practical endpoint is improved oxygenation, breathing effort, perfusion and oral intake, not rapid disappearance of every radiographic infiltrate.",
+      "fields": [
+        "8.Goals of treatment",
+        "8.Management algorithm",
+        "8.Initial stabilization",
+        "8.Emergency management",
+        "8.Definitive management",
+        "8.Empirical treatment",
+        "8.Supportive management",
+        "8.Non-pharmacological treatment",
+        "8.Treatment endpoints"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "cps144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Non-severe disease is a separate outpatient pathway",
+      "text": "WHO 2024 recommends oral amoxicillin at ≥40 mg/kg per dose twice daily for 5 days in children aged 2–59 months with chest indrawing but no danger signs, including no hypoxaemia. For fast-breathing-only pneumonia, WHO recommends 3 or 5 days (three days is an option specifically for low-HIV-prevalence settings); the India F-IMNCI chart uses a 5-day oral course. Caregivers must understand dosing and be able to return promptly; arrange review in about 2 days. Do not use this outpatient pathway for severe distress, hypoxaemia, inability to feed, shock, altered consciousness or a child who requires admission for comorbid risk. F-IMNCI and WHO allow ordinary isolated indrawing without emergency signs to be treated outside hospital under appropriate conditions, unlike older classifications that labeled any indrawing severe. The older ICMR workflow takes a more conservative outpatient oxygenation threshold (>92%); assess borderline values and local protocol rather than assuming SpO2 90–92% is safe for discharge.",
+      "fields": [
+        "8.First-line treatment",
+        "8.Conservative management",
+        "9.Patient counselling",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "who144",
+        "fim144",
+        "icmr144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Hospital antimicrobial pathway and reassessment",
+      "text": "For severe community-acquired pneumonia at age 2–59 months, F-IMNCI 2023 and ICMR use parenteral ampicillin with gentamicin as the standard initial combination in the appropriate setting. Adjust for renal function, allergies and local resistance. On deterioration, reassess immediately; if not improving at 48 hours, verify diagnosis, airway disease, oxygen delivery, dose and administration, then investigate pleural infection, air leak or necrosis. F-IMNCI gives a third-generation cephalosporin plus gentamicin as an example upgrade, with 10-day treatment in that branch; use local specialist/antibiogram guidance and avoid automatic broadening. Suspected staphylococcal disease (post-influenza/measles, pneumatoceles, infected skin, empyema) needs appropriate anti-staphylococcal coverage, including MRSA coverage when likely; septic shock or hospital-acquired infection may demand other empiric regimens. Narrow according to cultures. Switch to oral therapy when stable, tolerating oral treatment and clinically recovering. F-IMNCI improved severe course totals 7 days, while ICMR describes 5–7 days for uncomplicated recovery; complicated cases need individualized longer treatment and source control.",
+      "fields": [
+        "8.First-line treatment",
+        "8.Second-line treatment",
+        "8.Third-line treatment",
+        "8.Targeted treatment",
+        "8.Refractory disease",
+        "8.Treatment escalation",
+        "8.Treatment de-escalation",
+        "8.Treatment failure",
+        "8.Treatment endpoints"
+      ],
+      "sources": [
+        "fim144",
+        "icmr144",
+        "idsa144",
+        "cps144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Pleural drainage and procedural treatment",
+      "text": "Small uncomplicated parapneumonic effusion in a stable child may respond to systemic antibiotics without drainage. Moderate effusion with respiratory compromise, large effusion or frank pus requires urgent respiratory/surgical assessment for drainage and antimicrobial treatment. Ultrasound maps fluid and loculation and helps plan image-guided chest drainage. IDSA/PIDS 2026 suggests chest tube plus fibrinolytic therapy as initial intervention in most drained pediatric empyemas; this is conditional evidence and the procedure requires experienced teams, monitoring and individualized selection. VATS may be needed for selected persistent organized infection after initial treatment. Tension pneumothorax requires immediate emergency decompression by a trained team, not delayed radiological confirmation. Do not perform routine invasive aspiration just to diagnose uncomplicated pneumonia.",
+      "fields": [
+        "8.Surgical management",
+        "8.Interventional management",
+        "13.Indications",
+        "13.Contraindications",
+        "13.Preoperative evaluation",
+        "13.Procedural principles",
+        "13.Surgical options"
+      ],
+      "sources": [
+        "idsa144",
+        "icmr144",
+        "fim144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Aminopenicillins: agent, dose and route",
+      "text": "Ampicillin and amoxicillin are time-dependent beta-lactam antibiotics that inhibit bacterial penicillin-binding proteins and cell-wall assembly. For severe pneumonia in 2–59 month children per ICMR, ampicillin IV 100–200 mg/kg/day divided every 6 hours; the upper end is 50 mg/kg per dose every 6 hours. For a 10-kg child with normal renal function, the upper-end calculation is 500 mg per dose IV every 6 hours, not 2,000 mg at once. F-IMNCI uses this class with gentamicin and a 7-day total course if improving. Amoxicillin has better oral absorption than ampicillin and has a role in non-severe pneumonia (WHO 2024 ≥40 mg/kg/dose PO q12h as above) and selected oral step-down per hospital protocol. For a 10-kg non-severe case, 40 mg/kg/dose gives 400 mg per dose. Check formulation strength before converting mg to mL. Each protocol's age/weight limits and institutional maximum dose must be checked rather than extrapolating these examples to adolescents. Do not treat neonatal sepsis with the same dosing interval.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Pharmacodynamics",
+        "9.Pharmacokinetics",
+        "9.Bioavailability",
+        "9.Indications",
+        "9.Pediatric dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Duration of treatment",
+        "9.Maintenance dose"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "who144",
+        "ampi144",
+        "amox144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Gentamicin: dose, renal clearance and safety",
+      "text": "Gentamicin is a concentration-dependent aminoglycoside acting at the bacterial 30S ribosome; its post-antibiotic effect supports extended-interval regimens. ICMR gives 5–7.5 mg/kg/day once daily for the severe-pneumonia combination at age 2–59 months. For a 10-kg child with normal renal function, 7.5 mg/kg yields 75 mg IV once daily under that protocol. Dose by verified weight and renal function. Monitor urine output, serum creatinine, drug exposure when indicated by local therapeutic-drug-monitoring protocol and auditory/vestibular symptoms. Nephrotoxicity and potentially permanent ototoxicity are major harms, especially with accumulation or other nephro/ototoxic drugs. Avoid blindly repeating doses during acute kidney injury or oliguria; consult pediatric pharmacy on interval, withholding, levels and alternative antibiotics. Extended-interval sampling differs from conventional multiple-daily dosing; do not use a traditional peak/trough target for all regimens. No routine antidote reverses established ototoxicity; discontinue or adjust suspected toxic exposure urgently with specialist care.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Pharmacodynamics",
+        "9.Pediatric dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Renal dose adjustment",
+        "9.Monitoring parameters",
+        "9.Therapeutic drug monitoring",
+        "9.Toxicity",
+        "9.Antidote",
+        "9.Withholding criteria",
+        "9.Adverse effects"
+      ],
+      "sources": [
+        "icmr144",
+        "gent144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Prescribing safeguards and alternative agents",
+      "text": "Document immediate beta-lactam reactions and serious delayed reactions; avoid the responsible drug and seek appropriate alternative guidance rather than routinely substituting another beta-lactam. Ampicillin/amoxicillin can cause gastrointestinal symptoms, rash, allergy and antibiotic-associated colitis. Renal clearance of beta-lactams and gentamicin requires dose or interval review in renal impairment; renal estimates change in critical illness. Gentamicin's nephro/ototoxic risk may increase with other nephrotoxic agents or loop diuretics; if vancomycin is vital, monitor exposures and organ function closely. Verify IV compatibility, separate aminoglycosides from beta-lactams in preparation/administration according to pharmacy instructions, and use the exact actual product's dilution, stability and infusion procedure. No universal IV concentration, infusion speed, loading dose or max dose is safe to infer across formulations and age groups. Escalate with agents such as cefotaxime/ceftriaxone or appropriate anti-staphylococcal drugs only for indicated situations; if atypical infection is likely in an older child, a macrolide may be appropriate. Antibiotics require no taper; stop/step down based on planned duration and reassessment rather than extending them for isolated residual X-ray changes.",
+      "fields": [
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Drug interactions",
+        "9.Alternative drugs",
+        "9.IV preparation",
+        "9.Infusion rate",
+        "9.Maximum dose",
+        "9.Loading dose",
+        "9.Discontinuation criteria",
+        "9.Tapering schedule",
+        "9.Resistance mechanisms",
+        "9.Renal dose adjustment"
+      ],
+      "sources": [
+        "ampi144",
+        "amox144",
+        "gent144",
+        "icmr144",
+        "fim144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Young infant, older child and severe malnutrition",
+      "text": "Neonates and infants under 2 months often present with subtle respiratory signs and possible invasive bacterial infection; follow the young-infant/neonatal sepsis pathway, which accounts for age, maturity, weight, bilirubin-related precautions and renal maturation. In older children, assess age-specific vitals and pathogen risks; WHO 2024 identifies evidence gaps for applying standardized under-five pneumonia algorithms to 5–9 years. Severe acute malnutrition may blunt clinical signs and alter fluid management, drug pharmacokinetics and prognosis; evaluate glucose, temperature and nutrition and follow the SAM shock/feeding protocol, not routine fluid boluses. Children with neuromuscular disability need aspiration and airway-clearance assessment; congenital heart disease may alter baseline saturation and acceptable fluid balance. Repeated aspiration suggests evaluation of swallowing or reflux, not indefinite antibiotics.",
+      "fields": [
+        "10.Neonates",
+        "10.Pediatric patients",
+        "10.Malnutrition",
+        "10.Cardiovascular disease",
+        "10.Critically ill patients"
+      ],
+      "sources": [
+        "fim144",
+        "icmr144",
+        "who144",
+        "calgary144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Immunocompromise and organ dysfunction",
+      "text": "Prioritize invasive bacterial disease and opportunistic infection in immunocompromised patients; consider Pneumocystis jirovecii in a child with HIV or another major T-cell deficit and unexplained hypoxaemia, and investigate TB on suitable history. Immunocompromised and complex chronic-lung patients may need broader targeted diagnostic and antimicrobial strategies and early specialist consultation. Adjust fluid and antibiotic prescribing to current renal/hepatic status and monitor for acute organ injury; nutritional status can affect renal estimates. In a child with reported drug allergy, confirm the precise reaction and route, then use local pediatric allergy guidance. Pregnancy, lactation and geriatric regimens are not interchangeable with this pediatric monograph; pregnant adolescents and adults require age-appropriate obstetric/medical prescribing.",
+      "fields": [
+        "10.Immunocompromised patients",
+        "10.Renal impairment",
+        "10.Hepatic impairment",
+        "10.Patients with drug allergies",
+        "10.Pregnancy",
+        "10.Lactation",
+        "10.Elderly patients"
+      ],
+      "sources": [
+        "whoBurden144",
+        "cps144",
+        "gent144",
+        "ampi144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Oxygen, resuscitation and level of care",
+      "text": "Admit severe pneumonia. F-IMNCI 2023 starts oxygen if SpO2 <90%, or <94% when other emergency signs are present. Cyanosis, exhaustion or severe respiratory distress requires immediate action, not delayed pulse-ox confirmation. Use an age-appropriate oxygen delivery system, set a monitored goal under the local protocol and reassess work of breathing, signal, flow and saturation frequently. ICMR's earlier workflow lists a higher target (>95%); do not confuse an oxygen initiation threshold with a treatment target. In resource-limited settings without oximetry, trained clinicians can identify probable hypoxaemia using grunting, head nodding, nasal flaring and very fast age-adjusted RR, but WHO 2024 rates this evidence very low certainty. Refer urgently for pediatric critical care if oxygenation fails, exhaustion/apnoea, hypercapnia, shock, worsening consciousness or another organ failure is present; stabilization and transport planning should happen together. Treat hypoglycaemia and shock according to pediatric protocol; modify fluid delivery in SAM or cardiac/renal dysfunction. NIV, high-flow and intubation require appropriate monitoring and expertise.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.ABCDE assessment",
+        "11.Immediate interventions",
+        "11.Resuscitation",
+        "11.Oxygen therapy",
+        "11.Fluid management",
+        "11.Electrolyte correction",
+        "11.Emergency medications",
+        "11.Admission criteria",
+        "11.ICU admission criteria",
+        "11.Referral criteria"
+      ],
+      "sources": [
+        "fim144",
+        "who144",
+        "icmr144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Ward monitoring, step-down and discharge",
+      "text": "Record classification, weight, RR, oxygen requirement, perfusion, neurologic status, intake/output, antimicrobial administration and review plan. India F-IMNCI severe pathway specifies reassessment at least every 3 hours once on the ward and promptly at any change; critically ill children require much closer/continuous monitoring. Follow SpO2, respiratory effort, temperature, urine output, hydration, nutrition and any indicated renal/drug-level checks. Review at 48 hours or earlier if deteriorating. Oral step-down is appropriate after clinical stabilization, safe oral intake and improvement. Discharge when clinically stable with satisfactory oxygenation without supplemental support, no emergency signs or significant work of breathing, hydration/feeding adequate, safe home supervision and an accessible follow-up plan. Provide written antibiotic dose in mg and correct formulation volume, duration remaining, nutritional advice, and explicit urgent return signs. If complications, ongoing oxygen requirement or unreliable follow-up persist, individualize discharge and referral rather than using a fixed hospital-day rule.",
+      "fields": [
+        "11.Ward management",
+        "11.Monitoring frequency",
+        "11.Deterioration criteria",
+        "11.Discharge criteria",
+        "11.Discharge medications",
+        "11.Follow-up instructions",
+        "11.Clinical documentation"
+      ],
+      "sources": [
+        "fim144",
+        "icmr144",
+        "cps144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Acute local and systemic complications",
+      "text": "Parapneumonic effusion ranges from sterile exudative fluid to fibrinopurulent empyema with loculation. Persistent fever despite appropriate therapy, pleuritic pain, increasing asymmetry and oxygen need raise suspicion. Necrotizing pneumonia can form cavities or pneumatoceles; bronchopleural fistula may lead to pneumothorax or persistent air leak. Lung abscess is a pus-containing parenchymal cavity requiring prolonged individualized antimicrobial care and sometimes source-control procedures. Systemic complications include bacteraemia, septic shock, multiorgan dysfunction and pediatric ARDS; severe gas-exchange impairment can progress to cardiopulmonary arrest. Watch fluid balance, oxygenation and perfusion during treatment; source control and early critical-care consultation are essential where appropriate. Treatment harms include renal injury, ototoxicity, drug allergy, antibiotic-associated diarrhoea, and line or drain complications.",
+      "fields": [
+        "12.Acute complications",
+        "12.Local complications",
+        "12.Systemic complications",
+        "12.Life-threatening complications",
+        "12.Treatment-related complications",
+        "12.Mechanism of complications",
+        "12.Early recognition",
+        "12.Management",
+        "12.Iatrogenic complications"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "idsa144",
+        "gent144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Delayed consequences and prevention of recurrence",
+      "text": "Most previously well children with uncomplicated CAP recover without permanent injury. Extensive necrosis, repeated aspiration or recurrent severe infection can leave scarring, persistent cough, reduced exercise tolerance or bronchiectasis. Persistent localized abnormalities after recovery merit pediatric respiratory assessment for obstruction, congenital malformation, TB or immune disorder as indicated. Assess hearing if aminoglycoside toxicity is suspected; review renal function after acute kidney injury. Ensure nutrition, vaccination catch-up and smoke-reduction plans, and reassess new fever with breathing difficulty rather than attributing it to the old episode. Avoid routinely repeating radiology in a well child solely because the original illness had a documented opacity.",
+      "fields": [
+        "12.Chronic complications",
+        "12.Long-term sequelae",
+        "12.Prevention"
+      ],
+      "sources": [
+        "cps144",
+        "icmr144",
+        "gent144",
+        "saans144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Prognosis and follow-up",
+      "text": "Favorable markers are early correction of hypoxaemia, falling respiratory effort, improved feeding and perfusion, and resolution of fever. Young age, malnutrition, immune deficiency, severe hypoxaemia, shock, delayed care and major pleural or parenchymal complications imply increased morbidity/mortality. No single mortality percentage applies across age, severity and setting. Outpatient review at about 48 hours; reassess severe inpatients early and at the 48-hour decision point. Plan post-discharge review according to severity, treatment completion and local practice; assess recovery, growth and breathing, ensuring complication-specific follow-up for empyema/necrosis, and investigate recurrence or persistent symptoms. Caregiver return precautions include difficult or fast breathing anew, bluish lips, poor feeding, reduced urine, persistent fever, lethargy, seizure or clinical worsening. Rehabilitation and respiratory physiotherapy are individualized for ongoing deficits or chronic disease rather than routinely applied to uncomplicated CAP.",
+      "fields": [
+        "14.Prognosis",
+        "14.Mortality",
+        "14.Morbidity",
+        "14.Good prognostic factors",
+        "14.Poor prognostic factors",
+        "14.Recurrence risk",
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "14.Patient education",
+        "14.Return precautions",
+        "14.Rehabilitation"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "cps144",
+        "whoBurden144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prevention and Indian community care",
+      "text": "Primary prevention includes vaccination against pneumococcus, Hib, measles and pertussis as scheduled, age/risk-appropriate influenza vaccination, exclusive breastfeeding for six months followed by adequate complementary nutrition, hand hygiene, cleaner cooking fuels and avoidance of indoor smoke. Under India's UIP, SAANS 2024–25 guidance specifies pneumococcal conjugate vaccine at 6 and 14 weeks, followed by a booster at 9 months. Check the currently applicable NIS for the child's other doses and catch-up. The SAANS campaign strengthens ASHA/community risk communication, fast recognition and referral, and trained facility care alongside immunization. Secondary prevention is prompt assessment with reliable pulse oximetry for a symptomatic child; tertiary prevention treats complications and evaluates persistent disease. Routine antibiotic prophylaxis or screening radiographs are not indicated for healthy children after ordinary CAP; specific exposures or immune conditions require disease-specific protocols. Document counseling, referral and danger signs; follow applicable reporting/IPC requirements if a notifiable pathogen such as TB is identified.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Tertiary prevention",
+        "14.Vaccination",
+        "14.Chemoprophylaxis",
+        "14.Screening recommendations",
+        "14.Lifestyle modifications",
+        "16.PSM"
+      ],
+      "sources": [
+        "saans144",
+        "whoBurden144",
+        "fim144",
+        "cps144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "presentation",
+      "heading": "NEET PG rapid review: classification and treatment traps",
+      "text": "Fast respiration memory aid: 60/50/40 for <2 months / 2–11 months / 12–59 months when calm (use the separate young-infant pathway for the first group). The priority bedside severity test is pulse oximetry, not chest X-ray. In a 2–59 month child with fast breathing or isolated lower chest indrawing but no emergency features, oral amoxicillin is first-line in the 2024 WHO and 2023 F-IMNCI pathways. Central cyanosis, saturation below 90%, severe distress or systemic danger signs indicate severe illness; admit and provide supportive treatment and injectable antibiotics under F-IMNCI. The common exam association of pneumatoceles following influenza/measles raises suspicion of S. aureus, but does not prove etiology. Pneumococcus remains an important common bacterial cause; RSV is an important viral cause, so never label pneumococcus the commonest cause of every childhood respiratory syndrome. Culture from a sterile site can establish bacterial etiology but negative culture does not exclude pneumonia.",
+      "fields": [
+        "15.High-yield facts",
+        "15.Most common cause",
+        "15.Most common presentation",
+        "15.Most common organism",
+        "15.Investigation of choice",
+        "15.Drug of choice",
+        "15.Treatment of choice",
+        "15.Classical associations",
+        "15.Buzzwords",
+        "15.Common examination traps",
+        "15.Important exceptions",
+        "15.Mnemonics",
+        "15.Rapid revision notes"
+      ],
+      "sources": [
+        "who144",
+        "fim144",
+        "icmr144",
+        "nch144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "presentation",
+      "heading": "Original practice cases and reasoning (not verified PYQs)",
+      "text": "1. A calm 8-month-old has cough and RR 52/min, drinks well, SpO2 96%, no marked recession or danger signs. Classification? Non-severe pneumonia: RR meets ≥50 threshold; treat with oral amoxicillin and early follow-up. 2. A 2-year-old has cough, RR 46/min, marked indrawing and SpO2 87%. Next action? Urgent oxygen, severe-pneumonia admission, injectable antibiotics and monitoring; avoid delaying stabilization for a radiograph. 3. On day 3 of treatment, fever persists, unilateral breath sounds are reduced and imaging shows a sizable pleural collection. Next investigation for characterization? Thoracic ultrasound; assess need for drainage instead of simply extending the same drug. 4. A school-age child has sudden choking then focal wheeze and no initial fever. Which dangerous mimic? Aspirated foreign body; evaluate urgently, even with an inconclusive radiograph. These are newly written teaching questions, not claimed previous-year exam questions.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Integrated questions",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "who144",
+        "fim144",
+        "idsa144",
+        "cps144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "presentation",
+      "heading": "Image interpretation and active recall flashcards",
+      "text": "Text-based image practice (no actual exam film attached): dense lobar airspace opacity with air bronchograms suggests consolidation; an opacity at the lung base with a pleural fluid collection on ultrasound suggests parapneumonic effusion; thin-walled air-filled cavities after severe bacterial pneumonia suggest pneumatoceles. These are pattern prompts, not organism-specific diagnoses. Flashcards: Q. Clinical clue to impending exhaustion? A. Diminishing effort with worsening gas exchange or sensorium. Q. Why give oxygen before radiography? A. Stabilization is determined by physiologic risk, not radiographic confirmation. Q. What toxicity links gentamicin and organ monitoring? A. Nephrotoxicity and auditory/vestibular injury; check renal function and follow drug-level protocol. Q. Why is isolated indrawing no longer automatically severe? A. Updated under-five pathways allow non-severe classification only when severe distress and danger signs are absent. Q. What's the cost of treating all wheezing as bacterial pneumonia? A. Unnecessary antibiotics and delayed recognition of airway disease or another diagnosis.",
+      "fields": [
+        "15.Image-based questions",
+        "15.Flashcards",
+        "15.Rapid revision notes",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "nch144",
+        "idsa144",
+        "gent144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Evidence hierarchy, differing guideline scope and limits",
+      "text": "Reference priority: Indian ICMR severe-pneumonia workflow and MoHFW F-IMNCI (2023) for facility admission, stabilization and antimicrobial pathway; WHO 2024 guideline for duration and outpatient chest-indrawing pneumonia in 2–59 month children. WHO recommends the 5-day chest-indrawing outpatient course over routine inpatient injectable antibiotics in appropriately selected cases (strong recommendation, moderate certainty); evidence for some hypoxaemia signs when oximetry is unavailable is very low certainty and initial diagnostic lung ultrasound remains a knowledge gap. IDSA/PIDS 2026 pertains to pediatric CAP-associated pleural effusion/empyema (not a universal replacement for Indian empiric antibiotic policies), with conditional recommendations for ultrasound characterization and drainage modalities. Guideline choice depends on age, local resistance, available services and severity. Older blanket admission of every child with ordinary indrawing and antibiotic prescriptions for viral colds are not current default approaches. Product labels identify toxicities and preparation safeguards; disease-specific guidelines establish regimen and duration. This chapter was source-reviewed on 20 December 2026; it is not a substitute for local hospital antimicrobial protocols or individual specialist prescribing.",
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Strength of recommendation",
+        "18.Quality of evidence",
+        "18.Recent advances",
+        "18.Outdated practices",
+        "18.References",
+        "18.Guideline publication date",
+        "18.Last reviewed date",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "who144",
+        "idsa144",
+        "ampi144",
+        "gent144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Knowledge map and integrated subject links",
+      "text": "Connect anatomical dependent-lobe and pleural relationships to examination and aspiration patterns; physiology and biochemistry explain shunt-related hypoxaemia and acidosis; pathology links alveolar exudate/necrosis with consolidation and air leaks; microbiology distinguishes bacterial, viral and opportunistic pathogens; pharmacology integrates aminopenicillin cell-wall inhibition, aminoglycoside ribosomal activity and renal toxicity; pediatrics/medicine links respiratory failure, sepsis and malnutrition; radiology identifies consolidation, effusion and air leak; surgery/anesthesiology relate ultrasound-guided drainage, airway stabilization and ventilation; community medicine integrates UIP and SAANS. ENT assessment matters in stridor/upper-airway mimics. Dermatology and ophthalmic assessment may contribute when measles or associated infection is suspected; nutrition/obstetric history informs prematurity and early feeding; neuromuscular/orthopedic disability and swallowing issues can increase aspiration risk; psychological/communication needs affect caregiver understanding and adherence. Medicolegal documentation should show severity, timely interventions and referral. Related Atlas entries: paediatric sepsis, SAM, ARI, asthma, respiratory failure, neonatal sepsis, empyema, CAP, ARDS, aspiration pneumonia, pleural effusion, Pneumocystis pneumonia and bronchiolitis. Link them as complementary topics rather than inventing a pneumonia-specific scoring instrument.",
+      "fields": [
+        "16.Anatomy",
+        "16.Physiology",
+        "16.Biochemistry",
+        "16.Pathology",
+        "16.Pharmacology",
+        "16.Microbiology",
+        "16.Forensic Medicine",
+        "16.PSM",
+        "16.Medicine",
+        "16.Surgery",
+        "16.Obstetrics and Gynaecology",
+        "16.Pediatrics",
+        "16.Orthopedics",
+        "16.ENT",
+        "16.Ophthalmology",
+        "16.Dermatology",
+        "16.Psychiatry",
+        "16.Radiology",
+        "16.Anesthesiology",
+        "17.Related diseases",
+        "17.Etiological conditions",
+        "17.Risk factors",
+        "17.Complications",
+        "17.Emergency conditions",
+        "17.Differential diagnoses",
+        "17.Associated medications",
+        "17.Relevant investigations",
+        "17.Relevant anatomy",
+        "17.Relevant physiology",
+        "17.Relevant procedures",
+        "17.Clinical scoring tools",
+        "17.Management guidelines"
+      ],
+      "sources": [
+        "icmr144",
+        "fim144",
+        "who144",
+        "idsa144",
+        "calgary144",
+        "saans144"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

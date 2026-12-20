@@ -1,0 +1,785 @@
+{
+  "id": 142,
+  "title": "Paediatric sepsis — recognition, Phoenix criteria and context-specific resuscitation",
+  "related": [
+    114,
+    117,
+    138,
+    139,
+    140,
+    141,
+    143,
+    144,
+    249,
+    646,
+    1308,
+    1309,
+    0,
+    1,
+    652
+  ],
+  "refs": {
+    "icmrPed142": [
+      "ICMR paediatric sepsis and septic shock standard treatment workflow (2019)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf"
+    ],
+    "psFIM": [
+      "MoHFW F-IMNCI participant module (2023), management of shock",
+      "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=99"
+    ],
+    "psSSC": [
+      "Surviving Sepsis Campaign international paediatric guidelines (2026)",
+      "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-the-management-of-sepsis-and-septic-shock-in"
+    ],
+    "psPhoenix": [
+      "International consensus criteria for pediatric sepsis and septic shock: Phoenix (2024)",
+      "https://jamanetwork.com/journals/jama/fullarticle/2814297"
+    ],
+    "psWHO": [
+      "WHO sepsis fact sheet (2024)",
+      "https://www.who.int/news-room/fact-sheets/detail/sepsis"
+    ],
+    "psIndia": [
+      "Indian Journal of Medical Research: FerriPedS secondary analysis (2026)",
+      "https://ijmr.org.in/clinical-profile-intensive-care-needs-outcome-and-predictors-of-mortality-in-children-with-severe-sepsis-secondary-analysis-of-ferripeds-study/"
+    ],
+    "psFEAST": [
+      "FEAST: mortality after fluid bolus in African children with severe infection (2011)",
+      "https://pubmed.ncbi.nlm.nih.gov/21615299/"
+    ],
+    "psCef": [
+      "DailyMed ceftriaxone for injection, prescribing information (specific formulation)",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=96f3fc1e-84f4-4e9b-91ac-19a1692f227a"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition, classification and clinical boundaries",
+      "text": "Paediatric sepsis is life-threatening organ dysfunction resulting from a dysregulated response to infection. The syndrome is not synonymous with fever, bacteraemia or systemic inflammatory response syndrome (SIRS). Bloodstream infection can occur without organ dysfunction, while sepsis may be culture-negative. Septic shock is a higher-risk subset characterised by cardiovascular dysfunction. The 2024 Phoenix criteria operationalise these definitions for children with suspected infection; do not use them as a gatekeeper for emergency recognition. Historical SIRS-based categories, including ‘severe sepsis’, appear in older studies and Indian workflows and should not be treated as interchangeable with Phoenix. Distinguish community-acquired disease, healthcare-associated infection and immune-compromised-host infection because their possible pathogens and empirical treatment differ. Neonatal infection requires a separate neonatal protocol.",
+      "fields": [
+        "1.Definition",
+        "1.Synonyms",
+        "1.Classification",
+        "1.Natural history"
+      ],
+      "sources": [
+        "psPhoenix",
+        "psSSC",
+        "icmrPed142"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Epidemiology and vulnerability in India",
+      "text": "Sepsis occurs across all childhood ages, but young infants, malnourished children, children with immune compromise, chronic illness or invasive devices, and those who present late may be particularly vulnerable. WHO’s global burden estimate for 2017 includes approximately 20 million sepsis cases among children younger than five; this is a modelled worldwide estimate, not a contemporary Indian incidence rate. In India, a child with fever and shock may have common bacterial infection, dengue, malaria or another geographically determined infection; season and travel change the differential. The 2026 FerriPedS analysis represents selected North Indian tertiary-care children with severe sepsis rather than a national population estimate. Timely vaccination, nutrition, clean water, infection prevention and early access to care reduce avoidable risk.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Demographics",
+        "1.Indian epidemiology",
+        "1.Risk factors",
+        "1.Protective factors"
+      ],
+      "sources": [
+        "psWHO",
+        "psIndia",
+        "icmrPed142"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Sources and organisms",
+      "text": "Search for pneumonia, urinary tract infection or pyelonephritis, meningitis, skin and soft-tissue infection, intra-abdominal infection, osteoarticular infection, or infection associated with vascular devices. Streptococci, Staphylococcus aureus, Enterobacterales and other Gram-negative organisms are examples of relevant bacterial pathogens, but prevalence and resistance are location- and age-dependent. Viral and fungal infections can also cause septic organ dysfunction. Newborns, neutropenic children and recently hospitalised children have different expected microbial spectra; do not extrapolate a community-acquired empirical regimen to these populations. Recent antibiotic exposure, hospital contact and prior resistant isolates are important predictors of inappropriate initial coverage.",
+      "fields": [
+        "1.Etiology",
+        "1.Associated conditions",
+        "1.Predisposing factors",
+        "2.Microbiology"
+      ],
+      "sources": [
+        "psSSC",
+        "icmrPed142",
+        "psWHO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Normal circulatory physiology and loss of perfusion",
+      "text": "Tissue oxygen delivery depends on cardiac output and arterial oxygen content. Cardiac output equals heart rate multiplied by stroke volume. Children may initially compensate for falling stroke volume by tachycardia and vasoconstriction, so a normal blood pressure does not guarantee adequate perfusion. Septic vasodilation and venous pooling lower effective preload and vascular resistance; capillary leak further depletes the intravascular compartment. Myocardial dysfunction may limit stroke volume. Microvascular heterogeneity impairs oxygen distribution even where macrocirculatory variables improve. These mechanisms can coexist and evolve, so a child's warm versus cold extremities do not reliably identify a single haemodynamic phenotype.",
+      "fields": [
+        "2.Normal physiology",
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms",
+        "16.Physiology"
+      ],
+      "sources": [
+        "psSSC",
+        "psPhoenix",
+        "icmrPed142"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Immune dysregulation and organ injury",
+      "text": "Microbial molecular patterns and host-cell damage signals activate innate immune pathways. Inflammatory mediators, complement activation and endothelial injury alter permeability and vascular tone. Excess coagulation and impaired anticoagulant/fibrinolytic pathways promote microvascular thrombosis and consumption of clotting components. Cytokine-driven myocardial dysfunction, abnormal perfusion and mitochondrial metabolic disturbances may contribute to lactate elevation. Organ injury can involve lungs, kidneys, brain, heart, liver and coagulation; host immune suppression may coexist with inflammation during the illness. No individual cytokine, genetic assay, tissue biopsy or gross pathological appearance is an established routine confirmatory test for the clinical syndrome.",
+      "fields": [
+        "2.Immunology",
+        "2.Molecular mechanisms",
+        "2.Pathogenesis",
+        "2.Biochemistry",
+        "2.Pathophysiology",
+        "2.Mechanism of complications"
+      ],
+      "sources": [
+        "psWHO",
+        "psPhoenix",
+        "psSSC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Symptoms, clinical phenotype and early warning signs",
+      "text": "Symptoms may include fever or hypothermia, poor feeding, vomiting, breathing difficulty, lethargy, irritability, reduced urine output, limb pain or a new rash. Look for disproportionate tachycardia, tachypnoea, altered interaction, abnormal temperature, weak pulses, delayed capillary refill, cool or mottled skin, or unusually warm flushed extremities with bounding pulses. Hallmarks of deterioration include hypotension for age, severe respiratory distress, cyanosis, mental status change and oliguria. Purpura with fever and shock warrants urgent consideration of meningococcal infection and other causes of coagulopathy. The presentation can be subtle in infancy and without fever or marked leucocytosis in immune compromise. No classical triad is sensitive enough to rule out sepsis; act on the physiological trajectory.",
+      "fields": [
+        "3.Chief complaints",
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Symptoms",
+        "3.Signs",
+        "3.Systemic manifestations",
+        "3.Early manifestations",
+        "3.Late manifestations",
+        "3.Red flags"
+      ],
+      "sources": [
+        "icmrPed142",
+        "psFIM",
+        "psSSC",
+        "psWHO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Focused history and examination without delaying treatment",
+      "text": "Perform ABCDE assessment immediately and obtain a focused history concurrently from the caregiver. Establish baseline health and behaviour, onset and progression of symptoms, intake, urine output, vomiting or diarrhoea, breathing, seizures and rash. Ask about preceding infections, immunisation, recent admission, surgery, antibiotics, allergies, indwelling devices, immunosuppression, diabetes, travel, mosquito exposure and sick contacts. Record weight (estimated emergency weight if necessary), temperature, age-interpreted pulse/respiratory rate and BP, SpO2, glucose, mental status, peripheral temperature, central and peripheral pulses, capillary refill and urine output. Examine lungs, heart, abdomen, skin, joints, wounds, catheter sites and neurological state for sources and organ dysfunction. Reassess after each intervention. Absence of neck stiffness in infants, hypotension early in shock or a visible source cannot exclude severe infection.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "4.Drug history",
+        "4.Travel and exposure history",
+        "4.General physical examination",
+        "4.Vital signs",
+        "4.Systemic examination",
+        "4.Positive findings",
+        "4.Relevant negative findings",
+        "4.Clinical assessment"
+      ],
+      "sources": [
+        "icmrPed142",
+        "psSSC",
+        "psFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Diagnosis is clinical; modern Phoenix framework",
+      "text": "Treat suspected infection with emerging organ dysfunction promptly rather than waiting for a formal diagnostic score. Phoenix sepsis criteria (2024) apply to children younger than 18 years with suspected infection in the intended study population, excluding birth hospitalisations and infants below 37 weeks postconceptional age. A Phoenix Sepsis Score of at least two identifies sepsis, using respiratory, cardiovascular, coagulation and neurological dysfunction domains. Septic shock additionally requires at least one cardiovascular point. Cardiovascular elements include age-specific mean arterial pressure, lactate and number of vasoactive agents. The score is a definition/classification system, not a validated stand-alone early-screening trigger. Do not use adult qSOFA or an isolated normal blood pressure to exclude paediatric sepsis. Refer to the source for the complete age-specific thresholds and scoring table.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria",
+        "7.Diagnostic scores",
+        "7.Severity scores",
+        "7.Score interpretation",
+        "7.Limitations"
+      ],
+      "sources": [
+        "psPhoenix",
+        "psSSC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Phoenix calculation: worked example",
+      "text": "A hypothetical 6-year-old with suspected infection has platelets 80,000/µL and INR 1.5. These contribute one coagulation point each (coagulation domain capped at two). They meet the Phoenix sepsis threshold even if no other dysfunction is present. If lactate is 6 mmol/L, that contributes one cardiovascular point (range 5–10.9 mmol/L), giving at least three total points and fulfilling the shock definition. This does not mean lactate must reach 5 before resuscitation is indicated: a child with concerning perfusion requires urgent treatment at lower or normal lactate. Consider baseline abnormalities, medications, measurement limitations, and alternate causes of organ dysfunction, and consult the complete validated scoring table rather than extrapolating adult thresholds.",
+      "fields": [
+        "7.Score calculation",
+        "7.Score interpretation",
+        "7.Management implications",
+        "7.Risk stratification"
+      ],
+      "sources": [
+        "psPhoenix",
+        "psSSC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Initial testing and interpretation",
+      "text": "Obtain blood culture before antibiotics when this does not materially delay administration. Use appropriate paediatric culture volume and aseptic technique; a negative culture may reflect previous antibiotics, inadequate volume or nonbacterial illness. Measure initial lactate when available and interpret changes alongside peripheral perfusion, urine output and acid-base status rather than as a solitary target. Check point-of-care glucose urgently, then CBC with differential and platelets, blood gas, electrolytes, renal and hepatic function, coagulation studies and fibrinogen as indicated by severity. Consider CRP and procalcitonin as adjuncts, not independent exclusion tests; neither distinguishes infection from all inflammatory mimics. Persistent lactate elevation may reflect poor perfusion, adrenergic stimulation or impaired clearance. Rising creatinine, falling platelets and deteriorating coagulation or consciousness can signify evolving organ dysfunction. Routine daily procalcitonin for de-escalation is not recommended where effective antimicrobial stewardship exists.",
+      "fields": [
+        "5.Initial investigation",
+        "5.Laboratory investigations",
+        "5.Laboratory interpretation",
+        "5.Biomarkers",
+        "5.Microbiological investigations",
+        "5.Point-of-care testing",
+        "5.False-negative results",
+        "5.False-positive results",
+        "5.Monitoring investigations"
+      ],
+      "sources": [
+        "psSSC",
+        "psPhoenix",
+        "icmrPed142"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Source-specific tests, imaging and procedure timing",
+      "text": "Select urine microscopy and culture, respiratory specimens, wound or abscess material, CSF and region-specific pathogen tests according to the suspected source and clinical context. A lumbar puncture may be important for suspected meningitis, but defer it during cardiorespiratory instability or when other contraindications exist; urgent appropriate antibiotics must not wait. Chest radiography is useful when pneumonia, pulmonary oedema or a complication is suspected. Ultrasound can identify collections, urinary obstruction or an abdominal focus; trained point-of-care cardiac and lung ultrasound may assist fluid and haemodynamic assessment. ECG may help evaluate tachyarrhythmia or myocardial involvement but is not a diagnostic test for sepsis. No single culture, image, echocardiogram or histological examination is the gold standard for the entire syndrome.",
+      "fields": [
+        "5.Microbiological investigations",
+        "5.Imaging",
+        "5.Point-of-care testing",
+        "5.Diagnostic approach",
+        "5.Investigations to avoid"
+      ],
+      "sources": [
+        "psSSC",
+        "icmrPed142"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Dangerous mimics and coexisting conditions",
+      "text": "Distinguish dehydration from gastroenteritis, haemorrhage, anaphylaxis, cardiogenic shock (including myocarditis), diabetic ketoacidosis, adrenal crisis and trauma. History of fluid losses, bleeding, urticaria or an allergen exposure, hyperglycaemia with ketones, myocardial dysfunction or electrolyte abnormalities can redirect immediate management; fever does not preclude these diagnoses. In India, severe dengue may produce plasma leakage and shock, severe malaria may cause anaemia, metabolic disturbance and impaired consciousness, and scrub typhus or other systemic infections can resemble bacterial sepsis. Use malaria testing, dengue testing and other epidemiologically indicated investigations; their disease-specific treatments and fluid pathways are not interchangeable. Consider mixed etiologies and concurrent bacterial infection. An unwell febrile child with suspected meningitis must not be reassured by absence of a rash.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Laboratory differentiation",
+        "6.Diagnostic pitfalls",
+        "6.Mimicking conditions"
+      ],
+      "sources": [
+        "icmrPed142",
+        "psFIM",
+        "psSSC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "First hour: emergency recognition and treatment sequence",
+      "text": "Activate the emergency response and arrange paediatric critical-care support or transfer early. Maintain airway, address hypoxaemia and ventilatory failure, monitor heart rhythm, oxygenation and BP, obtain IV access quickly or intraosseous access when urgently needed and IV access is not achievable. Check glucose and correct hypoglycaemia according to age-specific emergency protocol. Obtain blood culture and lactate without delaying antimicrobials; initiate fluid or vasoactive support based on perfusion, hypotension and available monitoring. In suspected septic shock, administer appropriate antimicrobials as soon as possible, ideally within one hour of recognition. In probable sepsis WITHOUT shock, complete rapid limited diagnostic assessment and, if concern persists, start treatment ideally within three hours; this is not permission to wait in a deteriorating child. Reassess after every intervention and arrange urgent source control when indicated.",
+      "fields": [
+        "8.Goals of treatment",
+        "8.Management algorithm",
+        "8.Initial stabilization",
+        "8.Emergency management",
+        "8.Empirical treatment",
+        "11.ABCDE assessment",
+        "11.Immediate interventions",
+        "11.Resuscitation"
+      ],
+      "sources": [
+        "psSSC",
+        "psFIM",
+        "icmrPed142"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Fluid resuscitation by context — avoid automatic large boluses",
+      "text": "The 2026 SSC distinguishes settings with and without intensive-care availability. In septic shock with PICU capability, give isotonic crystalloid in 10–20 mL/kg aliquots with frequent reassessment, up to 40–60 mL/kg during the first hour if needed and tolerated; this is a conditional upper allowance, not a mandatory target. Where intensive care is unavailable, do NOT give fluid boluses for sepsis without hypotension; start appropriate maintenance fluid. For hypotensive septic shock without intensive care, cautious 10–20 mL/kg aliquots up to 40 mL/kg in the first hour are conditionally suggested. Stop boluses if shock resolves or respiratory distress, pulmonary oedema or new hepatomegaly suggests overload. Balanced crystalloid is conditionally preferred; 0.9% sodium chloride is acceptable, including selected clinical situations where its composition is desirable. Do not apply these volumes uncritically to neonates, severe malnutrition, dengue plasma leakage, cardiac or renal failure.",
+      "fields": [
+        "8.First-line treatment",
+        "8.Emergency management",
+        "8.Supportive management",
+        "8.Management algorithm",
+        "11.Fluid management",
+        "11.Resuscitation"
+      ],
+      "sources": [
+        "psSSC",
+        "psFEAST",
+        "psFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Antimicrobials, source control and reassessment",
+      "text": "Select empirical therapy to cover likely pathogens for age, site, severity, antimicrobial exposure, local susceptibility patterns and community versus hospital acquisition. Add broader or combination coverage in selected high-risk immune-compromised or multidrug-resistant-risk children, guided by local antimicrobial policy; neither a universal ceftriaxone regimen nor automatic double Gram-negative coverage is appropriate. Consider additional MRSA or anaerobic coverage only when risk and focus justify it. Obtain surgical or interventional consultation for abscess, infected collection, necrotising soft-tissue infection or another focus requiring urgent drainage or debridement. Treat confirmed infected intravascular devices with source control, including removal after securing suitable alternative access as appropriate. Review cultures and organ response daily, narrow or stop unnecessary drugs, and determine duration by organism, source, complications, response and adequacy of source control. Seek infectious-disease advice for bloodstream infection. Persistent shock or fever prompts reassessment for resistant pathogens, poor drug exposure, an undrained focus or incorrect diagnosis.",
+      "fields": [
+        "8.Definitive management",
+        "8.Empirical treatment",
+        "8.Targeted treatment",
+        "8.Surgical management",
+        "8.Interventional management",
+        "8.Treatment escalation",
+        "8.Treatment de-escalation",
+        "8.Treatment failure",
+        "8.Treatment endpoints",
+        "13.Indications",
+        "13.Procedural principles"
+      ],
+      "sources": [
+        "psSSC",
+        "icmrPed142"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Vasoactive support and refractory shock",
+      "text": "When ongoing shock is not corrected by tolerated fluid, initiate vasoactive infusion promptly with expert help; do not give more fluid simply to attain a volume threshold. The 2026 SSC finds insufficient evidence to prefer epinephrine over norepinephrine universally or to name a fixed fluid threshold before starting them. Select and titrate based on clinical haemodynamics, cardiac function, local protocol and trained support. Start infusion through appropriately monitored peripheral access rather than delaying until central access is secured; inspect the site frequently and manage extravasation urgently. Consider further catecholamine titration or vasopressin for selected refractory patients in critical care. Do not use routine hydrocortisone once shock stabilises; persistent unstable shock has uncertain evidence, whereas suspected or established adrenal insufficiency requires stress-dose coverage. Severe refractory hypoxaemia or shock may warrant extracorporeal support assessment at an experienced centre, after standard therapies have failed.",
+      "fields": [
+        "8.Second-line treatment",
+        "8.Refractory disease",
+        "8.Treatment escalation",
+        "8.Supportive management"
+      ],
+      "sources": [
+        "psSSC",
+        "psFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Ceftriaxone — selected susceptible bacterial infection, dose example",
+      "text": "Third-generation cephalosporin inhibiting bacterial cell-wall formation through penicillin-binding proteins. The linked US ceftriaxone injection label gives 50–75 mg/kg/day for serious nonmeningeal paediatric infections, divided every 12 hours (maximum 2 g/day). Example: if local policy and susceptibility support ceftriaxone for a nonmeningeal infection in a 20 kg child using 75 mg/kg/day, total 1,500 mg/day = 750 mg IV every 12 hours, not 1,500 mg per dose. For bacterial meningitis the same label specifies an initial 100 mg/kg and daily 100 mg/kg (maximum 4 g/day), as one or two doses. The older ICMR 2–59-month workflow uses 100 mg/kg/day empirically in eligible children older than three months; do not merge this with indication-specific label dosing or extrapolate to neonates, hospital-acquired sepsis or other resistance patterns. A prescribing clinician must confirm indication, age, meningitis status, local formulary, organism, renal/hepatic function and duration.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Indications",
+        "9.Pediatric dosage",
+        "9.Loading dose",
+        "9.Maintenance dose",
+        "9.Maximum dose",
+        "9.Route of administration",
+        "9.Frequency"
+      ],
+      "sources": [
+        "psCef",
+        "icmrPed142",
+        "psSSC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Ceftriaxone administration, monitoring and safety",
+      "text": "For the referenced injection formulation, use a compatible diluent and infuse IV over 30 minutes in non-neonates; the label describes usual final concentrations 10–40 mg/mL. Each local vial and preparation must be verified by pharmacy. Do not reconstitute or dilute with calcium-containing solutions (e.g. Ringer's) or infuse simultaneously with IV calcium. In non-neonates sequential use with thorough compatible-fluid line flushing is permitted by the label. Ceftriaxone is contraindicated in specified premature neonates, hyperbilirubinaemic neonates and neonates aged 28 days or younger who require or are expected to require IV calcium. Avoid in known ceftriaxone hypersensitivity; clarify severe beta-lactam allergy and alternatives urgently with the treating team. Monitor clinical/allergic response, renal and hepatic values, CBC, diarrhoea and possible biliary sludge. No routine concentration monitoring for ceftriaxone; significant combined renal and hepatic impairment requires close monitoring and label limits (do not exceed 2 g/day). CNS toxicity can occur, particularly with severe renal impairment; discontinue and obtain specialist care if suspected.",
+      "fields": [
+        "9.IV preparation",
+        "9.Infusion rate",
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Drug interactions",
+        "9.Renal dose adjustment",
+        "9.Hepatic dose adjustment",
+        "9.Monitoring parameters",
+        "9.Toxicity",
+        "9.Discontinuation criteria"
+      ],
+      "sources": [
+        "psCef"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Catecholamines and safe infusion practice",
+      "text": "Epinephrine stimulates alpha and beta adrenergic receptors, increasing cardiac contractility and, depending on dose, vascular tone; norepinephrine primarily increases vascular tone with some beta-1 activity. The Indian 2023 F-IMNCI shock pathway illustrates starting IV epinephrine or norepinephrine at 0.1 microgram/kg/min and titrating under monitored care. Do not confuse micrograms/kg/min with mg/kg or resuscitation bolus dosing. Use a locally standardised compatible concentration, pump, independent weight/concentration/rate check and frequent reassessment of BP, capillary refill, mentation, pulses, rhythm and urine output; observe peripheral access carefully if central access is not yet available. Tachyarrhythmia, excessive vasoconstriction, tissue injury from extravasation and metabolic effects are important risks. Wean carefully after haemodynamic recovery under specialist direction. There is no universal minimum, maximum or single dilution for all children and products. This chapter does not provide stand-alone infusion preparation or extravasation prescriptions.",
+      "fields": [
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Pharmacodynamics",
+        "9.Pediatric dosage",
+        "9.Route of administration",
+        "9.Infusion rate",
+        "9.Adverse effects",
+        "9.Monitoring parameters",
+        "9.Tapering schedule",
+        "9.Toxicity"
+      ],
+      "sources": [
+        "psFIM",
+        "psSSC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Ceftriaxone disposition, resistance and line compatibility",
+      "text": "Ceftriaxone is substantially protein-bound, with renal and biliary elimination, and enters inflamed meninges. In the cited label's paediatric meningitis study, mean elimination half-life was about 4.3–4.6 hours following the studied 50–75 mg/kg IV doses; this is not a universal value in critical illness. Beta-lactamases, changed penicillin-binding proteins and reduced permeability can confer resistance; review susceptibility rather than merely increasing doses. The label warns against mixing ceftriaxone with vancomycin, aminoglycosides or fluconazole in the same admixture: if clinically necessary administer sequentially with compatible flushing and pharmacy verification. This is a physical incompatibility, not a universal contraindication to all concomitant systemic use. In vitro antagonism with chloramphenicol is reported; avoid unsupported combinations. Do not attempt a specific overdose antidote: stop the drug and seek specialist supportive care for serious toxicity.",
+      "fields": [
+        "9.Pharmacokinetics",
+        "9.Half-life",
+        "9.Resistance mechanisms",
+        "9.Drug interactions",
+        "9.Toxicity"
+      ],
+      "sources": [
+        "psCef",
+        "psSSC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Age-specific adjustments and high-risk comorbidities",
+      "text": "Neonates and infants below the studied age ranges need neonatal or young-infant sepsis guidance; signs, antibiotic selection, dosing intervals and calcium/bilirubin precautions differ. Severe acute malnutrition, severe anaemia or dengue requires a distinct disease-specific fluid pathway; do not use typical bolus schedules automatically. In kidney injury, reassess renally cleared antibiotics and nephrotoxic combinations, measure drug concentrations when required (e.g. aminoglycosides or vancomycin per local protocol), and follow urine output, electrolytes and evolving renal function. Liver dysfunction changes metabolism and coagulation; confirm product-specific dose and monitoring, not a blanket percentage reduction. Heart disease or myocardial dysfunction raises overload risk and may necessitate specialist ultrasound and earlier vasoactive support. Neutropenia, transplant or other immune compromise calls for an urgent immune-compromised-host antimicrobial protocol. Pregnancy in an adolescent requires obstetric review and maternal sepsis guidance; this paediatric chapter does not prescribe neonatal, obstetric, adult or geriatric regimens.",
+      "fields": [
+        "10.Neonates",
+        "10.Pediatric patients",
+        "10.Renal impairment",
+        "10.Hepatic impairment",
+        "10.Immunocompromised patients",
+        "10.Cardiovascular disease",
+        "10.Malnutrition",
+        "10.Critically ill patients",
+        "10.Patients with drug allergies"
+      ],
+      "sources": [
+        "psSSC",
+        "psFIM",
+        "psCef",
+        "icmrPed142"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Admission, transfer and intensive care",
+      "text": "Suspected sepsis with acute organ dysfunction requires hospital assessment and monitored management. Escalate to PICU or stabilise and transfer urgently for shock, any need for vasoactives, refractory hypoxaemia or ventilatory support, altered consciousness, seizures, rapidly progressing coagulopathy, oliguria with instability or other progressive organ dysfunction. Do not hold transfer for completion of all investigations. Arrange trained transport, airway/oxygen/IV or IO access as appropriate, antibiotic dose/time, a monitoring plan and direct communication with the receiving team. Document weight, vitals, cognitive state, capillary refill, pulse character, lactate when available, bolus amount and times, cumulative fluid, antimicrobial agents/times and perfusion response. An apparently well-looking child with a low-risk uncomplicated infection may follow a separate outpatient pathway; this is not outpatient treatment of established sepsis.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.Admission criteria",
+        "11.ICU admission criteria",
+        "11.Referral criteria",
+        "11.Ward management",
+        "11.Clinical documentation",
+        "11.Deterioration criteria"
+      ],
+      "sources": [
+        "psSSC",
+        "psFIM",
+        "icmrPed142"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Clinical monitoring and supportive intensive care",
+      "text": "Repeat perfusion and respiratory examination after each bolus or vasoactive change; continuous cardiorespiratory monitoring and frequent BP and neurological observations are appropriate for unstable patients. Interpret lactate trends, urine output, fluid balance, glucose, electrolytes, and organ functions together; conventional bedside goals include restoring alertness, adequate pulses and peripheral perfusion and urine output around at least 1 mL/kg/h in young children where appropriate. Use age- and patient-specific haemodynamic goals (SSC 2026 has insufficient evidence for one universal age-percentile MAP target). Give oxygen for initial hypoxaemia; F-IMNCI uses an initial SpO2 goal above 94%. SSC 2026 conditionally favours a conservative 88–92% target AFTER resuscitation rather than liberal saturation above 94% in the studied setting; this is not a target for initial hypoxic shock, cyanotic heart disease or individual patients requiring other goals. Avoid fluid accumulation, correct glucose and significant electrolyte derangements, individualise ventilation/nutrition/analgesia, and consider specialist fluid removal only when haemodynamically stable.",
+      "fields": [
+        "11.Oxygen therapy",
+        "11.Monitoring frequency",
+        "11.Fluid management",
+        "11.Electrolyte correction",
+        "11.Ward management",
+        "11.Deterioration criteria",
+        "8.Supportive management"
+      ],
+      "sources": [
+        "psSSC",
+        "psFIM",
+        "icmrPed142"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Discharge and handover",
+      "text": "Discharge only when organ dysfunction and perfusion are stable or safely managed, child has no ongoing intravenous resuscitation or unsafe oxygen requirement, feeding/hydration are adequate, caregiver is able to manage the care plan, and the pathogen-specific treatment course or continuation arrangement is clear. ICMR 2019 young-child workflow includes age-normal vital signs, adequate intake, urine output above 1 mL/kg/h and at least 48 hours afebrile as discharge considerations; broader critically ill populations require individual decisions. Reconcile drugs, give dose and duration instructions for indicated remaining treatment rather than routine antibiotics solely because sepsis occurred; document cultures, unresolved investigations, complications and follow-up referrals. Explain urgent return signs in caregiver language.",
+      "fields": [
+        "11.Discharge criteria",
+        "11.Discharge medications",
+        "11.Follow-up instructions",
+        "11.Clinical documentation"
+      ],
+      "sources": [
+        "icmrPed142",
+        "psSSC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Acute organ failure and treatment-related hazards",
+      "text": "Complications include respiratory failure/ARDS, acute kidney injury, encephalopathy and seizures, septic myocardial dysfunction, consumptive coagulopathy/DIC with bleeding or thrombosis, shock-related skin or limb ischaemia, hepatic dysfunction, metabolic abnormalities and multiorgan failure. Escalate monitoring for increasing respiratory work or oxygen need, falling urine output, progressive mental status change, persistent acidosis, bleeding, new mottling or falling platelets; treat the cause and support each failing organ using paediatric critical-care protocols. Excess fluid can worsen ventilation and tissue oedema; catheter-related infection, extravasation, drug toxicity, resistant infections and antibiotic-associated diarrhoea are important potentially iatrogenic problems. Prevent by reassessment, line care, antimicrobial review, organ-adjusted prescribing and early recognition rather than administering fixed additional treatments.",
+      "fields": [
+        "12.Acute complications",
+        "12.Systemic complications",
+        "12.Life-threatening complications",
+        "12.Treatment-related complications",
+        "12.Iatrogenic complications",
+        "12.Early recognition",
+        "12.Prevention",
+        "12.Management"
+      ],
+      "sources": [
+        "psSSC",
+        "psPhoenix",
+        "psCef"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Survival, post-sepsis morbidity and follow-up",
+      "text": "Prognosis depends on underlying disease, age, severity and number of organ failures, infection source, timely appropriate antimicrobials, source control and access to critical care. Refractory shock, worsening organ dysfunction and immunocompromise are concerning; judge response by trends, not one lactate or inflammatory marker. Outcome data from a selected tertiary-care cohort cannot predict every Indian child's mortality. Survivors may develop fatigue, weakness, nutritional decline, mobility limitation, cognitive or behavioural changes, psychosocial difficulties or persistent organ dysfunction. Assess baseline and recovery function, school participation, nutrition and family support; individualise early rehabilitative activities and follow-up with organ-specific investigations, physiotherapy, neurodevelopmental and psychological support as indicated. No universal follow-up interval exists; arrange timing before discharge according to residual organ injury and clinical risk. Return urgently for recurrent fever with lethargy, laboured breathing, poor intake, low urine output, cold/mottled extremities, seizures or new bleeding.",
+      "fields": [
+        "14.Prognosis",
+        "14.Mortality",
+        "14.Morbidity",
+        "14.Poor prognostic factors",
+        "14.Recurrence risk",
+        "14.Rehabilitation",
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "14.Patient education",
+        "14.Return precautions",
+        "12.Long-term sequelae"
+      ],
+      "sources": [
+        "psSSC",
+        "psWHO",
+        "psIndia"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prevention, community recognition and India's care pathways",
+      "text": "Primary prevention includes age-appropriate immunisation under the current Indian National Immunization Schedule, nutrition and breastfeeding support, hand hygiene, safe water and sanitation, safe childbirth and infection prevention in healthcare. Vaccines prevent several invasive infections (e.g. Hib and pneumococcal disease) but there is no universal vaccine against sepsis itself. Secondary prevention includes identifying infection and childhood danger signs early, prompt referral through IMNCI/F-IMNCI-trained services, judicious antimicrobials and infection-specific outbreak control. Tertiary prevention involves minimising further organ injury, rehabilitating survivors and managing residual disability. Chemoprophylaxis or contact management applies only to defined pathogens/exposures (e.g. established meningococcal protocols), not to sepsis as a syndrome. Notify actual notifiable infections and follow local infection-control/public-health rules rather than presuming that all sepsis episodes require a single legal notification pathway.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Tertiary prevention",
+        "14.Vaccination",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "sources": [
+        "psWHO",
+        "psFIM",
+        "psSSC"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "differential",
+      "heading": "Original exam vignette — compensated shock",
+      "text": "A child with suspected bacterial pneumonia is newly drowsy, has cold extremities, weak peripheral pulses, delayed refill and reduced urine output, but BP remains age-appropriate. Which is the best interpretation? A: Normal BP excludes shock. B: Suspected impaired perfusion warrants immediate assessment and sepsis/shock management. C: Delay antibiotics until blood culture turns positive. D: Begin adult qSOFA scoring before any intervention. Answer B. Tachycardia and vasoconstriction may preserve pressure during early shock; do not wait for hypotension, culture confirmation or classification scores. Initial management and fluid decisions must account for setting, hypotension and overload risk. This is an original practice MCQ, not a verified previous-year question.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Common examination traps",
+        "15.Important exceptions",
+        "15.Integrated questions"
+      ],
+      "sources": [
+        "psSSC",
+        "psPhoenix",
+        "icmrPed142"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "pharmacology",
+      "heading": "Original exam vignette — calculation and resource limitation",
+      "text": "A 20 kg child with hypotensive septic shock is undergoing monitored fluid resuscitation. A prescribed 10 mL/kg isotonic aliquot equals 200 mL; reassess before repeating. Independently, if a suitable nonmeningeal infection is treated with a prescribed ceftriaxone dose of 75 mg/kg/DAY divided into two doses, calculate 20 × 75 = 1,500 mg/day, or 750 mg per dose. Exam trap: day versus dose versus minute is fundamental. For a child with suspected sepsis and no hypotension where intensive care is unavailable, the 2026 SSC recommendation is no fluid bolus and appropriate maintenance fluid — not an automatic 40–60 mL/kg. These are original educational calculations, not stand-alone prescriptions.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.High-yield facts",
+        "15.Common examination traps",
+        "15.Important exceptions",
+        "15.Integrated questions"
+      ],
+      "sources": [
+        "psSSC",
+        "psCef"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "differential",
+      "heading": "Flashcards — rapidly revise the clinical distinctions",
+      "text": "Q: Can negative blood culture exclude sepsis? A: No; suspected infection with life-threatening organ dysfunction is the central concept. Q: Which 2024 criteria define paediatric sepsis in the intended population? A: Phoenix score at least two; shock also needs cardiovascular score at least one. Q: Is Phoenix an early screening test? A: No — clinical recognition precedes scoring. Q: Antibiotic timing in suspected shock? A: As soon as possible, ideally within one hour. Q: First step after every fluid aliquot? A: Reassess perfusion and signs of overload. Q: Single drug of choice for all sepsis? A: None; adjust by age, source, resistance and local protocol. Q: Why avoid ceftriaxone in calcium-requiring neonates? A: Risk of calcium-ceftriaxone precipitation. No verified PYQ, proprietary bedside image or image-based examination item is represented here.",
+      "fields": [
+        "15.Flashcards",
+        "15.Rapid revision notes",
+        "15.High-yield facts",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "psSSC",
+        "psPhoenix",
+        "psCef"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Guideline comparison and landmark evidence",
+      "text": "Indian ICMR workflow (2019) primarily addresses children aged 2–59 months; it describes early antibiotics, crystalloid resuscitation and escalation to vasoactives. F-IMNCI (2023) contextualises referral-facility stabilisation, including more cautious aliquots and reassessment. The 2026 SSC update is newer than the 2020 guideline and differentiates ICU-capable and non-ICU settings; many recommendations, including several haemodynamic choices, are conditional or supported by low/very-low-certainty evidence. The FEAST randomised trial (2011) found increased mortality after fluid boluses versus no bolus in the main group of African febrile children with impaired perfusion in resource-limited settings; children with severe hypotension did not have the same no-bolus randomisation, and gastroenteritis and severe malnutrition were excluded. It does not establish that no fluid is appropriate for every child in shock. The Phoenix consensus (2024) updates operational definitions, not the emergency resuscitation algorithm. Avoid obsolete universal SIRS-based classification, indiscriminate fluid loading and rigid empirical antibiotics irrespective of local microbiology.",
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Strength of recommendation",
+        "18.Quality of evidence",
+        "18.Landmark clinical trials",
+        "18.Recent advances",
+        "18.Outdated practices"
+      ],
+      "sources": [
+        "icmrPed142",
+        "psFIM",
+        "psSSC",
+        "psFEAST",
+        "psPhoenix"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Evidence limits and date of review",
+      "text": "Evidence and linked source pages reviewed 20 December 2026. This is a source-reviewed educational synthesis, not clinician sign-off, an independent prescribing reference or a replacement for local PICU antimicrobial policy. No exact nationwide Indian incidence, universal culture sensitivity/specificity, symptom-specific pathognomonic test, complete Phoenix scoring matrix, comprehensive medicine compendium, neonatal dosing regimen, pregnancy/lactation therapy schedule, fixed treatment duration or complete two-way cross-link graph is claimed. These depend on pathogen, age, organ function, care setting and product; use the cited official tables and labels plus the local protocol. No verified PYQs or licensed image set were available, and no invented previous-year attributions have been added.",
+      "fields": [
+        "18.References",
+        "18.Guideline publication date",
+        "18.Last reviewed date",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "psSSC",
+        "psPhoenix",
+        "psCef",
+        "psFIM",
+        "icmrPed142",
+        "psIndia"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "definition",
+      "heading": "Integrated learning and related clinical concepts",
+      "text": "Integrate paediatrics with physiology (oxygen delivery, compensation, vascular resistance), biochemistry (lactate, glucose and acid-base interpretation), microbiology (culture, organism and resistance), pathology (endothelial injury and coagulopathy), pharmacology (beta-lactam pharmacology, infusion safety), medicine (recognition of shock and organ support), surgery (source control), radiology (source imaging and lung/cardiac ultrasound), anaesthesiology/critical care (airway, vascular access, ventilation and vasoactive support) and community medicine (immunisation and early referral). Related topics include neonatal and childhood pneumonia, acute meningitis, dengue and severe malaria, diarrhoeal dehydration, AKI, shock, DIC and critical-care procedures. Use the complete Phoenix criteria and local shock pathways for scoring and management; do not mechanically combine algorithms for distinct causes of shock.",
+      "fields": [
+        "16.Pediatrics",
+        "16.Physiology",
+        "16.Biochemistry",
+        "16.Microbiology",
+        "16.Pathology",
+        "16.Pharmacology",
+        "16.Medicine",
+        "16.Surgery",
+        "16.Radiology",
+        "16.Anesthesiology",
+        "16.PSM",
+        "17.Related diseases",
+        "17.Complications",
+        "17.Emergency conditions",
+        "17.Differential diagnoses",
+        "17.Associated medications",
+        "17.Relevant investigations",
+        "17.Relevant physiology",
+        "17.Relevant procedures",
+        "17.Clinical scoring tools",
+        "17.Management guidelines"
+      ],
+      "sources": [
+        "psSSC",
+        "psPhoenix",
+        "psFIM",
+        "psCef"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

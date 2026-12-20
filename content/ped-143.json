@@ -1,0 +1,864 @@
+{
+  "id": 143,
+  "title": "Severe acute malnutrition in children — classification, stabilization and recovery",
+  "related": [
+    140,
+    141,
+    142,
+    144,
+    501,
+    600,
+    1116,
+    1308,
+    1309,
+    506
+  ],
+  "refs": {
+    "icmrPed143": [
+      "ICMR Standard Treatment Workflow: Severe Acute Malnutrition with complications",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf"
+    ],
+    "samFIM": [
+      "MoHFW F-IMNCI chart booklet (2023), emergency and SAM chapters",
+      "https://www.nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Chart-Booklet-2023.pdf"
+    ],
+    "samModule": [
+      "MoHFW F-IMNCI participant module (2023), SAM management",
+      "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=196"
+    ],
+    "samWHO6to59": [
+      "WHO 2023 wasting and nutritional oedema: recommendations for 6–59 months",
+      "https://www.ncbi.nlm.nih.gov/books/NBK601642/table/fm-ch1.tab2/"
+    ],
+    "samWHOinfants": [
+      "WHO 2023 wasting guidance: infants younger than 6 months",
+      "https://www.ncbi.nlm.nih.gov/books/NBK601642/table/fm-ch1.tab1/"
+    ],
+    "samWHOstanding": [
+      "WHO 2023 wasting guideline: standing treatment recommendations",
+      "https://www.ncbi.nlm.nih.gov/books/NBK601643/"
+    ],
+    "samWHOfull": [
+      "WHO guideline on prevention and management of wasting and nutritional oedema (2023)",
+      "https://www.ncbi.nlm.nih.gov/books/NBK601655/"
+    ],
+    "samNFHS6": [
+      "NFHS-6 India 2023–24 national estimates (fact sheets released 2026)",
+      "https://www.nfhsiips.in/nfhsuser/assets/National%20Family%20Health%20Survey%20%28NFHS-6%29%202023-2024%20Fact%20Sheets.pdf#page=27"
+    ],
+    "samMSD": [
+      "MSD Manual Professional: protein-energy undernutrition",
+      "https://www.msdmanuals.com/professional/nutritional-disorders/undernutrition/protein-energy-undernutrition-peu"
+    ],
+    "samAmoxLabel": [
+      "DailyMed amoxicillin prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=575f97d5-ea44-481f-977d-7a28300b2a5f"
+    ],
+    "samAmpLabel": [
+      "DailyMed ampicillin prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=78988f6a-a73b-4d3b-9a76-d61a748c3c16"
+    ],
+    "samGentLabel": [
+      "DailyMed gentamicin injection prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=977180b3-a222-4282-d485-4a3217674305&type=display"
+    ],
+    "samCMAM": [
+      "Government of India: national community malnutrition management protocol launch (11 October 2023)",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1966556&lang=2&reg=48"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and age-specific classification",
+      "text": "Severe acute malnutrition (SAM) in children aged 6–59 months comprises severe wasting and/or nutritional oedema. Diagnose with EITHER weight-for-height/length z score (WHZ/WLZ) below −3 SD, mid-upper arm circumference (MUAC) below 115 mm, OR bilateral pitting oedema due to nutritional disease. These are independent criteria: a relatively preserved weight or MUAC does not exclude oedematous disease. Moderate wasting means WHZ/WLZ ≥−3 but below −2 and/or MUAC 115–124 mm without oedema. Stunting (low height for age) describes impaired linear growth; underweight (low weight for age) reflects mixed acute/chronic deficits. Neither alone defines SAM in this age band. Distinguish marasmus (severe wasting without oedema), kwashiorkor (nutritional oedema, often skin/hair changes), and combined wasting and oedema. Do not apply these thresholds unchanged to young infants, older children or adults.",
+      "fields": [
+        "1.Definition",
+        "1.Synonyms",
+        "1.Classification",
+        "1.Disease staging",
+        "1.Associated conditions"
+      ],
+      "sources": [
+        "samWHO6to59",
+        "samWHOinfants",
+        "samFIM",
+        "samMSD"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Causes, Indian burden and associated conditions",
+      "text": "Assess inadequate age-appropriate nutritious feeding, food insecurity, early cessation of breastfeeding, repeated diarrhoeal or respiratory infection, unsafe water, low birth weight, caregiver illness, neglect or impaired access to health care. Secondary causes include chronic infection (TB/HIV where epidemiologically relevant), malabsorption, congenital heart disease, neurological disability or swallowing dysfunction. Energy deficits, illness and reduced intake may reinforce one another. NFHS-6 (survey 2023–24, fact sheets released 2026) estimates wasting in 19.0% and severe wasting by WHZ in 5.2% of Indian children under five; NFHS-5 estimates were 19.3% and 7.7% respectively. Survey severe wasting is an anthropometric indicator, not the entire clinical SAM caseload including oedema. Poverty and feeding barriers are risk factors, never proof of neglect. Untreated severe disease can progress to infection, metabolic instability, organ dysfunction and death.",
+      "fields": [
+        "1.Etiology",
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "1.Demographics",
+        "1.Risk factors",
+        "1.Predisposing factors",
+        "1.Natural history",
+        "1.Associated conditions"
+      ],
+      "sources": [
+        "samNFHS6",
+        "samWHOfull",
+        "samMSD",
+        "samFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Metabolic adaptation and loss of physiological reserve",
+      "text": "When nutrient intake or absorption fails to meet requirements, glycogen, adipose and subsequently skeletal muscle reserves become depleted. Reduced substrate availability, glycogen stores and ability to generate heat contribute to hypoglycaemia and hypothermia. Reduced muscle mass, cardiac reserve and altered renal handling increase vulnerability to fluid and sodium overload during treatment. Total-body potassium and magnesium depletion may exist despite apparently acceptable serum values; intracellular and extracellular distribution and ongoing losses matter. Rapid nutritional escalation in a metabolically unstable child may precipitate electrolyte shifts and circulatory stress. Stabilization precedes aggressive catch-up growth; the initial therapeutic feed has a different composition from that used in rehabilitation.",
+      "fields": [
+        "2.Normal physiology",
+        "2.Biochemistry",
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms",
+        "2.Mechanism of complications",
+        "2.Mechanism of treatment"
+      ],
+      "sources": [
+        "samMSD",
+        "samFIM",
+        "samModule"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Tissue, immune and gut changes in wasting and nutritional oedema",
+      "text": "Fat and muscle depletion can be profound in marasmus. Nutritional oedema is multifactorial; reduced albumin, altered fluid distribution, inflammatory and metabolic factors contribute. Kwashiorkor may have fatty liver, dermatosis and depigmented or sparse hair; it is not explained reliably by isolated dietary protein deficiency. Oedema can conceal loss of tissue weight. Altered intestinal mucosal function and impaired host defence increase infection risk and may worsen malabsorption; infection further reduces intake and increases catabolism. Clinically significant infection may be present without fever or a vigorous inflammatory response. No routine tissue biopsy or genetic test is used to diagnose dietary wasting; consider directed evaluation of suspected underlying disease.",
+      "fields": [
+        "2.Gross pathology",
+        "2.Pathophysiology",
+        "2.Immunology",
+        "2.Mechanism of symptoms",
+        "2.Mechanism of complications"
+      ],
+      "sources": [
+        "samMSD",
+        "samWHO6to59",
+        "samFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Recognise the phenotypes at the bedside",
+      "text": "Marasmus: marked loss of subcutaneous fat, visible ribs, thin limbs and buttocks, reduced weight for height; a child can appear hungry or apathetic. Kwashiorkor: symmetrical bilateral pitting pedal oedema that may extend to legs, arms and face; associated skin peeling, pigment changes, sparse/light-coloured hair, hepatomegaly or lethargy may occur. Combined disease has wasting despite oedema. Children may present instead with poor growth, weakness, poor feeding, persistent diarrhoea, pneumonia or recurrent infection. Nutritional oedema is a bedside diagnostic criterion after alternative causes are considered; hair or skin changes alone are neither necessary nor diagnostic. Do not wait for the classical picture in a thin child with a low MUAC.",
+      "fields": [
+        "3.Chief complaints",
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Symptoms",
+        "3.Signs",
+        "3.Systemic manifestations",
+        "3.Early manifestations",
+        "3.Late manifestations"
+      ],
+      "sources": [
+        "samFIM",
+        "samWHO6to59",
+        "samMSD"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Danger signs and deceptively subtle complications",
+      "text": "Immediate hospital evaluation: inability to drink or breastfeed, vomiting everything, convulsions, lethargy/unconsciousness, respiratory distress, shock, hypothermia, hypoglycaemia, severe anaemia, serious infection or marked dehydration. Generalized oedema and failure of a supervised appetite test also warrant inpatient care in 6–59 months. Fever and tachycardia may not be prominent despite severe infection, and sunken eyes or delayed skin recoil may reflect wasting rather than fluid deficit. An apparently quiet child may be seriously ill; evaluate activity, temperature, blood glucose, perfusion and respiratory effort rather than relying on fever alone.",
+      "fields": [
+        "3.Red flags",
+        "3.Atypical presentation",
+        "3.Disease progression",
+        "3.Late manifestations"
+      ],
+      "sources": [
+        "samFIM",
+        "samModule",
+        "samWHO6to59"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "History: establish trajectory and feeding barriers",
+      "text": "Ask about weight change, growth chart, oedema onset, current appetite, breastfeeding technique, meal frequency and nutrient variety, complementary feeding, vomiting/diarrhoea, urine output, cough, fever, TB exposure, recurrent infection and recent medicines. Review prematurity and birth weight, developmental milestones, chronic disability, dysphagia/choking, congenital illness, allergies and immunization. Explore caregiver access to food, sanitation and ability to return for monitoring without blame. Ask whether swelling preceded wasting, whether urine is frothy or scanty, and if there is jaundice, abdominal swelling or dyspnoea; these findings can redirect the diagnosis towards kidney, hepatic or cardiac disease. Review prior SAM treatment, relapses and any antibiotic, supplement or therapeutic food already taken.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "4.Personal history",
+        "4.Drug history",
+        "4.Travel and exposure history",
+        "4.Family history",
+        "4.Clinical assessment"
+      ],
+      "sources": [
+        "samWHO6to59",
+        "samWHOinfants",
+        "samFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Examination: standardized measurements and oedema grading",
+      "text": "Measure accurate weight, recumbent length in young children unable to stand for height, standing height when appropriate, and MUAC at the midpoint of the upper arm with a non-stretch tape applied without compressing soft tissue. Confirm bilateral pitting oedema by pressing both foot dorsa for about 3 seconds and observing a persistent indentation; unilateral oedema is not the nutritional criterion. + is bilateral feet/ankle oedema, ++ extends proximally (legs and/or hands/forearms), +++ generalized including face. Record grade and repeat as oedema resolves; weight may initially fall because fluid is lost. Evaluate airway, respiratory rate/work, saturation, capillary refill, pulse, temperature, consciousness, pallor, hydration history, skin and oral lesions, liver, heart and lungs. Inspect feeding directly and use supervised age-appropriate appetite testing only once emergency signs are excluded.",
+      "fields": [
+        "4.General physical examination",
+        "4.Vital signs",
+        "4.Systemic examination",
+        "4.Special clinical tests",
+        "4.Positive findings",
+        "4.Clinical assessment"
+      ],
+      "sources": [
+        "samFIM",
+        "samWHO6to59",
+        "samModule"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Diagnostic algorithm: anthropometry first, then complication assessment",
+      "text": "For a child 6–59 months: (1) evaluate danger signs/acute illness before measurements; (2) use WHO growth standards for WHZ/WLZ and properly measured MUAC; (3) examine for bilateral pitting oedema attributable to nutritional disease; (4) any SAM criterion prompts full medical assessment; (5) assess appetite and feasibility of supervised care to determine admission versus outpatient treatment. MUAC is practical for community screening and can detect different children from WHZ; use either valid positive criterion rather than requiring concordance. Oedema changes weight-based indices. Repeat doubtful measurements and validate age, length/height technique, scale calibration and plotting. There is no biochemical gold standard for SAM diagnosis; population definitions and mortality-predictive test performance are not interchangeable.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria",
+        "5.Screening test",
+        "5.Initial investigation",
+        "5.Investigations to avoid",
+        "5.Sensitivity and specificity",
+        "5.False-positive results",
+        "5.False-negative results"
+      ],
+      "sources": [
+        "samWHO6to59",
+        "samFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Investigations in complicated SAM",
+      "text": "Prompt bedside glucose and temperature in an unwell child; assess oxygenation and perfusion. Target CBC/haemoglobin for anaemia and infection; serum glucose, sodium, potassium, magnesium, phosphate and renal function when available in severe illness, rehydration or nutritional escalation. Consider liver function, albumin, urinalysis/protein and other studies when oedema has alternative explanations. Blood culture if suspected sepsis and feasible without delaying therapy; malaria testing, HIV/TB evaluation, stool studies or chest radiograph according to clinical features and local epidemiology. ECG for suspected arrhythmia, clinically important electrolyte disturbance or cardiac compromise rather than every child. Normal inflammatory markers or absence of leukocytosis cannot rule out infection in SAM. Low albumin is neither necessary nor sufficient for nutritional oedema. Repeat relevant metabolic and clinical measurements as treatment progresses; do not delay acute stabilization for a routine panel.",
+      "fields": [
+        "5.Point-of-care testing",
+        "5.Laboratory investigations",
+        "5.Laboratory interpretation",
+        "5.Microbiological investigations",
+        "5.Imaging",
+        "5.ECG findings",
+        "5.Monitoring investigations",
+        "5.Biomarkers"
+      ],
+      "sources": [
+        "samFIM",
+        "samModule",
+        "samMSD"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Differential diagnosis and redirection clues",
+      "text": "Simple chronic stunting or constitutional thinness lacks an acute deterioration pattern but may coexist with severe wasting. Nephrotic syndrome: oedema with significant proteinuria; nephritic disease: haematuria, hypertension or impaired renal function. Cardiac failure: tachypnoea, hepatomegaly and circulatory findings, sometimes congenital heart disease. Liver disease/protein-losing enteropathy: ascites, jaundice or other supporting findings; test selectively. Chronic diarrhoea, coeliac disease, TB/HIV, neurological feeding disorder and congenital disease can cause secondary wasting; nutritional rehabilitation and investigation of the driver proceed together. Shock, severe sepsis and hypoglycaemia may be complications rather than alternative diagnoses. A child with bilateral oedema may meet the clinical criterion only after nutritional origin has been assessed; don't reflexively give diuretics.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Mimicking conditions",
+        "6.Clinical differentiation",
+        "6.Laboratory differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "samMSD",
+        "samFIM",
+        "samWHO6to59"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Severity pathway and limitations",
+      "text": "In WHO 2023 guidance for ages 6–59 months, any IMCI danger sign, acute serious medical complication, +++ oedema or failed appetite test indicates inpatient assessment/treatment. Clinically well children with appetite, no severe oedema and no other acute admission indication may be considered for supervised outpatient care after skilled assessment. Prior relapse/failure to improve, chronic conditions and psychosocial barriers mandate deeper investigation and may change the care setting. Do not use a single anthropometric score, a formula for percentage of expected weight or percentage weight gain alone to decide emergency severity or discharge. Appetite testing assesses feeding readiness; it is not diagnostic in isolation.",
+      "fields": [
+        "7.Risk stratification",
+        "7.Grading systems",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "sources": [
+        "samWHO6to59",
+        "samFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Management algorithm — stabilization then rehabilitation",
+      "text": "In complicated SAM, use a pediatric inpatient team/Nutrition Rehabilitation Centre (NRC) with emergency capability. During stabilization, treat/prevent hypoglycaemia and hypothermia; assess and cautiously manage dehydration; correct electrolyte deficits; recognize and treat infection; supply indicated micronutrients without premature iron loading; give frequent supervised stabilization feeds. After appetite and clinical/metabolic stability return and oedema improves, transition gradually to rehabilitation feeds for catch-up growth. Provide supportive caregiving, play and developmental stimulation throughout, and prepare for return to ongoing community nutritional care. Clinically stable 6–59-month-old children with uncomplicated SAM may receive approved outpatient therapeutic nutrition with medical and community supervision. This is an age-specific pediatric treatment pathway, not a home feeding recipe or a diet for healthy children. Reassess deterioration, non-response or inability to access feeds rather than intensifying intake blindly.",
+      "fields": [
+        "8.Goals of treatment",
+        "8.Management algorithm",
+        "8.Initial stabilization",
+        "8.Definitive management",
+        "8.First-line treatment",
+        "8.Supportive management",
+        "8.Non-pharmacological treatment",
+        "8.Treatment escalation",
+        "8.Treatment endpoints"
+      ],
+      "sources": [
+        "samFIM",
+        "samModule",
+        "samWHO6to59",
+        "samWHOstanding"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Initial stabilization: prescribed therapeutic feeds in a facility",
+      "text": "F-75 provides 75 kcal per 100 mL; its lower initial energy/protein and solute burden suits metabolic stabilization. The 2023 F-IMNCI chart starts prescribed inpatient feeding at about 130 mL/kg/day (97.5 kcal/kg/day), with a lower 100 mL/kg/day (75 kcal/kg/day) schedule in gross oedema. Give small measured feeds commonly every 2 hours initially including overnight; individualize under facility monitoring for feed tolerance, fluids, output and oedema. Continue breastfeeding. A trained team may provide nasogastric feeding if oral intake is inadequate and the airway can be safely managed. Avoid an immediate high-energy/high-protein catch-up regimen or routine IV maintenance infusions in metabolically unstable SAM. Use approved complete therapeutic products and facility protocols, not improvised dilutions, supplements or unsupervised feeding schedules.",
+      "fields": [
+        "8.Initial stabilization",
+        "8.First-line treatment",
+        "8.Supportive management",
+        "8.Non-pharmacological treatment",
+        "8.Treatment endpoints"
+      ],
+      "sources": [
+        "samFIM",
+        "samModule",
+        "samWHOstanding"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Transition, catch-up growth and supervised outpatient therapy",
+      "text": "When appetite returns, acute illness is controlled and oedema is resolving, transition gradually from F-75 to a rehabilitation feed such as F-100 (100 kcal/100 mL) or approved ready-to-use therapeutic food (RUTF) where indicated. WHO's standing transition approach to RUTF uses a gradual 2–3 day change as tolerated. WHO 2023 recommends prescribed RUTF for outpatient SAM at ages 6–59 months, with a conditional low-certainty regimen supplying 150–185 kcal/kg/day until recovery, or that range until no longer severely wasted and oedema resolves followed by 100–130 kcal/kg/day until recovery. India's local community programme and available therapeutic products may differ; use the locally approved schedule, not a substitute household formula. Provide feeding support, monitor progress, check access and tolerance. Assess infection, underlying disease, adherence barriers and actual consumed volume when weight/MUAC fail to improve; oedema loss alone does not indicate treatment failure.",
+      "fields": [
+        "8.Definitive management",
+        "8.Treatment de-escalation",
+        "8.Non-pharmacological treatment",
+        "8.Treatment endpoints",
+        "8.Treatment failure",
+        "8.Refractory disease",
+        "8.Recurrent disease"
+      ],
+      "sources": [
+        "samFIM",
+        "samWHOstanding",
+        "samWHO6to59",
+        "samCMAM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Empiric antibacterial therapy: setting determines the regimen",
+      "text": "Occult infection is common in complicated SAM. Under the Indian 2023 F-IMNCI protocol for SAM with medical complications (excluding separate shock, meningitis and dysentery algorithms), ampicillin 50 mg/kg/dose IV/IM every 6 hours plus gentamicin 7.5 mg/kg/dose IV/IM once daily for 7 days is the cited initial regimen. Verify measured dosing weight, allergy, renal status, urine output, serum level capability and local antibiogram; adjust/narrow treatment if cultures and course permit. The F-IMNCI admitted uncomplicated good-appetite pathway gives oral amoxicillin 15 mg/kg/dose three times daily for 5 days. WHO standing outpatient guidance conditionally supports an oral antibiotic such as amoxicillin for uncomplicated severe wasting/oedema; do not extrapolate the admitted regimen to every programme or every age. Uncomplicated moderate wasting alone is not an indication for antibiotics. Clinically unstable, septic, meningitic or dysenteric children require their own urgent pediatric protocols; neonatal dosing differs.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Indications",
+        "9.Pediatric dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Duration of treatment",
+        "9.Alternative drugs"
+      ],
+      "sources": [
+        "samFIM",
+        "samModule",
+        "samWHOstanding",
+        "samAmpLabel",
+        "samAmoxLabel",
+        "samGentLabel"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Beta-lactams: mechanism, cautions and antimicrobial stewardship",
+      "text": "Ampicillin and amoxicillin are aminopenicillins; they inhibit bacterial penicillin-binding proteins and cell-wall cross-linking, giving time-dependent bactericidal action against susceptible bacteria. Amoxicillin can be given orally; ampicillin in severe infection is parenteral. Both are cleared substantially via the kidneys; renal dysfunction may require altered dose/interval according to pediatric pharmacy policy rather than automatic application of adult schedules. Avoid with serious immediate beta-lactam hypersensitivity; recognize anaphylaxis, rash, diarrhoea and severe antibiotic-associated diarrhoea. Check concomitant drugs (probenecid can raise beta-lactam exposure; allopurinol can increase amoxicillin rash). Verify culture susceptibility because resistance is variable. Reassess clinical response and adjust regimens with medical review; absence of fever is not sufficient reason to stop appropriate treatment.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Pharmacodynamics",
+        "9.Pharmacokinetics",
+        "9.Renal dose adjustment",
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Drug interactions",
+        "9.Resistance mechanisms",
+        "9.Discontinuation criteria"
+      ],
+      "sources": [
+        "samAmpLabel",
+        "samAmoxLabel",
+        "samFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Gentamicin: therapeutic monitoring and safety",
+      "text": "Gentamicin is an aminoglycoside with concentration-dependent killing through bacterial 30S ribosomal binding; its renal elimination means dehydration, oliguria and kidney injury increase accumulation risk. The cited Indian SAM dose is a protocol-specific once-daily schedule rather than the divided schedule in some product labels. Use local age-appropriate monitoring protocols and serum concentrations when indicated; when using the shock protocol check that urine output has returned before a subsequent dose. Track creatinine/urine output and hearing/vestibular concerns; nephrotoxicity and irreversible ototoxicity are principal hazards. Review coadministered nephrotoxic/ototoxic agents (including vancomycin and loop diuretics); avoid aminoglycosides in serious hypersensitivity and use caution in neuromuscular disorders. Do not copy adult creatinine-based dose tables into a severely wasted child; obtain pharmacy consultation for individualized interval/dose, preparation and infusion rates rather than universal limits. There is no routine specific antidote that reverses established ototoxicity.",
+      "fields": [
+        "9.Generic name",
+        "9.Mechanism of action",
+        "9.Pharmacodynamics",
+        "9.Pharmacokinetics",
+        "9.Renal dose adjustment",
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Drug interactions",
+        "9.Monitoring parameters",
+        "9.Therapeutic drug monitoring",
+        "9.Toxicity",
+        "9.Antidote",
+        "9.Withholding criteria"
+      ],
+      "sources": [
+        "samGentLabel",
+        "samFIM",
+        "samModule"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Micronutrients and stage-specific iron precautions",
+      "text": "Therapeutic feeds are designed to correct deficits including potassium, magnesium and vitamins, with supplemental prescribing determined by product composition and laboratory findings. Do not give routine iron in initial stabilization or transition. Indian F-IMNCI introduces elemental iron 3 mg/kg/day in two divided doses after two days on F-100 in rehabilitation; check actual elemental amount rather than salt weight, and avoid duplicate supplementation with iron-containing RUTF. WHO recommends daily vitamin A supply at approximately 5000 IU from appropriately fortified therapeutic feeds or daily micronutrients; routine high-dose vitamin A is not additionally indicated when WHO-specification fortified therapeutic feeds or other daily vitamin A already provide it. Clinical vitamin A deficiency or measles may require separate indication-specific treatment. Monitor feeding tolerance and anaemia; keep medicines inaccessible to children because iron overdose is dangerous. Individualize supplements in renal/hepatic disease; concentrated electrolyte and vitamin replacement requires formal pediatric protocols.",
+      "fields": [
+        "9.Generic name",
+        "9.Indications",
+        "9.Pediatric dosage",
+        "9.Frequency",
+        "9.Adverse effects",
+        "9.Monitoring parameters",
+        "9.Toxicity",
+        "9.Withholding criteria",
+        "9.Patient counselling"
+      ],
+      "sources": [
+        "samFIM",
+        "samModule",
+        "samWHOstanding"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Infants under 6 months and breastfeeding dyads",
+      "text": "Use the separate WHO 2023 pathway for infants at risk of poor growth and development. Recent weight loss, nutritional oedema, danger signs or severe acute illness require urgent inpatient evaluation. WAZ <−2, WLZ <−3, MUAC <110 mm (only in infants aged 6 weeks to under 6 months) or failure to gain weight over two consecutive measurements prompts in-depth assessment. Assess maternal health, milk supply, positioning, attachment, effective suckling and swallowing, illness and psychosocial circumstances. Prioritize skilled breastfeeding support; supplement only when indicated with age-specific therapeutic protocols under infant-care teams, not routine older-child RUTF. Consider neonatal referral, hypoglycaemia, infection, prematurity, congenital illness or metabolic disorder. A mother needing medical/nutritional care should receive separate assessment and support.",
+      "fields": [
+        "10.Neonates",
+        "10.Pediatric patients",
+        "10.Lactation",
+        "10.Malnutrition"
+      ],
+      "sources": [
+        "samWHOinfants",
+        "samWHOfull"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Comorbidities and altered drug/feeding tolerance",
+      "text": "Children with HIV require SAM treatment and HIV testing/treatment according to guidelines; WHO advises initiating standard antiretroviral therapy promptly after metabolic complications and sepsis stabilize, with close monitoring during the first 6–8 weeks. Investigate TB when exposure, symptoms or poor nutritional recovery suggest it. Renal impairment calls for careful electrolyte, fluid and nephrotoxic drug review; creatinine can underestimate impairment with muscle depletion. Congenital heart or hepatic disease and non-nutritional oedema require specialist diagnosis and tailored intake/fluids. Neurological or swallowing difficulty warrants feeding assessment and aspiration precautions. Severely ill children and those with possible drug allergy need individualized antimicrobial and metabolic management. Adult, geriatric and obstetric malnutrition have separate protocols; the 6–59-month criteria and therapeutic-feed doses are not general-purpose recommendations.",
+      "fields": [
+        "10.Pediatric patients",
+        "10.Renal impairment",
+        "10.Hepatic impairment",
+        "10.Immunocompromised patients",
+        "10.Cardiovascular disease",
+        "10.Patients with drug allergies",
+        "10.Critically ill patients"
+      ],
+      "sources": [
+        "samWHOstanding",
+        "samWHO6to59",
+        "samModule",
+        "samFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Emergency recognition: hypoglycaemia and hypothermia",
+      "text": "Start ABCDE, call pediatric emergency support, check glucose/temperature and oxygenation. SAM hypoglycaemia in F-IMNCI is glucose <54 mg/dL (3 mmol/L); assume risk and treat promptly when suspected in a sick child. If lethargic/unconscious or convulsing, supervised facility regimen is 10% dextrose 5 mL/kg IV (0.5 g/kg), glucose reassessment at 30 minutes and regular therapeutic feeds as soon as safe. Alert children can receive initial therapeutic feed or protocol-prescribed oral glucose followed promptly by feeding; avoid forcing oral liquids when airway protection is impaired. In the Indian F-IMNCI axillary hypothermia pathway (<35°C), warm with skin-to-skin/blankets as appropriate, check glucose, treat possible infection, recheck temperature every two hours until above 36.5°C and avoid direct heat burns. Treat associated hypoxia, infection and other instability in parallel; prevention includes uninterrupted day/night stabilization feeding and warmth.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.ABCDE assessment",
+        "11.Immediate interventions",
+        "11.Emergency medications",
+        "11.Oxygen therapy",
+        "11.Monitoring frequency",
+        "11.Deterioration criteria"
+      ],
+      "sources": [
+        "samModule",
+        "samFIM",
+        "icmrPed143"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Dehydration and shock: SAM is not routine Plan C",
+      "text": "Assess diarrhoeal losses, prior intake, output and circulation carefully; baseline sunken eyes or slow skin recoil can mislead and oedema does not exclude hypovolaemia. For dehydration without shock in severe wasting/oedema ages 6–59 months, WHO 2023 conditionally prefers ReSoMal, with low-osmolarity ORS acceptable if unavailable; suspected cholera/profuse watery diarrhoea needs standard low-osmolarity ORS rather than low-sodium ReSoMal. Oral/NG replacement under skilled frequent reassessment is preferred when clinically appropriate. F-IMNCI uses its facility-specific oral rehydration formulation and monitoring. Never improvise dilution or potassium addition at home. Avoid standard rapid Plan C or routine IV maintenance in SAM without a clear indication. Recognize shock (cold extremities, persistently delayed capillary refill and weak fast pulse; often altered mental status) and distinguish fluid losses from possible septic or cardiogenic shock. Give emergency oxygen if needed and urgent protocol-based treatment in an equipped facility.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.Fluid management",
+        "11.Resuscitation",
+        "11.Electrolyte correction",
+        "11.Deterioration criteria"
+      ],
+      "sources": [
+        "samFIM",
+        "samModule",
+        "samWHO6to59",
+        "samWHOstanding"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Shock and inpatient escalation — monitored emergency care only",
+      "text": "In the 2023 Indian F-IMNCI SAM shock pathway, after ABC support and glucose correction as specified, the protocol lists 15 mL/kg IV over one hour using half-normal saline with 5% glucose or Ringer lactate with 5% glucose, with reassessment of pulse/respiration every 10 minutes; stop fluid if respiratory rate rises by 5/min or pulse rises by 15/min. This is not a routine bolus or home instruction. Subsequent fluid depends on response and cause; a further carefully monitored infusion is only used under the specific pathway where indicated, while non-response raises concern for septic shock and requires urgent clinician-directed alternate management. Persistent shock, worsening respiratory distress, oxygenation/airway compromise, altered consciousness, uncontrolled hypoglycaemia or serious electrolyte disturbance require ICU/tertiary escalation. Avoid repeated empiric boluses or usual pediatric shock volumes without SAM-specific judgment; involve a senior treating team as early as possible.",
+      "fields": [
+        "11.Resuscitation",
+        "11.Fluid management",
+        "11.ICU admission criteria",
+        "11.Referral criteria",
+        "11.Deterioration criteria",
+        "11.Monitoring frequency"
+      ],
+      "sources": [
+        "samFIM",
+        "samModule"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Ward observations, transfer and handover",
+      "text": "Chart temperature, glucose as indicated, consciousness, breathing, perfusion, prescribed/received feeds, vomiting/stool/urine, oedema grade and daily weights during inpatient rehabilitation; increase observation frequency during instability or active rehydration. Look for increasing respiratory rate, hepatomegaly or new crackles suggesting overload. WHO 2023 inpatient-to-outpatient transfer requires no danger signs for 24–48 hours, resolution of complications needing inpatient care, no ongoing weight loss when non-oedematous, resolving oedema no longer +++, restored appetite and reliable linkage with outpatient care. This transfer is distinct from discharge after recovery; don't automatically wait for WHZ/MUAC recovery in a hospitalized but stabilized child. Give the caregiver prescribed therapeutic feeds/medicines, the written follow-up plan, transport/referral instructions, feeding technique advice and explicit warning signs.",
+      "fields": [
+        "11.Ward management",
+        "11.Monitoring frequency",
+        "11.Deterioration criteria",
+        "11.Admission criteria",
+        "11.Discharge criteria",
+        "11.Discharge medications",
+        "11.Clinical documentation",
+        "11.Follow-up instructions"
+      ],
+      "sources": [
+        "samWHO6to59",
+        "samFIM",
+        "samModule"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Acute life-threatening and chronic complications",
+      "text": "Acute hazards: hypoglycaemia and hypothermia from metabolic depletion; severe infection/sepsis with masked inflammatory signs; dehydration or shock; electrolyte disturbance and arrhythmia; marked anaemia; respiratory or cardiac compromise. During treatment watch for fluid overload, aspiration, electrolyte shifts from refeeding, antibiotic nephrotoxicity/ototoxicity and vitamin or iron toxicity from duplicate supplementation. Clinical recognition depends on repeated observation, not a single normal laboratory result. Persistent poor intake, diarrhoea or unchanged anthropometry may signal untreated infection, inadequate delivery, unsuitable feeding, malabsorption or social barriers. Beyond acute recovery, recurrent wasting, impaired linear growth, developmental delay and reduced functional reserve warrant long-term follow-up. Early treatment, correct staged feeding and infection management reduce preventable deterioration.",
+      "fields": [
+        "12.Acute complications",
+        "12.Chronic complications",
+        "12.Systemic complications",
+        "12.Life-threatening complications",
+        "12.Treatment-related complications",
+        "12.Iatrogenic complications",
+        "12.Early recognition",
+        "12.Prevention",
+        "12.Management",
+        "12.Long-term sequelae"
+      ],
+      "sources": [
+        "samMSD",
+        "samFIM",
+        "samModule",
+        "samWHO6to59"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Iatrogenic harm: distinguish refeeding from recovery",
+      "text": "Rapid feed escalation in a metabolically depleted child can increase insulin-mediated cellular uptake of phosphate, potassium and magnesium; disturbances can cause weakness, arrhythmia, respiratory muscle dysfunction and cardiac failure. Severe new oedema or respiratory symptoms during fluid/nutritional therapy warrant urgent assessment for overload rather than simply adding a diuretic. Initial weight falling as oedema resolves can be expected; weight increasing rapidly with worsening oedema is not catch-up growth. Assess net fluid, feeding stage, examination, glucose and electrolyte measurements where available; consult the pediatric team about slowing inappropriate escalation and correcting abnormalities according to monitored protocols. Do not prescribe universal electrolyte doses for all children, especially in oliguria.",
+      "fields": [
+        "12.Mechanism of complications",
+        "12.Treatment-related complications",
+        "12.Iatrogenic complications",
+        "12.Early recognition",
+        "12.Management"
+      ],
+      "sources": [
+        "samMSD",
+        "samFIM",
+        "samModule"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Prognosis, monitoring and recovery criteria",
+      "text": "Outcome depends on severity, early recognition, infection, oedema grade, underlying pathology and continuity of therapeutic feeding. Shock, hypoglycaemia, hypothermia, severe anaemia, HIV/TB or other major comorbidity and absent appetite raise concern. No single case-fatality estimate applies across untreated community cases, admitted complicated cases and supervised programmes. Follow growth parameters and clinical recovery rather than percentage weight gain alone. The WHO 2023 conditional (very-low-certainty) outpatient exit criterion for children 6–59 months is BOTH WHZ/WLZ ≥−2 and MUAC ≥125 mm on at least two consecutive visits, with absent nutritional oedema for at least two consecutive visits. Adopted Indian/state programme exit protocols may differ; the inpatient transfer steps are separate. Monitor weight/length/MUAC longitudinally, feeding and developmental progress after nutritional recovery; arrange an explicit visit schedule with the responsible programme before transfer. Non-recovery or relapse warrants a medical, dietary and psychosocial reassessment.",
+      "fields": [
+        "14.Prognosis",
+        "14.Morbidity",
+        "14.Poor prognostic factors",
+        "14.Good prognostic factors",
+        "14.Monitoring targets",
+        "14.Follow-up schedule",
+        "14.Recurrence risk"
+      ],
+      "sources": [
+        "samWHO6to59",
+        "samWHOfull",
+        "samFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Counselling and rehabilitation after stable transfer",
+      "text": "Maintain breastfeeding while introducing diverse, age-appropriate complementary food from 6 months, with safe food handling and responsive feeding. Show the caregiver how to deliver the prescribed therapeutic product, record actual intake, maintain a safe supply and avoid sharing or substituting the dose; assess feasibility respectfully. Reinforce timely follow-up with the facility, Anganwadi and growth monitoring service. Encourage responsive play and developmental stimulation; refer for rehabilitation and speech/swallow or developmental services when indicated. Urgent reassessment is required for new or increasing oedema, inability to feed, repeated vomiting, diarrhoea with poor intake/urine, respiratory difficulty, fever or unusually low temperature, convulsion or unusual drowsiness. The caregiver should not wait for the next scheduled visit when danger signs arise.",
+      "fields": [
+        "14.Rehabilitation",
+        "14.Patient education",
+        "14.Return precautions",
+        "14.Follow-up schedule",
+        "14.Tertiary prevention"
+      ],
+      "sources": [
+        "samFIM",
+        "samWHO6to59",
+        "samWHOfull",
+        "samCMAM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "management",
+      "heading": "Prevention and the Indian community–facility interface",
+      "text": "Primary prevention: maternal nutrition and antenatal care, breastfeeding support, nutritious appropriate complementary feeding, safe water/sanitation, immunization review and prompt illness treatment. Secondary prevention: regular growth monitoring with accurate MUAC and oedema checks plus prompt assessment of faltering growth or feeding difficulty. Tertiary prevention: structured recovery and post-exit surveillance to detect relapse and developmental difficulties. The Ministry of Women and Child Development and MoHFW launched a joint standardized malnutrition-management protocol in October 2023 under the Anganwadi/medical ecosystem; Mission Saksham Anganwadi and Poshan 2.0 links growth monitoring, nutrition services and clinical evaluation, with community management when complications are absent and NRC/hospital management when needed. Document referral and follow-up rather than merely issuing a nutrition recommendation. Apply state/local protocols for feeding products, service access and monitoring, and avoid reporting clinical survey statistics as individual treatment outcomes.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Tertiary prevention",
+        "14.Vaccination",
+        "14.Screening recommendations",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "sources": [
+        "samCMAM",
+        "samWHOfull",
+        "samFIM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "references",
+      "heading": "NEET PG rapid review — decisive distinctions",
+      "text": "At 6–59 months remember OR, not AND, for initial SAM diagnosis: WHZ/WLZ <−3 OR MUAC <115 mm OR bilateral nutritional pitting oedema. MAM has no nutritional oedema. Kwashiorkor suggests oedema and possible fatty liver/dermatosis; marasmus suggests marked wasting. F-75 is the stabilization feed; F-100/approved therapeutic food is used for catch-up after stability. Test appetite and acute illness to choose setting. Hypoglycaemia and hypothermia are emergency clues and sepsis may be afebrile. Iron is delayed until rehabilitation; standard rapid dehydration protocols are inappropriate in SAM without individualized assessment. WHO 2023 uses AND for final recovery anthropometric criteria (plus no oedema on successive visits); don't confuse the OR diagnosis with AND exit rule. No single blood test is the gold standard. Flashcards: What does initial falling weight during oedema resolution mean? Possible fluid loss. Which child with good MUAC still may have SAM? One with confirmed bilateral nutritional oedema. Which dietary stage has lower metabolic burden? Stabilization with F-75.",
+      "fields": [
+        "15.High-yield facts",
+        "15.Classical associations",
+        "15.Buzzwords",
+        "15.Common examination traps",
+        "15.Important exceptions",
+        "15.Rapid revision notes",
+        "15.Flashcards",
+        "15.Mnemonics"
+      ],
+      "sources": [
+        "samWHO6to59",
+        "samFIM",
+        "samMSD"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "references",
+      "heading": "Original practice MCQs: diagnosis and treatment stages",
+      "text": "Case 1: 20-month-old, MUAC 118 mm, WHZ −2.4, confirmed bilateral nutritional pedal oedema. Classification? A moderate wasting; B SAM; C stunting only; D normal. Answer B: qualifying oedema is independently diagnostic; investigate medical complications and appetite next. Case 2: 16-month-old with severe wasting, poor appetite, lethargy and axillary temperature 34.8°C. Best disposition? A unmonitored outpatient feeding; B routine iron alone; C urgent inpatient stabilization with glucose/temperature and infection assessment; D routine diuretic. Answer C: the medical complication and failed appetite make outpatient care inappropriate. Case 3: a stable inpatient is improving and oedomatous weight declines early. Is this automatically feeding failure? A yes; B no, it may be oedema loss. Answer B: assess intake, clinical status and oedema; interpret weight in context. These are author-generated teaching cases, not verified previous-year exam items.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Integrated questions",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "samWHO6to59",
+        "samFIM",
+        "samModule"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "references",
+      "heading": "Original image-style/clinical reasoning exercise",
+      "text": "A clinical photograph (not supplied) would show profound rib and gluteal muscle wasting with no foot swelling in case A; case B would show symmetrical pitting foot oedema with apparent preserved weight, patchy pigment alteration and sparse hair. Which phenotype is more consistent with marasmus? A; which suggests nutritional oedema/kwashiorkor? B. Photograph alone cannot diagnose either: check anthropometry, bilateral pitting and medical causes. Case 4: Which stage requires withholding routine therapeutic iron? A metabolically unstable stabilization; B catch-up recovery after adequate feeds; C all subsequent life. Answer A; iron is introduced at the appropriate recovery stage as prescribed. Case 5: For a 2-month-old with poor growth and breastfeeding difficulty, should the 6–59-month MUAC cutoff and routine outpatient RUTF regimen be used? No; apply the age-specific infant and mother–infant assessment pathway. No licensed image or authenticated PYQ is represented here.",
+      "fields": [
+        "15.Image-based questions",
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "samMSD",
+        "samFIM",
+        "samWHOinfants"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Evidence hierarchy, discrepancy and update notes",
+      "text": "The Indian ICMR severe acute malnutrition workflow is the localized primary reference; MoHFW 2023 F-IMNCI supplies more recent facility charts and emergency management details. WHO's 2023 guide replaces earlier general wasting recommendations where revised and retains certain standing recommendations, including micronutrient and antibiotic principles. Newer WHO 2023 outpatient RUTF quantities and discharge rules have conditional recommendations and low/very-low certainty in relevant decisions; apply local implemented protocols and clinical judgment. The older ICMR chart includes IV maintenance glucose-saline during stabilization, whereas F-IMNCI and WHO emphasize cautious enteral rehydration and reserving IV fluid for specifically indicated emergencies; hence this chapter does not endorse routine IV maintenance. The India and WHO antibiotic protocols differ in population and context; avoid combining doses across pathways. Drug labels support precautions but do not supersede indication-specific pediatric guidance. Evidence links reviewed 20 December 2026; no independent clinical sign-off is asserted. No trial names or PYQs invented, and drug-specific injection dilution/maximum-dose details not generalized beyond cited protocols.",
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Strength of recommendation",
+        "18.Quality of evidence",
+        "18.Outdated practices",
+        "18.References",
+        "18.Guideline publication date",
+        "18.Last reviewed date",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "icmrPed143",
+        "samFIM",
+        "samWHO6to59",
+        "samWHOstanding",
+        "samGentLabel",
+        "samAmpLabel"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Cross-links across pediatrics and other subjects",
+      "text": "Pediatrics: growth standards, feeding, infancy and adolescent-age differences. Physiology/biochemistry: energy adaptation, glucose homeostasis, membrane ion gradients and fluid distribution. Pathology: loss of skeletal muscle/adipose reserves and possible fatty liver in oedematous disease. Microbiology/immunology: susceptibility to infection and the malnutrition–infection cycle. Pharmacology: renal drug clearance, aminoglycoside toxicity monitoring and staged iron. Community medicine: NFHS anthropometric indicators, prevention, Poshan/Anganwadi and referral to NRC. Medicine/emergency: differential oedema, hypoglycaemia, shock, anaemia and HIV/TB; surgery/anesthesia: preoperative nutritional assessment and altered reserve if an operation is independently needed. Obstetrics: maternal nutrition, lactation support and growth risk. Dermatology and ophthalmology: nutritional dermatosis and assessment of micronutrient deficiency; other subject links are included when clinically relevant, not forced as independent disease facts. Related atlas entries offer broader context but do not replace this age-specific SAM protocol.",
+      "fields": [
+        "16.Pediatrics",
+        "16.Physiology",
+        "16.Biochemistry",
+        "16.Pathology",
+        "16.Pharmacology",
+        "16.Microbiology",
+        "16.PSM",
+        "16.Medicine",
+        "16.Surgery",
+        "16.Anesthesiology",
+        "16.Obstetrics and Gynaecology",
+        "16.Dermatology",
+        "16.Ophthalmology",
+        "17.Related diseases",
+        "17.Complications",
+        "17.Emergency conditions",
+        "17.Relevant investigations",
+        "17.Relevant physiology",
+        "17.Management guidelines"
+      ],
+      "sources": [
+        "samWHO6to59",
+        "samWHOinfants",
+        "samFIM",
+        "samMSD",
+        "samCMAM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

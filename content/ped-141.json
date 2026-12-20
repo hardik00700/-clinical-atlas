@@ -1,0 +1,729 @@
+{
+  "id": 141,
+  "title": "Fever in children — age-specific triage, differential diagnosis and management",
+  "related": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    117,
+    138,
+    139,
+    140,
+    142,
+    143,
+    144,
+    249,
+    447,
+    450,
+    646,
+    1192
+  ],
+  "refs": {
+    "icmrPed141": [
+      "ICMR fever in children standard treatment workflow (2019)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_fever_in_children.pdf"
+    ],
+    "pfIMNCI": [
+      "MoHFW IMNCI medical officer participant module (2023), fever",
+      "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-Medical-Officers/IMNCI-Participants-Module-Medical-Officer-2023.pdf#page=84"
+    ],
+    "pfFIM": [
+      "MoHFW F-IMNCI participant module (2023), management of fever and paracetamol",
+      "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=218"
+    ],
+    "pfFIMmax": [
+      "MoHFW F-IMNCI participant module (2023), paracetamol maximum",
+      "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=133"
+    ],
+    "pfWHO": [
+      "WHO serious bacterial infections in infants aged 0–59 days (2024)",
+      "https://www.who.int/publications/i/item/9789240102903/"
+    ],
+    "pfWHOsigns": [
+      "WHO 2024 SBI clinical case definitions Table 1.1",
+      "https://www.ncbi.nlm.nih.gov/books/NBK610587/table/ch1.tab1/"
+    ],
+    "pfMerck": [
+      "Merck Manual Professional, fever in infants and children (review Mar 2025, updated Sept 2025)",
+      "https://www.merckmanuals.com/professional/pediatrics/symptoms-in-infants-and-children/fever-in-infants-and-children?media=print.html"
+    ],
+    "pfNICE": [
+      "NICE NG143 fever in under 5s: assessment and initial management (UK)",
+      "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations"
+    ],
+    "pfTyphoid": [
+      "CDC clinical guidance typhoid and paratyphoid fever",
+      "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html"
+    ],
+    "pfPCM": [
+      "DailyMed Infants Tylenol acetaminophen 160 mg/5 mL label (US)",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a121a53-dbae-05c7-e063-6294a90aed89"
+    ],
+    "pfIBU": [
+      "MedlinePlus ibuprofen dosing for children (US)",
+      "https://medlineplus.gov/ency/patientinstructions/000772.htm"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and measurement conventions",
+      "text": "Fever is a regulated rise in core temperature from an increased thermoregulatory set point. A documented rectal/core temperature of at least 38°C is a commonly used clinical definition (100.4°F). Indian IMNCI uses axillary temperature over 37.5°C, or a convincing history/feeling hot, to trigger fever assessment in its childhood algorithm. The values are site- and protocol-specific, and 37.5°C is 99.5°F, not 100.4°F. Document the actual reading, route, method and time rather than routinely adding a fixed correction factor. Fever is a presenting feature, not a final disease diagnosis.",
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Synonyms"
+      ],
+      "sources": [
+        "icmrPed141",
+        "pfIMNCI",
+        "pfMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Time course, common causes and risk",
+      "text": "Most acute paediatric fevers arise from self-limited viral respiratory or gastrointestinal infections; important bacterial sources include UTI, otitis, pneumonia and invasive infection. In India local vector-borne exposures, unsafe food/water, TB contacts and outbreaks change the differential. ICMR uses a practical seven-day threshold to guide reassessment and testing. Persistent or recurrent fever may represent occult infection, malignancy, inflammatory or periodic fever syndromes. Repeated different viral infections with genuine symptom-free intervals can mimic prolonged illness. Risk depends especially on age, immunisation, immune function, clinical appearance and access to reassessment, not simply duration or peak temperature.",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Demographics",
+        "1.Natural history",
+        "1.Indian epidemiology"
+      ],
+      "sources": [
+        "icmrPed141",
+        "pfIMNCI",
+        "pfMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Pyrogens and hypothalamic set-point physiology",
+      "text": "Inflammation activates innate immune cells, producing endogenous pyrogenic cytokines such as IL-1 and stimulating hypothalamic prostaglandin generation. An upward shift in the set point makes the current body temperature feel low: cutaneous vasoconstriction, chills and shivering raise heat production and conservation. When the set point returns toward baseline, sweating and vasodilation facilitate heat loss. Fever can support host defence but increases energy and oxygen requirements; this matters in children with limited neurological or cardiopulmonary reserve. Antipyretics diminish prostaglandin-mediated fever; they do not eradicate the pathogen or replace definitive care.",
+      "fields": [
+        "2.Normal physiology",
+        "2.Biochemistry",
+        "2.Immunology",
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of treatment"
+      ],
+      "sources": [
+        "pfMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Distinguish fever from dangerous hyperthermia",
+      "text": "In ordinary infectious fever, thermoregulation still acts around a raised set point. Heatstroke and certain toxic exposures cause pathological overheating rather than an appropriate regulated response. A history of severe ambient heat or relevant drug ingestion with major neurological dysfunction requires emergency assessment and an appropriate cooling/toxicology pathway, not continued routine antipyretic dosing. Likewise, fever with impaired circulation can be due to sepsis rather than fever-induced fluid loss alone. The temperature number by itself neither establishes cause nor excludes serious organ dysfunction.",
+      "fields": [
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms",
+        "6.Dangerous differential diagnoses"
+      ],
+      "sources": [
+        "pfMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Clinical patterns and important age-related differences",
+      "text": "A child with intercurrent viral illness may remain interactive, take fluids and have coryza, cough or loose stools. Infants may instead present with altered feeding, irritability, lethargy, abnormal breathing, temperature instability or subtle changes in movement. Younger infants have limited capacity to localise infection; UTI, bacteremia or meningitis can present with fever alone. In older children, respiratory distress, dysuria, painful joints, rash or focal abdominal findings may indicate the source. Clinical deterioration, incomplete immunisation or chronic vulnerability outweigh apparently reassuring symptoms.",
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Chief complaints",
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags"
+      ],
+      "sources": [
+        "pfMerck",
+        "icmrPed141",
+        "pfWHOsigns"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Danger signs requiring urgent action",
+      "text": "Immediately assess a febrile child with ineffective breathing, cyanosis, inability to drink or breastfeed, markedly altered alertness, convulsions, signs of shock or a concerning non-blanching rash. A stiff neck may signal meningitis in an older child but may be absent in young infants. A child who appears seriously ill despite modest temperature requires urgent review. Persistent tachypnoea, tachycardia or poor perfusion after initial supportive care should prompt reassessment for infection, dehydration or organ dysfunction rather than attribution to fever alone.",
+      "fields": [
+        "3.Red flags",
+        "3.Systemic manifestations",
+        "11.Emergency recognition",
+        "12.Early recognition"
+      ],
+      "sources": [
+        "pfIMNCI",
+        "pfMerck",
+        "pfWHOsigns",
+        "pfNICE"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "History that changes investigation and disposition",
+      "text": "Record exact symptom chronology: fever onset, measured maximum and route, intermittent returns to baseline, and medicines taken (including antibiotics or combination antipyretics). Ask about feeding, fluid intake, urine, vomiting, cough, breathing, rash, diarrhoea, pain, seizures and altered activity. Obtain vaccination history, recent vaccine timing, perinatal and neonatal history where relevant, immune suppression, chronic illness, previous UTI and recent hospital care. Ask about travel, local malaria/dengue/scrub activity, unsafe water, household illness and TB exposure. Assess ability to return urgently and contact arrangements for pending cultures.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "4.Drug history",
+        "4.Travel and exposure history",
+        "4.Personal history",
+        "4.Clinical assessment"
+      ],
+      "sources": [
+        "icmrPed141",
+        "pfIMNCI",
+        "pfMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Examination in a stable child",
+      "text": "Measure weight, temperature, heart and respiratory rates, oxygen saturation when respiratory compromise is possible and pressure/perfusion as appropriate. Observe interaction, cry, alertness, skin colour, hydration, peripheral pulses, and capillary refill. Examine ears and throat, nose, respiratory work and lung fields, abdomen (tenderness, liver, spleen), lymph nodes, skin and mucosa, and movement of limbs or joints. Inspect for unexplained rash, petechiae, soft-tissue infection or eschar when exposure suggests it. Perform age-appropriate neurological assessment, including fontanelle in infants and meningeal examination when indicated. Reassess findings after intervention rather than considering a single normal observation definitive.",
+      "fields": [
+        "4.General physical examination",
+        "4.Vital signs",
+        "4.Systemic examination",
+        "4.Positive findings",
+        "4.Relevant negative findings",
+        "4.Clinical assessment"
+      ],
+      "sources": [
+        "icmrPed141",
+        "pfIMNCI",
+        "pfMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Age and appearance determine the initial pathway",
+      "text": "Triage before investigations: unstable or toxic-appearing children require emergency evaluation and source-directed sampling as part of treatment. Neonatal fever requires urgent hospital assessment regardless of apparently normal activity. Young infants below 3 months also need prompt age-specific paediatric assessment even if well-appearing. Laboratory and admission pathways depend on exact postnatal age, birth history, immune status, appearance, urinalysis, inflammatory markers and follow-up capacity. For older, fully immunised, well-appearing children with a convincing benign source, routine invasive tests are not automatically justified. Age-specific algorithms are not safely interchangeable.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Initial investigation",
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "sources": [
+        "pfWHO",
+        "pfMerck",
+        "icmrPed141"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Young infant: identify possible serious bacterial infection",
+      "text": "WHO 2024 defines possible serious bacterial infection outside hospital in infants 0–59 days through any qualifying sign: poor or absent feeding, movement only with stimulation or absent movement, temperature at least 38°C or below 35.5°C, severe chest indrawing, convulsions, or respiratory rate at least 60/min in the first week of life. Its separate isolated fast-breathing definition from day 7–59 is at least 50/min. Critically ill infants or those with clinical severe infection require hospital referral. This screening algorithm identifies risk and indicates action; it does not prove bacteremia or exclude meningitis when one classic sign is missing.",
+      "fields": [
+        "5.Diagnostic criteria",
+        "7.Risk stratification",
+        "7.Limitations",
+        "11.Referral criteria"
+      ],
+      "sources": [
+        "pfWHOsigns",
+        "pfWHO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Laboratory testing for suspected serious infection",
+      "text": "Assess bedside glucose immediately where hypoglycaemia or impaired alertness is possible. Obtain blood count, cultures, urinalysis and properly collected urine culture and inflammatory markers as appropriate to age and severity; assess electrolytes, renal/hepatic function or blood gas when organ dysfunction is suspected. Suspected meningitis may need CSF sampling, with safety and timing determined by the relevant neonatal or paediatric protocol. Do not delay urgent empirical treatment of suspected serious bacterial illness when sampling is unsafe or delayed. Elevated CRP or procalcitonin supports an inflammatory response but neither proves bacterial etiology nor rules out early severe disease when normal.",
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Microbiological investigations",
+        "5.Biomarkers",
+        "5.Laboratory interpretation",
+        "5.Point-of-care testing",
+        "5.False-negative results"
+      ],
+      "sources": [
+        "pfMerck",
+        "pfWHO",
+        "icmrPed141"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Focused testing in older stable children",
+      "text": "ICMR's workflow allows initial observation without routine investigations for a nonsick child with short-duration (<72 h) fever, but this is not a blanket rule for neonates, young infants or vulnerable children. If fever persists or features suggest a focus, reassess and select tests that influence management. Urine testing is particularly important in unexplained fever (culture a suitably collected specimen; bag samples can yield contaminated cultures). Chest imaging is considered for relevant respiratory findings or complications rather than every cough. Blood culture is useful before antibiotics when invasive bacterial or enteric infection is suspected. Imaging, microbiology and serology should answer a defined question.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations",
+        "5.Microbiological investigations",
+        "5.Imaging",
+        "5.Investigations to avoid"
+      ],
+      "sources": [
+        "icmrPed141",
+        "pfMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Epidemiology-directed tests for Indian febrile illness",
+      "text": "Select malaria microscopy or quality-assured rapid diagnostic testing when location and exposure warrant it; do not substitute a stereotyped fever pattern for parasitological confirmation. Dengue testing depends on illness day: direct detection (NS1 or nucleic-acid testing) is generally more useful early and IgM later, interpreted with clinical features and assay limitations. Suspected enteric fever warrants blood culture before antibiotics whenever feasible. ICMR's older workflow lists Widal testing among prolonged-fever options, but current CDC guidance discourages Widal because false positives are common and antibodies cannot reliably establish acute disease. Avoid indiscriminate fever panels and treat the child while awaiting justified tests.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Confirmatory test",
+        "5.Serology",
+        "5.False-positive results",
+        "5.Microbiological investigations"
+      ],
+      "sources": [
+        "icmrPed141",
+        "pfIMNCI",
+        "pfTyphoid",
+        "pdTest"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Fever with localising symptoms: clinical distinctions",
+      "text": "Respiratory symptoms range from uncomplicated upper-airway illness to pneumonia with tachypnoea, increased effort or hypoxaemia. UTI can manifest as dysuria, abdominal/flank pain or unexplained infant fever; obtain urine when indicated. Fever, painful restricted joint movement or refusal to bear weight raises concern for invasive joint/bone infection. Significant focal abdominal pain, guarding or bilious vomiting requires urgent evaluation for a surgical cause. A pseudomembrane in the upper airway raises concern for diphtheria, needing specific infection control and urgent specialist management. Avoid assigning a viral diagnosis before examining the indicated systems.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Mimicking conditions"
+      ],
+      "sources": [
+        "icmrPed141",
+        "pfMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Fever with rash, neurological signs or prolonged illness",
+      "text": "Fever with cough/coryza and a characteristic rash may suggest measles; vesicles at varying stages can suggest varicella. A non-blanching rash with systemic illness needs urgent assessment for invasive infection. Dengue may involve leakage or shock near defervescence, so improvement in temperature does not guarantee safety. Fever for five days or more warrants assessment for Kawasaki disease, particularly conjunctival injection without discharge, mucosal changes, extremity changes, rash and cervical lymphadenopathy. Infants can have fewer features. In prolonged or recurrent fever, consider TB, occult abscess, systemic inflammatory illness, cancer, drug fever or periodic fever based on examination and exposures.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "icmrPed141",
+        "pfNICE",
+        "pfMerck",
+        "indiaDeng"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Clinical management algorithm",
+      "text": "Begin by checking airway, breathing, circulation, consciousness and hydration. Escalate urgently if high-risk age or danger signs are present. In stable children assess age, duration, focus, risk factors and local exposures; use appropriate age- or disease-specific investigations rather than reflexive testing. Treat the cause when identified and provide nutrition, fluids and comfort measures. In a child with low-risk findings and a reasonable outpatient plan, arrange explicit reassessment and return instructions. Do not use the response to acetaminophen or the absence of documented fever after dosing to distinguish dangerous disease from benign illness.",
+      "fields": [
+        "8.Management algorithm",
+        "8.Initial stabilization",
+        "8.First-line treatment",
+        "8.Supportive management",
+        "8.Treatment endpoints"
+      ],
+      "sources": [
+        "pfIMNCI",
+        "pfMerck",
+        "icmrPed141"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Antimicrobial stewardship and escalation",
+      "text": "Do not prescribe antibiotics simply because fever is high or prolonged. A serious bacterial infection, suspected meningitis, sepsis or an infection requiring antimicrobial treatment needs prompt clinician-selected therapy and appropriate referral. Empirical selection differs between neonates, older infants and children, and depends on likely site, regional susceptibility, allergies, prior therapy and organ function. Obtain cultures where feasible without delaying urgent treatment. Re-evaluate diagnosis and therapy once laboratory results and clinical response are available. Do not extrapolate community pre-referral treatment to inpatient management or apply outdated empiric malaria regimens to all unexplained fever.",
+      "fields": [
+        "8.Empirical treatment",
+        "8.Targeted treatment",
+        "8.Treatment escalation",
+        "8.Treatment de-escalation",
+        "8.Treatment failure"
+      ],
+      "sources": [
+        "pfWHO",
+        "pfIMNCI",
+        "icmrPed141",
+        "pfTyphoid"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Comfort, feeding and physical measures",
+      "text": "Continue breastfeeding and age-appropriate fluids and nutrition. Encourage rest and avoid excess wrapping, cold-water baths or alcohol rubbing. Indian F-IMNCI describes tepid measures for high fever, whereas NICE does not recommend tepid sponging for routine fever treatment; prefer comfort, hydration and avoiding excessive clothing rather than mechanical temperature targets. Use an appropriate antipyretic for discomfort or physiological stress, not necessarily for every high temperature in an otherwise comfortable child. Antipyretics do not prevent febrile seizures or shorten the infection. Distinct emergencies such as heatstroke require separate treatment.",
+      "fields": [
+        "8.Non-pharmacological treatment",
+        "8.Supportive management",
+        "15.Important exceptions",
+        "9.Patient counselling"
+      ],
+      "sources": [
+        "pfFIM",
+        "pfNICE",
+        "pfMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Paracetamol: weight-based oral dose example",
+      "text": "Paracetamol (acetaminophen) lowers fever through central antipyretic action and provides analgesia. In the Indian F-IMNCI childhood regimen, a commonly used oral dose is 15 mg/kg, repeated at intervals of at least six hours if needed, with the cited module specifying up to 60 mg/kg/day in its childhood regimen. Example for a stable 12 kg child assessed as appropriate for this dose: 180 mg per dose, 720 mg maximum over 24 hours under that schedule. A suspension labelled 160 mg/5 mL contains 32 mg/mL, so the calculated 180 mg corresponds to 5.625 mL; use appropriate pharmacy-approved measurable dosing and local formulation instructions. Do not apply this example to neonates or children requiring adjusted regimens.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Pediatric dosage",
+        "9.Frequency",
+        "9.Maximum dose",
+        "9.Route of administration"
+      ],
+      "sources": [
+        "pfFIM",
+        "pfFIMmax",
+        "pfPCM"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Paracetamol: formulation, organ function and overdose safeguards",
+      "text": "Verify the concentration every time: product strengths differ, and milligrams must not be confused with millilitres. Read active ingredients of cough/cold formulations to avoid duplicate acetaminophen. Review hepatic disease, undernutrition, prolonged poor intake, renal impairment and other medicines before selecting dose and interval; individual lower limits or alternative therapy may be needed. Avoid unreviewed dosing changes in young infants. The cited US 160 mg/5 mL label uses a different interval and maximum number of daily doses; do not combine this with the Indian regimen or copy one product's volume to another strength. Suspected overdose requires immediate medical/toxicology assessment even if initially asymptomatic.",
+      "fields": [
+        "9.Contraindications",
+        "9.Monitoring parameters",
+        "9.Adverse effects",
+        "9.Toxicity",
+        "9.Patient counselling",
+        "10.Hepatic impairment",
+        "10.Renal impairment"
+      ],
+      "sources": [
+        "pfPCM",
+        "pfFIMmax",
+        "pfMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Ibuprofen and other NSAID precautions",
+      "text": "NICE permits either paracetamol or ibuprofen for a distressed febrile child in its UK population, but Indian F-IMNCI favours paracetamol and explicit avoidance of NSAIDs in suspected dengue remains important. Ibuprofen's prostaglandin inhibition can cause gastrointestinal adverse effects and diminish compensatory renal perfusion; avoid in dehydrated children, relevant kidney disease, NSAID hypersensitivity or suspected bleeding risk unless reviewed for a specific indication. The cited US MedlinePlus guidance advises against ibuprofen below six months without a clinician's direction. Do not routinely alternate or simultaneously administer antipyretics because schedule errors increase risk. Avoid aspirin in routine childhood viral fever because of Reye syndrome risk.",
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Indications",
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Alternative drugs",
+        "9.Patient counselling"
+      ],
+      "sources": [
+        "pfNICE",
+        "pfMerck",
+        "pfIBU",
+        "pfFIM",
+        "indiaDeng"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Special populations with lower assessment thresholds",
+      "text": "Treat age below three months, prematurity, immunosuppression, cancer therapy, asplenia, severe malnutrition, chronic renal/cardiac disease or impaired ability to communicate symptoms as important modifiers of triage. Fever during neutropenia requires an institution-specific urgent febrile-neutropenia pathway. In severe malnutrition infection may occur without typical temperature elevation or robust inflammatory signs. Hypothermia, poor feeding or subtle decreased responsiveness in neonates may be serious illness. In children with organ impairment, confirm drug choice and appropriate adjusted dosing, including selected antimicrobials or analgesics; generic childhood schedules are not applicable.",
+      "fields": [
+        "10.Neonates",
+        "10.Pediatric patients",
+        "10.Immunocompromised patients",
+        "10.Malnutrition",
+        "10.Cardiovascular disease",
+        "10.Renal impairment",
+        "10.Hepatic impairment"
+      ],
+      "sources": [
+        "pfWHO",
+        "pfWHOsigns",
+        "pfMerck",
+        "icmrPed141"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Emergency recognition and pre-referral care",
+      "text": "In a severely ill febrile child assess and support oxygenation, ventilation, circulation and glucose, and address ongoing seizures or rapidly evolving neurological findings. Prompt paediatric referral, monitoring, appropriate pre-referral medicines and transport planning are part of care. Age-specific sepsis, meningitis, severe dehydration or malaria pathways guide precise oxygen, fluid and antimicrobial decisions; severe malnutrition and cardiac disease can change fluid management. WHO 2024 prioritises hospital referral for critical illness or clinical severe infection in infants aged 0–59 days; alternative outpatient antibiotic pathways are exceptional when referral is not possible and require the defined clinical protocol.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.ABCDE assessment",
+        "11.Immediate interventions",
+        "11.Referral criteria",
+        "11.Resuscitation"
+      ],
+      "sources": [
+        "pfWHO",
+        "pfIMNCI",
+        "pfWHOsigns"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Admission, observation and safe discharge",
+      "text": "Admit or urgently refer neonates with fever and children needing parenteral therapy or monitoring, with poor perfusion, neurological or respiratory impairment, inability to maintain hydration, severe malnutrition, serious suspected infection or unreliable follow-up. Escalation to PICU is warranted for shock, airway compromise or major organ dysfunction. Observation and serial examination can reveal evolving focal findings. Discharge only after clinical safety, adequate intake, stable vital signs, necessary treatment plans, an appropriate diagnosis/risk assessment and reliable safety-netting. Document cultures or investigations still pending, who will review them and when caregivers should seek immediate care.",
+      "fields": [
+        "11.Admission criteria",
+        "11.ICU admission criteria",
+        "11.Ward management",
+        "11.Deterioration criteria",
+        "11.Discharge criteria",
+        "11.Clinical documentation"
+      ],
+      "sources": [
+        "icmrPed141",
+        "pfMerck",
+        "pfNICE"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Complications of cause versus fever itself",
+      "text": "Decreased intake and increased physiological demand can contribute to dehydration or stress in vulnerable children. Some otherwise healthy young children experience febrile seizures, which require distinction from seizures due to meningitis, metabolic disturbance or other neurologic disease. More serious consequences depend on the underlying illness: septic shock, meningitis, renal or hepatic injury, respiratory compromise, circulatory failure with severe dengue, or coronary involvement in Kawasaki disease. Fever alone is not an adequate explanation for persistent seizures, poor perfusion, or abnormal mental status. Delay in diagnosis and inappropriate medications can cause preventable injury.",
+      "fields": [
+        "12.Acute complications",
+        "12.Systemic complications",
+        "12.Life-threatening complications",
+        "12.Iatrogenic complications",
+        "12.Mechanism of complications",
+        "12.Early recognition"
+      ],
+      "sources": [
+        "pfMerck",
+        "pfWHO",
+        "pfNICE",
+        "indiaDeng"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Expected recovery, reassessment and return precautions",
+      "text": "Most uncomplicated acute viral illnesses improve over several days. Prognosis worsens with delayed treatment of invasive infection, severe comorbidity, dehydration, organ dysfunction or complications. Indian IMNCI recommends reassessment after two days if fever persists in its applicable childhood pathway and further assessment for daily fever beyond seven days. Arrange earlier review if age, clinical findings or uncertainty demand it. Advise immediate return for poor intake, decreased urine, drowsiness, breathing difficulty, recurrent convulsions, concerning rash, bleeding, severe pain or caregiver concern about worsening. Reassess persistent fever rather than simply renewing antipyretic or antibiotic prescriptions.",
+      "fields": [
+        "14.Prognosis",
+        "14.Poor prognostic factors",
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "14.Patient education",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "pfIMNCI",
+        "pfMerck",
+        "pfNICE",
+        "icmrPed141"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prevention and community measures",
+      "text": "Maintain age-appropriate immunisation, hand hygiene, safe food and water, breastfeeding support and nutrition. Conjugate vaccines against pneumococcus and Hib reduce some invasive infections but do not remove all risk. Follow local mosquito vector-control measures during dengue or malaria transmission. Prompt evaluation of vulnerable young infants and community awareness of danger signs supports early referral. Follow appropriate infection-control and public-health advice for suspected communicable disease and clusters. Avoid unsupervised antimicrobials to reduce resistance and treatment-related harm; ensure caregivers know when and where to return.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Vaccination",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "sources": [
+        "pfMerck",
+        "pfIMNCI",
+        "diUIP",
+        "indiaDeng"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "differential",
+      "heading": "Original MCQ — young infant risk",
+      "text": "A 24-day-old infant has a documented rectal temperature of 38.1°C, feeds reasonably and looks calm. Which next step is appropriate?\nA. Give an antipyretic and observe without evaluation for 72 hours.\nB. Arrange urgent hospital assessment under an age-specific serious infection pathway.\nC. Perform Widal testing alone.\nD. Reassure because there is no neck stiffness.\nAnswer B. Neonatal fever may represent invasive infection even with preserved activity or absent meningeal signs. The older-child short-duration observation rule is not appropriate here.",
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "pfWHO",
+        "pfWHOsigns",
+        "pfMerck",
+        "icmrPed141"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "pharmacology",
+      "heading": "Original MCQ — calculate dose and assess illness",
+      "text": "A clinically assessed four-year-old weighing 16 kg is selected for the cited Indian oral paracetamol regimen of 15 mg/kg every six hours if needed. What is the calculated single dose? A. 80 mg. B. 160 mg. C. 240 mg. D. 960 mg.\nAnswer C: 16 × 15 = 240 mg per dose. Four such doses produce 960 mg over 24 hours, or 60 mg/kg/day. Confirm the product concentration, age suitability, organ function and all combination products before converting to measurable volume. A child whose temperature falls but perfusion worsens still needs urgent reassessment.",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Integrated questions"
+      ],
+      "sources": [
+        "pfFIM",
+        "pfFIMmax",
+        "pfNICE"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "High-yield comparison and rapid revision",
+      "text": "- Fever: regulated hypothalamic set-point elevation; heatstroke needs separate emergency care.\n- WHO young infant temperature danger sign: at least 38°C or below 35.5°C in the 0–59 day PSBI algorithm.\n- Fever without source: assess age and serious-infection risk; consider urine testing.\n- Fever at least five days: consider Kawasaki disease among other causes.\n- Suspected enteric fever: prefer appropriate blood culture rather than standalone Widal diagnosis.\n- Antipyretic response is not a severity test; antipyretics do not prevent febrile seizures.\n- Neonatal fever or systemic danger signs override ordinary outpatient observation rules.",
+      "fields": [
+        "15.High-yield facts",
+        "15.Rapid revision notes",
+        "15.Flashcards",
+        "15.Important exceptions"
+      ],
+      "sources": [
+        "pfWHO",
+        "pfWHOsigns",
+        "pfTyphoid",
+        "pfNICE",
+        "pfMerck"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Practical guideline comparison and limitations",
+      "text": "ICMR 2019 gives a brief India-specific history/examination, duration and referral workflow; MoHFW IMNCI and F-IMNCI 2023 guide field and facility management. WHO 2024 provides current evidence-based serious bacterial infection recommendations and case definitions for infants aged 0–59 days. Merck 2025 supports general clinical reasoning. NICE NG143 is a UK under-five framework: its physical cooling and antipyretic advice differs from older Indian protocols, so interpret jurisdiction-specific advice deliberately. Use pathogen-specific updated guidelines rather than older broad fever panels. Detailed individual neonatal sepsis, meningitis, febrile neutropenia, toxicology and organ-adjusted medication schedules require separate chapters. Original questions are not authenticated PYQs; licensed images and local incidence estimates are not yet included. Checked 20 December 2026.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Last reviewed date",
+        "18.Clinical limitations",
+        "18.Outdated practices"
+      ],
+      "sources": [
+        "icmrPed141",
+        "pfIMNCI",
+        "pfFIM",
+        "pfWHO",
+        "pfMerck",
+        "pfNICE",
+        "pfTyphoid"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "definition",
+      "heading": "Integrated disease and subject links",
+      "text": "Compare paediatric sepsis and neonatal sepsis for invasive infection; dengue, malaria, enteric fever, scrub typhus and leptospirosis for geography-dependent causes; severe pneumonia, UTI, bacterial meningitis and acute encephalitis for localising features; severe acute malnutrition for vulnerable physiology; febrile seizures for neurological assessment; and Kawasaki disease for persistent fever. Anatomy and paediatrics support the source examination, physiology explains the set point, immunology addresses inflammatory signalling, microbiology selects cultures and pathogen testing, pharmacology explains medication safety, and preventive medicine connects vaccination with surveillance and referral.",
+      "fields": [
+        "16.Anatomy",
+        "16.Physiology",
+        "16.Microbiology",
+        "16.Pharmacology",
+        "16.Pediatrics",
+        "16.PSM",
+        "17.Related diseases",
+        "17.Relevant investigations",
+        "17.Differential diagnoses"
+      ],
+      "sources": [
+        "icmrPed141",
+        "pfIMNCI",
+        "pfMerck",
+        "pfWHO"
+      ],
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
