@@ -64,9 +64,9 @@
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1181,
+    "referenceSyntaxChecks": 1194,
     "errors": 0,
-    "warnings": 357,
+    "warnings": 344,
     "missingSections": 4634
   },
   "errors": [],
@@ -1446,58 +1446,6 @@
     {
       "where": 1314,
       "problem": "Primary reference date missing"
-    },
-    {
-      "where": "Amlodipine",
-      "problem": "Medicine uses topic-level fallback reference"
-    },
-    {
-      "where": "Furosemide",
-      "problem": "Medicine uses topic-level fallback reference"
-    },
-    {
-      "where": "SGLT2 inhibitors",
-      "problem": "Medicine uses topic-level fallback reference"
-    },
-    {
-      "where": "Nitrofurantoin",
-      "problem": "Medicine uses topic-level fallback reference"
-    },
-    {
-      "where": "Levothyroxine",
-      "problem": "Medicine uses topic-level fallback reference"
-    },
-    {
-      "where": "Insulin",
-      "problem": "Medicine uses topic-level fallback reference"
-    },
-    {
-      "where": "Inhaled corticosteroids",
-      "problem": "Medicine uses topic-level fallback reference"
-    },
-    {
-      "where": "Oxytocin · tranexamic acid",
-      "problem": "Medicine uses topic-level fallback reference"
-    },
-    {
-      "where": "Hydroxyurea",
-      "problem": "Medicine uses topic-level fallback reference"
-    },
-    {
-      "where": "Permethrin",
-      "problem": "Medicine uses topic-level fallback reference"
-    },
-    {
-      "where": "Diabetic ketoacidosis",
-      "problem": "Emergency pathway relies on topic-level citations"
-    },
-    {
-      "where": "Suspected septic shock",
-      "problem": "Emergency pathway relies on topic-level citations"
-    },
-    {
-      "where": "Snakebite in India",
-      "problem": "Emergency pathway relies on topic-level citations"
     }
   ],
   "coverage": [
