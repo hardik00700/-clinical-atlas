@@ -1,4 +1,18 @@
-## Current checkpoint | 20 December 2026
+## Current checkpoint | 24 December 2026
+Continue this Git tree after 46a91a4. See git log and RESEARCH_HANDOFF.md for exact revisions. Earlier status blocks are historical. Read AGENTS.md and HANDOFF.md. No parallel chats or subagents. The local 3B heading classifier failed a simple exam classification check. No model output was integrated.
+
+| ID | Topic | Passages | Mapped fields / 310 |
+|---|---|---:|---:|
+|631|Pre-eclampsia and eclampsia|27|53|
+|633|Placenta praevia|26|53|
+|632|Gestational diabetes|27|54|
+|130|Antenatal care revised|43|156|
+
+All four have 15 groups and pass the smaller 14-section check. None is independently signed off. Across 565 topics there are 29 with 15 groups, 45 other expanded records and 491 concise entries. Static checks show 344 warnings, 4572 missing validation sections. The checklist now renders the references directly for mapped passages in both builds. Live access remains unconfirmed for 177 previously flagged documents. Syntax checks do not establish live availability.
+
+Next expand 628 PCOS, 629 endometriosis and 634 pelvic inflammatory disease, then prioritise related emergencies 1204 and 1205. Revisit older chapters in each batch. Verify current state protocols, exact product labels, contraindications, organ dose adjustments, evidence quality and emergency follow-up. Distinguish the NHM programme from NICE criteria. Never combine magnesium regimens. Keep Review drafts outside Git.
+
+## Previous checkpoint | 20 December 2026
 Continue in this tree from application commit 00b961a. Earlier notes below are historical. Read AGENTS.md and HANDOFF.md. No parallel chats, external publishing or pushes. Use deterministic checks. Local models may only assist with reviewed nonclinical work.
 
 | ID | New chapter | Passages | Explicit fields / 310 |

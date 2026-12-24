@@ -1,15 +1,15 @@
 # Clinical Atlas India – research handoff
 
-Catalog snapshot: application-content checkpoint **00b961a**. Generated from the repository catalog and PROGRESS.json, not an estimated disease count. This file is intended for a separate ChatGPT research session. It contains no patient data.
+Catalog snapshot: application-content checkpoint **27d3f08**. Generated from the repository catalog and PROGRESS.json, not an estimated disease count. This file is intended for a separate ChatGPT research session. It contains no patient data.
 
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 26 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 29 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
 - 45 other expanded / partial records.
-- 494 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
+- 491 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 3157 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 3318 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -74,7 +74,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 125 | Headache | Neurology | 15/15 | 81/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf |
 | 126 | Neuro-infections | Neurology | 15/15 | 96/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf |
 | 127 | Stroke | Neurology | 15/15 | 119/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf |
-| 130 | Antenatal Diagnosis and Management | Obstetrics & Gynecology | 15/15 | 155/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf |
+| 130 | Antenatal Diagnosis and Management | Obstetrics & Gynecology | 15/15 | 156/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf |
 | 131 | Dilatation & Curettage(D&C) | Obstetrics & Gynecology | 15/15 | 59/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateddc.pdf |
 | 132 | Fibroids and polyps | Obstetrics & Gynecology | 15/15 | 150/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateduterinefibroidsandpolyps.pdf |
 | 133 | Heavy menstrual bleeding | Obstetrics & Gynecology | 15/15 | 77/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf |
@@ -88,6 +88,9 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 143 | Severe Acute Malnutrition(SAM) | Paediatrics | 15/15 | 201/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf |
 | 144 | Severe pneumonia in children | Paediatrics | 15/15 | 266/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf |
 | 630 | Ectopic pregnancy | Obstetrics & Gynecology | 15/15 | 76/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/ectopic-pregnancy |
+| 631 | Pre-eclampsia and eclampsia | Obstetrics & Gynecology | 15/15 | 53/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/preeclampsia-and-eclampsia |
+| 632 | Gestational diabetes | Obstetrics & Gynecology | 15/15 | 54/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/diabetes-mellitus-in-pregnancy |
+| 633 | Placenta praevia | Obstetrics & Gynecology | 15/15 | 53/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa |
 
 ### Expanded but partial or legacy chapters (preserve and deepen)
 | ID | Catalog name | Subject | Explicit groups | Mapped checklist fields | Catalog primary source URL |
@@ -284,9 +287,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 627 | Primary hyperparathyroidism | Endocrinology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/parathyroid-disorders/hyperparathyroidism |
 | 628 | Polycystic ovary syndrome (PCOS) | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/polyendocrine-metabolic-ovarian-syndrome-pmos |
 | 629 | Endometriosis | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/endometriosis/endometriosis |
-| 631 | Pre-eclampsia and eclampsia | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/preeclampsia-and-eclampsia |
-| 632 | Gestational diabetes | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/diabetes-mellitus-in-pregnancy |
-| 633 | Placenta praevia | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa |
 | 634 | Pelvic inflammatory disease | Obstetrics & Gynecology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/vaginitis-cervicitis-and-pelvic-inflammatory-disease/pelvic-inflammatory-disease-pid |
 | 635 | Rheumatoid arthritis | Rheumatology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/rheumatoid-arthritis-ra |
 | 636 | Systemic lupus erythematosus | Rheumatology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/systemic-lupus-erythematosus-sle |
@@ -1889,7 +1889,7 @@ The deterministic importer checks catalog IDs, modes, structural fields, valid g
 
 ## 9. Representative expanded record (all 15 reading groups, not clinician-signed-off)
 
-This is an actual application record, pedagogical model for structure and level of detail, not a directive to use its medical recommendations for other diseases. Its content checkpoint is 00b961a. In a research submission add mode as explained above. Do not regenerate it.
+This is an actual application record, pedagogical model for structure and level of detail, not a directive to use its medical recommendations for other diseases. Its content checkpoint is 27d3f08. In a research submission add mode as explained above. Do not regenerate it.
 
 ```json
 {
