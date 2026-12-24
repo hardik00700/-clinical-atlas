@@ -92,6 +92,50 @@
     "ob130Phys": [
       "Merck Manual Professional physiology of pregnancy (2024)",
       "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/physiology-of-pregnancy"
+    ],
+    "ob24gt": [
+      "NHM • glucose testing schedule",
+      "https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/National_Guidelines_for_Diagnosis_%26_Management_of_Gestational_Diabetes_Mellitus.pdf#page=19"
+    ],
+    "ob24gd": [
+      "NHM India • GDM testing",
+      "https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/National_Guidelines_for_Diagnosis_%26_Management_of_Gestational_Diabetes_Mellitus.pdf#page=21"
+    ],
+    "ob24gs": [
+      "NHM India • GDM operational guidance",
+      "https://www.nhm.gov.in/New_Updates_2018/NHM_Components/RMNCH_MH_Guidelines/Gestational-Diabetes-Mellitus.pdf#page=61"
+    ],
+    "ob24pe": [
+      "MSD • Pre-eclampsia and eclampsia",
+      "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/preeclampsia-and-eclampsia"
+    ],
+    "ob24n": [
+      "NICE NG133 • hypertension in pregnancy",
+      "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations"
+    ],
+    "ob24rc": [
+      "RCOG • June 2026 guideline update",
+      "https://www.rcog.org.uk/news/rcog-publishes-update-to-clinical-guidance-on-placenta-praevia-and-placenta-accreta-spectrum/"
+    ],
+    "ob24prev": [
+      "RCOG • low placenta and accreta",
+      "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/placenta-praevia-placenta-accreta-and-vasa-praevia"
+    ],
+    "ancLT24": [
+      "DailyMed • Euthyrox absorption interactions",
+      "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=bc3c6830-ba68-4ba3-9896-a12d0ad0b275#page=10"
+    ],
+    "ob24inprev": [
+      "NHM India • antepartum haemorrhage",
+      "https://nhm.gov.in/pdf/2024/Revised_CEmONC_Curriculum-2024-Part-1.pdf#page=128"
+    ],
+    "ob24pr": [
+      "MSD • placenta praevia",
+      "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa"
+    ],
+    "ob24mg": [
+      "DailyMed • magnesium sulfate infusion",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a"
     ]
   },
   "rows": [
@@ -896,6 +940,121 @@
         "ob130NHM"
       ],
       "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Case discussion • a negative early test",
+      "text": "A normal glucose load at 10 weeks does not close the screening plan. Schedule repeat testing at 24–28 weeks. If the repeat Indian programme two-hour value is 146 mg/dL, document GDM and organise nutrition and monitoring. During follow-up compare a two-hour meal result against the treatment target. The 140 mg/dL diagnostic cutoff no longer answers that question.",
+      "sources": [
+        "ob24gt",
+        "ob24gd",
+        "ob24gs"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "14.Screening recommendations",
+        "5.Laboratory interpretation"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Case discussion • the emergency hidden in a routine visit",
+      "text": "At 35 weeks a patient reports visual flashes. BP is 162/94 and the dipstick is negative. Confirm BP promptly, activate urgent obstetric assessment and check platelets, renal and liver function. A severe systolic value warrants action independently of the diastolic reading. Record the fetal assessment and assign a clinician to reassess the pressure after treatment.",
+      "sources": [
+        "ob24pe",
+        "ob24n"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "15.Clinical case scenarios",
+        "11.Immediate interventions"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Case discussion • the old operative note",
+      "text": "A low placenta at 20 weeks after myomectomy calls for review of previous uterine surgery and targeted assessment of placental adherence. Document the relationship to the internal os and arrange follow-up imaging. Explain that new bleeding requires immediate maternity assessment. A scheduled scan is for stable follow-up only.",
+      "sources": [
+        "ob24rc",
+        "ob24prev"
+      ],
+      "fields": [
+        "4.Past medical history",
+        "15.Clinical case scenarios",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Two results to track after delivery",
+      "text": "After a pregnancy complicated by both pre-eclampsia and GDM, book separate renal and glucose reviews. In the NICE hypertension pathway obtain urine testing at six to eight weeks and arrange further assessment for ongoing proteinuria. The Indian GDM pathway describes postpartum glucose tolerance testing around six weeks. A normal result in either pathway tells you nothing about the other.",
+      "sources": [
+        "ob24n",
+        "ob24gt"
+      ],
+      "fields": [
+        "14.Monitoring targets",
+        "14.Follow-up schedule",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Third-trimester bleeding at triage",
+      "text": "An apparently painless bleed suggests placenta praevia, while a tender tense uterus raises concern for abruption. These patterns overlap. Check maternal circulation and fetal status, call for obstetric assessment and avoid digital vaginal examination until praevia has been excluded. A small visible loss cannot rule out concealed abruption.",
+      "sources": [
+        "ob24inprev",
+        "ob24pr"
+      ],
+      "fields": [
+        "6.Clinical differentiation",
+        "6.Dangerous differential diagnoses"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "contraindications",
+      "heading": "Record neuromuscular disease before an emergency",
+      "text": "At booking, flag known myasthenia gravis on the obstetric record and alert anaesthesia. The cited magnesium sulfate infusion is contraindicated because it may precipitate respiratory weakness. Arrange a specialist plan in advance for seizures or severe hypertensive complications.",
+      "sources": [
+        "ob24mg"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "4.Past medical history"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Antenatal iron and thyroid replacement",
+      "text": "Check the timing of ferrous sulfate, calcium carbonate and levothyroxine. Iron and calcium can reduce levothyroxine absorption. The cited Euthyrox label specifies at least four hours of separation. For example, a 7 am thyroid tablet and noon iron dose are five hours apart. Review the schedule before attributing a rising TSH to inadequate prescribed replacement.",
+      "sources": [
+        "ancLT24"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Patient counselling"
+      ],
+      "verifiedOn": "2026-12-24",
       "reviewStatus": "source-reviewed"
     }
   ]

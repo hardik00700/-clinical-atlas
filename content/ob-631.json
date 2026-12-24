@@ -1,0 +1,462 @@
+{
+  "id": 631,
+  "title": "Pre-eclampsia and eclampsia in India",
+  "related": [
+    130,
+    1205,
+    1204,
+    114,
+    101,
+    135,
+    639
+  ],
+  "refs": {
+    "ob24pe": [
+      "MSD • Pre-eclampsia and eclampsia",
+      "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/preeclampsia-and-eclampsia"
+    ],
+    "ob24n": [
+      "NICE NG133 • hypertension in pregnancy",
+      "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations"
+    ],
+    "ob24ind": [
+      "NHM India • CEmONC 2024, eclampsia",
+      "https://nhm.gov.in/pdf/2024/Revised_CEmONC_Curriculum-2024-Part-1.pdf#page=110"
+    ],
+    "ob24mg": [
+      "DailyMed • magnesium sulfate infusion",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Hypertension after 20 weeks",
+      "text": "In a previously normotensive pregnancy, confirmed new hypertension from 20 weeks with proteinuria or qualifying organ dysfunction suggests pre-eclampsia. NICE also recognises uteroplacental dysfunction. Gestational hypertension lacks these additional findings at assessment but can progress.",
+      "sources": [
+        "ob24pe",
+        "ob24n"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "When to suspect eclampsia",
+      "text": "New seizures in pregnancy or after birth may represent eclampsia even without a prior hypertension diagnosis. Treat the obstetric emergency while evaluating other neurological and metabolic causes. Do not wait for a positive urine dipstick.",
+      "sources": [
+        "ob24pe"
+      ],
+      "fields": [
+        "1.Classification",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Connect the placenta to the examination",
+      "text": "Abnormal placental vascular adaptation and maternal endothelial dysfunction help explain vasoconstriction, glomerular injury and increased vascular permeability. Hypertension can coexist with oedema and impaired organ perfusion. Giving fluid for oliguria without reassessment risks pulmonary oedema.",
+      "sources": [
+        "ob24pe"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "16.Physiology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Symptoms that change urgency",
+      "text": "Ask about persistent severe headache, flashing lights or scotomata, new vomiting, epigastric or right upper quadrant pain and breathlessness. Ask about fetal movement. A woman may also feel well despite severe hypertension, so symptoms cannot replace blood pressure measurement.",
+      "sources": [
+        "ob24n",
+        "ob24pe"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Read both numbers",
+      "text": "Hypertension begins at systolic 140 or diastolic 90 mmHg. At 160 systolic or 110 diastolic, repeat promptly with an appropriate cuff and activate urgent obstetric assessment. A reading of 166/96 crosses the severe systolic threshold despite the lower diastolic value.",
+      "sources": [
+        "ob24pe",
+        "ob24n"
+      ],
+      "fields": [
+        "4.Vital signs",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Document a baseline for deterioration",
+      "text": "Record consciousness, respiratory status, oxygen saturation, pulse, repeated BP, tendon reflexes and urine output. Ask about prior magnesium doses during transfer. Record gestation, fetal status and timing of the last seizure so that the receiving team can reconstruct events.",
+      "sources": [
+        "ob24ind",
+        "ob24n"
+      ],
+      "fields": [
+        "4.Systemic examination",
+        "11.Clinical documentation"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Proteinuria and units",
+      "text": "After a positive dipstick of 1+ or more, quantify urine protein using a protein-to-creatinine or albumin-to-creatinine ratio. NICE uses 30 mg/mmol for significant protein-to-creatinine ratio. If uncertain repeat with clinical review. Do not apply this number to the albumin ratio.",
+      "sources": [
+        "ob24n"
+      ],
+      "fields": [
+        "5.Laboratory interpretation",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Organ involvement can establish the diagnosis",
+      "text": "Review platelet count, creatinine and liver enzymes together. A falling platelet count with rising transaminases warrants assessment for haemolysis and HELLP. Assess fetal growth, amniotic fluid and umbilical artery Doppler as indicated. Negative protein testing cannot overrule new organ injury.",
+      "sources": [
+        "ob24n",
+        "ob24pe"
+      ],
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Monitoring investigations"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Chronic hypertension or superimposed disease?",
+      "text": "Retrieve booking BP, kidney function and baseline proteinuria. In established hypertension look for a new pattern of organ dysfunction or uteroplacental compromise. Persistent neurological deficits or atypical seizures require urgent consideration of intracranial disease alongside eclampsia treatment.",
+      "sources": [
+        "ob24pe",
+        "ob24n"
+      ],
+      "fields": [
+        "6.Clinical differentiation",
+        "6.Dangerous differential diagnoses"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "First response to a fit",
+      "text": "Call obstetrics, anaesthesia and emergency support. Protect from injury, position laterally when feasible and assess airway, breathing and circulation. Time the seizure, support ventilation when needed and obtain IV access. Treat seizures and severe BP in parallel. Assess the fetus after maternal stabilisation.",
+      "sources": [
+        "ob24ind",
+        "ob24n"
+      ],
+      "fields": [
+        "8.Emergency management",
+        "8.Initial stabilization"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Treat severe hypertension separately",
+      "text": "NICE critical care options for immediate treatment include labetalol orally or IV, oral nifedipine or IV hydralazine. Select by contraindications and the unit protocol. Reassess BP every 15–30 minutes until below 160/110 and evaluate maternal and fetal response. Magnesium is for seizure control.",
+      "sources": [
+        "ob24n"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "9.Alternative drugs"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Timing of birth",
+      "text": "After eclampsia, stabilise first and expedite birth with senior obstetric input. In pre-eclampsia without an earlier indication, NICE recommends initiating birth within 24–48 hours from 37 weeks. Earlier delivery may be required for uncontrolled pressure, progressive organ injury or fetal compromise.",
+      "sources": [
+        "ob24n",
+        "ob24ind"
+      ],
+      "fields": [
+        "8.Definitive management",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "NICE IV magnesium regimen",
+      "text": "Check contraindications including myasthenia gravis first. In monitored critical care give magnesium sulfate 4 g IV over 5–15 minutes then 1 g/hour. Maintain for 24 hours, continuing for 24 hours after the last fit in eclampsia. For recurrent seizures NICE specifies a further 2–4 g IV over 5–15 minutes. Confirm product concentration and previous doses before administration.",
+      "sources": [
+        "ob24n"
+      ],
+      "fields": [
+        "9.Loading dose",
+        "9.Maintenance dose",
+        "9.Infusion rate",
+        "9.Duration of treatment"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Suspected magnesium toxicity",
+      "text": "Absent patellar reflexes, respiratory depression or inadequate urine output require immediate review. Stop magnesium if toxicity is suspected, call critical care and support ventilation. NHM describes calcium gluconate 1 g IV as 10 mL of 10% solution over ten minutes. Verify the salt and strength before use.",
+      "sources": [
+        "ob24mg",
+        "ob24ind"
+      ],
+      "fields": [
+        "9.Toxicity",
+        "9.Antidote",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Transfer and anaesthetic handover",
+      "text": "Report magnesium loading dose, route, infusion rate, time of last dose, respiratory status and renal findings to anaesthesia. Check for an infusion or intramuscular depot already given at the referring unit before starting another regimen. Explain the need for repeated monitoring to the family.",
+      "sources": [
+        "ob24mg",
+        "ob24ind"
+      ],
+      "fields": [
+        "4.Drug history",
+        "9.Patient counselling",
+        "16.Anesthesiology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Renal clearance changes maintenance",
+      "text": "Oliguria increases the risk of accumulation. The NHM course flags urine output below 100 mL over the preceding four hours and directs withholding maintenance with creatinine above 1 mg/dL in eclampsia. Obtain urgent specialist review and serum magnesium monitoring. Do not blindly continue the standard infusion.",
+      "sources": [
+        "ob24ind",
+        "ob24mg"
+      ],
+      "fields": [
+        "10.Renal impairment",
+        "9.Withholding criteria"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Account for fluid from every infusion",
+      "text": "NICE limits maintenance fluids in severe pre-eclampsia to 80 mL/hour unless there are other ongoing losses such as haemorrhage. Include carrier fluids in the balance. This is a maintenance limit, not a haemorrhage resuscitation strategy. Escalate falling saturation or increasing respiratory effort.",
+      "sources": [
+        "ob24n"
+      ],
+      "fields": [
+        "11.Fluid management",
+        "12.Iatrogenic complications"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "When higher care is needed",
+      "text": "Eclampsia, HELLP, severe oliguria, IV antihypertensive requirements or abnormal neurology warrant critical care assessment. Ventilatory support requires intensive care. Arrange transfer with ongoing monitoring and explicit handover of treatment, urine output and available blood results.",
+      "sources": [
+        "ob24n",
+        "ob24ind"
+      ],
+      "fields": [
+        "11.ICU admission criteria",
+        "11.Referral criteria"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Look beyond recurrent convulsions",
+      "text": "Breathlessness may indicate pulmonary oedema. Upper abdominal pain with deranged liver tests and thrombocytopenia suggests HELLP. Painful uterine bleeding or fetal compromise raises concern for abruption. A new focal deficit needs urgent neurological assessment even after the seizure stops.",
+      "sources": [
+        "ob24pe",
+        "ob24n"
+      ],
+      "fields": [
+        "12.Life-threatening complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "After birth",
+      "text": "Continue BP and symptom checks. In women with pre-eclampsia who received no antihypertensive treatment, NICE advises at least four BP checks daily as an inpatient and a check between days three and five. Treated patients need their own monitoring plan. Severe headache, visual disturbance or breathlessness warrants urgent reassessment.",
+      "sources": [
+        "ob24n"
+      ],
+      "fields": [
+        "14.Monitoring targets",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Persistent renal findings",
+      "text": "Arrange review at six to eight weeks with urine dipstick testing. If protein remains 1+ or higher, NICE advises further assessment at three months for kidney function and consideration of renal referral if abnormal. Record the pregnancy complication for future cardiovascular risk review.",
+      "sources": [
+        "ob24n"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "5.Monitoring investigations"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prevention in the next pregnancy",
+      "text": "NICE recommends prescribed aspirin 75–150 mg daily from 12 weeks until birth for high risk or more than one moderate risk factor. Previous hypertensive pregnancy disease is high risk. Confirm contraindications and the applicable Indian obstetric protocol before initiation.",
+      "sources": [
+        "ob24n"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Chemoprophylaxis"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ • the negative dipstick",
+      "text": "At 33 weeks BP is repeatedly 168/98 with severe headache and falling platelets. Choose A routine review, B urgent obstetric assessment and severe BP treatment, or C await a 24-hour urine collection. Answer B. The systolic pressure is severe and organ injury can occur without proteinuria.",
+      "sources": [
+        "ob24pe",
+        "ob24n"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "pharmacology",
+      "heading": "Original MCQ • a quiet patient",
+      "text": "During magnesium infusion the patient becomes hypoventilated and knee jerks disappear. Choose A increase magnesium, B stop it and initiate toxicity management, or C observe until the next blood draw. Answer B. Respiratory support and calcium rescue assessment cannot wait for a laboratory result.",
+      "sources": [
+        "ob24ind",
+        "ob24mg"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Keep regimens separate",
+      "text": "The illustrated IV schedule is NICE guidance. Indian emergency training supplies withdrawal checks and toxicity rescue. A unit using an IM maintenance schedule must use its complete protocol. Avoid combining the maintenance arms or assuming identical product strengths.",
+      "sources": [
+        "ob24n",
+        "ob24ind",
+        "ob24mg"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "differential",
+      "heading": "Related decisions",
+      "text": "Review HELLP syndrome for the haemolysis and platelet pattern, Acute Kidney Injury for oliguria and Placental abruption for new uterine pain or fetal deterioration. Adult hypertension guidance does not determine acute drug selection in pregnancy.",
+      "sources": [
+        "ob24pe",
+        "ob24n"
+      ],
+      "fields": [
+        "17.Complications",
+        "17.Related diseases"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "contraindications",
+      "heading": "Myasthenia gravis changes the emergency plan",
+      "text": "Ask immediately about myasthenia gravis. The cited magnesium sulfate in dextrose label contraindicates use because weakness can progress to respiratory failure. Involve senior obstetrics, anaesthesia and neurology urgently for an alternative seizure plan. Continue airway support and treatment of severe hypertension.",
+      "sources": [
+        "ob24mg",
+        "ob24n"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "11.Emergency recognition",
+        "16.Anesthesiology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

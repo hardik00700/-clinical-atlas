@@ -60,13 +60,14 @@ async function test(browser,url,isDesktop){
  assert(await p.locator('.practiceCases7 a').count()>=2)
  await p.locator('.switch7 button').nth(0).click()
  assert(await p.locator('.practiceCases7').isHidden())
- for(const id of [5,4,2,3,0,1,135,131,133,134,630]){
+ for(const id of [5,4,2,3,0,1,135,131,133,134,630,631,633,632]){
   await p.evaluate(id=>go(id),id)
   assert((await p.locator('.chapter6').innerText()).includes('India'))
   await p.locator('.coverage7 > summary').click()
   await p.locator('.coverage7 input').fill('Practice MCQs')
   await p.locator('.coverage7 details details summary').first().click()
   assert((await p.locator('.coverage7').innerText()).includes('Answer'))
+  assert(await p.locator('.coverage7 details details[open] a[href^=https]').count()>0)
  }
  await p.evaluate(()=>go(0))
  assert.equal(await p.locator('h2').first().innerText(),'Dengue')

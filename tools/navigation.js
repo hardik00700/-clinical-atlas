@@ -329,11 +329,14 @@ function enrichEntities(i){
      name.textContent=item.label
      line.append(name,' - '+item.detail)
      panel.append(line)
-     for(const [heading,body] of mapped.get(item.key)||[]){
+     for(const [heading,body,keys] of mapped.get(item.key)||[]){
       const passage=document.createElement('details'),title=document.createElement('summary'),text=document.createElement('p')
-      title.textContent=heading+' (sources in chapter)'
+      title.textContent=heading
       text.textContent=body
-      passage.append(title,text)
+      const links=document.createElement('div')
+      links.className='cite6'
+      links.innerHTML=ref6(keys)
+      passage.append(title,text,links)
       panel.append(passage)
      }
     }

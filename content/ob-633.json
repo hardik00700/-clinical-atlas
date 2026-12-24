@@ -1,0 +1,461 @@
+{
+  "id": 633,
+  "title": "Placenta praevia in India • bleeding and delivery planning",
+  "related": [
+    130,
+    131,
+    135,
+    1204,
+    1308,
+    501
+  ],
+  "refs": {
+    "ob24pr": [
+      "MSD • placenta praevia",
+      "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa"
+    ],
+    "ob24prev": [
+      "RCOG • low placenta and accreta",
+      "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/placenta-praevia-placenta-accreta-and-vasa-praevia"
+    ],
+    "ob24rc": [
+      "RCOG • June 2026 guideline update",
+      "https://www.rcog.org.uk/news/rcog-publishes-update-to-clinical-guidance-on-placenta-praevia-and-placenta-accreta-spectrum/"
+    ],
+    "ob24inprev": [
+      "NHM India • antepartum haemorrhage",
+      "https://nhm.gov.in/pdf/2024/Revised_CEmONC_Curriculum-2024-Part-1.pdf#page=128"
+    ],
+    "ob24st": [
+      "WHO • antenatal corticosteroid regimens",
+      "https://iris.who.int/bitstream/handle/10665/363131/9789240057296-eng.pdf#page=24"
+    ],
+    "ob24st2": [
+      "WHO • preterm birth criteria",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK585362/"
+    ],
+    "ob24bet": [
+      "DailyMed • corticosteroid interactions",
+      "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=62b1cf42-c53a-40fa-a39c-fa5d90dc065a&type=display"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Name the relationship to the os",
+      "text": "Placenta praevia covers the internal cervical os. A low-lying placenta approaches the os without covering it, with its edge less than 20 mm away in the RCOG description. Record the distance in millimetres and gestation. A mid-trimester finding does not settle the route of birth.",
+      "sources": [
+        "ob24pr",
+        "ob24prev"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Look for an implantation risk",
+      "text": "Ask about previous caesarean delivery, prior praevia and uterine surgery. With a low anterior placenta over a uterine scar, actively evaluate placenta accreta spectrum (PAS). Prior caesarean is an important clue but is not required for PAS.",
+      "sources": [
+        "ob24rc",
+        "ob24pr"
+      ],
+      "fields": [
+        "1.Risk factors",
+        "4.Past medical history"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Why bleeding can recur",
+      "text": "As the lower segment develops and the cervix changes, part of the placental attachment may separate. Blood in praevia typically comes from maternal vessels. A small self-limited bleed cannot predict the size of a subsequent episode.",
+      "sources": [
+        "ob24pr",
+        "ob24prev"
+      ],
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "The classic pattern has exceptions",
+      "text": "Sudden painless bleeding after 20 weeks is characteristic. Contractions may occur and some cases are first identified on routine scanning. Heavy bleeding, faintness, abnormal maternal observations or fetal compromise require immediate emergency action.",
+      "sources": [
+        "ob24pr"
+      ],
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Triage before detailed history",
+      "text": "Record onset, estimated loss, previous episodes, pain, contractions, membrane rupture and fetal movement. Check circulation and alertness repeatedly. Ask for prior placental localisation but do not delay the emergency response while obtaining records.",
+      "sources": [
+        "ob24inprev",
+        "ob24pr"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Vital signs"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Examination safety stop",
+      "text": "Assess abdominal tenderness, uterine tone and fetal presentation. Avoid digital vaginal examination until praevia has been excluded because it may provoke major bleeding. A high presenting part can support suspicion but cannot establish placental location.",
+      "sources": [
+        "ob24inprev",
+        "ob24pr"
+      ],
+      "fields": [
+        "4.Systemic examination",
+        "5.Investigations to avoid"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Why transvaginal ultrasound is different",
+      "text": "A trained operator can safely use transvaginal ultrasound to resolve the placental edge in relation to the internal os. The probe remains in the vagina. The restriction on digital cervical examination does not preclude this scan. Record coverage, edge distance and concern for abnormal adherence.",
+      "sources": [
+        "ob24prev",
+        "ob24pr"
+      ],
+      "fields": [
+        "5.Imaging",
+        "5.Diagnostic approach",
+        "16.Radiology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Praevia or placental abruption?",
+      "text": "Pain, a tender tense uterus and fetal distress increase concern for abruption. Painless bleeding with a relaxed uterus suggests praevia. Overlap is possible. Visible loss can underestimate concealed abruption. Stabilise the patient while investigating either cause.",
+      "sources": [
+        "ob24inprev",
+        "ob24pr"
+      ],
+      "fields": [
+        "6.Clinical differentiation",
+        "6.Dangerous differential diagnoses"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Distinguish vasa praevia",
+      "text": "In vasa praevia exposed fetal vessels run through membranes near the cervix. Bleeding after membrane rupture with sudden fetal deterioration can represent fetal blood loss despite preserved maternal observations. Activate the obstetric emergency pathway immediately.",
+      "sources": [
+        "ob24prev",
+        "ob24pr"
+      ],
+      "fields": [
+        "6.Dangerous differential diagnoses",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Active haemorrhage",
+      "text": "Call senior obstetrics, anaesthesia, neonatal and transfusion support. Assess airway, breathing and circulation, establish IV access, send a blood count and blood bank samples and begin the facility haemorrhage response. Assess fetal status alongside maternal care where feasible.",
+      "sources": [
+        "ob24pr",
+        "ob24inprev"
+      ],
+      "fields": [
+        "8.Initial stabilization",
+        "8.Emergency management"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "When observation is possible",
+      "text": "Minor preterm bleeding that settles with reassuring maternal and fetal findings may permit continued pregnancy under specialist surveillance. Recurrent or ongoing bleeding changes admission and delivery planning. Never use gestational age alone as permission to wait during instability.",
+      "sources": [
+        "ob24pr",
+        "ob24prev"
+      ],
+      "fields": [
+        "8.Conservative management",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Route and timing",
+      "text": "Placenta covering the os requires caesarean birth. For persistent low placentation use the late scan and individual obstetric assessment. MSD describes planned delivery at 36 to 37 weeks plus six days in stable praevia. Haemorrhage or instability can necessitate earlier delivery.",
+      "sources": [
+        "ob24pr",
+        "ob24prev"
+      ],
+      "fields": [
+        "13.Indications",
+        "13.Surgical options"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Antenatal steroids address prematurity",
+      "text": "WHO recommends IM dexamethasone or betamethasone totalling 24 mg in divided doses for eligible imminent preterm birth. This is the total course, not a single injection. Use the locally approved product-specific schedule. Corticosteroids do not arrest maternal bleeding.",
+      "sources": [
+        "ob24st",
+        "ob24st2"
+      ],
+      "fields": [
+        "9.Indications",
+        "9.Route of administration",
+        "9.Adult dosage"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Check eligibility before a course",
+      "text": "The WHO pathway covers a high likelihood of birth within seven days from 24 to 34 weeks, accurate gestational dating, no clinical maternal infection and adequate childbirth and preterm newborn care. A scan showing a low placenta alone is insufficient. Never postpone urgent delivery to finish the course.",
+      "sources": [
+        "ob24st2",
+        "ob24pr"
+      ],
+      "fields": [
+        "9.Withholding criteria",
+        "8.Treatment endpoints"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Steroids and glucose-lowering drugs",
+      "text": "Corticosteroids can raise blood glucose and alter antidiabetic medication requirements. Alert the diabetes team, document baseline therapy and arrange extra glucose monitoring. Avoid automatic dose changes without a monitored plan.",
+      "sources": [
+        "ob24bet",
+        "ob24st2"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Coexisting diabetes",
+      "text": "For an eligible patient with diabetes, pair fetal lung maturation treatment with active management of maternal hyperglycaemia. Account for fasting before theatre and changing intake. Communicate the steroid and insulin timing to the receiving and neonatal teams.",
+      "sources": [
+        "ob24st2",
+        "ob24bet"
+      ],
+      "fields": [
+        "10.Diabetes mellitus",
+        "10.Perioperative patients"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Suspected PAS changes the birth setting",
+      "text": "Arrange targeted imaging and specialist multidisciplinary review before labour wherever possible. Confirm access to blood products, complex pelvic surgery, critical care and neonatal support. Discuss major haemorrhage and possible hysterectomy during consent.",
+      "sources": [
+        "ob24rc",
+        "ob24prev"
+      ],
+      "fields": [
+        "11.Referral criteria",
+        "13.Preoperative evaluation"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Do not let a booked date delay care",
+      "text": "If maternal circulation worsens or fetal status is nonreassuring, escalate to emergency delivery assessment while resuscitation proceeds. Communicate the most recent scan, suspected adherence, blood availability and current response to treatment.",
+      "sources": [
+        "ob24pr",
+        "ob24inprev"
+      ],
+      "fields": [
+        "11.Deterioration criteria",
+        "11.Immediate interventions"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Anticipate bleeding after birth",
+      "text": "Placental separation in the lower segment can be followed by major haemorrhage. PAS adds the risk of abnormal attachment and difficult separation. Plan blood support before incision. Be prepared to activate the postpartum haemorrhage pathway even after fetal delivery.",
+      "sources": [
+        "ob24prev",
+        "ob24pr"
+      ],
+      "fields": [
+        "12.Life-threatening complications",
+        "12.Surgical complications"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Explain a changing scan",
+      "text": "The apparent placental position relative to the os often changes as the uterus grows. Many low placentas at the anomaly scan will no longer be low later. Avoid promising either vaginal delivery or mandatory surgery based on the early measurement.",
+      "sources": [
+        "ob24prev"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Monitoring targets"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Follow-up after the anomaly scan",
+      "text": "RCOG patient guidance describes reassessment at 32 weeks if low at 20 weeks and again at 36 weeks if still low. Bleeding, contractions or pain require immediate contact with maternity services. Do not wait for the next appointment.",
+      "sources": [
+        "ob24prev"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prepare for another bleed",
+      "text": "Confirm transport, emergency contacts and proximity to an appropriate maternity unit before outpatient care. Address anaemia and explain the need to carry scan reports. Record previous uterine procedures for risk assessment in later pregnancies.",
+      "sources": [
+        "ob24prev",
+        "ob24rc"
+      ],
+      "fields": [
+        "14.Patient education",
+        "14.Secondary prevention"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ • examination trap",
+      "text": "A stable woman at 31 weeks has painless bleeding and an unclear placental edge on abdominal scan. Choose A digital cervical examination, B expert transvaginal ultrasound, or C defer all assessment until labour. Answer B. Ultrasound can localise the edge safely. Digital examination may trigger severe bleeding.",
+      "sources": [
+        "ob24pr",
+        "ob24prev"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "differential",
+      "heading": "Original MCQ • no caesarean scar",
+      "text": "A patient with prior myomectomy has imaging suspicious for PAS. Choose A rule it out because there was no caesarean, B specialist assessment, or C ignore the history. Answer B. Other uterine procedures can also be relevant to abnormal placental attachment.",
+      "sources": [
+        "ob24rc"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "What changed in 2026?",
+      "text": "The June 2026 RCOG update highlights PAS risk after other uterine procedures including curettage, myomectomy and hysteroscopic surgery. The NHM emergency material supports the examination precautions. Patient-information scan intervals do not replace an individual PAS delivery plan.",
+      "sources": [
+        "ob24rc",
+        "ob24inprev",
+        "ob24prev"
+      ],
+      "fields": [
+        "18.Recent advances",
+        "18.Indian guidelines",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "differential",
+      "heading": "Open the appropriate pathway",
+      "text": "Compare Placental abruption for painful or concealed loss. Assess Hypovolaemic shock for deteriorating perfusion. Review Anaemia before planned birth and Postpartum haemorrhage for persistent bleeding after delivery.",
+      "sources": [
+        "ob24pr",
+        "ob24prev"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Emergency conditions"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

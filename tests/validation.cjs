@@ -3,7 +3,7 @@ const assert=require('node:assert/strict'),path=require('node:path'),{snapshot,r
 const s=snapshot(),t=snapshot(path.join(root,'standalone.html'))
 assert.deepEqual(s,t,'Both builds must expose identical medical content')
 const r=validate(s);assert.equal(r.errors.length,0)
-assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,71)
+assert.equal(r.summary.topics,565);assert.equal(r.summary.expanded,74)
 assert.equal(r.coverage.find(t=>t.id===0).missing.length,0,'Structured metadata should cover each field')
 assert.equal(s.topics.find(t=>t.id===0).chapter.rows.length,26)
 assert.equal(r.coverage.find(t=>t.id===1).missing.length,0)
@@ -17,7 +17,7 @@ for(const name of ['dengue','malaria','enteric-fever','scrub-typhus','leptospiro
  assert.equal(r.coverage.find(x=>x.id===t.id).missing.length,0)
 }
 assert.equal(r.summary.focusedReviews,26)
-assert.equal(r.summary.allReadingSections,26)
+assert.equal(r.summary.allReadingSections,29)
 // Check every explicit 15-section JSON monograph, including future additions.
 const fs=require('node:fs'),groupedRecords=fs.readdirSync(path.join(root,'content')).filter(n=>n.endsWith('.json')).map(n=>JSON.parse(fs.readFileSync(path.join(root,'content',n),'utf8'))).filter(x=>x.rows?.some(r=>r.group!==undefined))
 assert.equal(groupedRecords.length,r.summary.allReadingSections)
@@ -83,7 +83,7 @@ for(const row of s.emergency)assert(new URL(s.sourceCards[row.at(-1)]).protocol=
 for(const record of groupedRecords)for(const row of record.rows){
  assert(row.fields?.length && row.sources?.length && row.group>=1 && row.group<=15,record.title+' / '+row.heading)
 }
-for(const id of [131,133,134,630]){
+for(const id of [131,133,134,630,631,633,632]){
  const record=require('../content/ob-'+id+'.json')
  assert(record.rows.filter(r=>r.fields.includes('15.Practice MCQs')&&r.text.includes('Answer ')).length>=2)
  assert(record.rows.every(r=>r.sources.every(k=>Object.hasOwn(record.refs,k))))

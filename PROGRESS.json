@@ -47,6 +47,9 @@
     192,
     193,
     630,
+    631,
+    632,
+    633,
     0,
     1,
     2,
@@ -56,22 +59,22 @@
     6
   ],
   "summary": {
-    "allReadingSections": 26,
+    "allReadingSections": 29,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 3157,
+    "linkedItems": 3318,
     "topics": 565,
-    "expanded": 71,
-    "short": 494,
+    "expanded": 74,
+    "short": 491,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1214,
+    "referenceSyntaxChecks": 1233,
     "errors": 0,
     "warnings": 344,
-    "missingSections": 4598
+    "missingSections": 4572
   },
   "errors": [],
   "warnings": [
@@ -6595,7 +6598,8 @@
           ],
           "14.Follow-up schedule": [
             1,
-            28
+            28,
+            39
           ],
           "16.PSM": [
             1,
@@ -6658,13 +6662,16 @@
             5
           ],
           "6.Dangerous differential diagnoses": [
-            5
+            5,
+            40
           ],
           "4.History of presenting illness": [
             6
           ],
           "4.Past medical history": [
-            6
+            6,
+            38,
+            41
           ],
           "4.Drug history": [
             6
@@ -6747,11 +6754,13 @@
           "5.Laboratory interpretation": [
             10,
             11,
-            12
+            12,
+            36
           ],
           "14.Screening recommendations": [
             10,
-            30
+            30,
+            36
           ],
           "5.Microbiological investigations": [
             11
@@ -6901,7 +6910,8 @@
           ],
           "9.Patient counselling": [
             18,
-            20
+            20,
+            42
           ],
           "9.Maximum dose": [
             19
@@ -6914,7 +6924,8 @@
             19,
             21,
             22,
-            23
+            23,
+            41
           ],
           "9.Withholding criteria": [
             19
@@ -6926,7 +6937,8 @@
           ],
           "9.Drug interactions": [
             22,
-            23
+            23,
+            42
           ],
           "9.Discontinuation criteria": [
             22
@@ -6959,13 +6971,15 @@
             24
           ],
           "11.Emergency recognition": [
-            25
+            25,
+            37
           ],
           "11.ABCDE assessment": [
             25
           ],
           "11.Immediate interventions": [
-            25
+            25,
+            37
           ],
           "11.Resuscitation": [
             25
@@ -6992,7 +7006,8 @@
             26
           ],
           "11.Follow-up instructions": [
-            26
+            26,
+            39
           ],
           "12.Acute complications": [
             27
@@ -7028,10 +7043,12 @@
             28
           ],
           "14.Monitoring targets": [
-            28
+            28,
+            39
           ],
           "14.Return precautions": [
-            28
+            28,
+            38
           ],
           "14.Vaccination": [
             29
@@ -7049,7 +7066,10 @@
           ],
           "15.Clinical case scenarios": [
             31,
-            32
+            32,
+            36,
+            37,
+            38
           ],
           "15.Practice MCQs": [
             31,
@@ -7122,9 +7142,12 @@
           ],
           "17.Management guidelines": [
             35
+          ],
+          "6.Clinical differentiation": [
+            40
           ]
         },
-        "unmapped": 155
+        "unmapped": 154
       },
       "id": 130,
       "name": "Antenatal Diagnosis and Management",
@@ -7147,7 +7170,8 @@
             "Examination at booking and follow-up",
             "Urgent recognition and referral pathway",
             "Expected symptoms versus concerning findings",
-            "Gestational age, fetal growth and movements"
+            "Gestational age, fetal growth and movements",
+            "Case discussion • the old operative note"
           ]
         },
         "pathophysiology": {
@@ -7166,6 +7190,7 @@
             "Anaemia and urine tests: interpret the result",
             "Ultrasound, anomaly and genetic screening",
             "Screen for preventable maternal and fetal morbidity",
+            "Case discussion • a negative early test",
             "Gestational diabetes: Indian and WHO thresholds",
             "Hypertensive and other referral risk stratification",
             "Original MCQ — Indian glucose protocol",
@@ -7173,8 +7198,10 @@
           ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Third-trimester bleeding at triage"
+          ]
         },
         "management": {
           "status": "candidate",
@@ -7182,9 +7209,11 @@
             "Nutrition, wellbeing and symptom management",
             "Abnormal findings: targeted disease management rather than general prescriptions",
             "Iron treatment and escalation safeguards",
+            "Antenatal iron and thyroid replacement",
             "Routine antenatal pathway by trimester",
             "Urgent recognition and referral pathway",
-            "Referral, admission and delivery preparedness"
+            "Referral, admission and delivery preparedness",
+            "Case discussion • the emergency hidden in a routine visit"
           ]
         },
         "pharmacology": {
@@ -7199,8 +7228,10 @@
           ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Record neuromuscular disease before an emergency"
+          ]
         },
         "dose_adjustments": {
           "status": "candidate",
@@ -7209,8 +7240,10 @@
           ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Antenatal iron and thyroid replacement"
+          ]
         },
         "complications": {
           "status": "candidate",
@@ -7230,7 +7263,8 @@
             "Examination at booking and follow-up",
             "Follow-up, results review and transition to postpartum care",
             "Immunisation and prevention in Indian ANC",
-            "Community medicine, dignified care and documentation"
+            "Community medicine, dignified care and documentation",
+            "Two results to track after delivery"
           ]
         },
         "references": {
@@ -7241,11 +7275,7 @@
           ]
         }
       },
-      "missing": [
-        "differential",
-        "contraindications",
-        "interactions"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
@@ -28033,247 +28063,897 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0,
+            1
+          ],
+          "3.Red flags": [
+            1,
+            3
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "16.Physiology": [
+            2
+          ],
+          "3.Symptoms": [
+            3
+          ],
+          "4.Vital signs": [
+            4
+          ],
+          "4.Clinical assessment": [
+            4
+          ],
+          "4.Systemic examination": [
+            5
+          ],
+          "11.Clinical documentation": [
+            5
+          ],
+          "5.Laboratory interpretation": [
+            6
+          ],
+          "5.Diagnostic criteria": [
+            6
+          ],
+          "5.Laboratory investigations": [
+            7
+          ],
+          "5.Monitoring investigations": [
+            7,
+            20
+          ],
+          "6.Clinical differentiation": [
+            8
+          ],
+          "6.Dangerous differential diagnoses": [
+            8
+          ],
+          "8.Emergency management": [
+            9
+          ],
+          "8.Initial stabilization": [
+            9
+          ],
+          "8.First-line treatment": [
+            10
+          ],
+          "9.Alternative drugs": [
+            10
+          ],
+          "8.Definitive management": [
+            11
+          ],
+          "8.Treatment escalation": [
+            11
+          ],
+          "9.Loading dose": [
+            12
+          ],
+          "9.Maintenance dose": [
+            12
+          ],
+          "9.Infusion rate": [
+            12
+          ],
+          "9.Duration of treatment": [
+            12
+          ],
+          "9.Toxicity": [
+            13
+          ],
+          "9.Antidote": [
+            13
+          ],
+          "9.Monitoring parameters": [
+            13
+          ],
+          "4.Drug history": [
+            14
+          ],
+          "9.Patient counselling": [
+            14
+          ],
+          "16.Anesthesiology": [
+            14,
+            26
+          ],
+          "10.Renal impairment": [
+            15
+          ],
+          "9.Withholding criteria": [
+            15
+          ],
+          "11.Fluid management": [
+            16
+          ],
+          "12.Iatrogenic complications": [
+            16
+          ],
+          "11.ICU admission criteria": [
+            17
+          ],
+          "11.Referral criteria": [
+            17
+          ],
+          "12.Life-threatening complications": [
+            18
+          ],
+          "12.Early recognition": [
+            18
+          ],
+          "14.Monitoring targets": [
+            19
+          ],
+          "14.Return precautions": [
+            19
+          ],
+          "14.Follow-up schedule": [
+            20
+          ],
+          "14.Primary prevention": [
+            21
+          ],
+          "14.Chemoprophylaxis": [
+            21
+          ],
+          "15.Clinical case scenarios": [
+            22,
+            23
+          ],
+          "15.Practice MCQs": [
+            22,
+            23
+          ],
+          "18.Guideline comparison": [
+            24
+          ],
+          "18.Clinical limitations": [
+            24
+          ],
+          "17.Complications": [
+            25
+          ],
+          "17.Related diseases": [
+            25
+          ],
+          "9.Contraindications": [
+            26
+          ],
+          "11.Emergency recognition": [
+            26
+          ]
+        },
+        "unmapped": 257
       },
       "id": 631,
       "name": "Pre-eclampsia and eclampsia",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Hypertension after 20 weeks",
+            "When to suspect eclampsia"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Connect the placenta to the examination",
+            "Symptoms that change urgency",
+            "Read both numbers",
+            "Document a baseline for deterioration"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Connect the placenta to the examination"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Organ involvement can establish the diagnosis",
+            "Proteinuria and units",
+            "Original MCQ • the negative dipstick"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Chronic hypertension or superimposed disease?",
+            "Related decisions"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "NICE IV magnesium regimen",
+            "Keep regimens separate",
+            "First response to a fit",
+            "Treat severe hypertension separately",
+            "Timing of birth",
+            "Account for fluid from every infusion",
+            "When higher care is needed"
+          ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
+            "NICE IV magnesium regimen",
+            "Original MCQ • a quiet patient",
             "Magnesium sulfate · eclampsia"
           ]
         },
         "contraindications": {
           "status": "candidate",
           "candidates": [
+            "Suspected magnesium toxicity",
+            "Myasthenia gravis changes the emergency plan",
             "Magnesium sulfate · eclampsia"
           ]
         },
         "dose_adjustments": {
           "status": "candidate",
           "candidates": [
+            "Renal clearance changes maintenance",
             "Magnesium sulfate · eclampsia"
           ]
         },
         "interactions": {
           "status": "candidate",
           "candidates": [
+            "Transfer and anaesthetic handover",
             "Magnesium sulfate · eclampsia"
           ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Look beyond recurrent convulsions"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "After birth"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Prevention in the next pregnancy",
+            "Persistent renal findings"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Keep regimens separate",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "2.Pathophysiology": [
+            1
+          ],
+          "16.Physiology": [
+            1
+          ],
+          "12.Mechanism of complications": [
+            2
+          ],
+          "16.Pediatrics": [
+            2,
+            18
+          ],
+          "3.Asymptomatic disease": [
+            3
+          ],
+          "3.Signs": [
+            3
+          ],
+          "4.Family history": [
+            4
+          ],
+          "4.Past medical history": [
+            4
+          ],
+          "4.Drug history": [
+            4
+          ],
+          "4.Clinical assessment": [
+            5
+          ],
+          "4.Vital signs": [
+            5
+          ],
+          "5.Screening test": [
+            6
+          ],
+          "5.Diagnostic criteria": [
+            6
+          ],
+          "16.PSM": [
+            6
+          ],
+          "5.Diagnostic approach": [
+            7
+          ],
+          "14.Screening recommendations": [
+            7
+          ],
+          "5.Laboratory interpretation": [
+            8
+          ],
+          "6.Diagnostic pitfalls": [
+            8
+          ],
+          "18.Guideline comparison": [
+            8,
+            25
+          ],
+          "5.Monitoring investigations": [
+            9
+          ],
+          "14.Monitoring targets": [
+            9,
+            16,
+            21
+          ],
+          "8.First-line treatment": [
+            10
+          ],
+          "8.Non-pharmacological treatment": [
+            10
+          ],
+          "8.Treatment escalation": [
+            11
+          ],
+          "8.Treatment endpoints": [
+            11
+          ],
+          "9.Indications": [
+            12
+          ],
+          "9.Pregnancy considerations": [
+            12
+          ],
+          "9.Alternative drugs": [
+            12
+          ],
+          "9.Contraindications": [
+            13
+          ],
+          "9.Withholding criteria": [
+            13
+          ],
+          "9.Drug interactions": [
+            14
+          ],
+          "9.Monitoring parameters": [
+            14,
+            15
+          ],
+          "10.Pregnancy": [
+            15
+          ],
+          "10.Perioperative patients": [
+            15
+          ],
+          "9.Patient counselling": [
+            16
+          ],
+          "11.Emergency recognition": [
+            17
+          ],
+          "11.Referral criteria": [
+            17
+          ],
+          "11.Ward management": [
+            18
+          ],
+          "12.Acute complications": [
+            19
+          ],
+          "12.Systemic complications": [
+            19
+          ],
+          "12.Early recognition": [
+            19
+          ],
+          "14.Prognosis": [
+            20
+          ],
+          "14.Recurrence risk": [
+            20
+          ],
+          "14.Follow-up schedule": [
+            21
+          ],
+          "14.Secondary prevention": [
+            22
+          ],
+          "14.Patient education": [
+            22
+          ],
+          "15.Clinical case scenarios": [
+            23
+          ],
+          "15.Practice MCQs": [
+            23,
+            24
+          ],
+          "15.Common examination traps": [
+            24
+          ],
+          "18.Clinical limitations": [
+            25
+          ],
+          "17.Related diseases": [
+            26
+          ],
+          "17.Complications": [
+            26
+          ]
+        },
+        "unmapped": 256
       },
       "id": 632,
       "name": "Gestational diabetes",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Classify the hyperglycaemia"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Booking history",
+            "Why symptoms miss cases",
+            "Review two patients at every visit"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why a normal first test can change",
+            "Why symptoms miss cases",
+            "Connect maternal glucose to neonatal risk"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why a normal first test can change",
+            "When to repeat the programme test",
+            "Diagnosis and monitoring have different cutoffs",
+            "Book testing before discharge",
+            "Original MCQ • two different tests",
+            "Indian programme • single two-hour sample",
+            "Original MCQ • the inclusive threshold"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "UK comparison • a fasting OGTT",
+            "Related decisions"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Make nutrition advice usable",
+            "Review the response",
+            "Vomiting or acute illness",
+            "Birth and neonatal handover"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Insulin and metformin in context",
+            "Teach the units and timing"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Check renal function before metformin"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "When antenatal steroids are needed"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Iodinated contrast and metformin"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Maternal and neonatal complications"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "After placental delivery"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Diagnosis and monitoring have different cutoffs",
+            "Book testing before discharge",
+            "Prevent loss to follow-up"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Keep each protocol intact",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "4.Past medical history": [
+            1
+          ],
+          "2.Relevant anatomy": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "3.Classical presentation": [
+            3
+          ],
+          "3.Atypical presentation": [
+            3
+          ],
+          "3.Red flags": [
+            3
+          ],
+          "4.History of presenting illness": [
+            4
+          ],
+          "4.Vital signs": [
+            4
+          ],
+          "4.Systemic examination": [
+            5
+          ],
+          "5.Investigations to avoid": [
+            5
+          ],
+          "5.Imaging": [
+            6
+          ],
+          "5.Diagnostic approach": [
+            6
+          ],
+          "16.Radiology": [
+            6
+          ],
+          "6.Clinical differentiation": [
+            7
+          ],
+          "6.Dangerous differential diagnoses": [
+            7,
+            8
+          ],
+          "15.Common examination traps": [
+            8
+          ],
+          "8.Initial stabilization": [
+            9
+          ],
+          "8.Emergency management": [
+            9
+          ],
+          "8.Conservative management": [
+            10
+          ],
+          "8.Treatment escalation": [
+            10
+          ],
+          "13.Indications": [
+            11
+          ],
+          "13.Surgical options": [
+            11
+          ],
+          "9.Indications": [
+            12
+          ],
+          "9.Route of administration": [
+            12
+          ],
+          "9.Adult dosage": [
+            12
+          ],
+          "9.Withholding criteria": [
+            13
+          ],
+          "8.Treatment endpoints": [
+            13
+          ],
+          "9.Drug interactions": [
+            14
+          ],
+          "9.Monitoring parameters": [
+            14
+          ],
+          "10.Diabetes mellitus": [
+            15
+          ],
+          "10.Perioperative patients": [
+            15
+          ],
+          "11.Referral criteria": [
+            16
+          ],
+          "13.Preoperative evaluation": [
+            16
+          ],
+          "11.Deterioration criteria": [
+            17
+          ],
+          "11.Immediate interventions": [
+            17
+          ],
+          "12.Life-threatening complications": [
+            18
+          ],
+          "12.Surgical complications": [
+            18
+          ],
+          "14.Prognosis": [
+            19
+          ],
+          "14.Monitoring targets": [
+            19
+          ],
+          "14.Follow-up schedule": [
+            20
+          ],
+          "14.Return precautions": [
+            20
+          ],
+          "14.Patient education": [
+            21
+          ],
+          "14.Secondary prevention": [
+            21
+          ],
+          "15.Clinical case scenarios": [
+            22,
+            23
+          ],
+          "15.Practice MCQs": [
+            22,
+            23
+          ],
+          "18.Recent advances": [
+            24
+          ],
+          "18.Indian guidelines": [
+            24
+          ],
+          "18.Clinical limitations": [
+            24
+          ],
+          "17.Related diseases": [
+            25
+          ],
+          "17.Emergency conditions": [
+            25
+          ]
+        },
+        "unmapped": 257
       },
       "id": 633,
       "name": "Placenta praevia",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Name the relationship to the os",
+            "Look for an implantation risk"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Triage before detailed history",
+            "Examination safety stop",
+            "Original MCQ • examination trap",
+            "The classic pattern has exceptions"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why bleeding can recur",
+            "Why transvaginal ultrasound is different"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why transvaginal ultrasound is different",
+            "Original MCQ • examination trap"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Distinguish vasa praevia",
+            "Praevia or placental abruption?",
+            "Original MCQ • no caesarean scar",
+            "Open the appropriate pathway"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Active haemorrhage",
+            "When observation is possible",
+            "Route and timing",
+            "Suspected PAS changes the birth setting",
+            "Do not let a booked date delay care"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Antenatal steroids address prematurity"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Check eligibility before a course"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Coexisting diabetes"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Steroids and glucose-lowering drugs"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Anticipate bleeding after birth"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Explain a changing scan"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Follow-up after the anomaly scan",
+            "Prepare for another bleed"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "What changed in 2026?",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
