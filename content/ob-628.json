@@ -1,0 +1,590 @@
+{
+  "id": 628,
+  "title": "PCOS in India • Polyendocrine metabolic ovarian syndrome (PMOS)",
+  "related": [
+    237,
+    218,
+    214,
+    632,
+    630,
+    130,
+    631,
+    133
+  ],
+  "refs": {
+    "g628n": [
+      "Monash • May 2026 terminology update",
+      "https://www.monash.edu/__data/assets/pdf_file/0009/4360095/Updated-PMOS-Guideline-12-June26.pdf#page=2"
+    ],
+    "g628g": [
+      "International PCOS Guideline 2023 • Recommendations 1–5",
+      "https://integration.asrm.org/practice-guidance/practice-committee-documents/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-and-management-of-polycystic-ovary-syndrome"
+    ],
+    "g628m": [
+      "MSD Professional • PMOS",
+      "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/polyendocrine-metabolic-ovarian-syndrome-pmos"
+    ],
+    "g628i": [
+      "ICMR India • Standard Treatment Workflows Vol 3, dermatology",
+      "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Vol_3_2022.pdf"
+    ],
+    "g628d": [
+      "DailyMed • Metformin tablets, sections 2, 4, 5 and 7",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32d6c5f4-0116-4e38-b179-e1967ae63e66"
+    ],
+    "g628e": [
+      "NICE NG126 • Emergency assessment of early pregnancy complications",
+      "https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037#page=13"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "PCOS and PMOS refer to the same syndrome",
+      "text": "Polyendocrine metabolic ovarian syndrome (PMOS), formerly polycystic ovary syndrome (PCOS), is a heterogeneous reproductive and metabolic disorder. The May 2026 terminology update retained the 2023 diagnostic recommendations. A patient may meet criteria without an ultrasound finding or a visible ovarian cyst.",
+      "sources": [
+        "g628n",
+        "g628g"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Synonyms",
+        "18.Recent advances"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Describe the phenotype at diagnosis",
+      "text": "Record ovulatory dysfunction, androgen excess and polycystic ovarian morphology separately. Adults can have all three, either androgen excess or ovulatory dysfunction paired with morphology, or both clinical domains without morphology. These combinations describe presentation and do not grade severity.",
+      "sources": [
+        "g628g",
+        "g628m"
+      ],
+      "fields": [
+        "1.Classification",
+        "1.Associated conditions",
+        "16.Obstetrics and Gynaecology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Why the skin and cycle change together",
+      "text": "Insulin resistance can trigger compensatory hyperinsulinaemia, which stimulates ovarian androgen production. Androgen excess promotes terminal hair growth. Disordered follicle maturation can prevent regular ovulation, so cycle intervals vary. These mechanisms vary between people; neither obesity nor a high insulin result defines the condition.",
+      "sources": [
+        "g628m",
+        "g628g"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Biochemistry",
+        "16.Physiology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Why prolonged amenorrhoea matters",
+      "text": "After ovulation the corpus luteum supplies progesterone. Repeated anovulation leaves the endometrium exposed to oestrogen without predictable progesterone opposition. Prolonged proliferation can produce irregular heavy bleeding and, over time, hyperplasia. A bleed alone does not prove ovulation.",
+      "sources": [
+        "g628m",
+        "g628g"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "2.Mechanism of complications",
+        "16.Pathology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Recognise several routes to presentation",
+      "text": "Ask about infrequent periods, unwanted coarse facial hair, acne, scalp thinning and difficulty conceiving. A patient may present for hair removal alone or have apparently regular bleeding despite anovulation. Acne or scalp thinning alone is a weaker predictor of biochemical androgen excess than hirsutism.",
+      "sources": [
+        "g628g",
+        "g628m"
+      ],
+      "fields": [
+        "3.Chief complaints",
+        "3.Classical presentation",
+        "3.Symptoms",
+        "3.Atypical presentation",
+        "16.Dermatology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "differential",
+      "heading": "Rapid virilisation changes the pathway",
+      "text": "A deepening voice, clitoral enlargement or rapidly increasing muscle bulk and terminal hair over months warrants urgent endocrine and gynaecology assessment. Consider an ovarian or adrenal androgen-producing tumour. A modest androgen elevation cannot reliably exclude it. Document tempo and exogenous androgen exposure.",
+      "sources": [
+        "g628m",
+        "g628i",
+        "g628g"
+      ],
+      "fields": [
+        "3.Red flags",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Reconstruct the untreated cycle",
+      "text": "Record age at menarche, actual cycle dates, longest interval without bleeding, symptoms before hormonal contraception and possibility of pregnancy. Ask about medicines and supplements, hair removal, fertility plans, diabetes in close relatives, sleep quality and distress. Ask permission before discussing weight.",
+      "sources": [
+        "g628g",
+        "g628m"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Family history",
+        "4.Personal history"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Examination and hair scoring",
+      "text": "Measure blood pressure and assess for acne, terminal hair, scalp loss, acanthosis at the neck or axillae and signs of virilisation. The modified Ferriman–Gallwey threshold varies with ethnicity, commonly 4–6. Record cosmetic treatment because recent removal can mask the score. Acanthosis suggests insulin resistance without establishing diabetes.",
+      "sources": [
+        "g628g",
+        "g628m"
+      ],
+      "fields": [
+        "4.General physical examination",
+        "4.Vital signs",
+        "4.Positive findings",
+        "7.Score interpretation",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Adult diagnostic pathway",
+      "text": "After excluding competing diagnoses, require two of three domains.\n• Ovulatory dysfunction.\n• Clinical or biochemical hyperandrogenism. These count together as one domain.\n• Polycystic ovarian morphology by ultrasound or, in adults, an appropriately interpreted anti-Müllerian hormone (AMH) result. If irregular cycles and androgen excess are established, stop there. Additional morphology testing is unnecessary.",
+      "sources": [
+        "g628g",
+        "g628m"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Interpret cycle length by years since menarche",
+      "text": "Irregularity is common during the first year. From 1 to under 3 years, flag cycles under 21 or over 45 days. From 3 years until perimenopause, flag intervals under 21 or over 35 days, or fewer than 8 cycles annually. After the first year, even one interval over 90 days merits assessment. Evaluate absent menarche by age 15 or more than 3 years after breast development began.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "5.Diagnostic criteria",
+        "16.Pediatrics"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Exclude mimics before counting domains",
+      "text": "Test for pregnancy if conception is possible. Check TSH for thyroid disease, prolactin for hyperprolactinaemia and early-morning 17-hydroxyprogesterone for nonclassic congenital adrenal hyperplasia. Interpret FSH with the clinical history when ovarian insufficiency or hypothalamic dysfunction is possible. Pursue cortisol testing when features suggest Cushing syndrome. Abnormal screens need cause-specific evaluation.",
+      "sources": [
+        "g628m",
+        "g628g"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.Laboratory investigations",
+        "6.Common differential diagnoses",
+        "6.Laboratory differentiation"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "When biochemical confirmation matters",
+      "text": "Prefer total and free testosterone, with a validated LC–MS/MS assay for total testosterone. A combined pill alters binding proteins and androgen production. If testing is indispensable, arrange alternative contraception and a clinician-supervised break of at least three months. With regular cycles but suspected anovulation, appropriately timed serum progesterone can assess ovulation.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "5.Biomarkers",
+        "5.Laboratory interpretation",
+        "5.False-negative results",
+        "5.Functional testing"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Read the scan without double counting",
+      "text": "In adults with adequate imaging, at least 20 follicles in one ovary supports morphology. With older equipment or inadequate whole-ovary counts, use volume at least 10 mL or at least 10 follicles in one section of either ovary. Account for dominant follicles and cysts. Use assay-specific AMH thresholds if substituting AMH. Avoid ordering both to establish morphology.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "5.Imaging",
+        "5.False-positive results",
+        "5.Investigations to avoid",
+        "16.Radiology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Separate diagnosis from metabolic screening",
+      "text": "At diagnosis assess glycaemia in adolescents and adults regardless of body size. A 75 g oral glucose tolerance test (OGTT) is the most accurate option. Fasting glucose or HbA1c may miss abnormalities if used instead. Obtain a lipid profile and blood pressure. Routine insulin measurements add little to clinical decisions.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "5.Screening test",
+        "5.Investigation of choice",
+        "5.Monitoring investigations",
+        "16.Medicine"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Start with the patient’s priority",
+      "text": "For irregular bleeding or hirsutism without a current pregnancy goal, discuss a combined contraceptive pill after checking eligibility and vascular risks. When oestrogen is unsuitable, discuss a progestogen strategy for endometrial protection. For metabolic risk, prioritise sustainable activity and discuss metformin. Revisit contraception if ovulation resumes.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "8.Goals of treatment",
+        "8.Management algorithm",
+        "8.First-line treatment",
+        "8.Chronic disease management"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Anovulatory infertility pathway",
+      "text": "Assess semen and individualise tubal testing before induction. With anovulation and no other infertility factor, letrozole is the preferred first pharmacological option. Exclude pre-existing pregnancy and verify local prescribing rules. After oral induction fails, specialist options include monitored gonadotrophins or selected laparoscopic ovarian surgery. Consider IVF if earlier options fail or another indication warrants it.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "8.Targeted treatment",
+        "8.Second-line treatment",
+        "8.Third-line treatment",
+        "13.Surgical options"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Metformin for metabolic outcomes",
+      "text": "This oral biguanide is considered particularly in adults with BMI at least 25 kg/m². Evidence at lower BMI is limited. Discuss gastrointestinal intolerance and possible vitamin B12 depletion, especially with low dietary intake or malabsorption. Review ongoing indication. The cited US tablet label covers type 2 diabetes; the PCOS recommendation comes from international guidance.",
+      "sources": [
+        "g628g",
+        "g628d"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Indications",
+        "9.Adverse effects",
+        "9.Monitoring parameters",
+        "16.Pharmacology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Titration is formulation dependent",
+      "text": "For adult PCOS, the guideline advises starting low and increasing oral metformin by 500 mg every 1–2 weeks as tolerated, with a suggested ceiling of 2.5 g/day. This is a ceiling, not a target. Use the lower applicable formulation limit and check the Indian product insert. Extended-release products may reduce gastrointestinal symptoms.",
+      "sources": [
+        "g628g",
+        "g628d"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Maximum dose",
+        "9.Route of administration",
+        "9.Patient counselling"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Stop or avoid metformin in high-risk settings",
+      "text": "Contraindications include hypersensitivity, acute or chronic metabolic acidosis and eGFR below 30 mL/min/1.73 m². Stop during shock or hypoxic illness. Unexplained malaise, abdominal symptoms, somnolence or respiratory distress with acidosis warrants emergency hospital assessment for lactic acidosis.",
+      "sources": [
+        "g628d"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Toxicity",
+        "9.Discontinuation criteria"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "dose_adjustments",
+      "heading": "Renal and hepatic safety checks",
+      "text": "Check eGFR before starting and at least annually, more often if renal decline is likely. The US label discourages initiation at eGFR 30–45 mL/min/1.73 m². Reassess benefit versus risk if it falls below 45 during use and discontinue below 30. Avoid use with hepatic impairment.",
+      "sources": [
+        "g628d"
+      ],
+      "fields": [
+        "9.Renal dose adjustment",
+        "9.Hepatic dose adjustment",
+        "10.Renal impairment",
+        "10.Hepatic impairment"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Topiramate and iodinated contrast",
+      "text": "Topiramate can increase acidosis risk; review the combination and monitor more closely. Under the cited label, withhold metformin at or before iodinated contrast for eGFR 30–60 mL/min/1.73 m², prior liver disease, alcoholism or heart failure, or intra-arterial contrast. Recheck eGFR after 48 hours and restart only if renal function is stable.",
+      "sources": [
+        "g628d"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Withholding criteria",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "investigations",
+      "heading": "Adolescents need both clinical domains",
+      "text": "Require persistent menstrual dysfunction defined by time since menarche plus clinical or biochemical androgen excess after exclusions. Avoid AMH and ovarian ultrasound for diagnosis in adolescents. With only one domain, treat troublesome symptoms, explain increased risk and arrange reassessment by eight years after menarche or earlier if the picture evolves.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "10.Pediatric patients",
+        "5.Investigations to avoid",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "follow_up",
+      "heading": "Before conception and during pregnancy",
+      "text": "Check BP and offer an OGTT before conception or fertility treatment if diabetes is not already known. If missed, offer testing at the first antenatal visit and repeat at 24–28 weeks when still undiagnosed. Monitor for hypertensive disorders. Metformin in PCOS has not been shown to prevent gestational diabetes or pre-eclampsia.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "10.Pregnancy",
+        "9.Pregnancy considerations",
+        "14.Screening recommendations"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Pain after a missed period",
+      "text": "Never attribute pelvic pain and bleeding to irregular cycles without considering ectopic pregnancy. Check stability first. Collapse, severe pain or substantial bleeding requires immediate emergency transfer. In a stable patient, obtain a pregnancy test and urgently assess a positive test with pain or tenderness through the early pregnancy pathway.",
+      "sources": [
+        "g628e"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria",
+        "8.Emergency management"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Endometrial risk without routine cancer screening",
+      "text": "Relative risk of endometrial hyperplasia and cancer rises, but the absolute cancer risk remains low. Avoid routine cancer screening solely for PCOS. Address prolonged untreated amenorrhoea with cycle regulation or regular progestogen. Investigate abnormal bleeding. Persistent excessive thickening may require biopsy and histological assessment.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "12.Chronic complications",
+        "12.Prevention",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Sleep and mental health",
+      "text": "Ask about snoring accompanied by unrefreshing sleep, fatigue or sleepiness and refer for formal sleep assessment if indicated. Screen adults and adolescents for depression and adults for anxiety with locally validated tools. Assess self-harm risk when indicated. Address disordered eating and body-image distress irrespective of weight.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "12.Systemic complications",
+        "16.Psychiatry",
+        "14.Morbidity"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Plan the next visit",
+      "text": "Record bleeding intervals, hair symptoms, treatment tolerance, reproductive goals and the next metabolic review. Check blood pressure annually and reassess glycaemia every 1–3 years according to risk. Repeat lipids according to baseline abnormalities and overall cardiovascular risk. Review earlier with prolonged amenorrhoea or changing symptoms.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "prognosis",
+      "heading": "Long-term care without stigma",
+      "text": "Pregnancy is often achievable spontaneously or with assistance. Offer sustainable physical activity, adequate nutrition and support for sleep and emotional wellbeing. Benefits can occur without weight loss. Avoid presenting a single diet as essential or withholding care on the basis of body size.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Lifestyle modifications",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ • A scan in adolescence",
+      "text": "Two years after menarche, cycles last 55 days. No clinical or biochemical hyperandrogenism is found. A scan describes multiple follicles. Choose A definite PCOS, B increased risk with reassessment, or C confirm with AMH. Answer B. The cycle interval is abnormal for this age, but morphology cannot supply the second adolescent criterion.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "management",
+      "heading": "Original MCQ • Fertility goal",
+      "text": "A 28-year-old with isolated anovulatory infertility from PCOS has a negative pregnancy test and completed evaluation. Which is preferred for induction, A combined pill, B letrozole or C immediate IVF? Answer B. The pill suppresses ovulation and IVF usually follows less invasive options in this setting.",
+      "sources": [
+        "g628g"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Integrated questions",
+        "15.Treatment of choice"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "India and international evidence",
+      "text": "ICMR’s 2022 dermatology workflow highlights androgen excess and tumour exclusion in selected presentations. Use the 2023 international guideline for the full diagnostic algorithm and the 2026 terminology update for PMOS. The metformin safety example uses a US label. Indian formulation limits and local fertility protocols still need verification.",
+      "sources": [
+        "g628i",
+        "g628g",
+        "g628n",
+        "g628d"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Clinical limitations",
+        "18.Guideline publication date"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "differential",
+      "heading": "Connected clinical decisions",
+      "text": "For amenorrhoea consider hypothyroidism and pregnancy. For acute pain with possible pregnancy open ectopic pregnancy. For planned conception review female infertility and antenatal care. Follow abnormal glucose results through the type 2 diabetes or gestational diabetes pathway appropriate to pregnancy status.",
+      "sources": [
+        "g628g",
+        "g628m",
+        "g628e"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Differential diagnoses",
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

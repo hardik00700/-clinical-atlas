@@ -1,0 +1,597 @@
+{
+  "id": 629,
+  "title": "Endometriosis in India • Pain, imaging and fertility decisions",
+  "related": [
+    237,
+    630,
+    634,
+    1218,
+    1219,
+    1220,
+    133,
+    134
+  ],
+  "refs": {
+    "g629m": [
+      "MSD Professional • Endometriosis",
+      "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/endometriosis/endometriosis"
+    ],
+    "g629i": [
+      "FOGSI • Updates in Endometriosis Management",
+      "https://www.fogsi.org/wp-content/uploads/2024/08/Binder_Updates-in-Endometriosis-Management.pdf"
+    ],
+    "g629n": [
+      "NICE NG73 • Diagnosis and management, sections 1.3–1.10",
+      "https://www.nice.org.uk/guidance/ng73/resources/endometriosis-diagnosis-and-management-pdf-1837632548293"
+    ],
+    "g629d": [
+      "DailyMed • Naproxen immediate-release tablets, sections 2.4, 4, 5, 7 and 8",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49a00870-f580-4eb9-a95d-48fa956f147f"
+    ],
+    "g629e": [
+      "NICE NG126 • Emergency assessment of early pregnancy complications",
+      "https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037#page=13"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Three patterns that can coexist",
+      "text": "Endometriosis involves endometrium-like tissue outside the uterus. Distinguish superficial peritoneal lesions, ovarian endometriomas and deep disease affecting structures such as the uterosacral ligaments, bowel, bladder or ureter. Specify the site because it changes imaging, referral and surgical planning.",
+      "sources": [
+        "g629m",
+        "g629n"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "2.Relevant anatomy",
+        "16.Obstetrics and Gynaecology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Anatomical stage and lived symptoms",
+      "text": "Surgical staging describes lesion burden and adhesions. Minimal visible disease can accompany disabling pain and advanced disease may present during fertility workup. Document lesion location separately from symptom severity, disruption of daily life and pregnancy goals. These guide treatment better than a stage alone.",
+      "sources": [
+        "g629n",
+        "g629m"
+      ],
+      "fields": [
+        "1.Disease staging",
+        "7.Staging systems",
+        "7.Limitations",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "From ectopic tissue to fibrosis",
+      "text": "Retrograde menstrual flow is one proposed route of implantation. It is common and cannot by itself explain who develops disease. Bleeding in implants can trigger sterile inflammation, fibrin deposition, adhesions and scarring. Pain may therefore extend beyond the days of menstrual bleeding.",
+      "sources": [
+        "g629m"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Immunology",
+        "2.Mechanism of symptoms",
+        "16.Pathology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "How fertility can be affected",
+      "text": "Adhesions may tether the ovary away from the fimbriae, impairing oocyte pickup and tubal transport. Inflammation may also contribute when anatomy appears relatively preserved. Endometriosis is one possible factor in subfertility. Assess ovulation, semen and tubal factors as appropriate before recommending another operation.",
+      "sources": [
+        "g629i",
+        "g629m"
+      ],
+      "fields": [
+        "2.Mechanism of complications",
+        "2.Relevant anatomy",
+        "12.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "When periods become progressively painful",
+      "text": "The classic combination is dysmenorrhoea, deep dyspareunia and infertility. Any component can be absent. Ask specifically about new pain after years of manageable periods, pelvic pain between periods and pain during or after intercourse. Missed school, work or sleep gives a practical measure of severity.",
+      "sources": [
+        "g629m",
+        "g629n"
+      ],
+      "fields": [
+        "3.Classical triads",
+        "3.Symptoms",
+        "3.Disease progression",
+        "3.Chief complaints"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Use the symptom calendar to localise disease",
+      "text": "Pain on defecation that peaks around menstruation raises concern for posterior disease. Cyclical dysuria or blood in urine suggests urinary tract involvement. Neither pattern proves invasion. Record associated bowel or urinary symptoms outside menses and investigate alternative causes, particularly unexplained bleeding.",
+      "sources": [
+        "g629n",
+        "g629m"
+      ],
+      "fields": [
+        "3.Atypical presentation",
+        "3.Systemic manifestations",
+        "3.Signs"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Focused history for the first consultation",
+      "text": "Ask about affected first-degree relatives, prior pelvic surgery, fertility plans, duration of trying to conceive and previous analgesic or hormone trials. Record benefit, adverse effects and reasons for stopping. A diary linking bleeding, pain, bowel symptoms and functional impact can guide follow-up without delaying evaluation.",
+      "sources": [
+        "g629n",
+        "g629i"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Family history",
+        "4.Past medical history",
+        "4.Drug history"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Examine with consent",
+      "text": "Examine the abdomen for masses and tenderness. Where suitable and accepted, assess uterine mobility, adnexal tenderness or masses, posterior fornix nodularity and visible vaginal lesions. A fixed retroverted uterus or tender uterosacral nodules support suspicion. A normal examination cannot exclude disease. Respect a decision to decline internal examination.",
+      "sources": [
+        "g629n",
+        "g629m"
+      ],
+      "fields": [
+        "4.General physical examination",
+        "4.Systemic examination",
+        "4.Positive findings",
+        "4.Relevant negative findings"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Consider more than one cause of pain",
+      "text": "With heavy bleeding and uterine symptoms consider adenomyosis, which can coexist. An adnexal mass has a differential beyond endometrioma. If pain becomes acute or bleeding follows a missed period, first establish pregnancy status and assess for ectopic pregnancy. A previous endometriosis diagnosis does not explain every episode.",
+      "sources": [
+        "g629m",
+        "g629i",
+        "g629e"
+      ],
+      "fields": [
+        "6.Dangerous differential diagnoses",
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "First scan and its limits",
+      "text": "Offer transvaginal ultrasound even after a normal examination. If unsuitable or declined, consider transabdominal pelvic ultrasound. Look for ovarian endometriomas, signs of deep disease and alternative pathology. A normal scan can miss superficial implants. Arrange referral and initial treatment in parallel when indicated.",
+      "sources": [
+        "g629n"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.Imaging",
+        "5.False-negative results",
+        "16.Radiology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "When specialist imaging adds value",
+      "text": "For suspected deep disease, request specialist transvaginal ultrasound or pelvic MRI to map extent before operative laparoscopy. State the suspected organ and symptoms on the request. Expertise in acquisition and interpretation matters. Serum CA125 cannot establish or exclude endometriosis and should not be used as a diagnostic gatekeeper.",
+      "sources": [
+        "g629n"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Investigations to avoid",
+        "5.Biomarkers",
+        "5.Imaging"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Laparoscopy and histology answer different questions",
+      "text": "Consider laparoscopy for persistent suspicion despite normal imaging. Systematically inspect and document the pelvis, including normal areas and photographs. Biopsy suspicious lesions when appropriate. A negative sample can miss disease. A carefully documented normal systematic inspection makes endometriosis unlikely and should prompt evaluation of alternative causes.",
+      "sources": [
+        "g629n",
+        "g629i"
+      ],
+      "fields": [
+        "5.Histopathology",
+        "5.False-negative results",
+        "13.Procedural principles",
+        "16.Surgery"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Initial management of stable pain",
+      "text": "Agree on a functional goal such as attending school or sleeping through the night. Consider a short trial of paracetamol or an NSAID after safety review. NICE gives three months as an example review period, not a requirement for daily NSAID use. Escalate sooner for disabling symptoms, intolerance or worsening pain.",
+      "sources": [
+        "g629n",
+        "g629i"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "8.Empirical treatment",
+        "8.Treatment endpoints",
+        "8.Treatment failure"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Suppression when pregnancy is not currently sought",
+      "text": "Discuss a combined hormonal contraceptive or progestogen for suspected or confirmed disease after checking eligibility. Consider continuous combined pill use for troublesome cyclic pain if appropriate. Review irregular bleeding, mood effects and patient preferences. For persistent symptoms involve gynaecology and a pain service where needed. Offer support for sexual and psychological effects.",
+      "sources": [
+        "g629i",
+        "g629n"
+      ],
+      "fields": [
+        "8.Conservative management",
+        "8.Targeted treatment",
+        "8.Non-pharmacological treatment",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "When spontaneous conception is the goal",
+      "text": "Avoid ovarian suppression solely to improve spontaneous conception. Discuss operative laparoscopy with excision or ablation and adhesiolysis for disease away from bowel, bladder and ureter. For deep disease weigh uncertain fertility benefit, complication risk, alternative fertility treatment and patient preference with a specialist team.",
+      "sources": [
+        "g629n",
+        "g629i"
+      ],
+      "fields": [
+        "8.Surgical management",
+        "13.Indications",
+        "13.Surgical options",
+        "13.Expected outcomes"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Endometrioma surgery and ovarian reserve",
+      "text": "Compare cystectomy with drainage plus ablation for selected patients seeking spontaneous pregnancy. Removing the cyst wall can remove healthy ovarian tissue. Assess age, previous operations, ovarian reserve, other infertility factors and pain before reoperation. Recurrent or bilateral disease warrants careful fertility discussion before further ovarian surgery.",
+      "sources": [
+        "g629n",
+        "g629i"
+      ],
+      "fields": [
+        "13.Preoperative evaluation",
+        "13.Surgical options",
+        "12.Surgical complications",
+        "8.Recurrent disease"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Naproxen example for adult pain",
+      "text": "For eligible nonpregnant adults, the cited US immediate-release naproxen label for pain lists 500 mg orally initially, then 250 mg every 6–8 hours if needed, maximum 1,250 mg in 24 hours including the first dose. Use the lowest effective dose briefly. This is symptomatic analgesia. Naproxen sodium and modified-release formulations have different dosing instructions.",
+      "sources": [
+        "g629d",
+        "g629i",
+        "g629n"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Maximum dose",
+        "16.Pharmacology"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "When to avoid naproxen",
+      "text": "Contraindications include naproxen hypersensitivity, prior asthma, urticaria or an allergic reaction after aspirin or another NSAID, and use around coronary bypass surgery. Review ulcer, GI bleeding and cardiovascular history first. Stop and seek emergency assessment for haematemesis, melaena, chest pain or facial swelling.",
+      "sources": [
+        "g629d"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Discontinuation criteria",
+        "10.Patients with drug allergies"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "dose_adjustments",
+      "heading": "Renal reserve and dehydration",
+      "text": "The cited label advises against naproxen products when creatinine clearance is below 30 mL/min. Correct dehydration or low circulating volume before considering use. Assess renal function when kidney disease, heart failure, volume depletion or interacting medicines increase risk. A shorter course does not remove that risk.",
+      "sources": [
+        "g629d"
+      ],
+      "fields": [
+        "9.Renal dose adjustment",
+        "10.Renal impairment",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Medication reconciliation before prescribing",
+      "text": "Ask specifically about over-the-counter ibuprofen and combination products to avoid duplicate NSAIDs. Warfarin, antiplatelets and SSRIs can increase bleeding risk. ACE inhibitors or ARBs with NSAIDs can impair kidney function, especially with dehydration or diuretic use. Review alternatives and monitor renal function and blood pressure as appropriate.",
+      "sources": [
+        "g629d"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Patient counselling",
+        "12.Treatment-related complications"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Adolescent pain deserves early review",
+      "text": "Recurrent school absence with menstrual pain or pain despite appropriate initial therapy warrants investigation. Consider an obstructive reproductive tract anomaly with early progressive symptoms. NICE advises referral at age 17 or younger with suspected or confirmed disease to adolescent gynaecology or a specialist endometriosis service. Adapt the referral route locally.",
+      "sources": [
+        "g629n",
+        "g629i"
+      ],
+      "fields": [
+        "10.Pediatric patients",
+        "11.Referral criteria",
+        "16.Pediatrics"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "contraindications",
+      "heading": "Pregnancy changes analgesic safety",
+      "text": "Do not apply the nonpregnant regimen automatically. From about 20 weeks, NSAID exposure can impair fetal kidney function and reduce amniotic fluid. If essential at about 20 to under 30 weeks, specialist prescribing should minimise dose and duration and consider fluid assessment beyond 48 hours. Avoid from about 30 weeks because of premature ductal closure risk.",
+      "sources": [
+        "g629d"
+      ],
+      "fields": [
+        "10.Pregnancy",
+        "9.Pregnancy considerations",
+        "9.Withholding criteria"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Acute pain overrides the chronic plan",
+      "text": "Collapse, severe sudden pain, guarding or substantial bleeding needs emergency assessment. Check haemodynamic stability and pregnancy status without delaying transfer. A leaking or ruptured endometrioma can irritate the peritoneum. Exclude ruptured ectopic pregnancy when pregnancy is possible. Do not wait for an elective MRI or routine review.",
+      "sources": [
+        "g629m",
+        "g629e"
+      ],
+      "fields": [
+        "3.Red flags",
+        "11.Emergency recognition",
+        "11.Immediate interventions",
+        "8.Emergency management"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Choose the referral destination",
+      "text": "Refer to gynaecology for persistent or recurrent symptoms, substantial disruption of daily life, or unsuccessful, unsuitable or poorly tolerated treatment. Suspected or confirmed endometrioma, deep disease or disease outside the pelvis merits a specialist service. Include fertility goals, scan findings, previous operations and concerns about bowel or urinary involvement.",
+      "sources": [
+        "g629n"
+      ],
+      "fields": [
+        "11.Referral criteria",
+        "11.Clinical documentation"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Complications to ask about directly",
+      "text": "Pelvic adhesions, impaired fertility, persistent pain and sexual difficulties may coexist. Ask about bowel and urinary function as well as pain. Deep lesions involving bowel, bladder or ureter may need coordinated colorectal or urological care. Discuss possible effects of repeat ovarian procedures on future fertility before consent.",
+      "sources": [
+        "g629m",
+        "g629i",
+        "g629n"
+      ],
+      "fields": [
+        "12.Chronic complications",
+        "12.Long-term sequelae",
+        "14.Morbidity"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Who benefits from surveillance",
+      "text": "Reassess function, pain pattern, tolerability and changing reproductive plans. Consider outpatient monitoring with examination or imaging as appropriate for confirmed deep disease affecting bowel, bladder or ureter, or an endometrioma larger than 3 cm, especially without surgery. This size guides follow-up discussion and does not mandate excision.",
+      "sources": [
+        "g629n"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Set expectations after surgery",
+      "text": "Pain may recur after conservative surgery. Discuss postoperative hormonal suppression to prolong symptom benefit when conception is deferred. Even hysterectomy for an appropriate uterine indication may leave symptomatic extrauterine disease. Discuss excision of visible disease, recurrence and the implications of ovarian removal separately.",
+      "sources": [
+        "g629n",
+        "g629i"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Recurrence risk",
+        "13.Postoperative management"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "management",
+      "heading": "Reduce delay in recognition",
+      "text": "There is no established primary prevention regimen in these sources. Teach patients that pain disrupting education, relationships or work warrants care. Help them document the pattern and arrange reassessment even when the initial scan is normal. Explain that treatment can start while diagnostic assessment proceeds.",
+      "sources": [
+        "g629n",
+        "g629i"
+      ],
+      "fields": [
+        "14.Secondary prevention",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ • Negative ultrasound",
+      "text": "A 24-year-old has disabling cyclic pain and painful defecation despite initial therapy. Ultrasound is normal. Choose A discharge, B CA125 to exclude disease or C referral and assessment for deep disease. Answer C. A normal scan does not exclude disease, and CA125 cannot settle the diagnosis.",
+      "sources": [
+        "g629n"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "management",
+      "heading": "Original MCQ • A second ovarian operation",
+      "text": "A patient with recurrent endometrioma after cystectomy wants pregnancy now. Choose A automatic repeat surgery, B suppression to increase spontaneous pregnancy or C review reserve and fertility factors with a specialist. Answer C. Repeat surgery can compromise reserve and suppression does not improve spontaneous conception while trying.",
+      "sources": [
+        "g629n",
+        "g629i"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Integrated questions",
+        "15.Important exceptions"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "India and international practice",
+      "text": "FOGSI addresses operative diagnosis, pain and fertility trade-offs. NICE NG73 describes parallel investigation and treatment and allows clinical management before operative confirmation. Surgical visualisation remains useful in selected cases. The US naproxen example requires a local formulation and prescribing check before use.",
+      "sources": [
+        "g629i",
+        "g629n",
+        "g629d"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "differential",
+      "heading": "Connect symptoms to the next assessment",
+      "text": "Compare adenomyosis for uterine pain with heavy bleeding, ovarian cysts for an adnexal mass and female infertility for conception planning. A new acute pain pattern needs a separate emergency assessment, particularly for ectopic pregnancy when pregnancy is possible.",
+      "sources": [
+        "g629m",
+        "g629n",
+        "g629i",
+        "g629e"
+      ],
+      "fields": [
+        "17.Differential diagnoses",
+        "17.Related diseases",
+        "17.Emergency conditions"
+      ],
+      "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
