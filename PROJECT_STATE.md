@@ -1,4 +1,11 @@
-## Current checkpoint | 24 December 2026
+## Current checkpoint | Gynaecology | 24 December 2026
+Resume from GitHub main, hardik00700/-clinical-atlas (leading hyphen). Earlier status blocks are historical. Before editing an older Windows checkout compare its HEAD with GitHub main. Read AGENTS.md. No subagents. Never commit patient records, vault data or model responses.
+
+Expanded 628 PCOS / PMOS and 629 endometriosis. Each has 32 passages, 15 reading groups, 109 distinct mapped fields of 310 and two original practice questions. Both pass all 14 structural sections. The terminology update preserves the diagnostic criteria. Indian context, international guidance and US example labels are distinguished. No independent clinical sign-off. Verify Indian product inserts, local fertility and referral pathways before clinical use. Older 177 document availability flags remain unresolved. Static checks are not a live URL audit.
+
+565 topics: 31 with all groups, 45 other expansions, 489 concise. Validation: 0 errors, 344 warnings and 4554 missing sections. Both Edge builds, validation and research intake passed. Local qwen3:4b classified 3/15 test headings correctly on 632; suggestions discarded. Continue with 634 pelvic inflammatory disease, then 1204 placental abruption and 1205 HELLP. Recheck the 630 emergency pathway alongside 634. Keep deferred drafts external.
+
+## Previous checkpoint | 24 December 2026
 Continue this Git tree after 46a91a4. See git log and RESEARCH_HANDOFF.md for exact revisions. Earlier status blocks are historical. Read AGENTS.md and HANDOFF.md. No parallel chats or subagents. The local 3B heading classifier failed a simple exam classification check. No model output was integrated.
 
 | ID | Topic | Passages | Mapped fields / 310 |
