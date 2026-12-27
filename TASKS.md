@@ -1,3 +1,6 @@
+## Next priority after three uniform chapters
+Review Instant Barrett (1066) candidate, then CKD, asthma, urticaria/angioedema, hypothyroidism and other priority entries. Revisit all earlier chapters, preserving detailed original passages, manually assign outline, add genuinely missing substantive clinical sections from verified sources. 3/565 explicit outline; 81 existing expanded and 481 brief entries awaiting migration. Do not treat all headings as clinical completeness.
+
 ## Current priority: rewrite and deepen all 565 entries
 Use the exact 15-section reader standard, `RESEARCH_PROMPT.md`, and `node tools/outline-audit.cjs --all`. Complete heart block (1048) has an Instant candidate awaiting independent source review and import. Then Barrett, CKD, asthma, urticaria/angioedema and hypothyroidism, and all remaining topics, including the 83 legacy chapters. Do not falsely mark inferred outline headings as explicit authored coverage; no fabricated data or textbook citations. Preserve GitHub checkpoints after each tested batch.
 

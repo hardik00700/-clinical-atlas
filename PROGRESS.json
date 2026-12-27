@@ -68,27 +68,28 @@
     1043,
     1044,
     1047,
+    1048,
     1116,
     1305,
     1309
   ],
   "summary": {
-    "allReadingSections": 44,
+    "allReadingSections": 45,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 4623,
+    "linkedItems": 4674,
     "topics": 565,
-    "expanded": 83,
-    "short": 482,
+    "expanded": 84,
+    "short": 481,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1348,
+    "referenceSyntaxChecks": 1353,
     "errors": 0,
     "warnings": 344,
-    "missingSections": 4478
+    "missingSections": 4472
   },
   "errors": [],
   "warnings": [
@@ -28225,7 +28226,8 @@
             0
           ],
           "1.Indian epidemiology": [
-            1
+            1,
+            43
           ],
           "1.Etiology": [
             1
@@ -28552,9 +28554,12 @@
           ],
           "16.Pharmacology": [
             42
+          ],
+          "1.Epidemiology": [
+            43
           ]
         },
-        "unmapped": 217
+        "unmapped": 216
       },
       "id": 618,
       "name": "Gastro-oesophageal reflux disease (GERD)",
@@ -28566,7 +28571,8 @@
             "Definition and phenotypes",
             "Initial management: tailor treatment to the phenotype",
             "Risk factors and Indian context",
-            "Natural history and the disease progression model"
+            "Natural history and the disease progression model",
+            "Epidemiology in India: interpreting survey estimates"
           ]
         },
         "presentation": {
@@ -41846,7 +41852,8 @@
             21
           ],
           "14.Prognosis": [
-            22
+            22,
+            29
           ],
           "14.Follow-up schedule": [
             23
@@ -41891,9 +41898,15 @@
           ],
           "16.Pharmacology": [
             27
+          ],
+          "1.Epidemiology": [
+            28
+          ],
+          "5.Screening test": [
+            30
           ]
         },
-        "unmapped": 235
+        "unmapped": 233
       },
       "id": 1047,
       "name": "Sick sinus syndrome",
@@ -41903,7 +41916,8 @@
           "status": "candidate",
           "candidates": [
             "Definition and phenotype spectrum",
-            "Intrinsic and reversible causes"
+            "Intrinsic and reversible causes",
+            "Epidemiological context and limitations"
           ]
         },
         "presentation": {
@@ -41988,12 +42002,14 @@
         "prognosis": {
           "status": "candidate",
           "candidates": [
+            "Disease progression and fluctuating symptoms",
             "Expected outcomes"
           ]
         },
         "follow_up": {
           "status": "candidate",
           "candidates": [
+            "Prevention and targeted evaluation",
             "Longitudinal care and device checks"
           ]
         },
@@ -42010,86 +42026,293 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Synonyms": [
+            0
+          ],
+          "1.Classification": [
+            0,
+            1
+          ],
+          "2.Relevant anatomy": [
+            1,
+            5
+          ],
+          "1.Epidemiology": [
+            2
+          ],
+          "1.Indian epidemiology": [
+            2
+          ],
+          "1.Etiology": [
+            3
+          ],
+          "1.Risk factors": [
+            3,
+            4
+          ],
+          "4.Drug history": [
+            4,
+            9
+          ],
+          "2.Normal physiology": [
+            5
+          ],
+          "2.Pathophysiology": [
+            5,
+            6
+          ],
+          "14.Prognosis": [
+            7,
+            22,
+            23
+          ],
+          "3.Symptoms": [
+            8
+          ],
+          "3.Signs": [
+            8
+          ],
+          "3.Red flags": [
+            8
+          ],
+          "4.History of presenting illness": [
+            9
+          ],
+          "4.Past medical history": [
+            9
+          ],
+          "4.Vital signs": [
+            9
+          ],
+          "5.Diagnostic approach": [
+            10,
+            11
+          ],
+          "5.Diagnostic criteria": [
+            10
+          ],
+          "5.Initial investigation": [
+            10
+          ],
+          "5.Laboratory investigations": [
+            11
+          ],
+          "6.Common differential diagnoses": [
+            12
+          ],
+          "6.Clinical differentiation": [
+            12
+          ],
+          "7.Risk stratification": [
+            13
+          ],
+          "8.Goals of treatment": [
+            14
+          ],
+          "8.Management algorithm": [
+            14
+          ],
+          "8.Initial stabilization": [
+            14
+          ],
+          "8.Definitive management": [
+            15
+          ],
+          "13.Indications": [
+            15
+          ],
+          "13.Contraindications": [
+            16
+          ],
+          "10.Elderly patients": [
+            17
+          ],
+          "10.Renal impairment": [
+            17
+          ],
+          "11.Emergency recognition": [
+            18
+          ],
+          "11.ABCDE assessment": [
+            18
+          ],
+          "11.Immediate interventions": [
+            18,
+            20
+          ],
+          "9.Generic name": [
+            19
+          ],
+          "9.Adult dosage": [
+            19
+          ],
+          "9.Route of administration": [
+            19
+          ],
+          "13.Procedural principles": [
+            20
+          ],
+          "12.Acute complications": [
+            21
+          ],
+          "12.Chronic complications": [
+            21
+          ],
+          "12.Treatment-related complications": [
+            21
+          ],
+          "14.Recurrence risk": [
+            22
+          ],
+          "5.Screening test": [
+            24
+          ],
+          "18.Current clinical guidelines": [
+            25
+          ],
+          "18.Indian guidelines": [
+            25
+          ],
+          "18.International guidelines": [
+            25
+          ]
+        },
+        "unmapped": 262
       },
       "id": 1048,
       "name": "Complete heart block",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Anatomic and temporal phenotypes",
+            "What complete AV block means",
+            "Epidemiology and Indian relevance",
+            "Intrinsic versus reversible causes"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Medication history and latent conduction disease",
+            "Symptoms and classic bedside clues",
+            "History and examination at first contact",
+            "Emergency recognition and transfer",
+            "Prevention, screening and early recognition"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why perfusion and heart failure worsen",
+            "Electrical conduction and escape physiology"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Read the ECG systematically",
+            "Cause-directed testing and monitoring",
+            "Prevention, screening and early recognition",
+            "Severity is hemodynamic and electrical, not a score"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Distinguishing conduction and impulse formation disorders"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Initial priorities and reversible causes",
+            "Permanent pacing and device selection",
+            "Do not equate pacing with treatment of the underlying disorder",
+            "Temporary pacing and capture",
+            "Emergency recognition and transfer"
+          ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
+            "Adult bradycardia with a pulse: drug doses from AHA 2025",
             "Atropine · symptomatic bradycardia"
           ]
         },
         "contraindications": {
           "status": "candidate",
           "candidates": [
+            "Do not equate pacing with treatment of the underlying disorder",
             "Atropine · symptomatic bradycardia"
           ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Special populations and drug accumulation"
+          ]
         },
         "interactions": {
           "status": "candidate",
           "candidates": [
+            "Medication history and latent conduction disease",
             "Atropine · symptomatic bradycardia"
           ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Disease-related and intervention-related harm"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Progression: transient, intermittent and persistent",
+            "Recovery and long-term outcome"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Cause-directed testing and monitoring",
+            "Follow-up after device implantation",
+            "Prevention, screening and early recognition"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Guidelines, Indian context and evidence limitations",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "dose_adjustments",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {

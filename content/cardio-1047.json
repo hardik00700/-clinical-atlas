@@ -59,7 +59,8 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
       "group": 1,
@@ -77,7 +78,8 @@
         "1.Indian epidemiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
       "group": 2,
@@ -94,7 +96,8 @@
         "2.Pathophysiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 2,
@@ -110,7 +113,8 @@
         "2.Mechanism of complications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 3,
@@ -128,7 +132,8 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -146,7 +151,8 @@
         "4.Systemic examination"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 5,
@@ -164,7 +170,8 @@
         "5.ECG findings"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -182,7 +189,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -200,7 +208,8 @@
         "5.Functional testing"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 6,
@@ -218,7 +227,8 @@
         "6.Clinical differentiation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 7,
@@ -236,7 +246,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 8,
@@ -254,7 +265,8 @@
         "8.Conservative management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -272,7 +284,8 @@
         "8.Treatment endpoints"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -289,7 +302,8 @@
         "17.Related diseases"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -308,7 +322,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 9,
@@ -327,7 +342,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 9,
@@ -345,7 +361,8 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -365,7 +382,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 10,
@@ -385,7 +403,8 @@
         "10.Pregnancy"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 11,
@@ -402,7 +421,8 @@
         "11.Deterioration criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 11,
@@ -420,7 +440,8 @@
         "11.ICU admission criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 12,
@@ -438,7 +459,8 @@
         "12.Management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 13,
@@ -454,7 +476,8 @@
         "8.Treatment endpoints"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 13,
@@ -472,7 +495,8 @@
         "14.Patient education"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 14,
@@ -489,7 +513,8 @@
         "15.High-yield facts"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 14,
@@ -506,7 +531,8 @@
         "15.Clinical case scenarios"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -526,7 +552,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -544,7 +571,56 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Epidemiological context and limitations",
+      "text": "Sinus node dysfunction is associated with age-related fibrosis and may coexist with degeneration elsewhere in the conduction system. It is not confined to older adults; medication effects, ischemic or inflammatory disease can unmask the phenotype. Asymptomatic ECG findings and clinically significant symptom-correlated disease should not be counted interchangeably. A nationally representative Indian incidence estimate was not identified in these sources.",
+      "sources": [
+        "sndMSD",
+        "sndACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Disease progression and fluctuating symptoms",
+      "text": "Intrinsic sinus node fibrosis may produce increasing inability to maintain a suitable resting or exertional rate, with intermittent pauses or tachy-brady episodes. Symptoms fluctuate: a normal resting ECG between events cannot exclude dysfunction. Reversible contributors can improve when corrected, unlike established intrinsic disease. Assess symptom correlation over time, not merely the lowest recorded rate. Associated AV or bundle branch disease can develop or coexist.",
+      "sources": [
+        "sndMSD",
+        "sndACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention and targeted evaluation",
+      "text": "Intrinsic age-associated fibrosis is not reliably preventable. Medication reconciliation and assessment of reversible factors such as sleep apnea or metabolic disturbance can reduce avoidable bradycardia. Evaluate otherwise unexplained syncope, exercise intolerance or recurrent dizziness with appropriate rhythm assessment rather than population screening for an isolated numerical pause.",
+      "sources": [
+        "sndMSD",
+        "sndACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Screening test"
+      ]
     }
   ]
 }

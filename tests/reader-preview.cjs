@@ -7,11 +7,12 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   const page=await b.newPage({viewport:{width,height:850},colorScheme:width===820?'dark':'light'}),errors=[]
   page.on('pageerror',e=>errors.push(e.message))
   await page.goto(pathToFileURL(path.resolve(__dirname,'../standalone.html')).href)
-  for(const id of [618,0,149]){
+  for(const id of [618,1047,1048,0,149]){
    await page.evaluate(id=>go(id),id);await page.getByRole('button',{name:'Detailed study',exact:true}).click()
    const count=catalog.topics.find(t=>t.id===id).chapter?.rows.length
    if(count)assert.equal(await page.locator('.readerBody8 .passage8').count(),count)
-   else assert((await page.locator('.readerStatus8').innerText()).includes('Brief overview'))
+   if([618,1047,1048].includes(id)){assert.equal(await page.locator('.readerBody8 .readerGroup8').count(),id===1048?15:16);assert((await page.locator('.readerStatus8').last().innerText()).includes('15/15 headings with passages'))}
+   if(!count)assert((await page.locator('.readerStatus8').last().innerText()).includes('Brief overview'))
    assert.equal(await page.locator('.passage8 a:visible').count(),0,'Links must be collapsed within passages')
    if(count){const source=page.locator('.passage8 .sources8 > summary').first();await source.click();assert(await page.locator('.passage8 .sources8[open] a[href^=https]:visible').count()>0);await source.click()}
    for(const name of ['Rapid revision','Clinical reference','Detailed study']){

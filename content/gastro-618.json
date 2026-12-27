@@ -49,6 +49,10 @@
     "gerLA": [
       "ASGE quality indicators for upper gastrointestinal endoscopy, 2025; LA grading",
       "https://giquic.org/wp-content/uploads/2025/04/quality_indicators_for_upper_gi_endoscopy.15.pdf#page=9"
+    ],
+    "gerdSouthIndia": [
+      "Wang et al., community-based GERD study in southern India, 2016",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4791779/"
     ]
   },
   "rows": [
@@ -66,7 +70,8 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
       "group": 1,
@@ -84,7 +89,8 @@
         "1.Risk factors"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
       "group": 1,
@@ -104,7 +110,8 @@
         "12.Chronic complications"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 5
     },
     {
       "group": 2,
@@ -121,7 +128,8 @@
         "2.Pathophysiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 2,
@@ -137,7 +145,8 @@
         "2.Mechanism of complications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 2,
@@ -155,7 +164,8 @@
         "2.Mechanism of symptoms"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 2,
@@ -173,7 +183,8 @@
         "2.Mechanism of treatment"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 3,
@@ -190,7 +201,8 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 3,
@@ -210,7 +222,8 @@
         "3.Asymptomatic disease"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -228,7 +241,8 @@
         "4.Systemic examination"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -248,7 +262,8 @@
         "4.Clinical assessment"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 5,
@@ -265,7 +280,8 @@
         "5.Diagnostic criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -282,7 +298,8 @@
         "5.Initial investigation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -298,7 +315,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -317,7 +335,8 @@
         "7.Management implications"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 5,
@@ -336,7 +355,8 @@
         "5.False-negative results"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -356,7 +376,8 @@
         "5.Functional testing"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 6,
@@ -373,7 +394,8 @@
         "6.Clinical differentiation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 6,
@@ -392,7 +414,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 7,
@@ -407,7 +430,8 @@
         "7.Management implications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 8,
@@ -424,7 +448,8 @@
         "14.Patient education"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -441,7 +466,8 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -456,7 +482,8 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -475,7 +502,8 @@
         "14.Patient education"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -493,7 +521,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -512,7 +541,8 @@
         "12.Treatment-related complications"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -531,7 +561,8 @@
         "9.Duration of treatment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -548,7 +579,8 @@
         "9.Alternative drugs"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -565,7 +597,8 @@
         "9.Drug interactions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -582,7 +615,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -602,7 +636,8 @@
         "2.Mechanism of treatment"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 10,
@@ -619,7 +654,8 @@
         "10.Hepatic impairment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 11,
@@ -636,7 +672,8 @@
         "11.Deterioration criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 12,
@@ -653,7 +690,8 @@
         "12.Management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 12,
@@ -673,7 +711,8 @@
         "14.Return precautions"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 13,
@@ -689,7 +728,8 @@
         "8.Treatment endpoints"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 13,
@@ -707,7 +747,8 @@
         "14.Patient education"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
       "group": 13,
@@ -726,7 +767,8 @@
         "8.Treatment endpoints"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 14,
@@ -742,7 +784,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 14,
@@ -758,7 +801,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 14,
@@ -775,7 +819,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-28",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -796,7 +841,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -813,7 +859,24 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Epidemiology in India: interpreting survey estimates",
+      "text": "South Indian community-based research demonstrates that GERD is relevant outside specialist clinics. Estimates vary with the symptom definition, sampling region and whether reflux is established by endoscopy or physiologic testing. Symptom-based community prevalence is not the prevalence of erosive esophagitis or Barrett metaplasia. Avoid extrapolating one regional survey to all of India; nationally representative estimates based on uniform objective criteria remain an evidence gap in this chapter.",
+      "sources": [
+        "gerdSouthIndia"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ]
     }
   ]
 }

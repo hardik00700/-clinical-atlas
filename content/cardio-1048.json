@@ -1,0 +1,491 @@
+{
+  "id": 1048,
+  "title": "Acquired complete (third-degree) atrioventricular block",
+  "related": [
+    1047,
+    96,
+    95,
+    100,
+    218
+  ],
+  "refs": {
+    "chbMSD": [
+      "MSD Manual Professional: atrioventricular block",
+      "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block"
+    ],
+    "chbACC": [
+      "ACC/AHA/HRS guideline on bradycardia and conduction delay, 2018",
+      "https://www.jacc.org/doi/10.1016/j.jacc.2018.10.044"
+    ],
+    "chbICMR": [
+      "ICMR/DHR Standard Treatment Workflow: symptomatic bradyarrhythmias, January 2025",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492083_cardiology_all.pdf#page=9"
+    ],
+    "chbALS": [
+      "AHA adult advanced life support, 2025: initial management of bradycardia",
+      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+    ],
+    "sndAHA": [
+      "AHA adult bradycardia with a pulse algorithm, 2025",
+      "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Bradycardia-250514.pdf#page=1"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "What complete AV block means",
+      "text": "Complete heart block is failure of atrial impulses to activate the ventricular myocardium through the AV conduction system. The ventricles survive through an independent subsidiary pacemaker, if one is functioning. In sinus rhythm atrial and ventricular rhythms are independent, with no conducted P waves. Distinguish this from incomplete high-grade block, where occasional atrial impulses still conduct. Complete block may be acquired or congenital; this chapter addresses acquired disease in adults.",
+      "sources": [
+        "chbMSD",
+        "chbACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition",
+        "1.Synonyms",
+        "1.Classification"
+      ]
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Anatomic and temporal phenotypes",
+      "text": "The interruption may be nodal, intra-Hisian or below the His bundle. A proximal escape commonly produces a relatively narrow QRS and more dependable ventricular rate; distal escape is often broad, slow and less reliable. Pre-existing bundle branch block can alter the QRS, so morphology alone cannot prove the lesion site. Distinguish persistent from episodic complete block and transient potentially reversible causes from intrinsic irreversible conduction disease.",
+      "sources": [
+        "chbMSD",
+        "chbACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Classification",
+        "2.Relevant anatomy"
+      ]
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Epidemiology and Indian relevance",
+      "text": "Acquired complete block is encountered in patients with degenerative conduction disease, myocardial injury and drug or metabolic disturbances. Older adults have greater exposure to conduction-system degeneration, while younger adults may present with inflammatory or inherited disease. The reviewed Indian workflow addresses symptomatic bradyarrhythmia in primary and referral care, including renal disease, medication use and ischemia. A national India-specific incidence or prevalence of complete AV block has not been established from these sources; pacemaker implantation volume is not a population prevalence measure.",
+      "sources": [
+        "chbACC",
+        "chbICMR"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ]
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Intrinsic versus reversible causes",
+      "text": "Intrinsic causes include degenerative fibrosis of the conduction system, myocardial infarction, myocarditis, infiltrative disorders and conduction injury after cardiac interventions. A new block during suspected endocarditis can suggest extension toward the conduction tissues and warrants urgent assessment. Reversible contributors include hyperkalemia, ischemia, drug toxicity and hypoxia. More than one mechanism may coexist, especially in an older patient with renal impairment and AV nodal slowing medications.",
+      "sources": [
+        "chbACC",
+        "chbICMR",
+        "chbALS"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ]
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "interactions",
+      "heading": "Medication history and latent conduction disease",
+      "text": "Beta blockers, nondihydropyridine calcium-channel blockers and digoxin may suppress AV conduction. Review dose changes, duplicate rate-slowing drugs, renal impairment and possible intoxication; do not assume medication association proves reversibility. Even when conduction returns after withdrawal, underlying disease can recur. Deliberate re-challenge is not a routine diagnostic maneuver in this setting.",
+      "sources": [
+        "chbACC",
+        "chbICMR",
+        "chbALS"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Drug history",
+        "1.Risk factors"
+      ]
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Electrical conduction and escape physiology",
+      "text": "Sinus impulses normally travel through atrial myocardium, the AV node, His bundle and branching ventricular conduction system. Complete block separates atrial timing from ventricular activation. The subsidiary pacemaker may lie in the AV junction or more distal Purkinje or ventricular tissue. Slower and less reliable escape automaticity makes a distal block particularly concerning. A stable escape QRS is not evidence that normal atrial conduction is present.",
+      "sources": [
+        "chbACC",
+        "chbMSD"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Normal physiology",
+        "2.Pathophysiology"
+      ]
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Why perfusion and heart failure worsen",
+      "text": "A falling ventricular rate reduces minute cardiac output when stroke volume cannot compensate. Independent atrial and ventricular contraction can also reduce effective filling, especially with impaired relaxation or limited cardiac reserve. Atrial contraction against a closed tricuspid valve produces intermittent prominent jugular pulsations. Reduced cerebral perfusion explains light-headedness and abrupt syncope. An unstable escape can fail entirely, producing ventricular standstill and arrest.",
+      "sources": [
+        "chbACC",
+        "chbMSD"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathophysiology"
+      ]
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Progression: transient, intermittent and persistent",
+      "text": "Gradual degeneration may initially manifest with intermittent conduction abnormalities, then progress to more sustained block. Complete block can also occur suddenly during myocardial ischemia or metabolic and toxic disturbances. Conduction may recover after treating the precipitant, but documented complete block requires careful monitoring and an assessment of recurrence risk. If the escape rhythm becomes slower or pauses, a previously comfortable patient can deteriorate abruptly. A normal ECG between symptoms does not exclude paroxysmal block.",
+      "sources": [
+        "chbACC",
+        "chbMSD",
+        "chbALS"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Symptoms and classic bedside clues",
+      "text": "Clinical expression ranges from asymptomatic bradycardia to exertional fatigue, dyspnea, dizziness, presyncope, syncope and chest discomfort. A sudden loss of consciousness from profound bradyarrhythmia can resemble a neurological event. A slow, often regular pulse with variable S1 intensity and intermittent cannon A waves is compatible with AV dissociation, but these signs may not be detectable. Look for inadequate perfusion, altered consciousness, pulmonary congestion and shock rather than relying on pulse rate alone.",
+      "sources": [
+        "chbMSD",
+        "chbICMR",
+        "chbALS"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags"
+      ]
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "History and examination at first contact",
+      "text": "Ask when episodes began, whether they occur during effort or rest, any fall or injury, chest pain, known coronary or structural disease, cardiac surgery and recent medications. Review renal disease and thyroid disorders. Measure blood pressure, respiratory status, pulse and mental state; assess signs of systemic or pulmonary congestion. A newly slow pulse with syncope or ischemic symptoms is not an outpatient reassurance problem.",
+      "sources": [
+        "chbICMR",
+        "chbACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Past medical history",
+        "4.Drug history",
+        "4.Vital signs"
+      ]
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Read the ECG systematically",
+      "text": "Obtain a 12-lead ECG and rhythm strip. Identify atrial activity, compare P-to-P and R-to-R intervals, and examine the entire strip for any true conduction relationship. Changing apparent PR intervals and independent P and QRS rhythms point toward AV dissociation. P waves may be hidden in other complexes; long strips help. In AF, absence of discrete P waves makes a very slow regular ventricular escape suspicious but not independently diagnostic. Assess QRS width and concurrent ischemic or conduction abnormalities.",
+      "sources": [
+        "chbACC",
+        "chbMSD"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria",
+        "5.Initial investigation"
+      ]
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Cause-directed testing and monitoring",
+      "text": "Use continuous telemetry to assess escape stability and transient pauses. Investigate potassium and other relevant electrolytes, renal function and selected thyroid tests; test for myocardial injury when ischemia is suspected. Drug concentrations may be relevant in suspected digoxin toxicity. Echocardiography evaluates ventricular function and structural pathology when indicated. In selected stable cases with intermittent symptoms, ambulatory monitoring can document symptom-rhythm correlation; this is not an alternative to monitored care in newly documented unstable high-grade block.",
+      "sources": [
+        "chbACC",
+        "chbICMR"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Distinguishing conduction and impulse formation disorders",
+      "text": "Sinus bradycardia retains a consistent conducted atrial-ventricular relation. Sinus arrest produces absent expected atrial impulses rather than continuous independent atrial rhythm. In second-degree Mobitz I, PR lengthening typically precedes a dropped beat; in Mobitz II, a conducted pattern is interrupted without progressive PR lengthening. A 2:1 pattern cannot reliably be subtyped from that pattern alone. High-grade block with some conducted beats is not complete block. AV dissociation during a competing junctional rhythm also does not prove an inability to conduct atrial impulses.",
+      "sources": [
+        "chbMSD",
+        "chbACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Severity is hemodynamic and electrical, not a score",
+      "text": "The cited pacing and resuscitation guidance bases escalation on clinical compromise and conduction pathology, not a dedicated numeric complete-block score. Shock, altered mentation, ischemic discomfort, acute heart failure, unstable escape and prolonged pauses signal danger. Assess the underlying etiology, ventricular reserve and whether backup pacing is accessible. A normal blood pressure at a single assessment does not guarantee an adequate escape rhythm in the hours that follow.",
+      "sources": [
+        "chbALS",
+        "chbACC",
+        "chbICMR"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Initial priorities and reversible causes",
+      "text": "New acquired complete block needs prompt monitored assessment, correction of the underlying cause and access to pacing. Review AV-slowing medication, treat electrolyte disturbance or intoxication with appropriate specialist protocols and evaluate suspected infarction urgently for reperfusion. Treat specific inflammatory and infectious causes according to their own guidance. Do not delay emergency support until all investigations are complete. Temporary pacing can bridge recovery or definitive treatment.",
+      "sources": [
+        "chbACC",
+        "chbICMR",
+        "chbALS"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Goals of treatment",
+        "8.Management algorithm",
+        "8.Initial stabilization"
+      ]
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Permanent pacing and device selection",
+      "text": "The 2018 ACC/AHA/HRS guideline gives a Class I recommendation for permanent pacing in acquired third-degree AV block when no reversible or physiological explanation remains, even without symptoms. Conversely, a completely resolved transient block due to a demonstrably reversible and nonrecurrent cause needs specialist assessment rather than automatic implantation. The choice of device depends on atrial rhythm, ventricular function, expected pacing exposure and associated disease. Device selection, defibrillator indications and physiological pacing strategies require contemporary specialist guidance.",
+      "sources": [
+        "chbACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Definitive management",
+        "13.Indications"
+      ]
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "contraindications",
+      "heading": "Do not equate pacing with treatment of the underlying disorder",
+      "text": "Pacing restores effective ventricular activation but does not treat myocardial infarction, hyperkalemia, infection or medication poisoning. A patient with suspected active infection or complex structural disease needs specialist planning of timing and type of device. Complete block itself is not a blanket indication for anticoagulation or an implantable defibrillator; evaluate separate indications.",
+      "sources": [
+        "chbACC",
+        "chbALS"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "13.Contraindications"
+      ]
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "dose_adjustments",
+      "heading": "Special populations and drug accumulation",
+      "text": "This is an adult acquired-block chapter. Older age, impaired renal function and polypharmacy alter the likelihood of a toxic cause and tolerance of bradycardia. Review the specific drug label and renal or hepatic adjustment rather than extrapolating a universal dose rule. Congenital block, pediatrics and pregnancy have distinct assessment and pacing decisions and require dedicated specialist guidance.",
+      "sources": [
+        "chbACC",
+        "chbICMR"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "10.Elderly patients",
+        "10.Renal impairment"
+      ]
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Emergency recognition and transfer",
+      "text": "For a patient with a pulse and compromised perfusion, prioritize airway, oxygenation and assisted ventilation when required, ECG and hemodynamic monitoring, vascular access and early expert help. Treat persistent unstable bradycardia while addressing reversible causes. If high-grade block is unstable, arrange pacing urgently; immediate pacing may be appropriate when IV/IO access is unavailable. If there is no pulse, switch to the cardiac arrest pathway. In facilities without pacing capability, activate urgent referral while providing appropriate stabilization.",
+      "sources": [
+        "chbALS",
+        "chbICMR",
+        "sndAHA"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition",
+        "11.ABCDE assessment",
+        "11.Immediate interventions"
+      ]
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "pharmacology",
+      "heading": "Adult bradycardia with a pulse: drug doses from AHA 2025",
+      "text": "For persistent bradycardia with cardiopulmonary compromise, AHA 2025 lists atropine 1 mg IV bolus, repeated at 3–5 minute intervals up to a cumulative 3 mg. If ineffective, use transcutaneous pacing and/or an appropriately monitored infusion of dopamine 5–20 micrograms/kg/min or epinephrine 2–10 micrograms/min, titrated to response. These are adult bradycardia infusion doses, not the arrest epinephrine bolus. Atropine may fail with distal block: do not postpone urgent pacing while repeating an ineffective drug. Use monitored administration and local medication preparation protocols.",
+      "sources": [
+        "sndAHA",
+        "chbALS",
+        "chbACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Generic name",
+        "9.Adult dosage",
+        "9.Route of administration"
+      ]
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Temporary pacing and capture",
+      "text": "Transcutaneous pacing is a rapidly available bridge when medical treatment is insufficient. Confirm both electrical capture and actual mechanical perfusion, because monitor appearance may be misleading. Conscious patients may need carefully selected analgesia or sedation if perfusion permits. Persistent unstable bradycardia despite medical support may require temporary transvenous pacing by trained staff. Arrange definitive assessment concurrently.",
+      "sources": [
+        "chbALS",
+        "chbACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Immediate interventions",
+        "13.Procedural principles"
+      ]
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Disease-related and intervention-related harm",
+      "text": "Without an adequate escape rhythm, syncope and traumatic injury, acute heart failure, low-output shock, ventricular standstill and sudden death may occur. Pacing introduces a separate group of potential problems, including pocket infection or bleeding, pneumothorax, lead displacement or malfunction and myocardial injury. Long-term ventricular pacing can cause ventricular dysfunction in susceptible patients. A restored ventricular rate does not reverse ischemic necrosis or underlying cardiomyopathy.",
+      "sources": [
+        "chbACC",
+        "chbMSD"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications",
+        "12.Chronic complications",
+        "12.Treatment-related complications"
+      ]
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Recovery and long-term outcome",
+      "text": "Outcome depends on reversibility, baseline ventricular function, associated myocardial pathology and access to reliable pacing. Patients with irreversible block benefit from pacing against recurrent severe bradycardia and pauses, but associated heart disease still determines subsequent morbidity and mortality. Do not give a universal survival estimate without a relevant population and follow-up interval.",
+      "sources": [
+        "chbACC",
+        "chbMSD"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis",
+        "14.Recurrence risk"
+      ]
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Follow-up after device implantation",
+      "text": "A device follow-up plan should address symptoms, pocket healing, sensing and capture, battery and lead parameters and pacing burden. New breathlessness, syncope or evidence of heart failure requires assessment rather than waiting for a routine check. The implanting team determines the necessary device and ventricular-function surveillance in relation to device type and clinical status.",
+      "sources": [
+        "chbACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention, screening and early recognition",
+      "text": "Conduction degeneration cannot always be prevented. Target medication reconciliation, management of ischemic and structural disease, appropriate renal and electrolyte monitoring and recognition of new bradycardia after cardiac intervention. Investigate unexplained syncope or persistent slow pulse with ECG and further monitoring when indicated. These sources support symptom-directed assessment rather than a universal screening ECG program specifically for complete AV block.",
+      "sources": [
+        "chbICMR",
+        "chbACC"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Screening test"
+      ]
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Guidelines, Indian context and evidence limitations",
+      "text": "The 2018 ACC/AHA/HRS bradycardia guideline supports pacing indications and evaluates causes; ICMR/DHR January 2025 provides a symptomatic bradyarrhythmia recognition and referral workflow for India. AHA 2025 adult advanced life support and adult pulse bradycardia algorithm govern emergency decisions and doses. MSD Professional provides foundational clinical descriptions. This educational synthesis was checked against these sources; it is not an independently clinician-approved protocol, and Indian population estimates and specific device-selection criteria require further review.",
+      "sources": [
+        "chbACC",
+        "chbICMR",
+        "chbALS",
+        "sndAHA",
+        "chbMSD"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines"
+      ]
+    }
+  ]
+}

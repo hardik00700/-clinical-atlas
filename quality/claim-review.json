@@ -890,6 +890,67 @@
       "reviewStatus": "limited source check",
       "independentClinicianReview": false,
       "rowDigest": "240daa6e0efb39bff8d2dad594edd01d44293c065c80171ed3466ffc5e9044c7"
+    },
+    {
+      "topic": 1048,
+      "heading": "Permanent pacing and device selection",
+      "scope": "ACC/AHA/HRS 2018 guideline §6.4.4, permanent pacing recommendation 1",
+      "sources": [
+        {
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2018.10.044",
+          "locator": "ACC/AHA/HRS 2018 guideline §6.4.4, permanent pacing recommendation 1",
+          "access": "Primary guideline or official workflow retrieved; selected claims checked"
+        }
+      ],
+      "finding": "Nonreversible acquired third-degree AV block warrants permanent pacing even when asymptomatic; detailed device selection not asserted.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "b797322a16c85637a86b315c7e1f5d05e747fbd563c334b383e53817854a8f8c"
+    },
+    {
+      "topic": 1048,
+      "heading": "Adult bradycardia with a pulse: drug doses from AHA 2025",
+      "scope": "Adult bradycardia with a pulse algorithm 2025 doses/details; AHA ALS initial bradycardia recommendations",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Bradycardia-250514.pdf#page=1",
+          "locator": "Adult bradycardia with a pulse algorithm 2025 doses/details; AHA ALS initial bradycardia recommendations",
+          "access": "Primary guideline or official workflow retrieved; selected claims checked"
+        },
+        {
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+          "locator": "Adult bradycardia with a pulse algorithm 2025 doses/details; AHA ALS initial bradycardia recommendations",
+          "access": "Primary guideline or official workflow retrieved; selected claims checked"
+        }
+      ],
+      "finding": "Atropine IV bolus repeat interval/cumulative maximum, dopamine and epinephrine infusion units/ranges, escalation and pulse context checked.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "4db35bf2c1a0dae06b0965592f5c1cf5ff944ac426dc1e134fbcec9c97e3a229"
+    },
+    {
+      "topic": 1048,
+      "heading": "Emergency recognition and transfer",
+      "scope": "AHA ALS 2025 initial bradycardia recommendations 1–5; ICMR symptomatic workflow urgent referral",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+          "locator": "AHA ALS 2025 initial bradycardia recommendations 1–5; ICMR symptomatic workflow urgent referral",
+          "access": "Primary guideline or official workflow retrieved; selected claims checked"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492083_cardiology_all.pdf#page=9",
+          "locator": "AHA ALS 2025 initial bradycardia recommendations 1–5; ICMR symptomatic workflow urgent referral",
+          "access": "Primary guideline or official workflow retrieved; selected claims checked"
+        }
+      ],
+      "finding": "Immediate pacing consideration when unstable high-degree block and no IV/IO access, referral and absence of pulse escalation checked.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "8ae4a77494f17dbd44d50acb7eac2bafcfee4bbacf29cbb5b1e2c28ee7d9dc80"
     }
   ]
 }
