@@ -1,0 +1,534 @@
+{
+  "id": 96,
+  "title": "Bradyarrhythmias and conduction block",
+  "related": [
+    1047,
+    1048,
+    1310,
+    100,
+    95,
+    218
+  ],
+  "refs": {
+    "brICMR": [
+      "ICMR/DHR • symptomatic bradyarrhythmias STW, printed January 2025",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492063_bradyarrthymia13_2_2.pdf"
+    ],
+    "br2018": [
+      "ACC/AHA/HRS • bradycardia and conduction delay, 2018",
+      "https://www.acc.org/-/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/Guidelines/2018/Guidelines_Made_Simple_2018_Bradycardia.pdf#page=4"
+    ],
+    "brAHA": [
+      "AHA • adult bradycardia with a pulse, 2025",
+      "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Bradycardia-250514.pdf#page=1"
+    ],
+    "brAtropine": [
+      "DailyMed • atropine sulfate injection US product label",
+      "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ad8916e7-206e-409e-2582-30d072845dd4"
+    ],
+    "brESC": [
+      "ESC • cardiac pacing and CRT guideline, 2021",
+      "https://academic.oup.com/eurheartj/article-pdf/42/35/3427/42544082/ehab364.pdf#page=57"
+    ],
+    "brDopamine": [
+      "DailyMed • dopamine HCl injection product label",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e499952-46c7-4172-8c70-186312e240a3"
+    ],
+    "brEpinephrine": [
+      "DailyMed • epinephrine IV solution product label",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60efd409-3555-4182-a68d-1cd7bc0d1bfc"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and practical classification",
+      "text": "A bradyarrhythmia is a slow effective ventricular rhythm arising from impaired impulse formation, impaired conduction, or a combination of both. A slow sinus rate can be physiological during sleep or in trained people. Classify by sinus-node dysfunction, AV conduction delay/block, or another slow ventricular rhythm (for example atrial fibrillation with slow conduction). A rate alone cannot establish clinically significant disease.",
+      "sources": [
+        "br2018",
+        "brICMR"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Causes, predisposition and Indian context",
+      "text": "Intrinsic disease includes age-related conduction-system fibrosis and structural or ischaemic heart disease. Extrinsic causes include rate-slowing medicines, electrolyte disturbance, hypoxia, hypothyroidism and excessive vagal influence. India’s ICMR workflow additionally highlights evaluating suspected drug overdose, renal dysfunction and sleep apnoea. A reliable population-wide Indian prevalence estimate for this heterogeneous set of rhythms has not been established in the sources reviewed here.",
+      "sources": [
+        "br2018",
+        "brICMR"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Conduction anatomy and hemodynamics",
+      "text": "The sinus node initiates atrial activation; the AV node slows transmission before the His bundle distributes activation through the bundle branches and Purkinje network. Sinus-node failure reduces impulse generation; conduction disease prevents some or all atrial impulses reaching ventricular muscle. Cardiac output equals heart rate × stroke volume. An insufficient rate can reduce output, especially when stroke volume cannot compensate. Loss of coordinated atrial contraction may further limit ventricular filling.",
+      "sources": [
+        "br2018"
+      ],
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Normal physiology",
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Autonomic and conduction-system physiology",
+      "text": "Parasympathetic M2 signalling slows sinus-node automaticity and AV nodal conduction. Atropine blocks muscarinic action, so a vagal or nodal mechanism may respond more readily than a structural His–Purkinje lesion. Junctional escape beats can preserve ventricular activation; a more distal escape can be less reliable. A wide QRS suggests distal conduction disease but is insufficient by itself to localise the site.",
+      "sources": [
+        "br2018",
+        "brAtropine"
+      ],
+      "fields": [
+        "2.Mechanism of treatment",
+        "2.Molecular mechanisms"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Presentation across the severity spectrum",
+      "text": "Reduced perfusion may cause exertional intolerance, fatigue, light-headedness, presyncope or syncope. Severe compromise may manifest as hypotension, confusion, acute breathlessness/pulmonary oedema or ischaemic discomfort. Intermittent conduction failure may leave the pulse normal between episodes. High-grade conduction disease can be asymptomatic at presentation and still carry risk.",
+      "sources": [
+        "brICMR",
+        "br2018",
+        "brAHA"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags",
+        "3.Asymptomatic disease"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Targeted history and examination",
+      "text": "Establish onset, duration, exertional or postural relationship, associated injury, previous ECGs, coronary disease, sleep symptoms and implanted-device history. Reconcile prescribed and nonprescribed drugs and possible poisoning, especially beta blockers, non-dihydropyridine calcium channel blockers and digoxin. Assess pulse and blood pressure, mentation, oxygenation, signs of congestion and perfusion. With collapse or chest pain, evaluate immediately for causative emergencies.",
+      "sources": [
+        "brICMR",
+        "brAHA"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Vital signs",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "ECG reading sequence",
+      "text": "Determine atrial activity and ventricular rate independently; assess P-wave morphology, P-to-P regularity, QRS width, PR interval and the relationship of each P to a QRS. Sinus bradycardia retains a sinus P before each QRS. First-degree AV delay has PR >200 ms with every atrial impulse conducted. Mobitz I typically shows lengthening PR before nonconduction; Mobitz II shows sudden failed conduction with otherwise constant PR in an appropriate stable sinus rhythm. Complete AV block has independent atrial and ventricular rhythms.",
+      "sources": [
+        "br2018"
+      ],
+      "fields": [
+        "5.ECG findings",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Sinus-node dysfunction and intermittent events",
+      "text": "SND includes sinus arrest, sinoatrial exit block and an inadequate exercise-related rate response. Tachy-brady syndrome features pauses or slow sinus rhythm associated with episodes of atrial tachyarrhythmia. The 2018 guideline uses a sinus rate below 50/min or pauses longer than 3 seconds as descriptive components; neither alone establishes symptomatic sinus-node disease. Seek correlation using an ECG during symptoms or ambulatory recording selected according to event frequency.",
+      "sources": [
+        "br2018",
+        "brICMR"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Monitoring investigations",
+        "5.False-negative results"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Investigations selected by the mechanism",
+      "text": "A 12-lead ECG is the initial rhythm study; retain telemetry during instability. Check potassium and kidney function, assess oxygenation, and investigate thyroid disease or myocardial injury if indicated by history and ECG. Echocardiography is useful when structural disease is suspected. Consider exercise testing for exertional symptoms, longer rhythm recording for sporadic events, and specialist electrophysiology or cardiac MRI if intermittent distal block or infiltrative disease remains suspected. Do not delay urgent treatment to obtain these tests.",
+      "sources": [
+        "brICMR",
+        "br2018"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.Laboratory investigations",
+        "5.Imaging",
+        "5.Functional testing"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Distinguish the mimics",
+      "text": "A blocked premature atrial complex may distort the preceding T wave and imitate AV block. A two-to-one AV conduction pattern cannot by itself distinguish Mobitz I from Mobitz II. AF with slow ventricular response usually lacks organised P waves; a regular escape during AF suggests possible complete AV block. Pulse deficit from ectopy or inaccurate peripheral measurement can simulate an abnormally slow rate; confirm using ECG and examination.",
+      "sources": [
+        "br2018"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Risk assessment without a single score",
+      "text": "Classify by perfusion and the type of conduction abnormality. A well-perfused individual with physiological sinus slowing requires a different approach from a patient with new advanced AV block. Syncope with bundle branch block, complete block or recurrent prolonged symptomatic pauses warrants urgent specialist assessment. This pathway does not use a universal numeric bradycardia severity score.",
+      "sources": [
+        "brICMR",
+        "br2018",
+        "brAHA"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Acute management when circulation is compromised",
+      "text": "For an adult with a definite pulse and clinically important compromise attributable to bradycardia, summon emergency support, sustain airway and ventilation, attach ECG and blood-pressure monitoring, establish access and prepare pacing. Use the adult AHA 2025 atropine pathway when applicable; escalate promptly to external pacing or monitored vasoactive support if ineffective. Consider transvenous pacing with expert help. Treat underlying illness simultaneously. If pulseless, switch immediately to the cardiac arrest protocol.",
+      "sources": [
+        "brAHA",
+        "brICMR"
+      ],
+      "fields": [
+        "8.Initial stabilization",
+        "8.Emergency management",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Stable patients and reversible causes",
+      "text": "If circulation is preserved, obtain a diagnostic tracing, assess medications and concurrent illness, monitor and correct reversible causes. Suspected hyperkalaemic conduction failure needs urgent disease-specific management alongside rhythm support; suspected cardiotoxic ingestion needs toxicology and critical care input. Persistent advanced conduction disease warrants cardiology review even when symptoms are minimal. Ordinary physiological sinus slowing without symptoms does not itself require pacing.",
+      "sources": [
+        "brICMR",
+        "br2018"
+      ],
+      "fields": [
+        "8.Targeted treatment",
+        "8.Conservative management",
+        "8.Definitive management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Temporary and permanent pacing decisions",
+      "text": "External pacing can bridge haemodynamically significant refractory bradycardia; confirm mechanical capture by pulse or pressure waveform in addition to electrical capture. Persistent acquired Mobitz II, advanced or complete AV block after excluded physiological/reversible causes generally indicates permanent pacing irrespective of symptoms. In sinus-node dysfunction, correlate symptoms with rhythm. Device selection depends on atrial rhythm, AV conduction, ventricular function and expected pacing burden.",
+      "sources": [
+        "br2018",
+        "brICMR",
+        "brAHA"
+      ],
+      "fields": [
+        "13.Indications",
+        "13.Procedural principles",
+        "8.Interventional management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Atropine: adult with a pulse",
+      "text": "Atropine is an antimuscarinic used for persistent compromised adult bradycardia in the AHA 2025 pathway. IV dose: 1 mg as a bolus, repeated at 3–5-minute intervals if required, up to 3 mg total. Assess circulation and ECG response after administration. The regimen is not a paediatric dose, a poisoning regimen or an adult pulseless-arrest treatment. Distal block may respond poorly; organise pacing without waiting for the cumulative ceiling in a deteriorating patient.",
+      "sources": [
+        "brAHA",
+        "brAtropine",
+        "br2018"
+      ],
+      "fields": [
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Maximum dose",
+        "9.Indications"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Atropine precautions and preparation",
+      "text": "Check formulation strength and calculate the volume from the labelled concentration. The reviewed US IV product lists no formal contraindications but warns about tachycardia-related myocardial oxygen demand in coronary disease, acute glaucoma, urinary or gastrointestinal obstruction and thick bronchial secretions. Its coronary-disease dose warning requires checking the actual product and patient; the AHA cumulative ceiling is not an instruction to continue dosing despite toxicity. Monitor ECG, BP and symptoms.",
+      "sources": [
+        "brAtropine",
+        "brAHA"
+      ],
+      "fields": [
+        "9.IV preparation",
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Vasoactive support after ineffective atropine",
+      "text": "The AHA adult pulse pathway permits dopamine or adrenaline infusion with pacing when atropine is ineffective. Dopamine: IV 5–20 micrograms/kg/min; adrenaline (epinephrine): IV 2–10 micrograms/min. Titrate under monitored emergency care to clinical response. These rates have different units: do not substitute a weight-based dose for the fixed adrenaline rate. Verify local concentration, pump programming, compatibility, vascular access and product label; no universal dilution is supplied here. Monitor vascular access for leakage and rhythm for tachyarrhythmia; assess perfusion and correct volume depletion when present. These labels address infusion safety; the bradycardia-specific rates are from AHA.",
+      "sources": [
+        "brAHA",
+        "brDopamine",
+        "brEpinephrine"
+      ],
+      "fields": [
+        "9.Alternative drugs",
+        "9.Infusion rate",
+        "9.Adult dosage",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Medication reconciliation and monitoring",
+      "text": "Rate-slowing combinations can compound sinus or AV conduction impairment. Check beta blocker, non-dihydropyridine calcium antagonist, digoxin and antiarrhythmic exposure. Review antimuscarinic burden before repeated atropine. When poisoning is suspected, consult the specific toxicology pathway; antidotes and vasopressor dosing cannot be inferred from a routine bradycardia algorithm. Check clinical effect and adverse reactions rather than targeting an arbitrary normal pulse.",
+      "sources": [
+        "brICMR",
+        "brAtropine",
+        "br2018"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Special populations and organ impairment",
+      "text": "Adult resuscitation doses must not be extrapolated to children or neonates. During pregnancy or the perioperative period obtain specialty input and assess the causative setting. Renal dysfunction increases concern for hyperkalaemia and accumulation of selected rate-slowing drugs; review their labels. In older adults assess falls, comorbidity, polypharmacy and goals of pacing. Product-specific organ adjustments and paediatric and obstetric protocols require separate verification before prescribing.",
+      "sources": [
+        "brICMR",
+        "br2018",
+        "brAHA"
+      ],
+      "fields": [
+        "10.Elderly patients",
+        "10.Renal impairment",
+        "10.Pediatric patients"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Hospital and transfer priorities",
+      "text": "Ongoing haemodynamic compromise, recurrent syncope, new advanced AV block, or suspected device failure requires urgent monitored assessment. A facility unable to provide pacing or manage the cause should activate referral early with appropriate transport support. In high-risk patients document rhythm strips, symptoms, administered medication, response, attempts at pacing and perfusion during transfer.",
+      "sources": [
+        "brICMR",
+        "brAHA"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria",
+        "11.Clinical documentation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Disease and treatment-related complications",
+      "text": "Repeated cerebral hypoperfusion can cause syncope and injury; sustained low output may lead to shock, acute heart failure or myocardial ischaemia. Device implantation adds procedural and late risks, including pocket bleeding, infection, lead problems and pacing-associated ventricular dysfunction. New presyncope, fever, wound discharge or deterioration after implantation needs device-team evaluation.",
+      "sources": [
+        "br2018",
+        "brESC",
+        "brAHA"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications",
+        "12.Life-threatening complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Prognosis and follow-up after stabilization",
+      "text": "Outcome depends on the cause, degree and site of block, reliability of the escape rhythm, structural heart disease and correction of reversible factors. Recurrent symptoms require reassessment, even after an apparently normal spot ECG. Pacemaker recipients require planned device interrogation and assessment of symptoms and ventricular function according to the implant team's protocol. No single prognosis or recurrence percentage applies to all bradyarrhythmias.",
+      "sources": [
+        "br2018",
+        "brESC"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Recurrence risk",
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prevention and counselling",
+      "text": "Avoid unsupervised changes to rate-slowing medicines; establish prescriber review and a clear plan for recurrent symptoms. Evaluate suspected sleep apnoea because its treatment can reduce nocturnal rhythm disturbance. Address underlying coronary and metabolic disease through appropriate long-term care. Explain the urgency of collapse, persistent chest discomfort and breathlessness, and the importance of attending device follow-up.",
+      "sources": [
+        "br2018",
+        "brICMR"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Patient education",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ: two-to-one conduction",
+      "text": "A symptomatic adult has regularly alternating conducted and nonconducted atrial complexes. Can the tracing alone diagnose Mobitz II? A. Always; B. No; C. It establishes complete block; D. It excludes distal disease. Answer B. With only one conducted PR interval before each blocked impulse, characteristic PR progression cannot be assessed. Evaluate QRS, clinical stability and subsequent diagnostic information; do not delay stabilisation.",
+      "sources": [
+        "br2018"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "management",
+      "heading": "Original MCQ: no symptoms, high-grade block",
+      "text": "An ECG confirms acquired Mobitz II AV block. Reversible and physiological causes have been excluded. There is no syncope today. What is the best next principle? A. Ignore because asymptomatic; B. Routine exercise alone; C. Refer for permanent pacing consideration; D. Long-term atropine. Answer C. This pattern can progress even without current symptoms.",
+      "sources": [
+        "br2018"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "management",
+      "heading": "Rapid revision: three contrasts",
+      "text": "Sinus-node dysfunction → symptom–rhythm correlation for chronic pacing. Advanced acquired AV block → assess reversible causes and definitive pacing even if asymptomatic. Unstable adult with a pulse → support and treat per bradycardia algorithm; loss of pulse changes to arrest management. These are original revision prompts, not attributed past questions.",
+      "sources": [
+        "br2018",
+        "brAHA"
+      ],
+      "fields": [
+        "15.Rapid revision notes",
+        "15.Important exceptions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Indian and international pathways",
+      "text": "The catalog ICMR/DHR symptomatic-bradyarrhythmia workflow (printed January 2025) stresses reversible causes, urgent referral and pacing. Its bridging infusion pathway mentions dopamine or isoprenaline. The AHA 2025 adult pulse algorithm specifies atropine, external pacing and dopamine/adrenaline alternatives. ACC/AHA/HRS 2018 stresses symptom correlation in SND without a universal minimum rate for pacing; interpret the ICMR symptomatic examples in context. Use the relevant hospital protocol and verify current device guidance. The evidence check is not independent clinician sign-off.",
+      "sources": [
+        "brICMR",
+        "brAHA",
+        "br2018"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Integrated learning and linked conditions",
+      "text": "Link sinus-node dysfunction and complete heart block for rhythm differentiation; myocardial infarction for ischaemic conduction injury; hyperkalaemia and hypothyroidism for reversible mechanisms; atrial fibrillation for slow ventricular response. Review physiology of automaticity and AV nodal delay, pharmacology of muscarinic blockade and beta-adrenergic support, and the role of cardiology and anaesthesia in pacing and resuscitation.",
+      "sources": [
+        "br2018",
+        "brICMR",
+        "brAHA"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Etiological conditions",
+        "17.Relevant physiology",
+        "17.Relevant procedures",
+        "16.Physiology",
+        "16.Pharmacology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
