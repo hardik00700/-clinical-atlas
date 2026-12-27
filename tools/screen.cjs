@@ -2,9 +2,9 @@
 const fs=require('node:fs'),os=require('node:os'),path=require('node:path')
 const {audit,collect,dir,read,save,digest}=require('./audit-queue.cjs')
 const {snapshot}=require('./catalog.cjs')
-const models={local:'qwen2.5-coder:3b',large:'qwen3:8b',gemini:'gemini-3.1-flash-lite',groq:'openai/gpt-oss-20b'}
+const models={anthropic:'claude-haiku-4-5-20251001',local:'qwen2.5-coder:3b',large:'qwen3:8b',gemini:'gemini-3.1-flash-lite',groq:'openai/gpt-oss-20b'}
 const env=process.env
-const enabled=p=>env.ATLAS_FREE_ONLY==='YES'&&!!env[p.toUpperCase()+'_API_KEY']
+const enabled=p=>env.ATLAS_FREE_ONLY==='YES'&&(p!=='anthropic'||env.ATLAS_CLAUDE_FREE==='YES')&&!!env[p.toUpperCase()+'_API_KEY']
 const now=()=>Date.now()
 function parse(text,n){
  if(typeof text!=='string')throw Error('empty response')
@@ -28,6 +28,11 @@ async function choose(p,topic,titles,ledger,write,send=fetch){
    url='https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent'
    headers['x-goog-api-key']=env.GEMINI_API_KEY
    body={contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json',maxOutputTokens:512}}
+  }else if(p==='anthropic'){
+   url='https://api.anthropic.com/v1/messages'
+   headers['x-api-key']=env.ANTHROPIC_API_KEY
+   headers['anthropic-version']='2023-06-01'
+   body={model,max_tokens:64,messages:[{role:'user',content:prompt}]}
   }else{
    url='https://api.groq.com/openai/v1/chat/completions'
    headers.Authorization='Bearer '+env.GROQ_API_KEY
@@ -44,9 +49,9 @@ async function choose(p,topic,titles,ledger,write,send=fetch){
    throw Error('HTTP '+r.status)
   }
   const j=await r.json()
-  const idx=parse(local?j.response:p==='gemini'?j.candidates?.[0]?.content?.parts?.filter(x=>!x.thought).at(-1)?.text:j.choices?.[0]?.message?.content,titles.length)
+  const idx=parse(local?j.response:p==='anthropic'?j.content?.find(x=>x.type==='text')?.text:p==='gemini'?j.candidates?.[0]?.content?.parts?.filter(x=>!x.thought).at(-1)?.text:j.choices?.[0]?.message?.content,titles.length)
   entry.success=(entry.success||0)+1
-  entry.tokens=(entry.tokens||0)+(j.usageMetadata?.totalTokenCount||j.usage?.total_tokens||j.eval_count||0)
+  entry.tokens=(entry.tokens||0)+(j.usageMetadata?.totalTokenCount||j.usage?.total_tokens||(j.usage?.input_tokens+j.usage?.output_tokens)||j.eval_count||0)
   return idx
  }catch(e){
   entry.until=Math.max(entry.until,now()+60000)
@@ -57,7 +62,7 @@ async function rank(topic,titles,ledger,write,send=fetch,available=os.freemem())
  const order=[]
  if(available>1400*1024**2)order.push('local')
  if(env.ATLAS_ENABLE_8B==='YES'&&available>7*1024**3)order.push('large')
- for(const p of ['gemini','groq'])if(enabled(p))order.push(p)
+ for(const p of ['gemini','groq','anthropic'])if(enabled(p))order.push(p)
  for(const p of order){
   try{return {provider:p,model:models[p],index:await choose(p,topic,titles,ledger,write,send)}}
   catch(e){console.log(p,e.message)}
@@ -80,7 +85,7 @@ async function run(args){
  const key='usage-'+new Date().toISOString().slice(0,10)+'.json'
  const ledger=read(key,{}),write=()=>save(key,ledger)
  if(args.includes('--check')){
-  for(const p of ['gemini','groq']){
+  for(const p of ['gemini','groq','anthropic']){
    if(!enabled(p)){console.log(p,'disabled');continue}
    try{const idx=await choose(p,'Dengue',['Dengue guideline','Basketball history'],ledger,write)
     console.log(p,idx===0?'connected and passed':'connected, ranking failed')}

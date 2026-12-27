@@ -3,6 +3,8 @@ const assert=require('node:assert/strict')
 const {rank,parse,choose}=require('../tools/screen.cjs')
 const titles=['A','B'],write=()=>{},env=process.env
 delete env.ATLAS_FREE_ONLY
+delete env.ATLAS_CLAUDE_FREE
+env.ANTHROPIC_API_KEY='test-only'
 delete env.ATLAS_ENABLE_8B
 env.GEMINI_API_KEY='test-only'
 env.GROQ_API_KEY='test-only'
@@ -34,6 +36,16 @@ env.GROQ_API_KEY='test-only'
  assert.equal((await rank('demo',titles,ledger,write,send,0)).index,0)
  assert.equal(calls.length,3)
  assert.equal(await choose('gemini','demo',titles,{},write,async()=>Response.json({candidates:[{content:{parts:[{text:'{"index":1}'}]}}]})),1)
+ await assert.rejects(choose('anthropic','demo',titles,{},write,send),/disabled/)
+ env.ATLAS_CLAUDE_FREE='YES'
+ const result=await rank('demo',titles,ledger,write,async(url,o)=>{
+  assert.equal(url,'https://api.anthropic.com/v1/messages')
+  assert.equal(o.headers['x-api-key'],'test-only')
+  assert.equal(o.headers['anthropic-version'],'2023-06-01')
+  return Response.json({content:[{type:'text',text:'{"index":1}'}],usage:{input_tokens:12,output_tokens:4}})
+ },0)
+ assert.equal(result.provider,'anthropic')
+ assert.equal(ledger.anthropic.tokens,16)
  const local=await rank('demo',titles,{},write,async()=>Response.json({response:'{"index":1}'}),4e9)
  assert.equal(local.provider,'local')
  console.log('PASS simulated local-first routing, free-only gate, response parsing, rate limit, daily cap and fallback')
