@@ -127,5 +127,5 @@ async function run(args){
   console.log(t.id,item.status,item.error||'')
  }
 }
-module.exports={audit}
+module.exports={audit,collect,dir,read,save,digest}
 if(require.main===module)run(process.argv.slice(2)).catch(e=>{console.error(e);process.exitCode=1})

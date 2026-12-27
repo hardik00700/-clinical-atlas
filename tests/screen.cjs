@@ -1,0 +1,40 @@
+'use strict'
+const assert=require('node:assert/strict')
+const {rank,parse,choose}=require('../tools/screen.cjs')
+const titles=['A','B'],write=()=>{},env=process.env
+delete env.ATLAS_FREE_ONLY
+delete env.ATLAS_ENABLE_8B
+env.GEMINI_API_KEY='test-only'
+env.GROQ_API_KEY='test-only'
+;(async()=>{
+ const calls=[]
+ const send=async(url,o)=>{
+  calls.push(url)
+  assert.equal(o.redirect,'error')
+  assert(!url.includes('test-only'))
+  if(url.includes('127.0.0.1'))return Response.json({response:'{"index":5}'})
+  if(url.includes('googleapis')){
+   assert.equal(o.headers['x-goog-api-key'],'test-only')
+   return new Response('',{status:429,headers:{'retry-after':'1600'}})
+  }
+  assert.equal(o.headers.Authorization,'Bearer test-only')
+  return Response.json({choices:[{message:{content:'{"index":1}'}}]})
+ }
+ assert.throws(()=>parse('{"index":-1}',2))
+ assert.equal((await rank('demo',titles,{},write,send,0)).index,0)
+ assert.equal(calls.length,0)
+ env.ATLAS_FREE_ONLY='YES'
+ const ledger={}
+ const a=await rank('demo',titles,ledger,write,send,4e9)
+ assert.equal(a.provider,'groq')
+ assert.equal(calls.length,3)
+ assert(ledger.gemini.until>Date.now()+1500000)
+ assert(!JSON.stringify(ledger).includes('test-only'))
+ ledger.groq.calls=6
+ assert.equal((await rank('demo',titles,ledger,write,send,0)).index,0)
+ assert.equal(calls.length,3)
+ assert.equal(await choose('gemini','demo',titles,{},write,async()=>Response.json({candidates:[{content:{parts:[{text:'{"index":1}'}]}}]})),1)
+ const local=await rank('demo',titles,{},write,async()=>Response.json({response:'{"index":1}'}),4e9)
+ assert.equal(local.provider,'local')
+ console.log('PASS simulated local-first routing, free-only gate, response parsing, rate limit, daily cap and fallback')
+})().catch(e=>{console.error(e);process.exitCode=1})
