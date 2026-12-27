@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "scope": "Limited claim-level source review; not a complete chapter validation, prescribing approval, or clinician sign-off.",
+  "records": [
+    {
+      "topic": 135,
+      "heading": "WHO 2025 first-response criteria",
+      "scope": "Thresholds and haemodynamic signs, 24-hour window and vigilance in first two hours.",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab26/",
+          "locator": "WHO 2025 recommendation 22, diagnostic criteria",
+          "access": "indexed guideline excerpt; direct page browser challenge"
+        }
+      ],
+      "finding": "Compares favourably with the indexed primary guideline criteria. Direct full-text retrieval still pending.",
+      "rowDigest": "f4c7629c65b572b069330b0e98bed9af4bb03a54476a00ed6afece26c85b4e76",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Tranexamic acid • start the clock at birth",
+      "scope": "WHO dose/route/timing, repeat-dose criterion.",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab31/?report=objectonly",
+          "locator": "WHO 2025 recommendation 27, remarks",
+          "access": "indexed guideline excerpt; direct page browser challenge"
+        }
+      ],
+      "finding": "Timing is counted from birth; repeat criterion matches the indexed WHO remarks. Other contraindications need separate review.",
+      "rowDigest": "519bf1defc22d01fdea45ad3d97019d3e011010dcdec6c2c5a8bd16bd0d1a81e",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 631,
+      "heading": "NICE IV magnesium regimen",
+      "scope": "NICE IV loading, maintenance, recurrent fit and post-fit duration.",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancy-diagnosis-and-management-pdf-66141717671365#page=31",
+          "locator": "NG133 recommendation 1.8.4, page 31",
+          "access": "full guideline PDF excerpt"
+        }
+      ],
+      "finding": "Checked regimen and duration against the primary PDF; product strength, renal dosing and interactions require separate review.",
+      "rowDigest": "c41a604f2f1547df9f99348980048fd748bb3f5377ef4370d441576dbb960b9d",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 631,
+      "heading": "Myasthenia gravis changes the emergency plan",
+      "scope": "Known myasthenia gravis as contraindication to reviewed IV product.",
+      "sources": [
+        {
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a",
+          "locator": "Label sections 4 and 5.6, revised September 2026",
+          "access": "full product label excerpt"
+        }
+      ],
+      "finding": "Product-specific contraindication and myasthenic crisis risk confirmed. Alternative anticonvulsant protocol requires specialist review.",
+      "rowDigest": "046ddb9fec0df95a9eade891ce86cb5c708cb175f3d3c4ed01b0ded0418bdf0c",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 96,
+      "heading": "Atropine: adult with a pulse",
+      "scope": "AHA 2025 adult pulse algorithm dose, route, repeat interval, cumulative maximum, escalation.",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Bradycardia-250514.pdf#page=1",
+          "locator": "Doses/details, page 1",
+          "access": "primary algorithm PDF"
+        }
+      ],
+      "finding": "Adult regimen and escalation checked. Does not cover toxicology, paediatric care or product-specific coronary warnings.",
+      "rowDigest": "efb28cbaad8220006758c1a6998f7cf636c3c332a56817af8148c1b79a1980b4",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 96,
+      "heading": "Vasoactive support after ineffective atropine",
+      "scope": "AHA dopamine weight-based versus epinephrine fixed infusion rate.",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Bradycardia-250514.pdf#page=1",
+          "locator": "Doses/details: dopamine and epinephrine",
+          "access": "primary algorithm PDF"
+        }
+      ],
+      "finding": "Rate and units checked. Preparation, pump, access and patient-specific details require local product/protocol verification.",
+      "rowDigest": "be8ef0cc5118e218acf5e145e2a8957b290659d94ecd2cea775d5290f1408192",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 645,
+      "heading": "Longer observation and admission",
+      "scope": "NICE NG258 risk-stratified 6/12-hour observation and under-16 admission criteria.",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng258/resources/anaphylaxis-assessment-and-referral-after-emergency-treatment-pdf-66144023784133",
+          "locator": "NG258 1.1.8–1.1.11, pages 8–10",
+          "access": "primary guideline PDF excerpt"
+        }
+      ],
+      "finding": "Updated UK recommendations checked; local hospital protocols determine implementation.",
+      "rowDigest": "bc9a3132eb7ddb83ecbde57b5bd2e1d57c54dd8f2ae1cbf519cf061dc0ab01c1",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 645,
+      "heading": "Monitored observation after apparent recovery",
+      "scope": "NICE NG258 selected two-hour observation criteria.",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng258/resources/anaphylaxis-assessment-and-referral-after-emergency-treatment-pdf-66144023784133",
+          "locator": "NG258 1.1.7, page 8",
+          "access": "primary guideline PDF excerpt"
+        }
+      ],
+      "finding": "The criteria include timing, full resolution, two in-date devices with training and appropriate supervision; not general automatic discharge.",
+      "rowDigest": "87622a53b91264b594f41f8edb60f798e2bad6e04891d37c1627c50f09dd0f35",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 100,
+      "heading": "Tenecteplase: label-based STEMI dose reference",
+      "scope": "US full-dose STEMI weight bands and route/duration, separate from stroke.",
+      "sources": [
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84#page=4",
+          "locator": "TNKase §2.2 Table 2, page 4",
+          "access": "primary product label PDF excerpt"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf",
+          "locator": "January 2026 workflow, drugs and dosage box",
+          "access": "visual page and extracted text"
+        }
+      ],
+      "finding": "US full-dose label bands checked. Indian printed list is incomplete; age-related dose reduction and Indian product label require separate confirmation.",
+      "rowDigest": "980ba3aebe690b934cbf12943d751b82a4a824b6576d46b2a043214b29e6ade0",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 100,
+      "heading": "Safety reconciliation: January 2026 Indian workflow",
+      "scope": "Printed Indian fibrinolytic dose discrepancy and shock PCI distinction.",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf",
+          "locator": "January 2026 workflow, drug dosing and PCI boxes",
+          "access": "visual page and extracted text"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=e7b63b16-d911-478b-a445-b690a1360b48#page=2",
+          "locator": "RETAVASE dosage and administration",
+          "access": "US primary product labeling excerpt"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=c669f77c-fa48-478b-a14b-80b20a0139c2&type=pdf#page=4",
+          "locator": "ACTIVASE MI dosing section",
+          "access": "US primary product labeling excerpt"
+        },
+        {
+          "url": "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes%5Ctop-things-to-know",
+          "locator": "AHA 2025 key recommendations, cardiogenic shock",
+          "access": "official guideline summary"
+        }
+      ],
+      "finding": "Printed reteplase unit differs from label; alteplase box ambiguous; do not calculate from these fields. ACC/AHA discourages routine nonculprit PCI during cardiogenic shock. Independent clinician reconciliation needed.",
+      "rowDigest": "06c00f54299194d4d726ca0b57db9c6001929e35b99437a47934270d13752378",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    }
+  ]
+}

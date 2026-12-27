@@ -5,6 +5,7 @@ const fs=require('node:fs'),path=require('node:path')
 const {audit,dir,read,save,digest}=require('./audit-queue.cjs')
 const {snapshot}=require('./catalog.cjs')
 const {fields,inventory}=require('./framework.cjs')
+const {loadClaims}=require('./check-evidence.cjs')
 const keyOK=k=>/^[a-f0-9]{64}$/.test(k)
 const expectedQuery=t=>'TITLE_ABS:"'+t.name.replace(/"/g,'')+'" AND (TITLE_ABS:guideline OR TITLE_ABS:review)'
 function leads(t,jobs,readCache){
@@ -29,7 +30,7 @@ function leads(t,jobs,readCache){
  }
  return {status:rejected?'cache rejected; source retrieval required':'no cached discovery lead',rejected,records:[]}
 }
-function buildPackets(s,queue,jobs,readCache,top=12){
+function buildPackets(s,queue,jobs,readCache,top=12,claims=[]){
  const ids=new Set(queue.slice(0,top).map(t=>t.id))
  for(const j of Object.values(jobs))if(j?.done)ids.add(j.id)
  const topics=new Map(s.topics.map(t=>[t.id,t]))
@@ -45,6 +46,7 @@ function buildPackets(s,queue,jobs,readCache,top=12){
    regimens:s.rx.filter(r=>String(r[0]).split(/\s+/).includes(String(t.id))).map(r=>({name:r[1],class:r[2],regimen:r[3],cautions:r[4],monitoring:r[5],sourceKeys:r[6],review:'pending'})),
    emergency:s.emergency.filter(r=>r[0]===t.id).map(r=>({pathway:r,review:'pending'})),
    bibliography:leads(t,jobs,readCache),
+   claimReviews:claims.filter(c=>c.topic===t.id),
    requiredReview:['Verify each decision against applicable current primary guidance and relevant product labels.',
     'Check jurisdiction, population, date, units, route, regimen, contraindications and conflicts.',
     'Record exact source location, checked claim and limitations. Screening or AI agreement does not verify evidence.',
@@ -54,7 +56,7 @@ function buildPackets(s,queue,jobs,readCache,top=12){
 }
 function run(){
  fs.mkdirSync(dir,{recursive:true})
- const s=snapshot(),q=audit(s),jobs=read('screening.json',{}),packets=buildPackets(s,q,jobs,read)
+ const s=snapshot(),q=audit(s),jobs=read('screening.json',{}),packets=buildPackets(s,q,jobs,read,12,loadClaims(s))
  const index=[]
  for(const p of packets){
   const hash=digest(p),name='review-'+p.id+'-'+hash+'.json',target=path.join(dir,name)
