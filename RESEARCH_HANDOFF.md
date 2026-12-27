@@ -5,11 +5,11 @@ Catalog snapshot: application-content checkpoint **archive without Git metadata*
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 40 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
-- 41 other expanded / partial records.
+- 42 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 39 other expanded / partial records.
 - 484 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 4316 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 4455 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -70,6 +70,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 5 | Scrub typhus | Fever series | 15/15 | 60/310 | https://www.cdc.gov/typhus/hcp/clinical-overview/clinical-overview-of-scrub-typhus.html |
 | 96 | Bradyarrhythmias | Cardiology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492063_bradyarrthymia13_2_2.pdf |
 | 100 | STEMI | Cardiology | 15/15 | 87/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf |
+| 117 | Urinary Tract Infection(UTI) | Nephrology | 15/15 | 81/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807340_uti.pdf |
 | 122 | Acute paralysis | Neurology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf |
 | 123 | Dementia | Neurology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf |
 | 124 | Epilepsy | Neurology | 15/15 | 92/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf |
@@ -89,6 +90,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 142 | Paediatric sepsis | Paediatrics | 15/15 | 201/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf |
 | 143 | Severe Acute Malnutrition(SAM) | Paediatrics | 15/15 | 201/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf |
 | 144 | Severe pneumonia in children | Paediatrics | 15/15 | 266/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf |
+| 214 | Type 2 diabetes mellitus | Endocrinology | 15/15 | 78/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf |
 | 215 | Diabetic Ketoacidosis | Endocrinology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_diabetic_ketoacidosis.pdf |
 | 628 | Polycystic ovary syndrome (PCOS) | Obstetrics & Gynecology | 15/15 | 109/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/polyendocrine-metabolic-ovarian-syndrome-pmos |
 | 629 | Endometriosis | Obstetrics & Gynecology | 15/15 | 109/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/endometriosis/endometriosis |
@@ -122,7 +124,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 114 | Acute Kidney Injury(AKI) | Nephrology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807239_acutekidneyinjury-updated.pdf |
 | 115 | Chronic Kidney Disease(CKD) | Nephrology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_chronickidneydisease-updated.pdf |
 | 116 | Glomerular Diseases | Nephrology | 0/15 | 16/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_glomerulardiseases-updated.pdf |
-| 117 | Urinary Tract Infection(UTI) | Nephrology | 0/15 | 20/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807340_uti.pdf |
 | 118 | Hemodialysis | Nephrology | 0/15 | 15/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807343_hemodialysis-new2.pdf |
 | 119 | Peritoneal Dialysis | Nephrology | 0/15 | 17/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807341_peritonealdialysis-new1.pdf |
 | 172 | Adult Abdominal Tuberculosis | Adult Extrapulmonary Tuberculosis | 0/15 | 8/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_1_adult_abdominal_tb_18032022.pdf |
@@ -141,7 +142,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 192 | Paediatric Osteoarticular Tuberculosis | Paediatric Tuberculosis | 0/15 | 8/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964681_4_paediatric_osteoarticular_tb.pdf |
 | 193 | Paediatric Tubercular Meningitis | Paediatric Tuberculosis | 0/15 | 8/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf |
 | 213 | Type 1 diabetes mellitus | Endocrinology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_diabetes_mellitus_type_1.pdf |
-| 214 | Type 2 diabetes mellitus | Endocrinology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf |
 | 229 | Diabetic Foot | General Surgery | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567742_diabetic_foot.pdf |
 | 369 | Diabetic Retinopathy | Ophthalmology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_diabetic_retinopathy.pdf |
 | 1113 | Diabetic kidney disease | Nephrology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/nephrology/glomerular-disorders/diabetic-nephropathy |

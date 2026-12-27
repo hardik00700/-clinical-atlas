@@ -48,6 +48,7 @@
     191,
     192,
     193,
+    214,
     215,
     628,
     629,
@@ -70,10 +71,10 @@
     1309
   ],
   "summary": {
-    "allReadingSections": 40,
+    "allReadingSections": 42,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 4316,
+    "linkedItems": 4455,
     "topics": 565,
     "expanded": 81,
     "short": 484,
@@ -82,10 +83,10 @@
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1314,
+    "referenceSyntaxChecks": 1330,
     "errors": 0,
     "warnings": 344,
-    "missingSections": 4496
+    "missingSections": 4490
   },
   "errors": [],
   "warnings": [
@@ -4167,71 +4168,277 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
         "linked": {
+          "1.Definition": [
+            0
+          ],
           "1.Classification": [
             0
           ],
+          "1.Etiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "2.Pathogenesis": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "2.Mechanism of symptoms": [
+            2
+          ],
+          "2.Mechanism of complications": [
+            3
+          ],
+          "2.Mechanism of treatment": [
+            3
+          ],
+          "2.Normal physiology": [
+            3
+          ],
           "3.Classical presentation": [
-            0
+            4
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "3.Red flags": [
+            4
           ],
           "4.History of presenting illness": [
-            1
+            5
           ],
-          "6.Clinical differentiation": [
-            1
+          "4.Drug history": [
+            5
+          ],
+          "4.Vital signs": [
+            5
+          ],
+          "4.Systemic examination": [
+            5
+          ],
+          "5.Point-of-care testing": [
+            6
           ],
           "5.Laboratory interpretation": [
-            2
+            6
+          ],
+          "6.Diagnostic pitfalls": [
+            6
           ],
           "5.Microbiological investigations": [
-            2
+            7
           ],
-          "10.Elderly patients": [
-            3
+          "5.Initial investigation": [
+            7
           ],
-          "10.Pregnancy": [
-            3
+          "5.Imaging": [
+            7
+          ],
+          "5.Diagnostic approach": [
+            7
+          ],
+          "6.Common differential diagnoses": [
+            8
+          ],
+          "6.Clinical differentiation": [
+            8
           ],
           "15.Important exceptions": [
-            3
+            8
           ],
-          "11.Emergency recognition": [
-            4
+          "7.Risk stratification": [
+            9
+          ],
+          "7.Management implications": [
+            9
+          ],
+          "8.First-line treatment": [
+            10
+          ],
+          "8.Management algorithm": [
+            10
+          ],
+          "8.Conservative management": [
+            10
+          ],
+          "8.Emergency management": [
+            11
           ],
           "8.Treatment escalation": [
-            4
+            11
           ],
-          "9.Adult dosage": [
-            5
+          "8.Definitive management": [
+            11
+          ],
+          "11.Emergency recognition": [
+            11
+          ],
+          "8.Treatment de-escalation": [
+            12
+          ],
+          "8.Treatment endpoints": [
+            12
           ],
           "9.Duration of treatment": [
-            5
+            12,
+            13,
+            14
           ],
-          "18.Guideline comparison": [
-            5
+          "9.Generic name": [
+            13
+          ],
+          "9.Drug class": [
+            13
+          ],
+          "9.Adult dosage": [
+            13,
+            14
+          ],
+          "9.Route of administration": [
+            13,
+            14
+          ],
+          "9.Mechanism of action": [
+            13
+          ],
+          "9.Alternative drugs": [
+            14
           ],
           "9.Contraindications": [
-            6
+            15
           ],
           "9.Adverse effects": [
-            6
+            15
           ],
-          "8.Treatment failure": [
-            7
+          "9.Withholding criteria": [
+            15,
+            16
+          ],
+          "9.Drug interactions": [
+            16
+          ],
+          "9.Monitoring parameters": [
+            16
+          ],
+          "10.Pregnancy": [
+            17
+          ],
+          "10.Pediatric patients": [
+            17
+          ],
+          "10.Elderly patients": [
+            17
+          ],
+          "10.Renal impairment": [
+            17
+          ],
+          "11.Ward management": [
+            18
+          ],
+          "11.Monitoring frequency": [
+            18
+          ],
+          "11.Deterioration criteria": [
+            18
+          ],
+          "12.Acute complications": [
+            19
+          ],
+          "12.Treatment-related complications": [
+            19
+          ],
+          "12.Early recognition": [
+            19
+          ],
+          "12.Management": [
+            19
+          ],
+          "14.Prognosis": [
+            20
+          ],
+          "14.Recurrence risk": [
+            20
+          ],
+          "14.Follow-up schedule": [
+            20
+          ],
+          "14.Primary prevention": [
+            21
+          ],
+          "14.Secondary prevention": [
+            21
+          ],
+          "14.Patient education": [
+            21
           ],
           "14.Return precautions": [
-            7
+            21
+          ],
+          "15.Practice MCQs": [
+            22,
+            23
           ],
           "15.Clinical case scenarios": [
-            8
+            22
           ],
           "15.Common examination traps": [
-            8
+            22,
+            23
+          ],
+          "15.High-yield facts": [
+            23
+          ],
+          "18.Indian guidelines": [
+            24
+          ],
+          "18.International guidelines": [
+            24
+          ],
+          "18.Guideline comparison": [
+            24
+          ],
+          "18.Clinical limitations": [
+            24
+          ],
+          "17.Related diseases": [
+            25
+          ],
+          "17.Emergency conditions": [
+            25
+          ],
+          "16.Microbiology": [
+            25
+          ],
+          "16.Pharmacology": [
+            25
           ]
         },
-        "unmapped": 290
+        "unmapped": 229
       },
       "id": 117,
       "name": "Urinary Tract Infection(UTI)",
@@ -4240,90 +4447,108 @@
         "definition": {
           "status": "candidate",
           "candidates": [
-            "Localise before treating"
+            "Localised UTI, systemic infection and bacteriuria",
+            "Microbiology and predisposition"
           ]
         },
         "presentation": {
           "status": "candidate",
           "candidates": [
-            "History that changes management"
+            "History and focused examination",
+            "Cystitis versus pyelonephritis"
           ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Ascending infection and host defence",
+            "Obstruction, biofilm and systemic injury"
+          ]
         },
         "investigations": {
           "status": "candidate",
           "candidates": [
-            "Read the sample in context"
+            "Dipstick and microscopy interpretation",
+            "Culture, specimen and imaging",
+            "Risk and disposition",
+            "Original MCQ: ASB in diabetes"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
-            "When a positive culture should not trigger antibiotics",
-            "Original case - a misleading susceptibility result"
+            "Do not treat culture alone"
           ]
         },
         "management": {
           "status": "candidate",
           "candidates": [
-            "History that changes management",
-            "Suspected systemic infection"
+            "Adult uncomplicated cystitis",
+            "Systemic UTI and infected obstruction",
+            "Duration and oral step-down in systemic infection",
+            "Catheter-associated infection and monitoring",
+            "Original MCQ: susceptible isolate but wrong site"
           ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
-            "Adult lower UTI only",
+            "Adult lower UTI only — nitrofurantoin monohydrate/macrocrystals",
+            "Fosfomycin and co-trimoxazole",
             "Nitrofurantoin · uncomplicated lower UTI"
           ]
         },
         "contraindications": {
           "status": "candidate",
           "candidates": [
-            "Review renal function and allergy",
+            "Nitrofurantoin safety and renal threshold discrepancy",
             "Nitrofurantoin · uncomplicated lower UTI"
           ]
         },
         "dose_adjustments": {
           "status": "candidate",
           "candidates": [
+            "Pregnancy, children, men and kidney disease",
             "Nitrofurantoin · uncomplicated lower UTI"
           ]
         },
         "interactions": {
           "status": "candidate",
           "candidates": [
+            "Drug interactions and stewardship safeguards",
             "Nitrofurantoin · uncomplicated lower UTI"
           ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Complications and nonresponse"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Follow-up and recurrent infection"
+          ]
         },
         "follow_up": {
           "status": "candidate",
           "candidates": [
-            "What to do with persistent symptoms"
+            "Catheter-associated infection and monitoring",
+            "Follow-up and recurrent infection",
+            "Prevention, counselling and recurrent UTI strategy"
           ]
         },
         "references": {
           "status": "candidate",
           "candidates": [
+            "Indian and international reconciliation",
+            "Integrated clinical links",
             "Chapter row citation keys"
           ]
         }
       },
-      "missing": [
-        "complications",
-        "prognosis"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
@@ -19195,53 +19420,339 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Pathogenesis": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "2.Biochemistry": [
+            2
+          ],
+          "2.Mechanism of symptoms": [
+            3
+          ],
+          "2.Mechanism of complications": [
+            3
+          ],
+          "3.Classical presentation": [
+            4
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "3.Red flags": [
+            4
+          ],
+          "4.History of presenting illness": [
+            5
+          ],
+          "4.Drug history": [
+            5
+          ],
+          "4.Vital signs": [
+            5
+          ],
+          "4.Systemic examination": [
+            5
+          ],
+          "5.Diagnostic criteria": [
+            6
+          ],
+          "5.Diagnostic approach": [
+            6,
+            8
+          ],
+          "5.Laboratory interpretation": [
+            6,
+            7
+          ],
+          "5.Laboratory investigations": [
+            7,
+            8
+          ],
+          "6.Diagnostic pitfalls": [
+            7
+          ],
+          "5.Initial investigation": [
+            8
+          ],
+          "6.Common differential diagnoses": [
+            9
+          ],
+          "6.Dangerous differential diagnoses": [
+            9
+          ],
+          "6.Clinical differentiation": [
+            9
+          ],
+          "7.Risk stratification": [
+            10
+          ],
+          "7.Management implications": [
+            10
+          ],
+          "8.Treatment endpoints": [
+            10
+          ],
+          "8.Conservative management": [
+            11
+          ],
+          "8.First-line treatment": [
+            11,
+            12
+          ],
+          "14.Patient education": [
+            11,
+            24
+          ],
+          "8.Management algorithm": [
+            12,
+            13
+          ],
+          "8.Treatment escalation": [
+            12,
+            13
+          ],
+          "8.Emergency management": [
+            13
+          ],
+          "9.Generic name": [
+            14
+          ],
+          "9.Mechanism of action": [
+            14,
+            15,
+            16
+          ],
+          "9.Adult dosage": [
+            14,
+            15
+          ],
+          "9.Route of administration": [
+            14,
+            15
+          ],
+          "9.Adverse effects": [
+            14,
+            16,
+            17
+          ],
+          "9.Drug class": [
+            15,
+            16
+          ],
+          "9.Monitoring parameters": [
+            15,
+            18
+          ],
+          "9.Alternative drugs": [
+            16
+          ],
+          "9.Contraindications": [
+            17
+          ],
+          "9.Withholding criteria": [
+            17,
+            18
+          ],
+          "9.Drug interactions": [
+            18
+          ],
+          "10.Pediatric patients": [
+            19
+          ],
+          "10.Pregnancy": [
+            19
+          ],
+          "10.Elderly patients": [
+            19
+          ],
+          "10.Renal impairment": [
+            19
+          ],
+          "11.Ward management": [
+            20
+          ],
+          "11.ICU admission criteria": [
+            20
+          ],
+          "11.Monitoring frequency": [
+            20
+          ],
+          "11.Emergency recognition": [
+            21
+          ],
+          "11.Immediate interventions": [
+            21
+          ],
+          "11.Deterioration criteria": [
+            21
+          ],
+          "12.Acute complications": [
+            22
+          ],
+          "12.Early recognition": [
+            22
+          ],
+          "12.Treatment-related complications": [
+            22
+          ],
+          "12.Management": [
+            22
+          ],
+          "14.Prognosis": [
+            23
+          ],
+          "14.Secondary prevention": [
+            23
+          ],
+          "14.Follow-up schedule": [
+            23,
+            24
+          ],
+          "14.Primary prevention": [
+            24
+          ],
+          "14.Return precautions": [
+            24
+          ],
+          "15.Practice MCQs": [
+            25,
+            26
+          ],
+          "15.Clinical case scenarios": [
+            25
+          ],
+          "15.Common examination traps": [
+            25,
+            26
+          ],
+          "15.High-yield facts": [
+            26
+          ],
+          "18.Indian guidelines": [
+            27
+          ],
+          "18.International guidelines": [
+            27
+          ],
+          "18.Guideline comparison": [
+            27
+          ],
+          "18.Clinical limitations": [
+            27
+          ],
+          "17.Related diseases": [
+            28
+          ],
+          "17.Complications": [
+            28
+          ],
+          "16.Biochemistry": [
+            28
+          ],
+          "16.Pharmacology": [
+            28
+          ]
+        },
+        "unmapped": 232
       },
       "id": 214,
       "name": "Type 2 diabetes mellitus",
       "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and distinction from other diabetes types",
+            "Risk factors and India burden"
+          ]
         },
         "presentation": {
           "status": "candidate",
           "candidates": [
-            "Recognize competing diagnoses"
+            "Symptoms and danger signs",
+            "Comprehensive first clinical evaluation"
           ]
         },
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
-            "Why add a drug if HbA1c is already at goal?"
+            "Hyperglycaemia and mechanisms of organ injury",
+            "Insulin resistance in adipose, muscle and liver"
           ]
         },
         "investigations": {
           "status": "candidate",
           "candidates": [
-            "Recognize competing diagnoses",
-            "Diagnostic routes",
-            "Baseline assessment"
+            "ADA 2027 laboratory diagnostic routes",
+            "A1C limitations, prediabetes and follow-up testing",
+            "Baseline complication screening",
+            "Individualised glycaemic goals and risk assessment",
+            "Original MCQ: confirmatory diagnosis"
           ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Differentiate type 1, MODY and secondary diabetes"
+          ]
         },
         "management": {
           "status": "candidate",
           "candidates": [
-            "Set priorities together",
-            "Select therapy by organ risk"
+            "Choose therapy according to comorbidities",
+            "Person-centred lifestyle and education",
+            "When insulin is important",
+            "Inpatient hyperglycaemia distinct from outpatient goals",
+            "Emergency DKA/HHS and hypoglycaemia links",
+            "Original MCQ: kidney benefits independent of A1C"
           ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
+            "Metformin immediate-release: example label",
+            "SGLT2 inhibitors: empagliflozin example",
+            "GLP-1 RA, DPP-4 inhibitor and other classes",
             "Metformin · type 2 diabetes",
             "Empagliflozin · cardiorenal protection",
             "Insulin glargine U-100 · basal coverage",
@@ -19251,6 +19762,7 @@
         "contraindications": {
           "status": "candidate",
           "candidates": [
+            "Metformin and incretin safety boundaries",
             "Metformin · type 2 diabetes",
             "Empagliflozin · cardiorenal protection",
             "Insulin glargine U-100 · basal coverage",
@@ -19260,6 +19772,7 @@
         "dose_adjustments": {
           "status": "candidate",
           "candidates": [
+            "Special populations and safe renal prescribing",
             "Metformin · type 2 diabetes",
             "Empagliflozin · cardiorenal protection",
             "Insulin glargine U-100 · basal coverage",
@@ -19269,6 +19782,7 @@
         "interactions": {
           "status": "candidate",
           "candidates": [
+            "SGLT2 safety, drug combinations and sick days",
             "Metformin · type 2 diabetes",
             "Empagliflozin · cardiorenal protection",
             "Insulin glargine U-100 · basal coverage",
@@ -19278,30 +19792,33 @@
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Complications and related conditions"
+            "Baseline complication screening",
+            "Microvascular, macrovascular and foot complications"
           ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Cardiovascular and kidney risk reduction"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "A1C limitations, prediabetes and follow-up testing",
+            "Longitudinal follow-up and preventive care"
+          ]
         },
         "references": {
           "status": "candidate",
           "candidates": [
+            "Indian workflow versus newly released ADA 2027",
+            "Integrated clinical links",
             "Chapter row citation keys"
           ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {

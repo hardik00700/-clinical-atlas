@@ -546,6 +546,155 @@
       "checkedOn": "2026-12-27",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 117,
+      "heading": "Adult lower UTI only — nitrofurantoin monohydrate/macrocrystals",
+      "scope": "ICMR July 2026 uncomplicated UTI, EAU cystitis table, Macrobid dosage",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807340_uti.pdf",
+          "locator": "ICMR July 2026 uncomplicated UTI, EAU cystitis table, Macrobid dosage",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        },
+        {
+          "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+          "locator": "ICMR July 2026 uncomplicated UTI, EAU cystitis table, Macrobid dosage",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        },
+        {
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f270a9f-12a1-44d4-bc7e-873613555801",
+          "locator": "ICMR July 2026 uncomplicated UTI, EAU cystitis table, Macrobid dosage",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        }
+      ],
+      "finding": "5–7 vs 5 vs 7 day jurisdiction and formulation distinction.",
+      "rowDigest": "30ffd7c16b42fee3ea2c061c391d3277bdfd37773ca1c0c8e5c1fbbd48ec8bb1",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 117,
+      "heading": "Nitrofurantoin safety and renal threshold discrepancy",
+      "scope": "Macrobid contraindications; EAU renal insufficiency subsection",
+      "sources": [
+        {
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f270a9f-12a1-44d4-bc7e-873613555801",
+          "locator": "Macrobid contraindications; EAU renal insufficiency subsection",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        },
+        {
+          "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+          "locator": "Macrobid contraindications; EAU renal insufficiency subsection",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        }
+      ],
+      "finding": "CrCl 60 and eGFR 30 thresholds separately attributed.",
+      "rowDigest": "821706baf25d40b536d84c834a917b9bca2b2aa8c21d87b317337a74e4655835",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 117,
+      "heading": "Duration and oral step-down in systemic infection",
+      "scope": "IDSA 2025 cUTI duration and IV to oral transition recommendations",
+      "sources": [
+        {
+          "url": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections",
+          "locator": "IDSA 2025 cUTI duration and IV to oral transition recommendations",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        }
+      ],
+      "finding": "Shorter courses, effective therapy and high-risk exceptions checked.",
+      "rowDigest": "0c09b7837916ed0362a450b55a3a9a4a4b2736d41b188e0bdb9cad6da041ae8a",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "ADA 2027 laboratory diagnostic routes",
+      "scope": "ADA 2027 section 2 table 2.1 and confirmation",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes",
+          "locator": "ADA 2027 section 2 table 2.1 and confirmation",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        }
+      ],
+      "finding": "Numeric cutoffs and confirmatory testing checked.",
+      "rowDigest": "51e5a9eafad96f459f9e9b2169e992c79d124c19d1c0518edd1e09586f06c584",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "When insulin is important",
+      "scope": "ADA 2027 recommendations 9.20–9.23",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article-split/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment",
+          "locator": "ADA 2027 recommendations 9.20–9.23",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        }
+      ],
+      "finding": "Very high glucose/A1C and symptomatic indications; GLP-1 preferred absent crisis.",
+      "rowDigest": "b5d05614b8c72dbc4f302359b2a69788baf05704161c2ffad0363dec084c7490",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "SGLT2 inhibitors: empagliflozin example",
+      "scope": "Empagliflozin label sections 2 and ADA 2027 kidney/pharmacology",
+      "sources": [
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59ed43d9-b4e0-72a2-e063-6394a90a327d",
+          "locator": "Empagliflozin label sections 2 and ADA 2027 kidney/pharmacology",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article-split/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment",
+          "locator": "Empagliflozin label sections 2 and ADA 2027 kidney/pharmacology",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S279/173021/11-Chronic-Kidney-Disease-and-Risk-Management",
+          "locator": "Empagliflozin label sections 2 and ADA 2027 kidney/pharmacology",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        }
+      ],
+      "finding": "10 mg daily, 25 for glycemic control; eGFR indication distinction checked.",
+      "rowDigest": "5081e3c47a3fb14f451f2206fc7ced204b9c5bce9ebcfec91f296fb2bda3a5d7",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "Metformin and incretin safety boundaries",
+      "scope": "Metformin renal instructions and contraindications; semaglutide label contraindications",
+      "sources": [
+        {
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5aa1c86c-f2c8-49b1-8f81-47b11386c5d3",
+          "locator": "Metformin renal instructions and contraindications; semaglutide label contraindications",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42bdd912-2393-44c4-b7e0-47672ca28991",
+          "locator": "Metformin renal instructions and contraindications; semaglutide label contraindications",
+          "access": "primary guideline text, workflow PDF, or drug label retrieved"
+        }
+      ],
+      "finding": "Renal and acidosis exclusions and thyroid/MEN2 contraindication checked.",
+      "rowDigest": "59eefcabf05ed70008805c23a35c49771dafba68319e3ad81eb1bd5efab73f1f",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }
