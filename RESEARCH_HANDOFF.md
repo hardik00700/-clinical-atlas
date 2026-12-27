@@ -5,11 +5,11 @@ Catalog snapshot: application-content checkpoint **archive without Git metadata*
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 32 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 33 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
 - 44 other expanded / partial records.
-- 489 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
+- 488 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 3625 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 3716 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -94,6 +94,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 631 | Pre-eclampsia and eclampsia | Obstetrics & Gynecology | 15/15 | 53/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/preeclampsia-and-eclampsia |
 | 632 | Gestational diabetes | Obstetrics & Gynecology | 15/15 | 54/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/diabetes-mellitus-in-pregnancy |
 | 633 | Placenta praevia | Obstetrics & Gynecology | 15/15 | 53/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa |
+| 645 | Anaphylaxis | Emergency medicine | 15/15 | 91/310 | https://www.msdmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/anaphylaxis |
 
 ### Expanded but partial or legacy chapters (preserve and deepen)
 | ID | Catalog name | Subject | Explicit groups | Mapped checklist fields | Catalog primary source URL |
@@ -298,7 +299,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 642 | Parkinson disease | Neurology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/neurologic-disorders/movement-and-cerebellar-disorders/parkinson-disease |
 | 643 | Migraine | Neurology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/neurologic-disorders/headache/migraine |
 | 644 | Bipolar disorder | Psychiatry | 0/15 | 0/310 | https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/bipolar-disorders |
-| 645 | Anaphylaxis | Emergency medicine | 0/15 | 0/310 | https://www.msdmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/anaphylaxis |
 | 646 | Bacterial meningitis | Neurology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/acute-bacterial-meningitis |
 | 647 | Acute otitis media | ENT | 0/15 | 0/310 | https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/otitis-media-acute |
 | 648 | Congenital rubella syndrome | Paediatrics | 0/15 | 0/310 | https://www.msdmanuals.com/professional/pediatrics/infections-in-neonates/congenital-rubella |
