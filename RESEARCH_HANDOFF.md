@@ -13,6 +13,43 @@ Catalog snapshot: application-content checkpoint **archive without Git metadata*
 
 ## 2. Instructions for the research session
 
+Follow the current canonical outline and source-verification policy, which supersede historical group-order guidance in this handoff.
+
+# Standing Instant research instructions
+
+Use this prompt for every new Instant research chat. Start with the exact disease ID, title and existing content gaps from the latest catalog. Work in related disease batches, one chapter at a time. Return original prose and identifiable citations, not copied textbook passages. Do not submit personal or patient data. Never claim the research chat itself constitutes clinical approval.
+
+## Mandatory chapter order
+
+1. Definition and classification
+2. Epidemiology
+3. Etiology and risk factors
+4. Pathophysiology
+5. Disease progression
+6. Clinical features and examination findings
+7. Diagnostic criteria and investigations
+8. Differential diagnosis
+9. Severity assessment and clinical scores
+10. Management and treatment
+11. Emergency management and red flags
+12. Complications
+13. Prognosis and follow-up
+14. Prevention and screening
+15. Clinical guidelines and references
+
+Use the same order and depth for all 565 entries. Tailor information to the disease; include stages, mechanisms, progression with and without treatment, examination findings, investigation interpretation, diagnostic reasoning, practical management, important special populations and follow-up as applicable. If a heading is genuinely inapplicable, explain why; if evidence is unavailable, identify the gap. Exam practice is supplemental. No filler, invented incidence, fabricated citations, thresholds, drug doses, or clinical scores.
+
+## Evidence hierarchy
+
+- Foundational knowledge: Harrison's Principles of Internal Medicine and suitable specialty medical textbooks. Identify the actual edition and relevant chapter only when verifiable. Never pretend to have read inaccessible text or invent pages or quotations.
+- Current clinical decisions: identify the latest applicable official Indian and international guidelines and check supersession, publication dates, errata and population scope. Prefer ICMR, MoHFW, Indian national programmes, WHO and appropriate professional society guidelines. Use relevant labels for drug safety and dosage, and original studies for epidemiology and novel evidence.
+- Cite exact original guideline links, DOI or stable publisher URLs alongside each supported claim. Numerical diagnostic thresholds, doses, routes, indications, contraindications, adjustments, interactions, score definitions, emergency algorithms and statistics demand direct evidence. Distinguish clinical consensus, textbook teaching and research evidence; flag conflicting recommendations and India-specific availability.
+- Report review date and limitations. Avoid claiming that any AI-derived information is guaranteed correct, exhaustive or suitable as a standalone treatment protocol. Independent clinician review remains pending.
+
+## Import and verification
+
+The development agent must independently check medical claims against the relevant referenced sources, especially high-risk decisions and quantitative claims, before integration. Instant output is a research candidate, not a reference. Preserve canonical content and existing source keys; replace obsolete passages only after review and record the reason. Use explicit `outline` (1–15), legacy `group` (1–15), appropriate validation `section`, exact supported curriculum `fields`, actual `verifiedOn` and truthful `reviewStatus` per row. Keep citations in compact disclosures and one consolidated references section. Validate both builds and checkpoint verified changes on GitHub. Use Ollama on nonclinical organization and formatting tasks only; prefer deterministic processing for exact structure. Do not invoke paid APIs or cloud agents without authorization.
+
 Work in small batches. Continue with leptospirosis ID 4 as an **additive expansion**; then use the queue below or coordinate with the main development chat before claiming an ID. Do not rewrite earlier clinical material unnecessarily. For concise-only topics, produce substantive, disease-specific coverage across all 15 reading groups, with multiple entries per group when clinically appropriate. For existing chapters, return new passages only and identify any proposed corrections separately; the importing agent will reconcile them against the existing chapter. Adapt procedural and presentation topics to their relevant scope.
 
 Use ChatGPT for original medical writing and source verification. Use current authoritative Indian guidelines (ICMR, NCDC, MoHFW/NHM, relevant Indian specialty bodies), WHO and appropriate international specialty guidelines, official drug labels, systematic reviews, and primary trials. Avoid repeated searches of identical sources: build source bundles and verify high-risk or changing decisions against exact guidance. Verify every dosage, formulation, route, interval, duration, maximum, organ adjustment, contraindication, interaction, population threshold, diagnostic accuracy number, epidemiological statistic and resuscitation recommendation. Distinguish regional/state practice, local antimicrobial resistance, adult/child/pregnancy and inpatient/outpatient populations. Never fabricate a source, PYQ, statistic, or dose. Never treat an inaccessible reference or a model recollection as verified. If information is uncertain, mark the row draft and explain the unresolved issue; provide a separate concise verification note. Do not add stock generic filler, falsely claim a gold standard, or present invented PYQs as genuine. Cite original MCQs as original. Preserve educational framing pending independent clinician review.
@@ -1301,6 +1338,26 @@ Current enteric fever JSON (for gap review; do not simply return it unchanged):
 ## 6. Full original disease framework and all 310 checklist keys
 
 The following is DISEASE_SCHEMA.md verbatim. The first 18 numbered tables define the checklist fields (key: table number + period + exact item heading); the final standard framework defines the 15 reading groups. These two numbering systems are distinct.
+
+## Current standard: uniform 15-section clinical monograph (28 December 2026)
+
+1. Definition and classification
+2. Epidemiology
+3. Etiology and risk factors
+4. Pathophysiology
+5. Disease progression
+6. Clinical features and examination findings
+7. Diagnostic criteria and investigations
+8. Differential diagnosis
+9. Severity assessment and clinical scores
+10. Management and treatment
+11. Emergency management and red flags
+12. Complications
+13. Prognosis and follow-up
+14. Prevention and screening
+15. Clinical guidelines and references
+
+The order above is the canonical disease reader and new chapter outline. Use explicit row `outline` integers 1–15 alongside legacy `group` and exact curriculum `fields`. Old groups are not equivalent; preserve their original mappings. The following 310-field framework remains a detailed checklist, not a substitute for the reader order. Exam practice is a separate supplemental section. State gaps and nonapplicability; never invent content. See RESEARCH_PROMPT.md for the evidence and drafting policy.
 
 For **NEET PG preparation as well as clinical practice as a doctor**, you should study each disease as a comprehensive clinical monograph rather than just a collection of high-yield facts.
 

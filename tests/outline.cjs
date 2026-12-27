@@ -1,0 +1,11 @@
+'use strict'
+const assert=require('node:assert/strict'),{readerSections8,readerSection8}=require('../tools/outline.cjs'),{audit}=require('../tools/outline-audit.cjs')
+assert.equal(readerSections8.length,16)
+for(let n=1;n<=15;n++)assert.equal(readerSection8({outline:n},'Any heading'),n-1)
+assert.equal(readerSection8({group:15,section:'management'},'Treatment'),9,'Legacy groups are not new outline assignments')
+assert.equal(readerSection8({},'Disease progression'),4)
+assert.equal(readerSection8({},'Emergency management and red flags'),10)
+assert.equal(readerSection8({fields:['15.Practice MCQs'],outline:15},'Original MCQ'),15)
+const r=audit();assert.equal(r.topics,565);assert.equal(r.explicit15+r.legacyExpanded+r.brief,565)
+assert(r.entries.every(e=>e.missing.length===15-e.explicit))
+console.log('PASS: uniform 15-section outline, legacy mappings, exam supplement and explicit gap audit')

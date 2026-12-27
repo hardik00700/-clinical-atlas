@@ -22,6 +22,7 @@ for(const record of records){
    if(!Number.isInteger(row.group)||row.group<1||row.group>15)throw Error('Invalid reading section '+row.heading)
    groups.add(row.group)
   }
+  if(row.outline!==undefined&&(!Number.isInteger(row.outline)||row.outline<1||row.outline>15))throw Error('Invalid 15-section outline '+row.heading)
   if(row.fields!==undefined&&(!Array.isArray(row.fields)||new Set(row.fields).size!==row.fields.length||row.fields.some(k=>!fields.has(k))))throw Error('Invalid curriculum field '+record.id+' '+row.heading)
   headings.add(row.heading);used.add(row.section)
  }
@@ -31,7 +32,7 @@ for(const record of records){
 const builds=['index.html','standalone.html'].map(f=>{
  const file=path.join(root,f);let h=fs.readFileSync(file,'utf8')
  for(const record of records){
-  const chapter={title:record.title,related:record.related,rows:record.rows.map(r=>[r.heading,r.text,r.sources]),sectionMeta:record.rows.map(({section,verifiedOn,reviewStatus,fields,group})=>({section,verifiedOn,reviewStatus,fields,group}))}
+  const chapter={title:record.title,related:record.related,rows:record.rows.map(r=>[r.heading,r.text,r.sources]),sectionMeta:record.rows.map(({section,verifiedOn,reviewStatus,fields,group,outline})=>({section,verifiedOn,reviewStatus,fields,group,...(outline===undefined?{}:{outline})}))}
   const start='/* atlas-content-'+record.id+'-start */',end='/* atlas-content-'+record.id+'-end */'
   const block=start+'\nObject.assign(refs6,'+JSON.stringify(record.refs)+')\nchapters['+record.id+']='+JSON.stringify(chapter)+'\n'+end
   const a=h.indexOf(start),b=h.indexOf(end)

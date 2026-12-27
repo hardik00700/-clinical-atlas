@@ -36,7 +36,7 @@ function validate(s){
   for(let id of [...t.related,...t.incoming,...(t.chapter?.related||[])])link(id,k)
   if(t.chapter){
    checkText(t.chapter.title,k+': title')
-   if(t.chapter.sectionMeta){ const m=t.chapter.sectionMeta;if(m.length!==rows.length||m.some(x=>(x.group!==undefined&&(!Number.isInteger(x.group)||x.group<1||x.group>15))||!schema.sections.some(s=>s.id===x.section)||!/^\d{4}-\d{2}-\d{2}$/.test(x.verifiedOn)||!['draft','source-reviewed','clinician-reviewed'].includes(x.reviewStatus)))errors.push({where:k,problem:'Invalid structured section metadata'}) }; if(rows.length===0)errors.push({where:k,problem:'Chapter has no rows'})
+   if(t.chapter.sectionMeta){ const m=t.chapter.sectionMeta;if(m.length!==rows.length||m.some(x=>(x.outline!==undefined&&(!Number.isInteger(x.outline)||x.outline<1||x.outline>15))||(x.group!==undefined&&(!Number.isInteger(x.group)||x.group<1||x.group>15))||!schema.sections.some(s=>s.id===x.section)||!/^\d{4}-\d{2}-\d{2}$/.test(x.verifiedOn)||!['draft','source-reviewed','clinician-reviewed'].includes(x.reviewStatus)))errors.push({where:k,problem:'Invalid structured section metadata'}) }; if(rows.length===0)errors.push({where:k,problem:'Chapter has no rows'})
    for(let [h,p,keys] of rows){checkText(h,k);checkText(p,k);if(!Array.isArray(keys)||!keys.length)errors.push({where:k,problem:'Unreferenced chapter row',heading:h});else for(let x of keys)if(!s.refs[x])errors.push({where:k,problem:'Unknown citation',key:x})}
   }
   const sections={}

@@ -1,3 +1,23 @@
+## Current standard: uniform 15-section clinical monograph (28 December 2026)
+
+1. Definition and classification
+2. Epidemiology
+3. Etiology and risk factors
+4. Pathophysiology
+5. Disease progression
+6. Clinical features and examination findings
+7. Diagnostic criteria and investigations
+8. Differential diagnosis
+9. Severity assessment and clinical scores
+10. Management and treatment
+11. Emergency management and red flags
+12. Complications
+13. Prognosis and follow-up
+14. Prevention and screening
+15. Clinical guidelines and references
+
+The order above is the canonical disease reader and new chapter outline. Use explicit row `outline` integers 1–15 alongside legacy `group` and exact curriculum `fields`. Old groups are not equivalent; preserve their original mappings. The following 310-field framework remains a detailed checklist, not a substitute for the reader order. Exam practice is a separate supplemental section. State gaps and nonapplicability; never invent content. See RESEARCH_PROMPT.md for the evidence and drafting policy.
+
 For **NEET PG preparation as well as clinical practice as a doctor**, you should study each disease as a comprehensive clinical monograph rather than just a collection of high-yield facts.
 
 Ideally, after studying a disease, you should be able to understand its underlying mechanism, recognize its presentation, establish a diagnosis, prescribe appropriate treatment, manage complications and answer integrated clinical MCQs.

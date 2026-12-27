@@ -25,7 +25,7 @@ for(const record of groupedRecords){
  const entry=s.topics.find(x=>x.id===record.id)
  assert(entry?.chapter)
  assert.deepEqual(entry.chapter.rows,record.rows.map(x=>[x.heading,x.text,x.sources]))
- assert.deepEqual(entry.chapter.sectionMeta,record.rows.map(({section,verifiedOn,reviewStatus,fields,group})=>({section,verifiedOn,reviewStatus,fields,group})))
+ assert.deepEqual(entry.chapter.sectionMeta,record.rows.map(({section,verifiedOn,reviewStatus,fields,group,outline})=>({section,verifiedOn,reviewStatus,fields,group,...(outline===undefined?{}:{outline})})))
  assert.deepEqual([...new Set(record.rows.map(x=>x.group))].sort((a,b)=>a-b),Array.from({length:15},(_,j)=>j+1))
  assert(record.rows.length>=24)
  assert.equal(new Set(record.rows.map(x=>x.heading)).size,record.rows.length)

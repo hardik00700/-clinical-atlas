@@ -1,33 +1,10 @@
 // Universal reader: presentation only. Original passages and their source keys remain canonical.
-const readerSections8=['Overview & epidemiology','Etiology & basic sciences','Pathophysiology','Clinical presentation & examination','Investigations & diagnosis','Differential diagnosis','Management & pharmacology','Complications, prognosis & prevention','Exam preparation','References']
-function readerSection8(m={},heading=''){
- const f=m.fields||[],h=heading.toLowerCase(),has=k=>f.some(x=>x.startsWith(k))
- if(has('15.Practice MCQs')||has('15.Clinical case scenarios')||has('15.Flashcards')||has('15.Rapid revision notes')||/\b(original mcq|practice question|original case|exam trap|exam pearl|flashcard)\b/.test(h))return 8
- if(m.section==='references')return 9
- if(m.section==='definition')return /etiolog|aetiolog|etiology|causes|predispos/.test(h)&&!has('1.Definition')?1:0
- if(m.section==='pathophysiology')return /anatom|histolog|normal physiology|basic science|microbiology|organism|pacemaker automaticity/.test(h)?1:2
- if(m.section==='presentation')return has('11.')?6:3
- if(m.section==='differential')return 5
- if(m.section==='investigations')return has('6.')&&!has('5.')?5:4
- if(['management','pharmacology','contraindications','dose_adjustments','interactions'].includes(m.section))return 6
- if(['complications','prognosis','follow_up'].includes(m.section))return 7
- // Older chapters have no section metadata. Classify their actual headings, not their medical validity.
- if(/reference|evidence|guideline|source/.test(h))return 9
- if(/differentia|mimic|distinguish/.test(h))return 5
- if(/diagnos|investigat|test|culture|screen|ecg|imaging|criteria|confirm|staging|classification of severity/.test(h))return 4
- if(/complication|progression|prognos|follow.up|prevent|surveillance/.test(h))return 7
- if(/treat|therap|manag|drug|dose|pharmacol|emergency|resuscit|safety|prescrib/.test(h))return 6
- if(/presentation|symptom|examin|clinical feature|red flag|signs/.test(h))return 3
- if(/pathophys|pathogen|mechanism/.test(h))return 2
- if(/cause|etiolog|aetiolog|risk factor|anatom|physio|microbiol/.test(h))return 1
- return 0
-}
 function readerNode8(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
 function readerButton8(text,act,cls){const b=readerNode8('button',text,cls);b.type='button';b.onclick=act;return b}
 function readerDetails8(label,nodes,cls){const d=readerNode8('details',undefined,cls);d.append(readerNode8('summary',label),...nodes.filter(Boolean));return d}
 function readerStore8(k,value){
  // Reserve a separate negative-ID range in the existing local study store (not patient records).
- const id=k==='atlas.reader8.theme'?-2000000:-1000000-Number(k.split('.').at(-1))
+ const id=k==='atlas.reader8.theme'?-2000000:-1100000-Number(k.split('.').at(-1))
  if(value!==undefined){const encoded=JSON.stringify(value);try{localStorage.setItem(k,encoded)}catch{};if(Number.isSafeInteger(id)){saved[id]=encoded;api('note',{id,value:encoded}).catch(()=>{})}return null}
  try{return JSON.parse(saved[id]||localStorage.getItem(k)||'null')}catch{return null}
 }
@@ -65,12 +42,12 @@ function renderReader8(i){
  // One source list; each row retains links to its exact sources via a compact disclosure.
  const references=[],refNumbers=new Map()
  const addRef=(name,url)=>{if(!/^https:\/\//i.test(url||''))return null;if(!refNumbers.has(url)){refNumbers.set(url,references.length+1);references.push([name,url])}return refNumbers.get(url)}
- const rows=ch?ch.rows.map(([heading,body,keys],j)=>({j,heading,body,keys,m:meta[j]||{},section:readerSection8(meta[j],heading),numbers:keys.map(k=>refs6[k]&&addRef(...refs6[k])).filter(Boolean)})):[{j:0,heading:'Clinical presentation',body:legacy[0],section:3},{j:1,heading:'Tests and diagnosis',body:legacy[1],section:4},{j:2,heading:'Treatment overview',body:legacy[2],section:6},{j:3,heading:'Pathophysiology overview',body:legacy[3],section:2}].filter(x=>x.body?.trim())
+ const rows=ch?ch.rows.map(([heading,body,keys],j)=>({j,heading,body,keys,m:meta[j]||{},section:readerSection8(meta[j],heading),numbers:keys.map(k=>refs6[k]&&addRef(...refs6[k])).filter(Boolean)})):[{j:0,heading:'Clinical presentation',body:legacy[0],section:5},{j:1,heading:'Tests and diagnosis',body:legacy[1],section:6},{j:2,heading:'Treatment overview',body:legacy[2],section:9},{j:3,heading:'Pathophysiology overview',body:legacy[3],section:3}].filter(x=>x.body?.trim())
  if(!ch)for(const r of rows)Object.assign(r,{m:{},numbers:[],keys:[]})
  for(const a of oldCitations?.querySelectorAll('a[href^="https:"]')||[])addRef(a.textContent.trim(),a.href)
  if(!references.length)addRef('Catalogue clinical reference',topic[4])
- const groups=new Set(rows.map(r=>r.section));groups.add(9)
- const readKey='atlas.reader8.read.'+i,previousRead=readerStore8(readKey),readSet=new Set((Array.isArray(previousRead)?previousRead:[]).filter(n=>Number.isInteger(n)&&groups.has(n)))
+ const represented=new Set(rows.filter(r=>r.section<15).map(r=>r.section)),groups=new Set(rows.map(r=>r.section));groups.add(14);if(erCases.some(r=>r[0]===i))groups.add(10)
+ const readKey='atlas.reader15.read.'+i,previousRead=readerStore8(readKey),readSet=new Set((Array.isArray(previousRead)?previousRead:[]).filter(n=>Number.isInteger(n)&&groups.has(n)))
  const reader=readerNode8('div',undefined,'reader8'),top=readerNode8('div',undefined,'readerTop8'),actions=readerNode8('div',undefined,'titleActions8'),heading=readerNode8('h2',topic[1]),actionsRight=readerNode8('div',undefined,'row')
  actions.append(readerNode8('small',topic[0]),actionsRight);if(trail6.length)actionsRight.append(readerButton8('Back to '+by(trail6.at(-1)[0])[1],back6))
  actionsRight.append(star)
@@ -78,37 +55,37 @@ function renderReader8(i){
  const themeButton=readerButton8(theme==='dark'?'Light mode':'Dark mode',()=>{theme=theme==='dark'?'light':'dark';reader.dataset.theme=theme;themeButton.textContent=theme==='dark'?'Light mode':'Dark mode';readerStore8('atlas.reader8.theme',theme)})
  const library=area.closest('.library'),focus=readerButton8(library?.classList.contains('focus8')?'Show library':'Focus reading',()=>{library.classList.toggle('focus8');focus.textContent=library.classList.contains('focus8')?'Show library':'Focus reading'})
  actionsRight.append(themeButton,focus);top.append(actions,heading);if(ch?.title&&norm(ch.title)!==norm(topic[1]))top.append(readerNode8('p',ch.title,'readerStatus8'))
- const mapped=new Set(meta.filter(m=>m.reviewStatus!=='draft').flatMap(m=>m.fields||[])),date=meta.map(m=>m.verifiedOn).filter(Boolean).sort().at(-1),explicit=new Set(meta.map(m=>m.group).filter(Boolean)).size
- const status=ch?(explicit===15?'Detailed chapter draft':'Partial chapter')+' · '+rows.length+' passages'+(date?' · Last source review '+date:''):'Brief overview · detailed chapter not yet written'
- top.append(readerNode8('p',status,'readerStatus8'),readerNode8('p',ch?'Educational material; independent clinical review pending. The chapter is not an approved clinical protocol.':'Only an abbreviated educational review is available. Do not use it alone for clinical decisions.','readerWarning8'))
+ const mapped=new Set(meta.filter(m=>m.reviewStatus!=='draft').flatMap(m=>m.fields||[])),date=meta.map(m=>m.verifiedOn).filter(Boolean).sort().at(-1),explicit=new Set(meta.map(m=>m.outline).filter(Boolean)).size
+ const status=ch?(explicit===15?'15-section chapter draft':'Existing chapter (legacy structure)')+' · '+rows.length+' passages'+(date?' · Last source review '+date:''):'Brief overview · detailed chapter not yet written'
+ top.append(readerNode8('p',status+' | '+represented.size+'/15 headings with passages (not a completeness score)','readerStatus8'),readerNode8('p',ch?'Educational material; independent clinical review pending. The chapter is not an approved clinical protocol.':'Only an abbreviated educational review is available. Do not use it alone for clinical decisions.','readerWarning8'))
  const controls=readerNode8('div',undefined,'readerControls8'),switches=readerNode8('div',undefined,'switch8'),search=readerNode8('input',undefined,'find8');search.type='search';search.placeholder='Find within this chapter';search.setAttribute('aria-label',search.placeholder);switches.setAttribute('role','group');switches.setAttribute('aria-label','Reading mode');controls.append(switches,search)
- const grid=readerNode8('div',undefined,'readerGrid8'),outline=readerDetails8('Chapter contents',[],'readerOutline8'),toc=readerNode8('div',undefined,'readerToc8'),readLabel=readerNode8('span',undefined,'readProgress8'),progress=readerNode8('progress');progress.max=groups.size;outline.open=innerWidth>1080;outline.append(readLabel,progress,toc);progress.setAttribute('aria-label','Sections marked as read');const main=readerNode8('div',undefined,'readerBody8');grid.append(outline,main)
+ const grid=readerNode8('div',undefined,'readerGrid8'),outline=readerDetails8('Chapter contents',[],'readerOutline8'),toc=readerNode8('div',undefined,'readerToc8'),readLabel=readerNode8('span',undefined,'readProgress8'),progress=readerNode8('progress');progress.max=groups.size;outline.open=innerWidth>1080;outline.append(readLabel,progress,toc);const missing=readerSections8.slice(0,15).filter((_,n)=>!represented.has(n));if(missing.length){const list=readerNode8('ul');missing.forEach(name=>list.append(readerNode8('li',name)));outline.append(readerDetails8('Headings awaiting content ('+missing.length+')',[list],'sources8'))}progress.setAttribute('aria-label','Sections marked as read');const main=readerNode8('div',undefined,'readerBody8');grid.append(outline,main)
  let readingMode=current7>2?(current7===3?2:1):current7;if(!Number.isInteger(readingMode)||readingMode<0)readingMode=0;current7=readingMode
  const modeButtons=modeNames.map((name,n)=>readerButton8(name,()=>setMode(n)));switches.append(...modeButtons)
  const updateProgress=()=>{readLabel.textContent=readSet.size+' / '+groups.size+' sections read';progress.value=readSet.size}
  function setMode(n){readingMode=n;current7=n;search.value='';draw();grid.scrollIntoView({block:'nearest'})}
  function sources(r){if(!r.numbers.length)return null;const list=readerNode8('ul');for(const n of [...new Set(r.numbers)]){const li=readerNode8('li');li.append(document.createTextNode(n+'. '),readerLink8(...references[n-1]));list.append(li)}return readerDetails8('Sources ('+new Set(r.numbers).size+')', [list],'sources8')}
- function passage(r){const item=readerNode8('div',undefined,'passage8');item.id='row6'+r.j;item.append(readerNode8('h4',r.heading));let answer=r.section===8?r.body.search(/\bAnswer\s+[A-D](?:[.:)]|\b)|\bAnswer:\s/i):-1;if(answer<0&&r.section===8&&(r.m.fields?.some(k=>k==='15.Clinical case scenarios'||k==='15.Practice MCQs')||/original case/i.test(r.heading))&&r.body.includes('?'))answer=r.body.indexOf('?')+1
+ function passage(r){const item=readerNode8('div',undefined,'passage8');item.id='row6'+r.j;item.append(readerNode8('h4',r.heading));let answer=r.section===15?r.body.search(/\bAnswer\s+[A-D](?:[.:)]|\b)|\bAnswer:\s/i):-1;if(answer<0&&r.section===15&&(r.m.fields?.some(k=>k==='15.Clinical case scenarios'||k==='15.Practice MCQs')||/original case/i.test(r.heading))&&r.body.includes('?'))answer=r.body.indexOf('?')+1
   if(answer>0){const prompt=readerNode8('div');prompt.innerHTML=readerText8(r.body.slice(0,answer).trim());const body=readerNode8('div');body.innerHTML=readerText8(r.body.slice(answer));item.append(prompt,readerDetails8('Reveal answer and explanation',[body,sources(r)],'case8'))}
   else{const content=readerNode8('div');content.innerHTML=readerText8(r.body);item.append(content);const cite=sources(r);if(cite)item.append(cite)}
   return item
  }
  function refList(){const ol=readerNode8('ol',undefined,'references8');for(const [name,url] of references){const li=readerNode8('li');li.append(readerLink8(name,url));ol.append(li)}return ol}
  function emergencyCard(){const r=erCases.find(x=>x[0]===i);if(!r)return null;const body=readerNode8('div');body.append(readerNode8('p','Existing educational pathway; verify the current local emergency protocol.','modeNote8'));r.slice(2,6).forEach((s,j)=>body.append(readerNode8('h4',['Recognition','Priorities','Decision','Reassessment'][j]),readerNode8('p',s)));const cite=readerNode8('div');cite.innerHTML=rl(r[6]);body.append(cite);return readerDetails8('Emergency pathway: '+r[1],[body],'sources8')}
- const selectedForRapid=r=>r.section===8||r.section===9||r.m.fields?.some(k=>['3.Classical presentation','3.Red flags','5.Diagnostic criteria','6.Diagnostic pitfalls','15.High-yield facts','15.Common examination traps'].includes(k))
+ const selectedForRapid=r=>r.section===15||r.section===14||r.m.fields?.some(k=>['3.Classical presentation','3.Red flags','5.Diagnostic criteria','6.Diagnostic pitfalls','15.High-yield facts','15.Common examination traps'].includes(k))
  function draw(){
   modeButtons.forEach((b,n)=>b.setAttribute('aria-pressed',String(n===readingMode)));main.replaceChildren();toc.replaceChildren();updateProgress()
   const q=norm(search.value),words=q.split(' ').filter(Boolean),matching=r=>words.every(w=>norm(readerSections8[r.section]+' '+r.heading+' '+r.body).includes(w))
-  let shown=rows.filter(matching);if(!words.length&&readingMode===1){const chosen=new Set(rows.filter(selectedForRapid).map(r=>r.j));for(const n of [0,2,3,4,5,6,7]){const found=rows.find(r=>r.section===n);if(found)chosen.add(found.j)}shown=rows.filter(r=>chosen.has(r.j))}
-  if(!words.length&&readingMode===2)shown=rows.filter(r=>[3,4,5,6,7,9].includes(r.section));if(words.length&&readingMode!==0)shown=rows.filter(matching)
+  let shown=rows.filter(matching);if(!words.length&&readingMode===1){const chosen=new Set(rows.filter(selectedForRapid).map(r=>r.j));for(const n of [0,3,4,5,6,7,8,9,10,11,12,13]){const found=rows.find(r=>r.section===n);if(found)chosen.add(found.j)}shown=rows.filter(r=>chosen.has(r.j))}
+  if(!words.length&&readingMode===2)shown=rows.filter(r=>[5,6,7,8,9,10,11,12,14].includes(r.section));if(words.length&&readingMode!==0)shown=rows.filter(matching)
   const note=readerNode8('p',words.length?shown.length+' matching passages':readingMode===1?'Selected complete passages and original exam questions. Use Detailed study for the entire chapter.':readingMode===2?'Decision-oriented educational passages. Exact drug and emergency details require independent review.':'','modeNote8');note.setAttribute('role','status');if(note.textContent)main.append(note)
   if(!shown.length&&words.length){main.append(readerNode8('p','No matching passages. Try another term.','empty8'));return}
   let any=false
-  readerSections8.forEach((name,n)=>{const items=shown.filter(r=>r.section===n),isRefs=n===9&&(!words.length||items.length);if(!items.length&&!isRefs)return;any=true
+  readerSections8.forEach((name,n)=>{const items=shown.filter(r=>r.section===n),isRefs=n===14&&(!words.length||items.length),hasER=n===10&&readingMode===2&&!words.length&&erCases.some(r=>r[0]===i);if(!items.length&&!isRefs&&!hasER)return;any=true
    const section=readerNode8('section',undefined,'readerGroup8');section.id='readerSection8-'+n;const title=readerNode8('h3',name,'studyHeading');section.append(title)
    const b=readerButton8(name+(readSet.has(n)?'  ✓':''),()=>{if(search.value){search.value='';draw();$('readerSection8-'+n)?.scrollIntoView({block:'start'})}else section.scrollIntoView({block:'start'});toc.querySelectorAll('button').forEach(k=>k.removeAttribute('aria-current'));b.setAttribute('aria-current','true')});b.title=name;b.dataset.section=String(n);toc.append(b)
-   for(const r of items)section.append(passage(r));if(n===2&&oldFig&&!words.length&&readingMode===0)section.append(oldFig)
-   if(n===6&&readingMode===2&&!words.length){const er=emergencyCard();if(er)section.prepend(er);if(oldDrugs?.querySelector('.formulary')||oldDrugs?.querySelector('.soft'))section.append(readerDetails8('Additional medicine cards (check local formulary)',[oldDrugs],'sources8'))}
+   for(const r of items)section.append(passage(r));if(n===3&&oldFig&&!words.length&&readingMode===0)section.append(oldFig)
+   if(hasER){const er=emergencyCard();if(er)section.append(er)}if(n===9&&readingMode===2&&!words.length){if(oldDrugs?.querySelector('.formulary')||oldDrugs?.querySelector('.soft'))section.append(readerDetails8('Additional medicine cards (check local formulary)',[oldDrugs],'sources8'))}
    if(isRefs)section.append(refList());if(!words.length){const mark=readerButton8(readSet.has(n)?'Marked as read':'Mark section read',()=>{if(readSet.has(n))readSet.delete(n);else readSet.add(n);mark.textContent=readSet.has(n)?'Marked as read':'Mark section read';mark.setAttribute('aria-pressed',String(readSet.has(n)));b.textContent=name+(readSet.has(n)?'  ✓':'');readerStore8(readKey,[...readSet]);updateProgress()},'readMark8');mark.setAttribute('aria-pressed',String(readSet.has(n)));section.append(mark)}main.append(section)
   });if(!any)main.append(readerNode8('p','This entry has no passages for this mode.','empty8'))
  }
@@ -119,7 +96,7 @@ function renderReader8(i){
  })
  const studyTools=readerNode8('div');if(compare){compare.hidden=false;compare.ontoggle=()=>{if(compare.open&&!$('pairs7')?.innerHTML)compare7(i,+compare.querySelector('select').value)};studyTools.append(compare)}if(background?.firstElementChild)studyTools.append(background.firstElementChild);if(ch&&oldBrief)studyTools.append(readerDetails8('Earlier brief review (may be superseded)',[oldBrief],'study7'));if(oldRecall.length)studyTools.append(readerDetails8('Earlier recall cards',[...oldRecall],'study7'));if(ch&&meta.some((m,j)=>ch.rows[j][2].includes('icmrTB'+i))){const p=readerNode8('p','Site-focused TB chapter. For the underlying infection and drug safety, read the main TB chapter.');studyTools.append(p,readerButton8('Read the main tuberculosis chapter',()=>jump6(6)))}if(coverage)studyTools.append(coverage);for(const node of oldData)if(node.querySelector('button'))studyTools.append(node)
  const notesBody=readerNode8('div');const notesLabel=readerNode8('label','Study notes — stored locally, no patient data');notesLabel.htmlFor='memo';notesBody.append(notesLabel,memo,save,readerButton8('Export notes',exportNotes),state)
- reader.append(top,controls);const hits=matchesStudy(i);if(hits.length){const box=readerNode8('div',undefined,'studyMatches');box.append(readerNode8('strong','Search matches in this chapter'));for(const hit of hits){const b=readerButton8(hit.label,()=>{if(typeof hit.target==='object')return visitEntity(hit.target);if(hit.target==='quiz'){qi=quiz.findIndex(r=>r[0]===i&&r[1]===hit.body);practise();return}setMode(hit.target==='er'||hit.target==='dose6'?2:hit.target==='recall'?1:0);const target=typeof hit.target==='number'?$('row6'+hit.target):$('readerSection8-'+(hit.target==='citations'?9:hit.target==='er'||hit.target==='dose6'?6:hit.target==='recall'?8:0));target?.scrollIntoView({block:'center'});target?.animate?.([{backgroundColor:'#ffe89b'},{backgroundColor:'transparent'}],1000)});box.append(b)}reader.append(box)}
+ reader.append(top,controls);const hits=matchesStudy(i);if(hits.length){const box=readerNode8('div',undefined,'studyMatches');box.append(readerNode8('strong','Search matches in this chapter'));for(const hit of hits){const b=readerButton8(hit.label,()=>{if(typeof hit.target==='object')return visitEntity(hit.target);if(hit.target==='quiz'){qi=quiz.findIndex(r=>r[0]===i&&r[1]===hit.body);practise();return}setMode(hit.target==='er'||hit.target==='dose6'?2:hit.target==='recall'?1:0);const target=typeof hit.target==='number'?$('row6'+hit.target):$('readerSection8-'+(hit.target==='citations'?14:hit.target==='er'?10:hit.target==='dose6'?9:hit.target==='recall'?15:0));target?.scrollIntoView({block:'center'});target?.animate?.([{backgroundColor:'#ffe89b'},{backgroundColor:'transparent'}],1000)});box.append(b)}reader.append(box)}
  reader.append(grid,relationDetails,readerDetails8('More study tools & coverage ('+mapped.size+'/310 headings linked)',[studyTools],'readerSupplement8'),readerDetails8('My study notes',[notesBody],'readerSupplement8'))
  area.replaceChildren(reader);area.dataset.view='0';search.oninput=draw;draw()
 }
