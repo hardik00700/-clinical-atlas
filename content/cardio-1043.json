@@ -1,0 +1,546 @@
+{
+  "id": 1043,
+  "title": "Ventricular tachycardia",
+  "related": [
+    1044,
+    100,
+    96,
+    97,
+    1310,
+    1311,
+    1031
+  ],
+  "refs": {
+    "vtAHA": [
+      "AHA 2025 adult tachyarrhythmia with pulse algorithm",
+      "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Tachycardia-250514.pdf#page=1"
+    ],
+    "vtShock": [
+      "AHA 2025 adult electrical cardioversion algorithm",
+      "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Electrical-Cardioversion-250514.pdf#page=1"
+    ],
+    "vtMSD": [
+      "MSD Professional ventricular tachycardia",
+      "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-tachycardia-vt"
+    ],
+    "vtProc": [
+      "DailyMed procainamide injection label",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ec3b767-66bb-4634-877e-71f70d501da0"
+    ],
+    "vtAmio": [
+      "DailyMed amiodarone injection label",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c9ee15a-5741-4aaa-8d80-c7bd2e45822e"
+    ],
+    "vtAde": [
+      "DailyMed adenosine injection label",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d28ff4f3-baf4-4640-ae00-f0eb065417be"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and classification",
+      "text": "VT is a rapid rhythm originating below the His bundle, usually at least three successive ventricular beats at a rate >100/min. Sustained VT lasts at least 30 seconds or requires earlier intervention for haemodynamic collapse; nonsustained VT ends spontaneously within 30 seconds. Monomorphic VT has a consistent ventricular complex shape; polymorphic VT varies in shape and axis. Distinguish pulseless VT from VT with a pulse immediately. A wide-complex tachycardia is a descriptive ECG finding, not synonymous with VT.",
+      "sources": [
+        "vtMSD",
+        "vfALS"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Causes and structural substrate",
+      "text": "Prior myocardial infarction with scar, active myocardial ischaemia, dilated cardiomyopathy, arrhythmogenic cardiomyopathy, myocarditis and inherited electrical disorders can predispose to VT. Review electrolyte depletion, QT-prolonging drugs, stimulants and possible overdose. In apparently normal hearts consider idiopathic outflow tract or fascicular VT; normal echocardiography alone does not exclude inherited or occult substrate. No national Indian incidence estimate is asserted here.",
+      "sources": [
+        "vtMSD",
+        "vfESC"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Re-entry, automaticity and triggered activity",
+      "text": "Scar can create a channel of slowly conducting surviving myocardium; a premature impulse may enter a circuit with unidirectional block, generating recurrent monomorphic activation. Abnormal automaticity and triggered activity are important in some idiopathic VTs. Prolonged repolarisation can permit early afterdepolarisations and torsades de pointes. Ischaemia can provoke polymorphic VT without preceding QT prolongation.",
+      "sources": [
+        "vtMSD",
+        "vfALS"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Electrical rhythm and mechanical output",
+      "text": "Very fast ventricular activation impairs diastolic filling and may disrupt coordinated atrial contribution and ventricular contraction. A patient with preserved cardiac reserve may initially have a measurable pulse during VT; this does not guarantee stability. Progressive hypoperfusion can deteriorate to pulseless VT or VF. An electrical shock can interrupt the circuit but does not remove its underlying substrate.",
+      "sources": [
+        "vtMSD",
+        "vfALS"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "2.Mechanism of symptoms",
+        "2.Mechanism of treatment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Presentation across severity",
+      "text": "Palpitations, dizziness, breathlessness, chest discomfort and syncope are common; brief runs may be asymptomatic. Signs of serious compromise include low blood pressure, confusion, shock, ischaemic discomfort and acute pulmonary oedema attributable to the rhythm. A collapsed unresponsive patient with absent normal breathing and no definite pulse is managed as cardiac arrest, not as a perfusing tachyarrhythmia.",
+      "sources": [
+        "vtMSD",
+        "vtAHA",
+        "vfBLS"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Clinical assessment in the first minutes",
+      "text": "Assess airway, breathing, circulation, level of consciousness, pulse and blood pressure. Apply ECG monitoring and defibrillator pads, check oxygen saturation and supply oxygen for hypoxaemia, obtain IV access. Ask about old infarction, syncope, ICD therapies, heart failure, medications, QT-prolonging agents and family sudden death when this will not delay urgent treatment. Record symptom onset, rhythm strips and haemodynamic response.",
+      "sources": [
+        "vtAHA",
+        "vfALS"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Vital signs",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Read the ECG systematically",
+      "text": "A wide QRS is at least 120 ms; most VT is wide and regular but exceptions occur. Compare with baseline ECG. AV dissociation, capture beats and fusion beats strongly favour ventricular origin; their absence does not exclude VT. A capture beat is a conducted supraventricular impulse briefly depolarising the ventricles normally; a fusion beat combines ventricular and conducted activation. Obtain a 12-lead ECG if safe, and retain a strip before and after conversion.",
+      "sources": [
+        "vtMSD",
+        "vfALS"
+      ],
+      "fields": [
+        "5.ECG findings",
+        "5.Diagnostic approach",
+        "5.Initial investigation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Investigations after emergency decisions",
+      "text": "Check K, Mg, calcium, renal function, glucose and acid-base status as clinically indicated. Troponin and serial ECG may help assess acute coronary injury; interpret elevation in context of tachycardia or shock. Echocardiography evaluates ventricular function, regional abnormalities and structural disease. Consider coronary assessment, cardiac MRI and electrophysiology work-up with specialists. Do not delay shocks for laboratory results.",
+      "sources": [
+        "vtMSD",
+        "vfESC",
+        "vfALS"
+      ],
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Imaging",
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "differential",
+      "heading": "Wide complex differential diagnosis",
+      "text": "Consider VT first when uncertainty is high, especially structural heart disease. Other causes include SVT with pre-existing or rate-dependent bundle branch block, pre-excited tachycardia, pacing and metabolic or toxic conduction slowing. Polymorphic VT, pre-excited AF and VF need careful emergency distinction. An irregular wide rhythm may be pre-excited AF; AV nodal blocking drugs may be dangerous. Neither apparent clinical stability nor a prior bundle branch block proves SVT.",
+      "sources": [
+        "vtMSD",
+        "vfALS"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Diagnostic pitfalls",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "investigations",
+      "heading": "Risk stratification and immediate branch",
+      "text": "Use actual pulse, perfusion and rhythm morphology rather than a single rate threshold. Pulseless VT requires arrest management. Monomorphic VT with a pulse causing instability requires cardioversion; sustained polymorphic VT requires unsynchronised defibrillation. A stable perfusing regular rhythm allows time for ECG, monitored therapy and urgent expert consultation. Substrate, ventricular function and previous arrest guide longer-term sudden death risk.",
+      "sources": [
+        "vtAHA",
+        "vtShock",
+        "vfALS",
+        "vfESC"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Pulseless ventricular tachycardia",
+      "text": "Activate resuscitation; initiate high-quality CPR while the defibrillator is prepared. Treat pulseless VT with the same adult shockable arrest pathway as VF: unsynchronised defibrillation, immediate CPR after shocks, planned rhythm checks, timed arrest medications and correction of reversible causes. Use the linked VF chapter for full adult arrest doses and post-ROSC care. Do not use the perfusing VT infusion dose or synchronised cardioversion in established pulseless VT.",
+      "sources": [
+        "vfAHA",
+        "vfALS"
+      ],
+      "fields": [
+        "8.Emergency management",
+        "8.Initial stabilization",
+        "11.Resuscitation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Unstable monomorphic VT with a pulse",
+      "text": "If the tachycardia causes shock, hypotension, acutely altered consciousness, ischaemic chest symptoms or acute heart failure, perform immediate synchronised cardioversion. AHA 2025 electrical cardioversion algorithm lists 100 J for monomorphic VT; follow device and local protocol and escalate if unsuccessful. Confirm sync markers on R waves; devices may require resynchronisation after each attempt. Provide sedation if feasible without delaying shock; if critically deteriorating and sync delays therapy, give an unsynchronised shock.",
+      "sources": [
+        "vtAHA",
+        "vtShock"
+      ],
+      "fields": [
+        "8.Definitive management",
+        "8.Interventional management",
+        "13.Procedural principles",
+        "8.Management algorithm"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Sustained polymorphic VT: do not synchronise",
+      "text": "AHA 2025 recommends immediate unsynchronised high-energy shock for sustained polymorphic VT, irrespective of initial apparent stability. Variable QRS morphology makes reliable synchronisation difficult and haemodynamic deterioration can be rapid. After termination distinguish long-QT torsades from normal-QT polymorphic VT. For torsades, correct electrolyte abnormalities, withdraw precipitating QT-prolonging agents and seek expert help for recurrence; magnesium is a consideration here, not a routine drug for all polymorphic VT.",
+      "sources": [
+        "vtShock",
+        "vfALS"
+      ],
+      "fields": [
+        "8.Emergency management",
+        "8.Management algorithm",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Stable regular monomorphic wide tachycardia",
+      "text": "Monitor ECG, BP and oxygen saturation, place pads and obtain a 12-lead tracing. Seek cardiology expertise and consider a guideline-listed antiarrhythmic infusion with appropriate contraindication screening. AHA permits adenosine only for a stable regular monomorphic wide-complex rhythm when diagnosis is unclear. If medical treatment is ineffective or contraindicated, synchronised cardioversion is recommended; instability at any point triggers immediate electrical treatment.",
+      "sources": [
+        "vtAHA",
+        "vfALS"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "8.Treatment escalation",
+        "8.Management algorithm"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Procainamide: adult stable WCT option",
+      "text": "Class IA sodium-channel blocker with effects on repolarisation. AHA 2025 adult pulse algorithm: infuse IV 20–50 mg/min until conversion, hypotension, QRS widening >50% or total 17 mg/kg; maintenance 1–4 mg/min. Avoid prolonged QT or congestive heart failure. The product label further warns about complete AV block without pacing and lupus; kidney function affects elimination. Use a controlled monitored infusion, verify actual formulation/concentration and monitor ECG and BP throughout.",
+      "sources": [
+        "vtAHA",
+        "vtProc"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Infusion rate",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Amiodarone: adult perfusing VT infusion",
+      "text": "Class III predominant antiarrhythmic with additional channel-blocking effects. AHA 2025 stable wide-complex pathway: 150 mg IV over 10 minutes; repeat if VT recurs as clinically indicated; then 1 mg/min for the first six hours. Do not confuse this regimen with the 300 mg arrest bolus for pulseless VT/VF. Use institutional preparation and product-specific dilution, compatibility and pump instructions. Reassess BP, heart rate, QT and perfusion. Do not delay cardioversion for drug loading in unstable VT.",
+      "sources": [
+        "vtAHA",
+        "vtAmio",
+        "vfAHA"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Infusion rate",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "contraindications",
+      "heading": "Drug selection and stop criteria",
+      "text": "Procainamide may provoke hypotension, conduction slowing and QT-related arrhythmia; avoid it in long QT/torsades and major conduction block without pacing. IV amiodarone may cause hypotension, bradycardia or AV block; product labelling contraindicates cardiogenic shock, marked sinus bradycardia or high-grade AV block unless paced. These are perfusing-rhythm precautions, not a substitution for the adult arrest algorithm. Stop or escalate according to haemodynamic deterioration and specialist input.",
+      "sources": [
+        "vtAHA",
+        "vtProc",
+        "vtAmio"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Withholding criteria",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "interactions",
+      "heading": "Adenosine and dangerous rhythm-drug combinations",
+      "text": "Only consider adenosine for stable regular monomorphic WCT with uncertain mechanism; AHA adult rapid IV administration is 6 mg followed by saline flush, then 12 mg if needed. It is not routine treatment of established VT. Do not give for irregular, unstable or polymorphic WCT; avoid verapamil/diltiazem in uncertain wide-complex tachycardia. Check high-grade block without pacing, sinus node disease, bronchospasm history, interacting drugs and local product instructions. Avoid stacking QT-prolonging antiarrhythmics without specialist advice.",
+      "sources": [
+        "vtAHA",
+        "vfALS",
+        "vtAde"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Adult dosage",
+        "9.Contraindications",
+        "9.Route of administration"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "dose_adjustments",
+      "heading": "Special populations and organ impairment",
+      "text": "This is an adult acute-care pathway. Paediatric cardioversion and medicines are weight-based and need PALS guidance. Pregnancy requires maternal resuscitation plus obstetric coordination; urgent indicated electrical therapy should not be withheld. Severe renal impairment can alter procainamide/metabolite clearance; hepatic dysfunction and interacting drugs require review for amiodarone. Do not extrapolate fixed adult drug or shock doses across these settings.",
+      "sources": [
+        "vtProc",
+        "vtAmio",
+        "vfALS"
+      ],
+      "fields": [
+        "10.Pediatric patients",
+        "10.Pregnancy",
+        "10.Renal impairment",
+        "10.Critically ill patients"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Emergency reassessment and escalation",
+      "text": "After each intervention reassess pulse, BP, mentation, rhythm, oxygenation and symptoms. If no pulse, change immediately to the arrest branch. Look for ongoing ischaemia, electrolyte disturbance, heart failure or toxicity; treat the underlying cause in parallel. Recurrent or refractory VT, repeated device shocks or electrical storm warrants urgent monitored critical-care and electrophysiology involvement. Keep a means of rapid defibrillation available during transport.",
+      "sources": [
+        "vtAHA",
+        "vfALS",
+        "vfESC"
+      ],
+      "fields": [
+        "11.Monitoring frequency",
+        "11.Deterioration criteria",
+        "11.Emergency recognition",
+        "11.ICU admission criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Recurrent polymorphic rhythm and electrical storm",
+      "text": "Sustained polymorphic VT needs shock first. If recurrent torsades with prolonged QT, consider magnesium and correct precipitants; consult for overdrive pacing or other specialist measures as indicated. If QT is not prolonged, evaluate acute ischaemia promptly; AHA permits selected IV lidocaine or amiodarone for recurrence, and does not recommend routine magnesium in normal-QT polymorphic VT. Electrical storm may require catheter ablation, autonomic modulation or advanced support at a specialised centre.",
+      "sources": [
+        "vfALS",
+        "vfESC"
+      ],
+      "fields": [
+        "8.Refractory disease",
+        "8.Treatment escalation",
+        "11.Immediate interventions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "complications",
+      "heading": "Complications of rhythm and treatment",
+      "text": "VT may lead to syncope with injury, cardiogenic shock, acute heart failure, myocardial injury, VF, arrest and sudden death. Recurrent high burden may worsen cardiac function. Cardioversion requires aspiration, airway and sedation preparedness; drugs can cause hypotension, conduction block and proarrhythmia. New neurological change, persistent hypotension or recurrent arrhythmia after termination warrants rapid reassessment rather than assuming successful conversion is sufficient.",
+      "sources": [
+        "vtMSD",
+        "vtShock",
+        "vtProc",
+        "vtAmio"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "prognosis",
+      "heading": "Prognosis and specialist secondary prevention",
+      "text": "Baseline cardiac function, underlying myocardial disease, haemodynamic tolerance and reversibility influence recurrence and sudden death risk. Refer sustained VT survivors for assessment of structural/inherited causes and candidacy for an implantable defibrillator or ablation. ESC supports ablation in selected coronary disease patients with recurrent symptomatic sustained monomorphic VT despite chronic amiodarone; decisions must consider competing risks and patient preferences. An ICD does not eliminate the underlying arrhythmia substrate.",
+      "sources": [
+        "vfESC",
+        "vtMSD"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Recurrence risk",
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "follow_up",
+      "heading": "Follow-up, prevention and counselling",
+      "text": "Address ischaemic disease and heart failure, medication adherence, electrolyte disorders and QT-prolonging combinations. Arrange cardiac follow-up for device interrogation if applicable, symptom review, monitoring and assessment of inherited disease or family screening where appropriate. Give clear emergency advice for syncope, prolonged palpitations with chest discomfort or an ICD shock with ongoing symptoms; discuss activity and driving restrictions under local law and specialist guidance.",
+      "sources": [
+        "vfESC",
+        "vtMSD"
+      ],
+      "fields": [
+        "14.Secondary prevention",
+        "14.Patient education",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "investigations",
+      "heading": "Original MCQ: regular wide-complex rhythm",
+      "text": "A 61-year-old with prior MI develops a regular wide rhythm at 180/min, BP 72/48 and confusion; a definite pulse persists. Best immediate treatment? A. Observe after oral beta blocker; B. Synchronised cardioversion; C. Adenosine as sole therapy; D. Wait for troponin. Answer B. This is haemodynamic instability with a pulse and a monomorphic rhythm. Check sync, sedate if feasible, but do not delay shock. If the pulse disappears, switch to the arrest sequence.",
+      "sources": [
+        "vtAHA",
+        "vtShock"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: sustained polymorphic VT",
+      "text": "A patient with prolonged QT develops sustained rapidly changing ventricular complexes and deteriorating consciousness. Which electrical treatment is most appropriate? A. Synchronised low-energy shock; B. Wait for magnesium; C. Immediate unsynchronised defibrillation; D. Carotid massage. Answer C. Shock sustained polymorphic VT first; after termination assess QT, medicines and electrolytes and consider magnesium for recurrent torsades.",
+      "sources": [
+        "vtShock",
+        "vfALS"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.High-yield facts",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Guideline scope and Indian practice",
+      "text": "Adult acute rhythm branches and doses refer to AHA 2025 pulse, electrical cardioversion and ALS algorithms; chronic assessment refers to ESC 2022 guidance. Indian facilities should use their resuscitation policy, device instructions, formulary and referral pathways; the MoHFW CCLS provider manual supports arrest principles, but this chapter does not assert a separate verified Indian perfusing-VT dose standard. Product concentration, preparation, advanced toxicity dosing and independent clinical review remain outstanding.",
+      "sources": [
+        "vtAHA",
+        "vtShock",
+        "vfALS",
+        "vfESC",
+        "vfIndia"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.International guidelines",
+        "18.Indian guidelines",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Integrated links and key distinctions",
+      "text": "Compare VF and pulseless VT (unsynchronised shock and CPR), perfusing monomorphic VT with instability (synchronised shock), and sustained polymorphic VT (unsynchronised shock). Review myocardial infarction as a scar substrate, heart failure as a risk marker, electrolyte disorders and ECG mechanisms. The NEET-PG essential clues are AV dissociation, capture/fusion beats and the pulse/morphology-based treatment branch.",
+      "sources": [
+        "vtMSD",
+        "vtAHA",
+        "vtShock",
+        "vfALS"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Emergency conditions",
+        "16.Physiology",
+        "16.Pharmacology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

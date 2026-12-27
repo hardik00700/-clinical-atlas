@@ -5,11 +5,11 @@ Catalog snapshot: application-content checkpoint **archive without Git metadata*
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 36 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
-- 42 other expanded / partial records.
-- 487 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
+- 38 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 41 other expanded / partial records.
+- 486 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 3975 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 4142 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -97,7 +97,9 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 632 | Gestational diabetes | Obstetrics & Gynecology | 15/15 | 54/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/diabetes-mellitus-in-pregnancy |
 | 633 | Placenta praevia | Obstetrics & Gynecology | 15/15 | 53/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa |
 | 645 | Anaphylaxis | Emergency medicine | 15/15 | 91/310 | https://www.msdmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/anaphylaxis |
+| 1043 | Ventricular tachycardia | Cardiology | 15/15 | 79/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-tachycardia-vt |
 | 1044 | Ventricular fibrillation | Cardiology | 15/15 | 83/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-fibrillation-vf |
+| 1116 | Hypoglycaemia | Endocrinology | 15/15 | 88/310 | https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia |
 
 ### Expanded but partial or legacy chapters (preserve and deepen)
 | ID | Catalog name | Subject | Explicit groups | Mapped checklist fields | Catalog primary source URL |
@@ -142,7 +144,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 369 | Diabetic Retinopathy | Ophthalmology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_diabetic_retinopathy.pdf |
 | 1113 | Diabetic kidney disease | Nephrology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/nephrology/glomerular-disorders/diabetic-nephropathy |
 | 1115 | Hyperosmolar hyperglycaemic state | Endocrinology | 0/15 | 0/310 | https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A |
-| 1116 | Hypoglycaemia | Endocrinology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia |
 | 1117 | Diabetic neuropathy | Endocrinology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/long-term-complications-of-diabetes-mellitus |
 
 ### Concise-only topics (detailed expansion queue)
@@ -368,7 +369,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 1040 | Atrial flutter | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-flutter |
 | 1041 | AV nodal reentrant tachycardia | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/reentrant-paroxysmal-supraventricular-tachycardias-psvt |
 | 1042 | Wolff Parkinson White syndrome | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/wolff-parkinson-white-wpw-syndrome |
-| 1043 | Ventricular tachycardia | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-tachycardia-vt |
 | 1045 | Long QT syndrome | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/long-qt-interval-syndromes |
 | 1046 | Brugada syndrome | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/brugada-syndrome |
 | 1047 | Sick sinus syndrome | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/sick-sinus-syndrome |

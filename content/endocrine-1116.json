@@ -1,0 +1,587 @@
+{
+  "id": 1116,
+  "title": "Hypoglycaemia",
+  "related": [
+    213,
+    214,
+    215,
+    115,
+    127,
+    114,
+    1309
+  ],
+  "refs": {
+    "hyADA": [
+      "ADA Standards of Care 2026 • glycemic goals and hypoglycemia",
+      "https://diabetesjournals.org/care/article-split/49/Supplement_1/S132/163927/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic"
+    ],
+    "hyHospital": [
+      "ADA Standards of Care 2026 • hospital diabetes care",
+      "https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of"
+    ],
+    "hyJBDS": [
+      "JBDS 2023 • adult inpatient hypoglycaemia guideline",
+      "https://www.diabetes.org.uk/sites/default/files/2023-03/JBDS%2001%20Hypo%20Guideline%20with%20qr%20code.pdf"
+    ],
+    "hyIndia": [
+      "ICMR/DHR 2022 endocrinology standard treatment workflows, type 1 diabetes hypoglycaemia section",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_endocrinology_all.pdf#page=9"
+    ],
+    "hyEndo": [
+      "Endocrine Society adult hypoglycemic disorders diagnostic guideline, 2009",
+      "https://academic.oup.com/jcem/article/94/3/709/2596247"
+    ],
+    "hyMSD": [
+      "MSD Professional • hypoglycemia",
+      "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia"
+    ],
+    "hyGluc": [
+      "DailyMed • glucagon injection kit label",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d0fbe4e-6120-4f69-b06d-c939eaeb7708"
+    ],
+    "hyDex": [
+      "DailyMed • dextrose 50% product label; concentration safety",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8cf6943f-16e8-4521-863c-09bb0b55e2a9"
+    ],
+    "hyTox": [
+      "Klein-Schwartz et al., 2016 • treatment of sulfonylurea and insulin overdose",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4767194/"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and clinically important severity",
+      "text": "Hypoglycaemia is an episode of abnormally low blood glucose that can impair neurological and other functions. ADA 2026 diabetes classification: level 1 is <70 and ≥54 mg/dL (3.9 and 3.0 mmol/L boundaries); level 2 is <54 mg/dL; level 3 is an episode with altered mental or physical function requiring another person’s help, irrespective of measured glucose. These diabetes alert categories guide treatment, whereas a spontaneous hypoglycaemic disorder in a person without diabetes needs separate diagnostic assessment.",
+      "sources": [
+        "hyADA",
+        "hyHospital",
+        "hyEndo"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Causes, risks and Indian context",
+      "text": "Insulin and insulin secretagogues are common causes in treated diabetes. Assess mismatched food and doses, fasting or delayed meals, exercise, alcohol, renal or hepatic dysfunction, acute infection and medication errors. Non-diabetic causes include critical illness, malnutrition, adrenal insufficiency, endogenous hyperinsulinism and rare tumour-related IGF effects. ICMR diabetes workflows emphasise the mismatch between food, exercise and insulin and recurrent events as referral indications; reliable national prevalence is not asserted here.",
+      "sources": [
+        "hyIndia",
+        "hyADA",
+        "hyMSD"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Physiological counterregulation",
+      "text": "Normally falling glucose reduces endogenous insulin and stimulates glucagon and sympathoadrenal activity. Hepatic glycogen breakdown and gluconeogenesis restore circulating glucose, while cortisol and growth hormone help counter longer stress. Exogenous insulin cannot be rapidly switched off by normal feedback; recurrent lows and long-standing diabetes can blunt counterregulatory responses and awareness. The brain’s dependence on glucose explains cognitive dysfunction when supply falls.",
+      "sources": [
+        "hyADA",
+        "hyMSD",
+        "hyEndo"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Why glucagon can fail and recurrent lows occur",
+      "text": "Injected glucagon raises glucose principally by mobilising hepatic glycogen. Severe malnutrition, prolonged fasting, liver disease and depleted glycogen after recurrent events can limit response; administer glucose instead when feasible. Insulin or secretagogue effects may outlast the short response to rescue carbohydrate. Sulfonylureas continue stimulating pancreatic insulin release and IV glucose alone can be followed by renewed hypoglycaemia. This explains why monitoring and cause-directed treatment are essential after initial recovery.",
+      "sources": [
+        "hyGluc",
+        "hyJBDS",
+        "hyTox"
+      ],
+      "fields": [
+        "2.Mechanism of treatment",
+        "2.Mechanism of complications",
+        "2.Biochemistry"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Adrenergic and neuroglycopenic features",
+      "text": "Autonomic warning symptoms include tremor, sweating, hunger, palpitations and anxiety. Neuroglucopenia may cause behavioural change, confusion, difficulty speaking, visual disturbance, weakness, seizures or coma. Recurrent events may diminish warning symptoms. A focal deficit may mimic stroke, and an unexplained altered sensorium requires bedside glucose measurement early. Danger signs include impaired swallowing, seizure, unconsciousness or inability to self-treat.",
+      "sources": [
+        "hyADA",
+        "hyMSD",
+        "hyIndia"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags",
+        "3.Atypical presentation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "History and emergency examination",
+      "text": "Assess ABCDE, ability to swallow, consciousness, vital signs, injury and timing of symptoms; obtain bedside glucose immediately. Ask about insulin type, last dose, sulfonylureas, altered meals, physical activity, alcohol, renal illness, recent steroid reduction, fasting for procedures, unexpected feed stoppage and recent severe episodes. Reconcile medication labels and administration times. In unexplained cases review systemic illness, previous bariatric surgery, weight changes and other endocrine features.",
+      "sources": [
+        "hyHospital",
+        "hyADA",
+        "hyEndo"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Vital signs",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Bedside glucose, confirmation and pitfalls",
+      "text": "For suspected hypoglycaemia check point-of-care glucose promptly and treat a symptomatic or unsafe patient without waiting for a laboratory result. Repeat the measurement after treatment. Capillary readings can be unreliable in poor peripheral perfusion; send laboratory plasma glucose when discrepant or unexplained. CGM measures interstitial glucose and may lag during rapid changes; confirm questionable values using a meter or laboratory sample as appropriate. Sample delays can falsely lower laboratory glucose.",
+      "sources": [
+        "hyADA",
+        "hyHospital",
+        "hyMSD"
+      ],
+      "fields": [
+        "5.Point-of-care testing",
+        "5.Diagnostic approach",
+        "5.Laboratory interpretation",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Whipple triad and critical sample",
+      "text": "In an adult without diabetes, establish compatible symptoms or signs, a low measured plasma glucose and improvement when glucose is restored before extensive work-up. If spontaneous unexplained hypoglycaemia is witnessed, draw plasma glucose, insulin, C-peptide, proinsulin, beta-hydroxybutyrate and screen for insulin secretagogues if possible without delaying emergency treatment; consider insulin antibodies. Check renal and hepatic tests, infection assessment and cortisol where clinically indicated.",
+      "sources": [
+        "hyEndo",
+        "hyMSD"
+      ],
+      "fields": [
+        "5.Diagnostic criteria",
+        "5.Laboratory investigations",
+        "5.Initial investigation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Interpret the biochemical pattern",
+      "text": "During confirmed spontaneous hypoglycaemia, inappropriate insulin with suppressed C-peptide suggests exogenous insulin; insulin plus C-peptide and proinsulin not appropriately suppressed suggests endogenous secretion or a secretagogue. A positive oral agent screen helps distinguish the latter. Low insulin and elevated ketones suggest a non-insulin mechanism, but patterns vary with renal function, medications and assays (some insulin assays poorly detect analogues). Specialist supervised fasting or mixed-meal tests may be indicated; do not perform prolonged fasting outside supervised care.",
+      "sources": [
+        "hyEndo",
+        "hyMSD"
+      ],
+      "fields": [
+        "5.Laboratory interpretation",
+        "5.Diagnostic approach",
+        "6.Laboratory differentiation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "differential",
+      "heading": "Distinguish neurological and metabolic mimics",
+      "text": "Consider stroke, seizure/postictal state, intoxication, sepsis, adrenal crisis and other causes of altered consciousness. A low glucose explains some symptoms but does not exclude another coexisting emergency; persistent focal deficit or impaired consciousness after correction needs prompt further work-up. Shaking, sweating or anxiety alone is nonspecific. Check glucose rather than diagnosing by symptoms alone; in diabetes, treat clinically important measured lows even without symptoms.",
+      "sources": [
+        "hyMSD",
+        "hyADA",
+        "hyEndo"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "investigations",
+      "heading": "Severity, recurrence and care setting",
+      "text": "Level 3 or inability to safely take oral glucose requires assistance and emergency escalation. Recurrent lows, suspected overdose, long-acting insulin/secretagogue effects, renal or hepatic failure, sepsis and inability to monitor safely increase risk after an initial normal value. Hospitalised patients need a nurse-initiated treatment pathway and review of causative treatment. Severe episodes are not defined by a fixed numerical glucose alone.",
+      "sources": [
+        "hyADA",
+        "hyHospital",
+        "hyJBDS",
+        "hyTox"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Alert adult with safe swallowing",
+      "text": "In most adults with diabetes and glucose at or below the alert threshold of 70 mg/dL, give about 15 g rapidly absorbed glucose/carbohydrate if alert, able to swallow and not NPO. Recheck glucose in 15 minutes; repeat fast carbohydrate if still low, and seek medical help if persistent or worsening. Once recovered, consider the next meal or sustaining carbohydrate if insulin/secretagogue effect remains. For some automated insulin delivery users ADA advises smaller initial amounts (usually 5–10 g with exceptions); follow the individual plan.",
+      "sources": [
+        "hyADA",
+        "hyHospital"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "8.Management algorithm",
+        "8.Treatment endpoints",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Unsafe swallowing, seizure or unconsciousness",
+      "text": "Activate emergency help, assess ABCDE and prevent aspiration; place in recovery position if breathing normally and appropriate. Never give drinks, tablets or gel by mouth to someone unable to swallow safely. Give IV glucose if trained staff and access are available; glucagon is a rescue option when oral carbohydrate is unsafe and IV access is unavailable. Monitor airway and glucose, treat seizures and other causes as needed. A patient without normal breathing requires resuscitation according to BLS.",
+      "sources": [
+        "hyADA",
+        "hyJBDS",
+        "vfBLS"
+      ],
+      "fields": [
+        "8.Emergency management",
+        "8.Initial stabilization",
+        "11.Emergency recognition",
+        "11.Immediate interventions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Persistent hypoglycaemia after first rescue",
+      "text": "Repeat glucose measurement promptly (typically 10–15 minutes according to route and hospital pathway) and retreat if low while investigating the driver. Persistent or relapsing episodes may need IV glucose infusion with frequent checks and admission. Assess line patency, active insulin or sulfonylurea effect, interrupted nutrition, organ failure and critical illness. Do not assume recovery from one normal measurement. Toxicology or endocrinology input is appropriate when overdose, repeated relapse or unexplained hypoglycaemia is suspected.",
+      "sources": [
+        "hyHospital",
+        "hyJBDS",
+        "hyTox"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "8.Refractory disease",
+        "8.Treatment endpoints"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "IV glucose: adult inpatient example",
+      "text": "Glucose supplies an immediate circulating substrate. JBDS 2023 adult inpatient severe pathway uses 200 mL of 10% glucose or 100 mL of 20% glucose over 10–15 minutes (both 20 g); select route/concentration according to local hospital protocol and venous access, with repeat measurement and additional treatment if required. Verify grams, concentration and volume independently. More concentrated formulations are hypertonic; assess venous route, extravasation and product instructions. This example is not a neonatal or paediatric dose.",
+      "sources": [
+        "hyJBDS",
+        "hyDex"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Infusion rate",
+        "9.IV preparation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Injectable glucagon rescue example",
+      "text": "A glucagon emergency kit containing a single-dose 1 mg vial is reconstituted with the supplied diluent; the cited label uses 1 mg IM or subcutaneously for adults. Call emergency assistance immediately. Label permits another 1 mg from a new kit after 15 minutes if no response while awaiting help; some inpatient pathways instead use a single dose then IV glucose. Turn the patient on their side because vomiting can occur. Give carbohydrate after alertness and safe swallowing return. Ready-to-use and intranasal products have different instructions; verify the actual device and dosing.",
+      "sources": [
+        "hyGluc",
+        "hyADA",
+        "hyJBDS"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.IV preparation",
+        "9.Mechanism of action"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "contraindications",
+      "heading": "Glucagon precautions and glucose formulation safety",
+      "text": "The cited glucagon label contraindicates known pheochromocytoma, insulinoma and hypersensitivity. Glucagon may be ineffective with depleted glycogen, including starvation or adrenal insufficiency; IV glucose is preferred if available. Nausea and vomiting create aspiration risk. Concentrated IV dextrose can damage tissue if extravasated; use verified compatible venous access, observe the site and avoid accidental wrong concentration. Use a separate route or protocol if IV access is inadequate.",
+      "sources": [
+        "hyGluc",
+        "hyDex",
+        "hyJBDS"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Withholding criteria",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "interactions",
+      "heading": "Medication-specific considerations",
+      "text": "Acarbose delays digestion of sucrose and complex carbohydrate; use pure glucose for rescue if taking it. Beta-blockade may obscure some adrenergic warning symptoms, although sweating may persist; patient education and monitoring matter. Insulin secretagogues may prolong recurrence; review doses, organ function and concurrent medicines. Suspected sulfonylurea toxicity can require specialist-directed octreotide after initial IV glucose correction, to suppress further insulin release. Dose and observation depend on the agent and clinical course; no unverified toxicology regimen is supplied.",
+      "sources": [
+        "hyADA",
+        "hyTox",
+        "hyMSD"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Alternative drugs",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "dose_adjustments",
+      "heading": "Children, pregnancy, older adults and organ disease",
+      "text": "Use weight-based paediatric and neonatal emergency protocols, not fixed adult amounts. In pregnancy recurrent glucose lows require obstetric-diabetes review and individual insulin adjustment. Frail or cognitively impaired people may not recognise or report symptoms; individualise targets and ensure caregiver support. Renal impairment or hepatic failure can prolong drug effects or reduce glucose production; review insulin and oral agents with treating specialists. In fluid-limited patients, the hospital should select appropriate glucose concentration and access.",
+      "sources": [
+        "hyADA",
+        "hyHospital",
+        "hyJBDS",
+        "hyGluc"
+      ],
+      "fields": [
+        "10.Pediatric patients",
+        "10.Pregnancy",
+        "10.Elderly patients",
+        "10.Renal impairment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Hospital monitoring and prevention of iatrogenic events",
+      "text": "Measure glucose after each rescue, then at a frequency based on stability, recurrent risk, drug duration and ongoing infusion or nutrition. Document symptoms, measured level, intervention, repeat values and cause. Treat immediately and investigate insulin/feed timing, renal changes or a sudden steroid dose reduction. When an IV insulin infusion is stopped for hypoglycaemia, reassess and restart under the appropriate supervised pathway once treated; never omit essential basal insulin in type 1 diabetes without an appropriate alternative plan.",
+      "sources": [
+        "hyHospital",
+        "hyJBDS"
+      ],
+      "fields": [
+        "11.Monitoring frequency",
+        "11.Ward management",
+        "11.Deterioration criteria",
+        "11.Clinical documentation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Observation, recurrence and discharge decision",
+      "text": "Before discharge confirm sustained glucose recovery, safe intake, identified or addressed precipitant, a workable medication plan, ability to monitor and access to rescue and follow-up. Observe longer when drug effects are prolonged or overdose suspected; consult toxicology for insulin or secretagogue poisoning. Published toxicology guidance notes observation often extends at least 12 hours after stopping IV glucose and octreotide, but duration must be individualised. Do not use this number as an automatic discharge rule. Persistent altered consciousness or repeated low readings warrants continued assessment.",
+      "sources": [
+        "hyTox",
+        "hyJBDS",
+        "hyHospital"
+      ],
+      "fields": [
+        "11.Discharge criteria",
+        "11.Deterioration criteria",
+        "11.Monitoring frequency"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "complications",
+      "heading": "Complications and signs of unresolved injury",
+      "text": "Severe or prolonged episodes can precipitate seizures, aspiration, injury from falls, arrhythmia, neurological injury and death. Older people may experience falls and cognitive consequences; recurrent episodes can worsen unawareness and fear of future lows. Persistent confusion or focal signs after a verified rise in glucose must be evaluated for other causes or hypoglycaemic brain injury. Overtreatment can cause hyperglycaemia and repeated swings; avoid unnecessary treatment once recovered while maintaining observation where indicated.",
+      "sources": [
+        "hyADA",
+        "hyMSD",
+        "hyHospital"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Early recognition",
+        "12.Treatment-related complications",
+        "12.Management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "prognosis",
+      "heading": "Prognosis and reassessment of long-term therapy",
+      "text": "Prompt correction commonly reverses uncomplicated symptoms, but prolonged severe episodes and critical illness have worse outcomes. An episode at level 2 or 3 should prompt reevaluation of the regimen, including deintensification or safer medication choices when appropriate. Address renal changes, dose errors, meal timing and awareness. Review home glucose or CGM records, goals, medication access and predisposing illnesses rather than simply treating the next event.",
+      "sources": [
+        "hyADA",
+        "hyMSD"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Recurrence risk",
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "follow_up",
+      "heading": "Prevention and rescue education",
+      "text": "Teach identification and treatment of a low, monitoring around activity, consistent access to glucose and an individual sick-day and insulin plan. Ensure insulin-treated or high-risk individuals have access to glucagon as appropriate and caregivers know its instructions and expiry; emphasise never giving insulin to treat a low. Use CGM alarms where feasible and verify unexpectedly low readings. Discuss safe driving and work with the treating clinician; refer recurrent unexplained lows or impaired awareness to diabetes care.",
+      "sources": [
+        "hyADA",
+        "hyIndia"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Patient education",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: swallowing safety",
+      "text": "A patient on insulin is unconscious with measured glucose 31 mg/dL. Which action is safest? A. Give sweet tea by mouth; B. Oral glucose tablets; C. Emergency response with IV glucose if available or glucagon if no IV access; D. Administer insulin. Answer C. An unsafe swallow excludes oral glucose; provide airway assessment and monitoring. Recheck after initial correction and assess why glucose fell.",
+      "sources": [
+        "hyADA",
+        "hyJBDS"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "investigations",
+      "heading": "Original MCQ: insulin and C-peptide",
+      "text": "An adult without known diabetes has recurrent neuroglycopenic episodes. During confirmed low plasma glucose, insulin is inappropriately detectable and C-peptide is suppressed. What mechanism is suggested? A. Exogenous insulin; B. Insulinoma; C. Sulfonylurea; D. Primary aldosteronism. Answer A, assuming a reliable assay and clinical context; obtain the complete critical sample and specialist interpretation. Endogenous insulin and secretagogue-induced secretion generally produce insulin with C-peptide.",
+      "sources": [
+        "hyEndo",
+        "hyMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.High-yield facts",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Rapid recall: level and route are separate",
+      "text": "54–69 mg/dL is ADA level 1; below 54 is level 2; requiring assistance with altered physical/mental function is level 3 regardless of number. Fifteen grams for most alert adults, recheck at 15 minutes; no oral rescue if unsafe swallow. Remember that glucagon depends on hepatic glycogen and long-acting insulin or sulfonylurea can drive recurrence. In a person without diabetes, Whipple triad supports diagnostic work-up; never postpone urgent correction for the triad.",
+      "sources": [
+        "hyADA",
+        "hyGluc",
+        "hyEndo",
+        "hyTox"
+      ],
+      "fields": [
+        "15.Rapid revision notes",
+        "15.High-yield facts"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Indian and international protocol reconciliation",
+      "text": "ICMR/DHR 2022 type 1 diabetes workflow uses glucose or sugar for mild episodes and glucagon 1 mg SC/IM or hospital IV glucose for severe episodes. ADA 2026 provides explicit levels and a reproducible measured 15 g rescue for most alert adults, while JBDS 2023 describes adult hospital IV examples and uses a practical 4 mmol/L threshold. Do not merge numerical thresholds, percentage dextrose protocols or adult/paediatric doses. India-specific product availability and institution-approved regimens still need confirmation. Underlying cause evaluation refers to the older Endocrine Society 2009 guideline and current MSD overview.",
+      "sources": [
+        "hyIndia",
+        "hyADA",
+        "hyJBDS",
+        "hyEndo",
+        "hyMSD"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Integrated clinical links",
+      "text": "Review type 1 and type 2 diabetes, insulin excess, diabetic ketoacidosis therapy, adrenal insufficiency, renal disease and stroke as a mimic. Link back to physiology of glucose counterregulation and glucagon pharmacology. This chapter covers adult rescue and diagnostic teaching; pregnancy, neonates, specialist toxicology dosing and all prescribing details require separate local protocols and independent clinician review.",
+      "sources": [
+        "hyADA",
+        "hyHospital",
+        "hyEndo",
+        "hyGluc"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Emergency conditions",
+        "16.Biochemistry",
+        "16.Pharmacology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

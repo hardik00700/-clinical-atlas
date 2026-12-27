@@ -308,6 +308,125 @@
       "checkedOn": "2026-12-27",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 1043,
+      "heading": "Unstable monomorphic VT with a pulse",
+      "scope": "AHA 2025 electrical cardioversion algorithm, rhythm-specific energy table and notes",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Electrical-Cardioversion-250514.pdf#page=1",
+          "locator": "AHA 2025 electrical cardioversion algorithm, rhythm-specific energy table and notes",
+          "access": "retrieved guideline algorithm, indexed primary text, or label"
+        }
+      ],
+      "finding": "100 J initial monomorphic VT, synchronization and sedation caveats checked in algorithm.",
+      "rowDigest": "029ca3bed2e9eba1d1600a5b2872573178c6e740bfef12dac7cab7f2d01c93fe",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1043,
+      "heading": "Sustained polymorphic VT: do not synchronise",
+      "scope": "AHA 2025 ALS section 16, polymorphic VT recommendations",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/",
+          "locator": "AHA 2025 ALS section 16, polymorphic VT recommendations",
+          "access": "retrieved guideline algorithm, indexed primary text, or label"
+        }
+      ],
+      "finding": "Immediate unsynchronized shock for sustained polymorphic VT; long QT magnesium distinction.",
+      "rowDigest": "99761f026383bd62138995c20b977cd3eeb10e17cc9113cc1770931eb4e7a622",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1043,
+      "heading": "Procainamide: adult stable WCT option",
+      "scope": "AHA 2025 pulse algorithm, antiarrhythmic infusions",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Tachycardia-250514.pdf#page=1",
+          "locator": "AHA 2025 pulse algorithm, antiarrhythmic infusions",
+          "access": "retrieved guideline algorithm, indexed primary text, or label"
+        }
+      ],
+      "finding": "Infusion rate, stop criteria, maximum dose, maintenance and prolonged QT/CHF exclusions checked.",
+      "rowDigest": "92319fd6b3609a92860de9bd8297a6d66e4b2a6c7a0ba692dde8e4bb1af48f8c",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "Definition and clinically important severity",
+      "scope": "ADA 2026 hospital standards, hypoglycemia definition and table",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of",
+          "locator": "ADA 2026 hospital standards, hypoglycemia definition and table",
+          "access": "retrieved guideline algorithm, indexed primary text, or label"
+        }
+      ],
+      "finding": "Three severity levels and numeric boundaries checked against indexed standards.",
+      "rowDigest": "9efe077c5d82bf0978b98951cbb30bd9e994365b2605c3849041ad2ce9695980",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "Alert adult with safe swallowing",
+      "scope": "ADA 2026 section 6, hypoglycemia treatment",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article-split/49/Supplement_1/S132/163927/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic",
+          "locator": "ADA 2026 section 6, hypoglycemia treatment",
+          "access": "retrieved guideline algorithm, indexed primary text, or label"
+        }
+      ],
+      "finding": "15 g, recheck after 15 minutes, repeat and smaller automated delivery exception checked against indexed text.",
+      "rowDigest": "39b8803c6dab30bda353731994e44a495ff1eb61c81f80fdc238c714b7419256",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "IV glucose: adult inpatient example",
+      "scope": "JBDS 2023 adult hypoglycemia workflow and appendix 5",
+      "sources": [
+        {
+          "url": "https://www.diabetes.org.uk/sites/default/files/2023-03/JBDS%2001%20Hypo%20Guideline%20with%20qr%20code.pdf",
+          "locator": "JBDS 2023 adult hypoglycemia workflow and appendix 5",
+          "access": "retrieved guideline algorithm, indexed primary text, or label"
+        }
+      ],
+      "finding": "20 grams via 10% or 20% over 10–15 minutes checked; concentration safety governed by product and institution.",
+      "rowDigest": "d7996572b0b35db56479a8452da4027a5778a07325a106ef6cc66a79a5af1fc5",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "Glucagon precautions and glucose formulation safety",
+      "scope": "Glucagon kit label sections 4 and 5.4",
+      "sources": [
+        {
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d0fbe4e-6120-4f69-b06d-c939eaeb7708",
+          "locator": "Glucagon kit label sections 4 and 5.4",
+          "access": "retrieved guideline algorithm, indexed primary text, or label"
+        }
+      ],
+      "finding": "Contraindications and depleted hepatic glycogen limitation checked; IV dextrose details have separate product source.",
+      "rowDigest": "7e806126e7257ca3faa18075ff8bad773b5ab734c30ce192a14b7d49d5159841",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }
