@@ -1,3 +1,6 @@
+## Next: CKD (Instant research already requested)
+Review CKD against KDIGO and Indian guidance, then asthma, urticaria/angioedema, hypothyroidism and remaining diseases. Four explicit uniform outline chapters, 81 expanded pending, 480 brief. Preserve previous passages; fill gaps with reviewed disease-specific content, no false completeness.
+
 ## Next priority after three uniform chapters
 Review Instant Barrett (1066) candidate, then CKD, asthma, urticaria/angioedema, hypothyroidism and other priority entries. Revisit all earlier chapters, preserving detailed original passages, manually assign outline, add genuinely missing substantive clinical sections from verified sources. 3/565 explicit outline; 81 existing expanded and 481 brief entries awaiting migration. Do not treat all headings as clinical completeness.
 

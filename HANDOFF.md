@@ -1,3 +1,6 @@
+## Current: Barrett integrated; continue CKD
+Parent 6dc3fc5. Barrett (1066) has 24 passages in 15 explicit headings; dose-adjustment item still open. CKD draft requested from Instant at https://chatgpt.com/c/6b3163dc-e764-83ee-870d-27d7ec9ee063. Verify KDIGO 2024 and any current updates before import. Four uniform chapters (618, 1047, 1048, 1066), 81 other expanded and 480 brief to migrate. Continue without paid APIs or additional cloud agents.
+
 ## Current: first 3 uniform chapters (28 December 2026)
 Continue Barrett oesophagus (1066): new Instant draft requested in https://chatgpt.com/c/6b3163dc-e764-83ee-870d-27d7ec9ee063. Read RESEARCH_PROMPT.md, verify latest applicable primary guidance and preserve catalog references. 1048, 1047 and 618 now explicitly cover all 15 standard headings; 81 other expanded and 481 brief entries need migration/research. Use tools/outline-audit.cjs --all, no false completeness. See PROJECT_STATE.md. Parent 5cb06bc.
 

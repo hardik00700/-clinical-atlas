@@ -951,6 +951,55 @@
       "reviewStatus": "limited source check",
       "independentClinicianReview": false,
       "rowDigest": "8ae4a77494f17dbd44d50acb7eac2bafcfee4bbacf29cbb5b1e2c28ee7d9dc80"
+    },
+    {
+      "topic": 1066,
+      "heading": "Definition and diagnostic boundaries",
+      "scope": "ACG 2022 diagnosis recommendations 1–2 and ACG/Guideline Central summary",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/",
+          "locator": "ACG 2022 diagnosis recommendations 1–2 and ACG/Guideline Central summary",
+          "access": "Guideline publication or official guideline summary retrieved; selected claims checked"
+        },
+        {
+          "url": "https://www.guidelinecentral.com/guideline/1677303/",
+          "locator": "ACG 2022 diagnosis recommendations 1–2 and ACG/Guideline Central summary",
+          "access": "Guideline publication or official guideline summary retrieved; selected claims checked"
+        }
+      ],
+      "finding": "Minimum length and intestinal metaplasia requirement; no routine biopsy of normal or minimally displaced Z-line absent a lesion.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "3850c2978ffb8e05058eac5933d6c5dea2b275db70aa2c9a4635f83e0a9afd9d"
+    },
+    {
+      "topic": 1066,
+      "heading": "Nondysplastic surveillance: American and European intervals",
+      "scope": "ACG 2022 length-based surveillance; ESGE 2023 MR2; AGA 2025 surveillance summary recommendation 2",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/",
+          "locator": "ACG 2022 length-based surveillance; ESGE 2023 MR2; AGA 2025 surveillance summary recommendation 2",
+          "access": "Guideline publication or official guideline summary retrieved; selected claims checked"
+        },
+        {
+          "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2023_a-2176-2440.pdf",
+          "locator": "ACG 2022 length-based surveillance; ESGE 2023 MR2; AGA 2025 surveillance summary recommendation 2",
+          "access": "Guideline publication or official guideline summary retrieved; selected claims checked"
+        },
+        {
+          "url": "https://www.guidelinecentral.com/guideline/4968948/",
+          "locator": "ACG 2022 length-based surveillance; ESGE 2023 MR2; AGA 2025 surveillance summary recommendation 2",
+          "access": "Guideline publication or official guideline summary retrieved; selected claims checked"
+        }
+      ],
+      "finding": "ACG 5/3-year intervals, ESGE 5/3-year and expert-center thresholds, and AGA recommendation against surveillance for nondysplastic segments shorter than 1 cm verified. No India-specific schedule inferred.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "82c6f3fb0820cd6edb32b348b78f4f35176ae29e329a1626bf4297a52057f1c6"
     }
   ]
 }

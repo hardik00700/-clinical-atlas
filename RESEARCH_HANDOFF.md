@@ -5,11 +5,11 @@ Catalog snapshot: application-content checkpoint **archive without Git metadata*
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 45 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 46 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
 - 39 other expanded / partial records.
-- 481 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
+- 480 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 4674 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 4717 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -141,6 +141,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 1044 | Ventricular fibrillation | Cardiology | 15/15 | 83/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-fibrillation-vf |
 | 1047 | Sick sinus syndrome | Cardiology | 15/15 | 77/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/sick-sinus-syndrome |
 | 1048 | Complete heart block | Cardiology | 15/15 | 48/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block |
+| 1066 | Barrett oesophagus | Gastroenterology | 15/15 | 43/310 | https://www.guidelinecentral.com/guideline/13268/ |
 | 1116 | Hypoglycaemia | Endocrinology | 15/15 | 88/310 | https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia |
 | 1305 | Snakebite envenomation | Emergency medicine | 15/15 | 85/310 | https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf |
 | 1309 | Septic shock | Emergency medicine | 15/15 | 89/310 | https://www.msdmanuals.com/professional/critical-care-medicine/sepsis-and-septic-shock/sepsis-and-septic-shock |
@@ -429,7 +430,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 1063 | Pneumocystis pneumonia | Pulmonology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/pneumocystis-jirovecii-pneumonia |
 | 1064 | Obesity hypoventilation syndrome | Pulmonology | 0/15 | 0/310 | https://academic.oup.com/ajrccm/article/200/3/e6/8497160 |
 | 1065 | Achalasia | Gastroenterology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/achalasia |
-| 1066 | Barrett oesophagus | Gastroenterology | 0/15 | 0/310 | https://www.guidelinecentral.com/guideline/13268/ |
 | 1067 | Oesophageal cancer | Gastroenterology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/esophageal-cancer |
 | 1068 | Mallory Weiss syndrome | Gastroenterology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/mallory-weiss-syndrome |
 | 1069 | Oesophageal rupture | Gastroenterology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/esophageal-rupture |

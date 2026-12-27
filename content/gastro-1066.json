@@ -1,0 +1,461 @@
+{
+  "id": 1066,
+  "title": "Barrett oesophagus: adult metaplasia, dysplasia and surveillance",
+  "related": [
+    618
+  ],
+  "refs": {
+    "beCatalog": [
+      "ACG 2016 Barrett guideline summary (historical catalog link; superseded by ACG 2022)",
+      "https://www.guidelinecentral.com/guideline/13268/"
+    ],
+    "beACG": [
+      "ACG updated Barrett oesophagus guideline, 2022",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/"
+    ],
+    "beACGsummary": [
+      "ACG 2022 guideline summary",
+      "https://www.guidelinecentral.com/guideline/1677303/"
+    ],
+    "beESGE": [
+      "ESGE Barrett oesophagus guideline, 2023",
+      "https://www.esge.com/assets/downloads/pdfs/guidelines/2023_a-2176-2440.pdf"
+    ],
+    "beAGA": [
+      "AGA endoscopic eradication guideline, 2024",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11345740/"
+    ],
+    "beAGA25": [
+      "AGA surveillance guideline, 2025, guideline summary",
+      "https://www.guidelinecentral.com/guideline/4968948/"
+    ],
+    "beISG": [
+      "Indian Society of Gastroenterology adult GERD consensus, 2019",
+      "https://pubmed.ncbi.nlm.nih.gov/31802441/"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Definition and diagnostic boundaries",
+      "text": "Barrett oesophagus is metaplastic replacement of the distal tubular oesophageal squamous lining by columnar mucosa in association with chronic reflux. The important consequence is increased risk of oesophageal adenocarcinoma, not an intrinsic symptom syndrome. Under ACG 2022, diagnosis requires at least 1 cm of visible columnar lining above the gastro-oesophageal junction and intestinal metaplasia demonstrated histologically in the tubular oesophagus. A normal or minimally irregular Z-line without a visible lesion does not justify routine biopsies. Diagnostic definitions vary by jurisdiction; do not assume that every finding of gastric cardia intestinal metaplasia is Barrett.",
+      "sources": [
+        "beACG",
+        "beACGsummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ]
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Length and histological phenotypes",
+      "text": "Record circumferential and maximum extent using the Prague system. Nondysplastic disease is distinguished from indefinite for dysplasia, low-grade dysplasia, high-grade dysplasia and associated adenocarcinoma. Segment length and confirmed histological grade both inform risk and management; a symptom-based GERD grade does not classify dysplasia. The ACG and ESGE surveillance schedules treat short and longer segments differently.",
+      "sources": [
+        "beACG",
+        "beESGE"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Classification"
+      ]
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Epidemiology and India-specific evidence gaps",
+      "text": "Barrett is more frequently detected in older adults, men and people with longstanding reflux or obesity. Its measured burden varies according to endoscopic selection, minimum length and biopsy criteria. ACG screening recommendations reflect data primarily from Western populations; they are not a population prevalence estimate for India. The 2019 Indian GERD consensus is relevant to local clinical context, but neither a modern national Barrett prevalence nor a validated India-specific surveillance interval can be inferred from the available references.",
+      "sources": [
+        "beACG",
+        "beISG"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ]
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Risk factors and local applicability",
+      "text": "Long-duration GERD, smoking, central obesity, increasing age, male sex and family history of Barrett or oesophageal adenocarcinoma influence risk. Hiatal hernia and impaired clearance increase reflux exposure. The absence of severe heartburn does not rule out metaplasia or dysplasia. Ethnicity is used in some Western screening frameworks but should not be applied as an unvalidated substitute for individual risk assessment in India.",
+      "sources": [
+        "beACG",
+        "beACGsummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ]
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Reflux injury and metaplastic repair",
+      "text": "Repeated exposure to gastric refluxate damages the distal squamous epithelium. Repair can favor columnar epithelial differentiation, with intestinal-type goblet cells defining intestinal metaplasia. This adaptive lining and its surrounding chronically injured environment can support clonal evolution toward dysplasia. Neither metaplasia nor dysplasia can be inferred from the severity of heartburn. Persistent inflammatory atypia can mimic neoplasia on small tissue fragments.",
+      "sources": [
+        "beACG",
+        "beAGA"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Histology"
+      ]
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Histology and the meaning of dysplasia",
+      "text": "Nondysplastic metaplasia has no unequivocal neoplastic atypia; an indefinite diagnosis reflects uncertainty, often when inflammation obscures interpretation. Low-grade dysplasia includes abnormal nuclear features with relatively preserved gland architecture; high-grade dysplasia shows more pronounced cytological and architectural disturbance. Invasive adenocarcinoma involves tissue invasion. Accurate grading matters because the estimated risk and appropriate intervention change markedly between these categories. Any dysplasia should be reviewed by a gastrointestinal pathology expert.",
+      "sources": [
+        "beACG",
+        "beAGA"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Histology",
+        "2.Pathophysiology"
+      ]
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Progression is possible, not inevitable",
+      "text": "The conceptual pathway is reflux injury, intestinal metaplasia, low-grade dysplasia, high-grade dysplasia, then intramucosal or deeper invasive adenocarcinoma. Not all patients progress, and the sequence need not be observed stage by stage. Most nondysplastic patients will not develop cancer. Longer segments and confirmed dysplasia raise concern. An apparent sudden transition may actually reflect a previously missed focal lesion or revised pathology interpretation; adequate inspection and sampling are therefore essential.",
+      "sources": [
+        "beACG",
+        "beESGE",
+        "beAGA"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Symptom spectrum and alarm features",
+      "text": "Barrett itself is commonly discovered during evaluation of reflux or at endoscopy performed for another reason. Heartburn and regurgitation reflect associated GERD, not the metaplasia directly. Dysphagia, painful swallowing, unintended weight loss, overt bleeding or iron deficiency are concerning for a structural lesion, ulceration, stricture or malignancy. Relief with a PPI cannot exclude dysplasia. An examination may be normal; pallor, dehydration, nutritional decline or evidence of systemic illness warrants further assessment.",
+      "sources": [
+        "beACG",
+        "beISG"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags"
+      ]
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Focused history and examination",
+      "text": "Ask about reflux duration and frequency, difficulty swallowing solids or liquids, progressive symptoms, bleeding, prior oesophagitis, previous endoscopic findings, tobacco exposure, family history and treatment adherence. Examine for nutritional compromise and anemia when indicated. Determine what a previous endoscopy actually documented: segment length, biopsy location, histology and whether visible lesions were described. A past label of Barrett without documentation may require specialist clarification.",
+      "sources": [
+        "beACG",
+        "beESGE",
+        "beISG"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Family history",
+        "4.Past medical history"
+      ]
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Endoscopic landmarks and Prague classification",
+      "text": "Upper endoscopy with histology is the diagnostic approach. Identify the diaphragmatic impression, top of the gastric folds and squamocolumnar junction. Avoid overinsufflation that can distort the folds, particularly with a hernia. In Prague C and M notation, C is the circumferential length and M the maximum proximal length; C2M5 means a 2 cm circumferential segment and 5 cm maximum extent. Record visible abnormalities separately; ESGE uses Paris morphology for visible lesions.",
+      "sources": [
+        "beACG",
+        "beESGE"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria",
+        "5.Investigation of choice"
+      ]
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Structured biopsy and inspection quality",
+      "text": "ACG 2022 suggests at least eight biopsies when endoscopy indicates possible Barrett, where sufficient mucosa is available, and Seattle sampling for longer segments. ESGE 2023 surveillance recommends careful inspection of the entire segment with documentation, targeted biopsies of abnormalities followed by systematic four-quadrant biopsies every 2 cm. ESGE also recommends at least one minute of inspection per centimetre. A short irregular Z-line without a lesion should not be subjected to a routine Barrett surveillance biopsy program.",
+      "sources": [
+        "beACGsummary",
+        "beESGE"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Confirmatory test"
+      ]
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Pathology review and additional testing",
+      "text": "A second expert GI pathologist should confirm biopsy-detected dysplasia before high-consequence treatment decisions. Suspected visible neoplasia needs expert endoscopic assessment and tissue staging, not random biopsy alone. Histological resection specimens may clarify depth of superficial disease. Endoscopic ultrasound and cross-sectional imaging have selected roles when deeper invasion or nodal disease is suspected; they are not substitutes for endoscopic inspection and histology in uncomplicated Barrett. Check anemia or iron deficiency when clinically indicated.",
+      "sources": [
+        "beACG",
+        "beAGA",
+        "beESGE"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Confirmatory test",
+        "5.Laboratory investigations"
+      ]
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Distinguish mucosal location and alternative causes",
+      "text": "An irregular Z-line may be less than the diagnostic length threshold; gastric cardia intestinal metaplasia lies below the oesophageal junction. Reflux oesophagitis produces inflammatory injury which may coexist with Barrett or conceal it. Other explanations of dysphagia include peptic stricture, malignancy, eosinophilic oesophagitis and motility disorders. The endoscopist must relate biopsy results to documented anatomy, not interpret goblet cells alone as proof of tubular oesophageal Barrett.",
+      "sources": [
+        "beACG",
+        "beISG"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Risk assessment: grade and segment length",
+      "text": "This disease is not routinely graded by a bedside clinical severity score. Histological dysplasia, segment length, visible lesions, adequacy of index endoscopy and clinical fitness for treatment guide decisions. Prague measurements describe extent, not cancer stage. Visible lesion morphology and resection histology influence whether endoscopic management is adequate. Histological confirmation is especially important when a low-grade or indefinite result would materially change therapy.",
+      "sources": [
+        "beACG",
+        "beESGE",
+        "beAGA"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification",
+        "7.Grading systems"
+      ]
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Treatment goals in nondysplastic disease",
+      "text": "Manage associated reflux symptoms, reduce mucosal injury and establish appropriate surveillance for an eligible patient after a high-quality baseline examination. Endoscopic eradication is not routinely indicated for nondysplastic Barrett: potential procedure harms must be balanced against low absolute progression risk. Discuss treatment eligibility, comorbidities and individual preferences. Antireflux surgery can have a role for appropriate reflux indications, but should not be presented as an established stand-alone cancer prevention strategy.",
+      "sources": [
+        "beACG",
+        "beAGA"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Goals of treatment",
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Acid suppression and safety",
+      "text": "ACG 2022 suggests at least daily proton pump inhibitor therapy in Barrett without a contraindication. Additional treatment intensity is individualized according to reflux control, inflammation and therapeutic plans. PPIs do not remove established dysplasia or eliminate the need for indicated surveillance. Review agent-specific contraindications, concomitant drugs, renal and hepatic considerations and prescribing information rather than assigning an unverified universal dose to every patient.",
+      "sources": [
+        "beACG"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "9.Drug class",
+        "8.First-line treatment"
+      ]
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "contraindications",
+      "heading": "Avoid routine ablation of nondysplastic mucosa",
+      "text": "AGA 2024 advises against routine eradication therapy for nondysplastic Barrett. It is important to confirm the presence and grade of neoplasia and assess procedural suitability before referral for eradication. Clinical fitness, competing life-limiting disease and personal preferences affect whether continuing a surveillance program offers meaningful benefit. No drug, nutritional supplement or surgery can be assumed to eradicate metaplasia or guarantee cancer prevention.",
+      "sources": [
+        "beAGA",
+        "beACG"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "13.Contraindications"
+      ]
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Confirmed dysplasia and neoplasia decision pathway",
+      "text": "Expert pathology confirmation is required. For confirmed high-grade dysplasia, AGA 2024 recommends endoscopic eradication over surveillance. Confirmed low-grade dysplasia warrants a shared decision about eradication versus surveillance; European guidance offers ablation when LGD is demonstrated at two separate endoscopies and confirmed by experienced pathology review. Visible lesions should undergo expert endoscopic evaluation for resection and histological staging, followed by treatment of the remaining Barrett mucosa when appropriate. Suspected deeper invasive cancer needs multidisciplinary oncological staging and management.",
+      "sources": [
+        "beAGA",
+        "beESGE",
+        "beACG"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Definitive management",
+        "13.Indications",
+        "13.Procedural principles"
+      ]
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Emergency and urgent referral findings",
+      "text": "Progressive swallowing difficulty or weight loss needs expedited assessment for malignancy or stricture. Major gastrointestinal bleeding, inability to swallow secretions because of an obstruction, severe unexplained chest pain or new severe chest pain with fever after an endoscopic intervention require urgent emergency evaluation. Stabilize physiological compromise and involve the appropriate emergency/endoscopy service. Barrett itself has no unique resuscitation regimen; apply the protocol for bleeding, obstruction, perforation or other suspected emergency.",
+      "sources": [
+        "beISG",
+        "beAGA",
+        "beACG"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition",
+        "11.Immediate interventions"
+      ]
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Malignant and procedure-related complications",
+      "text": "The major disease-specific concern is oesophageal adenocarcinoma. Coexisting reflux injury can lead to erosions, ulceration and strictures, with possible bleeding. Endoscopic eradication carries risks including pain, stricture, bleeding, perforation and incomplete eradication. Metaplasia or neoplasia can recur after successful eradication, so appropriate post-treatment surveillance remains important. Barrett is a premalignant diagnosis, not synonymous with carcinoma.",
+      "sources": [
+        "beAGA",
+        "beACG",
+        "beESGE"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Chronic complications",
+        "12.Treatment-related complications"
+      ]
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Nondysplastic surveillance: American and European intervals",
+      "text": "ACG 2022 recommends a five-year interval for nondysplastic segments shorter than 3 cm and three years for segments at least 3 cm, assuming a high-quality baseline examination and adequate sampling. ESGE 2023 specifies five years for segments 1 to less than 3 cm, three years for 3 to less than 10 cm, and specialist-center surveillance for 10 cm or longer. AGA 2025 advises against surveillance for nondysplastic columnar-lined oesophagus shorter than 1 cm and supports individualized intervals. These are not automatically an India-specific schedule.",
+      "sources": [
+        "beACG",
+        "beESGE",
+        "beAGA25"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "After dysplasia treatment and reassessment",
+      "text": "Surveillance after eradication is not the same as surveillance of untreated nondysplastic disease. Base the schedule on pretreatment histology, documented complete eradication, local guideline and treatment center protocol. For confirmed dysplasia or an indefinite result, arrange expert pathology reassessment and an individualized plan rather than applying nondysplastic length-based intervals. In older or frail patients, the benefit of ongoing examinations depends on life expectancy, treatment fitness and patient preference. ESGE allows consideration of cessation at age 75 or life expectancy below 5 years; this is a conditional jurisdiction-specific decision, not compulsory.",
+      "sources": [
+        "beAGA",
+        "beACG",
+        "beESGE"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis",
+        "14.Recurrence risk"
+      ]
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention and selective screening",
+      "text": "Control reflux, address tobacco and excess weight when applicable, and investigate alarm symptoms. ACG 2022 suggests a single screening endoscopy in people with chronic GERD and at least three additional factors such as male sex, age above 50 years, White race, smoking, obesity or first-degree family history of Barrett or oesophageal adenocarcinoma. This is a conditional US guideline recommendation, not an Indian national screening program. Avoid routine screening based solely on reflux symptoms in everyone; select candidates based on risk and treatment suitability.",
+      "sources": [
+        "beACG",
+        "beISG"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Screening test"
+      ]
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Current guidelines and interpretation limits",
+      "text": "Use ACG 2022 for diagnosis and length-based risk assessment rather than the historical 2016 catalog link. ESGE 2023 gives European surveillance and treatment standards; AGA 2024 covers eradication therapy and AGA 2025 updates surveillance recommendations. ISG 2019 provides an Indian GERD context, not a newly validated national Barrett-specific schedule. Textbook edition-specific access was not established; no fabricated Harrison citation is included. Further review is needed for drug label details, Indian epidemiology and locally available endoscopic services. Independent clinician approval is pending.",
+      "sources": [
+        "beCatalog",
+        "beACG",
+        "beESGE",
+        "beAGA",
+        "beAGA25",
+        "beISG"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison"
+      ]
+    }
+  ]
+}

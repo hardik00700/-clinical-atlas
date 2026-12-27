@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict')
 const {snapshot}=require('../tools/catalog.cjs'),{checkClaims,loadClaims}=require('../tools/check-evidence.cjs')
 const ledger=require('../quality/claim-review.json'),s=snapshot()
-assert.equal(loadClaims(s).length,50)
+assert.equal(loadClaims(s).length,52)
 assert(checkClaims(s,ledger).every(r=>r.identityStatus.startsWith('current')&&!r.independentClinicianReview))
 const r=ledger.records[0],row=s.topics.find(t=>t.id===r.topic).chapter.rows.find(x=>x[0]===r.heading)
 const changed=structuredClone(s)
