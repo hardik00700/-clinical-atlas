@@ -1,0 +1,34 @@
+[
+  {
+    "id": 0,
+    "section": "investigations",
+    "group": 5,
+    "heading": "Why a negative early dengue test leaves uncertainty",
+    "text": "A direct test looks for viral RNA or NS1 antigen in the specimen. A negative result answers a narrower question than whether the patient has dengue. During the first seven days, CDC pairs a direct test with IgM because the antibody response may still be developing. If the acute combination is negative, a later serum specimen can reveal seroconversion. A single positive IgM result supports a presumptive recent infection. Cross-reactive antibodies to other flaviviruses can complicate interpretation.",
+    "url": "https://www.cdc.gov/dengue/hcp/diagnosis-testing/",
+    "version": "2026-11-24",
+    "source": "CDC Clinical Testing Guidance for Dengue",
+    "locator": "Acute phase and interpreting results",
+    "question": "Why does a single positive IgM carry less weight than a positive NAAT?",
+    "checked": "2026-12-27",
+    "scope": "US CDC teaching example",
+    "status": "evidence checked",
+    "clinicianReviewed": false
+  },
+  {
+    "id": 3,
+    "section": "investigations",
+    "group": 5,
+    "heading": "Why Widal cannot settle a culture-negative case",
+    "text": "Blood culture seeks the organism itself. One specimen can miss it, so several cultures may be needed. Widal measures an antibody response and produces frequent false positives. When one culture is negative and Widal is positive, the results do not cancel each other out. The first leaves uncertainty and the second cannot reliably resolve it. CDC recommends against using Widal for diagnosis.",
+    "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html",
+    "version": "2026-12-16",
+    "source": "CDC Clinical Guidance for Typhoid Fever and Paratyphoid Fever",
+    "locator": "Diagnosis",
+    "question": "Does a positive Widal resolve the uncertainty of a single negative culture?",
+    "checked": "2026-12-27",
+    "scope": "US CDC teaching example",
+    "status": "evidence checked",
+    "clinicianReviewed": false
+  }
+]
