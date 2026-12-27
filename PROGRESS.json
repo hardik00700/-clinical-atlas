@@ -2,6 +2,7 @@
   "nextTask": "Complete the 15-part monograph plan in DISEASE_SCHEMA.md. See TASKS.md",
   "structuredIds": [
     96,
+    100,
     105,
     106,
     107,
@@ -63,10 +64,10 @@
     6
   ],
   "summary": {
-    "allReadingSections": 33,
+    "allReadingSections": 34,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 3716,
+    "linkedItems": 3803,
     "topics": 565,
     "expanded": 77,
     "short": 488,
@@ -75,10 +76,10 @@
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1258,
+    "referenceSyntaxChecks": 1269,
     "errors": 0,
     "warnings": 344,
-    "missingSections": 4543
+    "missingSections": 4540
   },
   "errors": [],
   "warnings": [
@@ -2266,102 +2267,413 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "2.Relevant anatomy": [
+            2
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Mechanism of complications": [
+            2
+          ],
+          "2.Pathogenesis": [
+            3
+          ],
+          "2.Pathophysiology": [
+            3
+          ],
+          "2.Mechanism of treatment": [
+            3
+          ],
+          "3.Classical presentation": [
+            4
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "3.Red flags": [
+            4
+          ],
+          "4.History of presenting illness": [
+            5
+          ],
+          "4.Drug history": [
+            5
+          ],
+          "4.Vital signs": [
+            5
+          ],
+          "4.Systemic examination": [
+            5
+          ],
+          "5.Initial investigation": [
+            6
+          ],
+          "5.ECG findings": [
+            6,
+            7
+          ],
+          "5.Diagnostic criteria": [
+            6
+          ],
+          "6.Diagnostic pitfalls": [
+            7
+          ],
+          "5.Biomarkers": [
+            8
+          ],
+          "5.Laboratory interpretation": [
+            8
+          ],
+          "5.Imaging": [
+            8
+          ],
+          "5.False-negative results": [
+            8
+          ],
+          "6.Common differential diagnoses": [
+            9
+          ],
+          "6.Dangerous differential diagnoses": [
+            9
+          ],
+          "6.Clinical differentiation": [
+            9
+          ],
+          "7.Risk stratification": [
+            10
+          ],
+          "7.Management implications": [
+            10
+          ],
+          "7.Limitations": [
+            10
+          ],
+          "8.Management algorithm": [
+            11
+          ],
+          "8.Initial stabilization": [
+            11
+          ],
+          "8.Emergency management": [
+            11
+          ],
+          "8.Second-line treatment": [
+            12
+          ],
+          "8.Treatment escalation": [
+            12
+          ],
+          "8.Treatment failure": [
+            12
+          ],
+          "8.Interventional management": [
+            12
+          ],
+          "8.Definitive management": [
+            13
+          ],
+          "8.Refractory disease": [
+            13
+          ],
+          "13.Indications": [
+            13
+          ],
+          "9.Drug class": [
+            14
+          ],
+          "9.Mechanism of action": [
+            14
+          ],
+          "9.Loading dose": [
+            14
+          ],
+          "9.Contraindications": [
+            14,
+            15,
+            18
+          ],
+          "9.Drug interactions": [
+            15,
+            18,
+            19
+          ],
+          "9.Monitoring parameters": [
+            15,
+            17,
+            19
+          ],
+          "9.Adult dosage": [
+            16,
+            17
+          ],
+          "9.Route of administration": [
+            16,
+            17
+          ],
+          "9.Maximum dose": [
+            16
+          ],
+          "9.Geriatric considerations": [
+            16
+          ],
+          "9.IV preparation": [
+            16
+          ],
+          "9.Frequency": [
+            17
+          ],
+          "11.Oxygen therapy": [
+            18
+          ],
+          "9.Pharmacokinetics": [
+            19
+          ],
+          "10.Elderly patients": [
+            20
+          ],
+          "10.Renal impairment": [
+            20
+          ],
+          "10.Pregnancy": [
+            20
+          ],
+          "11.Admission criteria": [
+            21
+          ],
+          "11.Monitoring frequency": [
+            21
+          ],
+          "11.Deterioration criteria": [
+            21
+          ],
+          "11.Clinical documentation": [
+            21
+          ],
+          "12.Acute complications": [
+            22
+          ],
+          "12.Life-threatening complications": [
+            22
+          ],
+          "12.Early recognition": [
+            22
+          ],
+          "14.Prognosis": [
+            23
+          ],
+          "14.Poor prognostic factors": [
+            23
+          ],
+          "14.Follow-up schedule": [
+            23
+          ],
+          "14.Return precautions": [
+            23
+          ],
+          "14.Secondary prevention": [
+            24
+          ],
+          "14.Rehabilitation": [
+            24
+          ],
+          "14.Lifestyle modifications": [
+            24
+          ],
+          "14.Patient education": [
+            24
+          ],
+          "15.Practice MCQs": [
+            25,
+            26
+          ],
+          "15.Clinical case scenarios": [
+            25
+          ],
+          "15.Treatment of choice": [
+            26
+          ],
+          "18.Indian guidelines": [
+            27
+          ],
+          "18.International guidelines": [
+            27
+          ],
+          "18.Guideline comparison": [
+            27
+          ],
+          "18.Clinical limitations": [
+            27
+          ],
+          "17.Related diseases": [
+            28
+          ],
+          "17.Complications": [
+            28
+          ],
+          "17.Differential diagnoses": [
+            28
+          ],
+          "17.Relevant anatomy": [
+            28
+          ],
+          "16.Physiology": [
+            28
+          ],
+          "16.Pharmacology": [
+            28
+          ]
+        },
+        "unmapped": 223
       },
       "id": 100,
       "name": "STEMI",
       "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and clinical scope",
+            "Predisposition and Indian clinical context"
+          ]
         },
         "presentation": {
           "status": "candidate",
           "candidates": [
-            "First contact",
-            "Complications by presentation"
+            "Immediate history and examination",
+            "Late presentation and cardiogenic shock",
+            "Typical and less typical manifestations"
           ]
         },
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
-            "Mechanism and time dependence"
+            "Coronary anatomy and territory",
+            "Atherothrombosis and injury progression"
           ]
         },
         "investigations": {
           "status": "candidate",
           "candidates": [
-            "ECG and mimics",
-            "Medicines and reassessment"
+            "ECG thresholds and serial assessment",
+            "ECG territory and hidden occlusion",
+            "Original MCQ: post-fibrinolysis ECG",
+            "Troponin, echo and ancillary studies",
+            "Risk and time-critical decision variables",
+            "Original MCQ: inferior STEMI and low BP"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
-            "ECG and mimics"
+            "Dangerous mimics and clinical distinctions"
           ]
         },
         "management": {
           "status": "candidate",
           "candidates": [
-            "Reperfusion decision",
-            "After reperfusion"
+            "Nitrates, oxygen and symptomatic treatment",
+            "Primary PCI and transfer within the early window",
+            "Fibrinolysis followed by planned invasive care",
+            "Late presentation and cardiogenic shock",
+            "Monitored hospital care",
+            "Original MCQ: post-fibrinolysis ECG"
           ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
+            "Aspirin loading and P2Y12 selection",
+            "Tenecteplase: label-based STEMI dose reference",
+            "Reteplase and alteplase: avoid wrong units or indication",
             "Aspirin · acute coronary syndrome"
           ]
         },
         "contraindications": {
           "status": "candidate",
           "candidates": [
+            "Antithrombotic and fibrinolysis safety",
+            "Nitrates, oxygen and symptomatic treatment",
             "Aspirin · acute coronary syndrome"
           ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Older adults, renal impairment and special causes"
+          ]
         },
         "interactions": {
           "status": "candidate",
           "candidates": [
+            "Clopidogrel metabolism and interaction review",
             "Aspirin · acute coronary syndrome"
           ]
         },
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Complications by presentation"
+            "Electrical and mechanical complications"
           ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Atherothrombosis and injury progression",
+            "In-hospital and outpatient prognosis"
+          ]
         },
         "follow_up": {
           "status": "candidate",
           "candidates": [
-            "Medicines and reassessment"
+            "Monitored hospital care",
+            "Secondary prevention and antiplatelet duration"
           ]
         },
         "references": {
           "status": "candidate",
           "candidates": [
+            "Safety reconciliation: January 2026 Indian workflow",
+            "Integrated clinical links",
             "Chapter row citation keys"
           ]
         }
       },
-      "missing": [
-        "definition",
-        "dose_adjustments",
-        "prognosis"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {

@@ -5,11 +5,11 @@ Catalog snapshot: application-content checkpoint **archive without Git metadata*
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 33 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
-- 44 other expanded / partial records.
+- 34 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 43 other expanded / partial records.
 - 488 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 3716 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 3803 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -69,6 +69,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 4 | Leptospirosis | Fever series | 15/15 | 61/310 | https://www.cdc.gov/leptospirosis/hcp/clinical-overview/ |
 | 5 | Scrub typhus | Fever series | 15/15 | 60/310 | https://www.cdc.gov/typhus/hcp/clinical-overview/clinical-overview-of-scrub-typhus.html |
 | 96 | Bradyarrhythmias | Cardiology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492063_bradyarrthymia13_2_2.pdf |
+| 100 | STEMI | Cardiology | 15/15 | 87/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf |
 | 122 | Acute paralysis | Neurology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf |
 | 123 | Dementia | Neurology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf |
 | 124 | Epilepsy | Neurology | 15/15 | 92/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf |
@@ -104,7 +105,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 97 | Heart failure | Cardiology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823345_cardiology_1-3.pdf |
 | 98 | NSTEMI | Cardiology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-4.pdf |
 | 99 | Stable angina | Cardiology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-6.pdf |
-| 100 | STEMI | Cardiology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf |
 | 101 | Hypertension in Adults | Cardiology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf |
 | 105 | Acute Rhinosinusitis | ENT | 0/15 | 18/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952292_ent_acute_rhinosinusitis.pdf |
 | 106 | Chronic Rhinosinusitis | ENT | 0/15 | 18/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf |
