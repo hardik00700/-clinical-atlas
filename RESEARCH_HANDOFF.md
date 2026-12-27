@@ -5,11 +5,11 @@ Catalog snapshot: application-content checkpoint **archive without Git metadata*
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 42 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 44 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
 - 39 other expanded / partial records.
-- 484 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
+- 482 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 4455 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 4600 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -92,6 +92,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 144 | Severe pneumonia in children | Paediatrics | 15/15 | 266/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf |
 | 214 | Type 2 diabetes mellitus | Endocrinology | 15/15 | 78/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf |
 | 215 | Diabetic Ketoacidosis | Endocrinology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_diabetic_ketoacidosis.pdf |
+| 618 | Gastro-oesophageal reflux disease (GERD) | Gastroenterology | 15/15 | 70/310 | https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd |
 | 628 | Polycystic ovary syndrome (PCOS) | Obstetrics & Gynecology | 15/15 | 109/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/polyendocrine-metabolic-ovarian-syndrome-pmos |
 | 629 | Endometriosis | Obstetrics & Gynecology | 15/15 | 109/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/endometriosis/endometriosis |
 | 630 | Ectopic pregnancy | Obstetrics & Gynecology | 15/15 | 76/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/ectopic-pregnancy |
@@ -101,6 +102,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 645 | Anaphylaxis | Emergency medicine | 15/15 | 91/310 | https://www.msdmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/anaphylaxis |
 | 1043 | Ventricular tachycardia | Cardiology | 15/15 | 79/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-tachycardia-vt |
 | 1044 | Ventricular fibrillation | Cardiology | 15/15 | 83/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-fibrillation-vf |
+| 1047 | Sick sinus syndrome | Cardiology | 15/15 | 75/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/sick-sinus-syndrome |
 | 1116 | Hypoglycaemia | Endocrinology | 15/15 | 88/310 | https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia |
 | 1305 | Snakebite envenomation | Emergency medicine | 15/15 | 85/310 | https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf |
 | 1309 | Septic shock | Emergency medicine | 15/15 | 89/310 | https://www.msdmanuals.com/professional/critical-care-medicine/sepsis-and-septic-shock/sepsis-and-septic-shock |
@@ -282,7 +284,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 615 | Bronchiectasis | Pulmonology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/pulmonary-disorders/bronchiectasis-and-atelectasis/bronchiectasis |
 | 616 | Obstructive sleep apnoea | Pulmonology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/pulmonary-disorders/sleep-apnea/obstructive-sleep-apnea-osa |
 | 617 | Peptic ulcer disease | Gastroenterology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease |
-| 618 | Gastro-oesophageal reflux disease (GERD) | Gastroenterology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd |
 | 619 | Acute pancreatitis | Gastroenterology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis |
 | 620 | Ulcerative colitis | Gastroenterology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gastrointestinal-disorders/inflammatory-bowel-disease-ibd/ulcerative-colitis |
 | 621 | Crohn disease | Gastroenterology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/gastrointestinal-disorders/inflammatory-bowel-disease-ibd/crohn-disease |
@@ -373,7 +374,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 1042 | Wolff Parkinson White syndrome | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/wolff-parkinson-white-wpw-syndrome |
 | 1045 | Long QT syndrome | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/long-qt-interval-syndromes |
 | 1046 | Brugada syndrome | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/brugada-syndrome |
-| 1047 | Sick sinus syndrome | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/sick-sinus-syndrome |
 | 1048 | Complete heart block | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block |
 | 1049 | Hypertensive emergency | Cardiology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/hypertension/hypertensive-emergencies |
 | 1050 | Acute respiratory distress syndrome | Pulmonology | 0/15 | 0/310 | https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/acute-hypoxemic-respiratory-failure-ahrf%2C-ards |

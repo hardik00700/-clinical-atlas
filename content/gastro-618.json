@@ -1,0 +1,494 @@
+{
+  "id": 618,
+  "title": "Gastro-oesophageal reflux disease (GERD)",
+  "related": [
+    617,
+    1065,
+    1066,
+    1067,
+    1069,
+    1070
+  ],
+  "refs": {
+    "gerdMSD": [
+      "MSD Manual Professional: gastro-oesophageal reflux disease; reviewed February 2026",
+      "https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd"
+    ],
+    "gerdACG": [
+      "ACG clinical guideline for GERD, 2022",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+    ],
+    "gerdIndia": [
+      "API-ISG consensus on GERD in India, 2020",
+      "https://pubmed.ncbi.nlm.nih.gov/32978931/"
+    ],
+    "gerdISG": [
+      "Indian Society of Gastroenterology consensus, 2019",
+      "https://pubmed.ncbi.nlm.nih.gov/31802441/"
+    ],
+    "gerdOme": [
+      "DailyMed omeprazole delayed-release capsule prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61eab342-61fd-471f-8f70-95f9cbca0097"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and phenotypes",
+      "text": "GERD occurs when gastric contents reflux into the oesophagus and cause troublesome symptoms or complications. Distinguish erosive reflux disease (mucosal injury visible at endoscopy), non-erosive reflux disease (normal endoscopy with objective abnormal reflux), reflux hypersensitivity and functional heartburn. Symptoms alone do not establish the last three phenotypes. Distinguish physiological postprandial reflux from disease.",
+      "sources": [
+        "gerdMSD",
+        "gerdACG"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Risk factors and Indian context",
+      "text": "Obesity, hiatus hernia, impaired clearance, pregnancy and certain medicines can predispose to reflux. The API-ISG consensus estimated prevalence in India around 10%, based on earlier studies rather than a current national survey; ascertainment and regional variation limit extrapolation. Dietary triggers differ individually. Smoking cessation and weight management are appropriate where indicated; avoid assuming a single Indian dietary pattern causes GERD.",
+      "sources": [
+        "gerdIndia",
+        "gerdISG",
+        "gerdACG"
+      ],
+      "fields": [
+        "1.Indian epidemiology",
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Antireflux barrier and transient sphincter relaxation",
+      "text": "The lower oesophageal sphincter and crural diaphragm jointly form the antireflux barrier. Transient lower sphincter relaxations, separation of the diaphragm and sphincter in a hiatus hernia, and elevated abdominal pressure facilitate reflux. Peristalsis and salivary bicarbonate clear and neutralise acid. Gastric distension after meals increases opportunity for reflux.",
+      "sources": [
+        "gerdMSD",
+        "gerdACG"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "2.Pathogenesis",
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Why symptoms and tissue injury may diverge",
+      "text": "Acid and pepsin can injure mucosa; repeated exposure can lead to erosions, bleeding, fibrosis or intestinal metaplasia. Some patients sense even weakly acidic or physiological events because of hypersensitivity. Conversely, severe mucosal damage may occur with little heartburn. Acid suppression reduces acid injury but does not necessarily eliminate physical reflux or regurgitation.",
+      "sources": [
+        "gerdMSD",
+        "gerdACG"
+      ],
+      "fields": [
+        "2.Mechanism of symptoms",
+        "2.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Typical symptoms and extraoesophageal presentations",
+      "text": "Retrosternal burning and sour or bitter regurgitation, particularly after meals or lying down, support typical GERD. Chest pain can mimic ischaemia. Chronic cough, throat clearing, dysphonia, asthma and globus are nonspecific; investigate other causes and avoid attributing them automatically to reflux. Dysphagia, odynophagia, bleeding, anaemia, unintentional weight loss and persistent vomiting require investigation.",
+      "sources": [
+        "gerdACG",
+        "gerdMSD"
+      ],
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Focused history and examination",
+      "text": "Ask about timing relative to meals, posture and exertion; swallowing solids versus liquids; gastrointestinal bleeding, weight change and vomiting; previous endoscopy, medications including NSAIDs and bisphosphonates, and correct PPI timing. Examine vital signs, pallor, hydration, nutritional status, abdominal tenderness and cardiopulmonary findings. Uncomplicated GERD generally has no specific exam sign; abnormal findings direct the differential.",
+      "sources": [
+        "gerdACG",
+        "gerdMSD"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Vital signs",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Typical symptoms without alarm features",
+      "text": "For adults with characteristic heartburn/regurgitation and no alarm symptoms, ACG recommends an empirical once-daily PPI trial for eight weeks before a meal. A symptomatic response is useful but not proof of GERD. Endoscopy is the first investigation for dysphagia and other alarm symptoms and for selected patients with Barrett risk factors; chest pain requires appropriate cardiac assessment first.",
+      "sources": [
+        "gerdACG",
+        "gerdIndia"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Initial investigation",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Endoscopy and mucosal sampling",
+      "text": "Endoscopy detects erosive oesophagitis, strictures, Barrett mucosa and malignancy; Los Angeles (LA) grading describes mucosal breaks from A through D, with C/D representing severe erosive disease. Normal endoscopy does not exclude GERD. When diagnostic endoscopy for unexplained persistent symptoms is feasible, ACG suggests withholding PPI for 2–4 weeks; biopsy as indicated, particularly for suspected eosinophilic oesophagitis.",
+      "sources": [
+        "gerdACG",
+        "gerdMSD"
+      ],
+      "fields": [
+        "5.Histopathology",
+        "5.Diagnostic approach",
+        "5.Initial investigation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Reflux monitoring off versus on therapy",
+      "text": "If GERD is not yet objectively established and endoscopy is nondiagnostic, ambulatory reflux monitoring is performed off acid suppression. For established GERD with persistent symptoms despite optimised twice-daily PPI, impedance-pH monitoring on therapy can distinguish residual acid, weakly acidic reflux and symptom association. Oesophageal manometry evaluates motility disorders and is used before invasive antireflux treatment; it is not a stand-alone GERD test.",
+      "sources": [
+        "gerdACG"
+      ],
+      "fields": [
+        "5.Functional testing",
+        "5.Diagnostic approach",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "differential",
+      "heading": "Differentiate cardiac, structural and functional disorders",
+      "text": "Do not use relief with antacid to exclude acute coronary syndrome. Progressive solid-food dysphagia suggests mechanical obstruction; dysphagia to both solids and liquids suggests a motility disorder such as achalasia. Food impaction with atopy suggests eosinophilic oesophagitis. Peptic ulcer, drug-induced oesophagitis, rumination, functional dyspepsia and functional heartburn are alternatives. Objective reflux testing helps resolve refractory or atypical cases.",
+      "sources": [
+        "gerdACG",
+        "gerdMSD"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "investigations",
+      "heading": "Stratify severity for treatment and surveillance",
+      "text": "Classify by symptom burden, erosive disease, complications and objective reflux evidence. LA C/D disease has a high recurrence risk without maintenance therapy; Barrett oesophagus and peptic stricture alter follow-up. Poor response to therapy does not establish severe reflux. Select Barrett screening using risk factors, not universal endoscopy for all heartburn.",
+      "sources": [
+        "gerdACG"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Nonpharmacological care and initial strategy",
+      "text": "For overweight patients, weight loss can reduce reflux; avoid meals within 2–3 hours of bedtime and raise the head of the bed for nocturnal symptoms. Identify and avoid reproducible food triggers rather than impose blanket prohibitions; stop tobacco use. Combine indicated measures with acid suppression for troublesome typical symptoms; reassess improvement, adherence and alarm features.",
+      "sources": [
+        "gerdACG",
+        "gerdIndia"
+      ],
+      "fields": [
+        "8.Conservative management",
+        "8.First-line treatment",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Step-down versus sustained acid suppression",
+      "text": "If uncomplicated GERD resolves and there is no erosive oesophagitis or Barrett oesophagus, attempt withdrawal or on-demand PPI where appropriate. Patients needing maintenance use the lowest effective dose. Severe LA C/D oesophagitis generally requires indefinite maintenance PPI or antireflux surgery. H2 blockers or antacids may help selected intermittent symptoms; PPIs are preferred for healing and maintaining erosive disease.",
+      "sources": [
+        "gerdACG",
+        "gerdMSD"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Treatment endpoints",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Persistent symptoms and intervention selection",
+      "text": "First check adherence and correct premeal timing, then reconsider diagnosis; selected patients may undergo twice-daily PPI or a single PPI switch. Persistent symptoms require the appropriate off/on treatment testing pathway rather than repeated indefinite escalation. Antireflux surgery or selected endoscopic treatments require objectively established reflux, evaluation of anatomy and motility and informed discussion of dysphagia, gas-bloat and recurrence risks.",
+      "sources": [
+        "gerdACG"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Omeprazole: adult delayed-release example",
+      "text": "Omeprazole inhibits active gastric parietal-cell H+/K+-ATPase. The cited US label specifies 20 mg orally once daily for symptomatic GERD up to four weeks and erosive oesophagitis for 4–8 weeks; guideline empirical trial duration is eight weeks, distinct from the labelled symptomatic course. ACG advises PPIs 30–60 minutes before a meal, or before breakfast and evening meal for twice-daily therapy. Confirm local formulation, licensed duration and prescription.",
+      "sources": [
+        "gerdACG",
+        "gerdOme"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Duration of treatment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Other acid-suppressing and adjunct classes",
+      "text": "H2 receptor antagonists decrease histamine-mediated acid secretion; regular use may develop tolerance. Antacids neutralise existing acid and alginates form a physical barrier, providing temporary symptom relief rather than healing severe oesophagitis. Prokinetics are not routine GERD therapy without objective gastroparesis. Baclofen is not recommended without objective evidence of GERD; sedation limits its use. Select products based on indication, renal function and local label.",
+      "sources": [
+        "gerdACG",
+        "gerdMSD"
+      ],
+      "fields": [
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Alternative drugs"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "contraindications",
+      "heading": "Avoid inappropriate escalation and drug-specific harm",
+      "text": "Do not use a PPI in known severe hypersensitivity to the compound or substituted benzimidazoles. The omeprazole label contraindicates coadministration with rilpivirine-containing products and advises against concomitant clopidogrel because of reduced active metabolite formation. A PPI response cannot safely substitute for investigation of alarm symptoms or cardiac chest pain.",
+      "sources": [
+        "gerdOme",
+        "gerdACG"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Withholding criteria",
+        "9.Drug interactions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "interactions",
+      "heading": "Safety and targeted monitoring during long-term therapy",
+      "text": "Consider diarrhoea including C. difficile, acute tubulointerstitial nephritis, hypomagnesaemia and vitamin B12 deficiency in compatible contexts. Observational associations do not establish causality for all claimed long-term harms. Review interacting medicines (including clopidogrel, high-dose methotrexate and acid-dependent absorption). Do not order routine bone, B12 or renal monitoring solely for PPI use in persons without additional risk factors; investigate clinical indications.",
+      "sources": [
+        "gerdOme",
+        "gerdACG"
+      ],
+      "fields": [
+        "9.Adverse effects",
+        "9.Drug interactions",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "dose_adjustments",
+      "heading": "Pregnancy, paediatric, renal and hepatic contexts",
+      "text": "Pregnancy-related reflux often improves with meal timing and postural measures; obstetric review is appropriate for persistent symptoms or pharmacotherapy selection. Paediatric symptoms and dosing depend on age, weight and diagnostic context; do not extrapolate adult doses. For omeprazole maintenance of healed erosive disease the cited label uses 10 mg daily for hepatic impairment and Asian patients; this indication-specific instruction is not a universal adult GERD dose. Verify local label and clinical response.",
+      "sources": [
+        "gerdOme",
+        "gerdACG"
+      ],
+      "fields": [
+        "10.Pregnancy",
+        "10.Pediatric patients",
+        "10.Hepatic impairment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Emergency recognition and referral",
+      "text": "Acute chest pressure with breathlessness, sweating, syncope or haemodynamic instability needs urgent cardiac evaluation, not a trial of GERD treatment. Haematemesis, melaena, severe dysphagia or food impaction, inability to swallow saliva, or acute severe chest pain after vomiting require urgent evaluation for bleeding, obstruction or rupture. Stabilise airway and circulation as indicated; activate local emergency pathways and arrange specialist assessment.",
+      "sources": [
+        "gerdACG",
+        "gerdMSD"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Immediate interventions",
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "complications",
+      "heading": "Oesophagitis, peptic stricture and Barrett oesophagus",
+      "text": "Chronic reflux injury may cause ulceration, haemorrhage or fibrotic narrowing, presenting with progressive dysphagia. Barrett oesophagus is metaplastic columnar mucosa carrying increased adenocarcinoma risk; manage with histology- and segment-dependent specialist surveillance. Endoscopic dilation of appropriate benign peptic strictures is paired with reflux control, after exclusion of malignancy. Severe erosive disease warrants healing assessment as clinically indicated.",
+      "sources": [
+        "gerdMSD",
+        "gerdACG"
+      ],
+      "fields": [
+        "12.Chronic complications",
+        "12.Early recognition",
+        "12.Management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "prognosis",
+      "heading": "Natural history and expected response",
+      "text": "Most patients with typical acid-mediated symptoms improve with correctly used PPI therapy, but regurgitation and extraoesophageal symptoms may be less responsive. Recurrence is frequent after stopping therapy in severe erosive disease. Reflux hypersensitivity and functional heartburn require phenotype-directed care rather than escalating acid suppression. Evaluate the burden of symptoms, quality of life and complications separately.",
+      "sources": [
+        "gerdACG",
+        "gerdMSD"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "8.Treatment endpoints"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "follow_up",
+      "heading": "Reassessment and prevention",
+      "text": "Review after the initial eight-week trial or earlier if worsening. Confirm symptom response, correct timing, continued indication and adverse effects; attempt step-down only in eligible uncomplicated disease. Advise early review for progressive dysphagia, unexplained weight loss, bleeding or new chest pain. Follow specialist advice for Barrett, strictures and severe oesophagitis.",
+      "sources": [
+        "gerdACG",
+        "gerdIndia"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Secondary prevention",
+        "14.Return precautions",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "investigations",
+      "heading": "Original MCQ: alarm symptom",
+      "text": "A 54-year-old with recurrent heartburn now develops progressive solid-food dysphagia and weight loss. Most appropriate next investigation after clinical assessment? A: long empiric PPI course only; B: upper gastrointestinal endoscopy; C: serology for H. pylori alone; D: barium swallow as sole GERD test. Answer B. Alarm features require evaluation for stricture, malignancy and other structural disease.",
+      "sources": [
+        "gerdACG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: unproven refractory reflux",
+      "text": "A patient with ongoing burning despite correctly used treatment has normal endoscopy and no prior objective reflux diagnosis. Which next strategy distinguishes reflux from functional symptoms? A: indefinite untested PPI escalation; B: ambulatory reflux monitoring off therapy; C: immediate fundoplication; D: diagnose LPR from laryngoscopy alone. Answer B; the on-treatment impedance pathway is for objectively established GERD with symptoms despite optimised therapy.",
+      "sources": [
+        "gerdACG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.High-yield facts",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Evidence and locally applicable practice",
+      "text": "API-ISG and ISG consensus documents contextualise Indian management but predate the 2022 ACG guideline. ACG provides practical diagnostic and PPI pathways; the updated MSD review supports clinical background. The US omeprazole label is formulation- and jurisdiction-specific; use current Indian product information and clinician judgement for prescribing. No independent clinician sign-off; do not interpret this educational chapter as a bedside order set.",
+      "sources": [
+        "gerdIndia",
+        "gerdISG",
+        "gerdACG",
+        "gerdMSD",
+        "gerdOme"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Integrated links and exam integration",
+      "text": "Relate LES physiology and proton pump inhibition to pharmacology; compare peptic ulcer symptoms and H. pylori management, achalasia and oesophageal dysmotility, eosinophilic oesophagitis, Barrett oesophagus, carcinoma and oesophageal rupture. Distinguish acute coronary pathology from reflux-related chest discomfort before assigning a gastrointestinal diagnosis.",
+      "sources": [
+        "gerdACG",
+        "gerdMSD"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Complications",
+        "16.Pharmacology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

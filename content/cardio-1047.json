@@ -1,0 +1,550 @@
+{
+  "id": 1047,
+  "title": "Sick sinus syndrome (sinus node dysfunction)",
+  "related": [
+    96,
+    1048,
+    95,
+    218,
+    100,
+    1310
+  ],
+  "refs": {
+    "sndMSD": [
+      "MSD Manual Professional: sick sinus syndrome; reviewed November 2026",
+      "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/sick-sinus-syndrome"
+    ],
+    "sndIndia": [
+      "ICMR/DHR symptomatic bradyarrhythmias workflow, January 2025",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170714_cardiologyall.pdf#page=9"
+    ],
+    "sndACC": [
+      "ACC/AHA/HRS bradycardia and conduction disorders guideline, 2018",
+      "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2018.10.044"
+    ],
+    "sndESC": [
+      "ESC pacing and cardiac resynchronisation guideline, 2021",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13179788/"
+    ],
+    "sndAHA": [
+      "AHA adult bradycardia with a pulse algorithm, 2025",
+      "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Bradycardia-250514.pdf#page=1"
+    ],
+    "sndAtropine": [
+      "DailyMed atropine sulfate injection prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ad8916e7-206e-409e-2582-30d072845dd4"
+    ],
+    "sndDopamine": [
+      "DailyMed dopamine hydrochloride injection prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e499952-46c7-4172-8c70-186312e240a3"
+    ],
+    "sndEpi": [
+      "DailyMed epinephrine IV solution prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60efd409-3555-4182-a68d-1cd7bc0d1bfc"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and phenotype spectrum",
+      "text": "Sinus node dysfunction (SND), also called sick sinus syndrome, describes inappropriate sinus impulse generation or transmission. Phenotypes include persistent or intermittent sinus bradycardia, sinoatrial exit block, sinus arrest, failure of rate acceleration with exertion (chronotropic incompetence) and alternating atrial tachyarrhythmias with bradycardia. A low rate or pause alone does not diagnose symptomatic SND.",
+      "sources": [
+        "sndMSD",
+        "sndACC",
+        "sndESC"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Intrinsic and reversible causes",
+      "text": "Age-related fibrosis of the sinus node and surrounding atrium is common. Other causes include ischaemia, atrial surgery and structural or infiltrative disease; reversible contributors include beta-blockers, non-dihydropyridine calcium-channel blockers, digoxin, antiarrhythmics, hypothyroidism, hypoxia, hyperkalaemia and sleep apnoea. The ICMR workflow emphasises assessment of drugs and reversible disorders. No reliable current all-India SND prevalence was identified from these sources.",
+      "sources": [
+        "sndMSD",
+        "sndIndia",
+        "sndACC"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Sinus pacemaker automaticity and exit conduction",
+      "text": "The sinoatrial node at the right atrial-superior vena cava region normally initiates depolarisation. Pacemaker cells spontaneously depolarise in phase 4 through interacting membrane currents including funny current and calcium cycling, with sympathetic tone accelerating and vagal tone slowing firing. Intrinsic fibrosis can reduce automaticity and impair conduction from node to atrial myocardium; surface ECG records atrial depolarisation rather than sinus-node firing directly.",
+      "sources": [
+        "sndMSD",
+        "sndACC"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "2.Pathogenesis",
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Tachy-brady syndrome and chronotropic incompetence",
+      "text": "Atrial disease predisposes to AF and other atrial tachyarrhythmias. Following termination of tachycardia, prolonged sinus recovery may produce a pause, dizziness or syncope. In chronotropic incompetence the heart rate fails to rise appropriately for metabolic demand. Inadequate rate limits cardiac output when stroke volume cannot compensate; atrial arrhythmias further impair filling and may carry thromboembolic risk.",
+      "sources": [
+        "sndMSD",
+        "sndESC"
+      ],
+      "fields": [
+        "2.Mechanism of symptoms",
+        "2.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Symptoms and unstable features",
+      "text": "Common symptoms include intermittent fatigue, exercise intolerance, dizziness, presyncope and syncope; patients with the tachy-brady syndrome may report palpitations followed by transient loss of consciousness. Some remain asymptomatic. Hypotension, altered consciousness, ischaemic chest discomfort, shock or acute heart failure with a slow pulse mandate urgent evaluation. Consider trauma after syncope.",
+      "sources": [
+        "sndESC",
+        "sndAHA",
+        "sndIndia"
+      ],
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "History, examination and initial assessment",
+      "text": "Clarify exertional versus resting symptoms, timing of palpitations and syncope, injury, medication changes, cardiac surgery, ischaemia and sleep-apnoea symptoms. Record pulse rate and regularity, blood pressure, oxygen saturation, perfusion, respiratory status and signs of heart failure. Obtain ECG during symptoms when possible; review previous tracings and drug list. A normal examination between episodes does not exclude SND.",
+      "sources": [
+        "sndACC",
+        "sndIndia"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Vital signs",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "12-lead ECG recognition",
+      "text": "Sinus bradycardia shows sinus P waves with slow regular atrial rate and usually 1:1 AV conduction. Sinus arrest produces a pause without an expected P wave, generally not an exact multiple of the basic P-P interval. In second-degree type II sinoatrial exit block an absent P-QRS-T complex creates a pause that may be a multiple of the underlying sinus cycle. Type I SA exit block can show grouped beating with progressive P-P shortening before a pause. Distinguish artefact and blocked atrial ectopy.",
+      "sources": [
+        "sndMSD",
+        "sndACC"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.Diagnostic criteria",
+        "5.Diagnostic approach",
+        "5.ECG findings"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Correlate symptoms with rhythm",
+      "text": "Record symptoms and simultaneous rhythm using telemetry or ambulatory ECG. Choose Holter for frequent events, longer patch/event monitoring for less frequent events, and implantable loop recording in selected infrequent unexplained syncope. A diary and symptom-triggered recording help correlation. A documented pause without corresponding symptoms does not by itself establish the need for a pacemaker.",
+      "sources": [
+        "sndACC",
+        "sndESC",
+        "sndIndia"
+      ],
+      "fields": [
+        "5.Functional testing",
+        "5.Diagnostic approach",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Assess reversible causes and structural disease",
+      "text": "Order targeted electrolytes, renal function, thyroid tests and other tests according to history and acuity; evaluate possible toxicity, acute ischaemia or hypoxia. Echocardiography assesses structural disease and ventricular function. Exercise ECG helps assess exertional symptoms and rate response. Screen for sleep-disordered breathing if nocturnal bradycardia is found; electrophysiological studies are not routine first-line solely to assess SND.",
+      "sources": [
+        "sndACC",
+        "sndESC",
+        "sndIndia"
+      ],
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Laboratory interpretation",
+        "5.Functional testing"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "differential",
+      "heading": "Sinus pauses versus AV block and mimics",
+      "text": "AV block generally shows atrial P waves continuing through dropped QRS complexes; complete AV block shows atrioventricular dissociation. In sinus pauses, atrial impulses themselves are absent, unless obscured by ectopy or artefact. Exclude physiological athletic or sleep bradycardia, blocked premature atrial contractions, vasovagal syncope, orthostatic hypotension, drug effects, seizures and metabolic disease. Isolated AF with a slow ventricular response suggests conduction or rate-control effects rather than visible sinus rhythm.",
+      "sources": [
+        "sndMSD",
+        "sndACC",
+        "sndIndia"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "investigations",
+      "heading": "Pacing thresholds: symptom correlation versus rate alone",
+      "text": "ACC/AHA/HRS does not specify a universal minimum sinus rate or pause duration mandating permanent pacing in SND; evidence that symptoms track bradycardia is central. The January 2025 ICMR workflow lists symptomatic patients with correlated pauses longer than 3 seconds or awake heart rate below 40/min as permanent pacing indications; use in its clinical context, not as a stand-alone numerical rule for asymptomatic patients. High-grade AV block has different indications.",
+      "sources": [
+        "sndACC",
+        "sndESC",
+        "sndIndia"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Stable patients and reversible precipitants",
+      "text": "Determine stability, symptoms and causal factors. Correct electrolyte derangements, hypoxia, thyroid disorder, sleep apnoea and suspected drug toxicity as indicated; review need for rate-slowing agents with prescriber. If asymptomatic and physiological, observation and education may suffice without permanent pacing. Persistent symptomatic SND despite addressing reversible factors warrants cardiology assessment for pacing.",
+      "sources": [
+        "sndACC",
+        "sndESC",
+        "sndIndia"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.First-line treatment",
+        "8.Conservative management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Permanent pacing and device selection",
+      "text": "Permanent pacing alleviates symptoms in appropriately selected symptomatic SND. Atrial-based pacing is generally preferred to ventricular-only pacing in patients with intact AV conduction; dual-chamber systems are often considered because AV conduction disease may emerge. Tailor rate-responsive function for chronotropic incompetence and minimise unnecessary ventricular pacing when appropriate. Device choice depends on conduction, ventricular function, comorbidity, patient preferences and expected pacing burden.",
+      "sources": [
+        "sndACC",
+        "sndESC",
+        "sndIndia"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Treatment escalation",
+        "8.Treatment endpoints"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Tachy-brady management and AF risk",
+      "text": "A pacemaker may permit necessary rate- or rhythm-controlling treatment when bradycardia limits otherwise indicated therapy. Electrophysiology consultation may consider AF ablation in selected tachy-brady cases; pacing readiness depends on symptoms and underlying SND. Assess anticoagulation independently using current AF guidance, thromboembolic risk and bleeding factors; pacing alone does not prevent atrial thrombosis or eliminate need for anticoagulation.",
+      "sources": [
+        "sndESC",
+        "sndACC"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "8.Management algorithm",
+        "17.Related diseases"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Atropine: adult symptomatic bradycardia with compromise",
+      "text": "Atropine antagonises muscarinic effects and may increase sinus rate and AV conduction. AHA 2025 adult bradycardia with a pulse: 1 mg IV, repeat every 3–5 minutes as needed, maximum total 3 mg. Use in haemodynamically compromised bradycardia under continuous assessment; while awaiting response prepare escalation when severe compromise persists. This is an emergency algorithm dose, not chronic SND therapy or a cardiac arrest dose.",
+      "sources": [
+        "sndAHA",
+        "sndAtropine"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Dopamine and epinephrine infusions",
+      "text": "For persistent compromised bradycardia after ineffective atropine, AHA 2025 permits transcutaneous pacing and/or dopamine IV infusion 5–20 micrograms/kg/min or epinephrine IV infusion 2–10 micrograms/min, titrated to response. Use calibrated infusion devices, continuous ECG and haemodynamic monitoring with critical-care expertise. Avoid concentration and unit errors; the epinephrine infusion is not the cardiac arrest bolus regimen. Arrange expert consultation and consider transvenous pacing.",
+      "sources": [
+        "sndAHA",
+        "sndDopamine",
+        "sndEpi"
+      ],
+      "fields": [
+        "9.Alternative drugs",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "contraindications",
+      "heading": "When pacing is not indicated",
+      "text": "Permanent pacing should not be performed solely for asymptomatic physiological bradycardia, transient sleep-related pauses without another indication, or symptoms shown to occur independently of bradycardia and chronotropic incompetence. Correct reversible causes first unless temporary emergency support is needed. Atropine may be ineffective in advanced infranodal block; avoid delaying pacing or specialist intervention in unstable patients.",
+      "sources": [
+        "sndACC",
+        "sndESC",
+        "sndAHA"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Withholding criteria",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "interactions",
+      "heading": "Medication review and infusion safety",
+      "text": "Beta-blockers, verapamil/diltiazem, digoxin and some antiarrhythmics can worsen bradycardia, especially in combination or with renal dysfunction. Assess potential toxicity rather than stopping essential treatment indiscriminately. Catecholamine infusions risk tachyarrhythmias, myocardial ischaemia and extravasation injury; monitor rhythm, haemodynamics and IV site. Atropine may cause antimuscarinic effects and tachycardia. Drug choices and antidotes for toxic bradycardia require the relevant protocol.",
+      "sources": [
+        "sndACC",
+        "sndIndia",
+        "sndAtropine",
+        "sndDopamine",
+        "sndEpi"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Adverse effects",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "dose_adjustments",
+      "heading": "Older adults and specialised populations",
+      "text": "Older patients may have multifactorial fatigue, syncope, frailty, altered drug clearance and goals of care that affect pacing decisions. Review renal function and digoxin or other renally cleared treatment when toxicity is suspected. The AHA algorithm cited here is adult-specific; paediatric bradycardia and pregnancy-related symptomatic arrhythmia require suitable specialist protocols. Infusion titration is based on perfusion and clinical response, not a fixed chronic geriatric dose.",
+      "sources": [
+        "sndACC",
+        "sndESC",
+        "sndIndia",
+        "sndAHA"
+      ],
+      "fields": [
+        "10.Elderly patients",
+        "10.Renal impairment",
+        "10.Pediatric patients",
+        "10.Pregnancy"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Emergency algorithm for symptomatic bradycardia with a pulse",
+      "text": "Confirm pulse, assess airway, breathing, oxygenation and perfusion; provide oxygen for hypoxaemia, monitor ECG/BP, obtain IV access and 12-lead ECG if feasible without delaying care. Look for hypotension, acute altered mental status, shock, ischaemic discomfort or acute heart failure. Treat reversible causes. If compromise persists, use the adult bradycardia algorithm with atropine, prompt pacing and/or vasoactive infusion as needed; seek expert help. If pulseless, switch immediately to the cardiac arrest algorithm.",
+      "sources": [
+        "sndAHA",
+        "sndIndia"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Immediate interventions",
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Temporary pacing and handover",
+      "text": "Transcutaneous pacing can bridge unstable refractory bradycardia; confirm both electrical and mechanical capture, assess pain and use carefully monitored analgesia/sedation when haemodynamics allow. Arrange urgent transvenous temporary pacing or definitive device evaluation with cardiology according to response and cause. Document rhythm strips, symptom correlation, reversible factors, drug doses, perfusion and pacing capture. Stable asymptomatic patients do not require the acute intervention pathway.",
+      "sources": [
+        "sndAHA",
+        "sndESC",
+        "sndIndia"
+      ],
+      "fields": [
+        "11.Ward management",
+        "11.Monitoring frequency",
+        "11.ICU admission criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "complications",
+      "heading": "Consequences and device-related complications",
+      "text": "Symptomatic SND can lead to falls, injury, recurrent syncope, exercise intolerance or haemodynamic deterioration; coexisting AF contributes to embolic risk. Pacemaker implantation carries risks including pocket haematoma, infection, pneumothorax, lead dislodgement or perforation and later lead or battery issues. New fever, pocket inflammation, syncope, dyspnoea or device alert after implantation warrants prompt assessment.",
+      "sources": [
+        "sndESC",
+        "sndACC"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications",
+        "12.Early recognition",
+        "12.Management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "prognosis",
+      "heading": "Expected outcomes",
+      "text": "SND is often progressive because of underlying atrial disease. In symptomatic disease, appropriate pacing improves symptom burden and quality of life; a survival benefit is not established for asymptomatic SND. Prognosis also reflects associated structural heart disease, AF, stroke risk and comorbidity. Persistent symptoms despite adequate pacing require evaluation for other causes.",
+      "sources": [
+        "sndESC",
+        "sndACC"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "8.Treatment endpoints"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "follow_up",
+      "heading": "Longitudinal care and device checks",
+      "text": "Reassess symptoms, drug requirements, rhythm burden and management of sleep apnoea or other reversible conditions. Following implantation, follow the electrophysiology programme for wound review, device interrogation, sensing/capture, battery status, pacing burden and remote monitoring if available. Provide device identity information, driving and activity advice according to local regulations and instructions to seek care after syncope, infection signs or worsening dyspnoea.",
+      "sources": [
+        "sndESC",
+        "sndACC"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Secondary prevention",
+        "14.Return precautions",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "investigations",
+      "heading": "Original MCQ: tachy-brady correlation",
+      "text": "A 73-year-old has AF episodes followed by several seconds of absent atrial activation and presyncope, documented on ambulatory ECG. What syndrome is likely? A: isolated first-degree AV block; B: tachy-brady sinus node dysfunction; C: ventricular pre-excitation; D: physiological sleep bradycardia. Answer B. Evaluate reversible causes and symptomatic pacing indications; assess AF-associated stroke risk separately.",
+      "sources": [
+        "sndESC",
+        "sndACC"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.High-yield facts"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: an asymptomatic nocturnal pause",
+      "text": "An asymptomatic patient has transient sinus pauses only while asleep and snores heavily. What is most appropriate? A: automatic permanent pacing based on pause duration alone; B: evaluate sleep apnoea and other indications; C: routine atropine at bedtime; D: ignore all reversible factors. Answer B. Sleep-related bradycardia alone is not a pacing indication; assess relevant sleep disorder and symptom-rhythm correlation.",
+      "sources": [
+        "sndACC",
+        "sndESC"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Common examination traps",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "India and international evidence comparison",
+      "text": "The ICMR January 2025 workflow gives practical referral, reversible-cause and pacing criteria for Indian settings. The 2018 ACC/AHA/HRS and 2021 ESC pacing guidelines emphasise documented symptomatic SND rather than an isolated rate threshold. The 2025 AHA acute algorithm guides adults with a pulse and compromise; drug labels support drug-specific precautions. This source-reviewed educational monograph does not constitute independent medical approval.",
+      "sources": [
+        "sndIndia",
+        "sndACC",
+        "sndESC",
+        "sndAHA"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Integrated cardiology links",
+      "text": "Compare the bradyarrhythmias chapter and complete heart block, AF, electrolyte disturbance and hypothyroid-related slow pulse. Link pacemaker indications to symptom-rhythm correlation and distinguish acute ACLS dosing from chronic device or medication planning. Cross-check cardiac arrest, conduction system anatomy, ECG pattern recognition and antiarrhythmic pharmacology.",
+      "sources": [
+        "sndMSD",
+        "sndACC",
+        "sndAHA"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Complications",
+        "16.Pharmacology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

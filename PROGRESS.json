@@ -50,6 +50,7 @@
     193,
     214,
     215,
+    618,
     628,
     629,
     630,
@@ -66,27 +67,28 @@
     6,
     1043,
     1044,
+    1047,
     1116,
     1305,
     1309
   ],
   "summary": {
-    "allReadingSections": 42,
+    "allReadingSections": 44,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 4455,
+    "linkedItems": 4600,
     "topics": 565,
-    "expanded": 81,
-    "short": 484,
+    "expanded": 83,
+    "short": 482,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1330,
+    "referenceSyntaxChecks": 1343,
     "errors": 0,
     "warnings": 344,
-    "missingSections": 4490
+    "missingSections": 4478
   },
   "errors": [],
   "warnings": [
@@ -28197,86 +28199,365 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Pathogenesis": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "2.Mechanism of symptoms": [
+            3
+          ],
+          "2.Mechanism of complications": [
+            3
+          ],
+          "3.Classical presentation": [
+            4
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "3.Red flags": [
+            4
+          ],
+          "4.History of presenting illness": [
+            5
+          ],
+          "4.Drug history": [
+            5
+          ],
+          "4.Vital signs": [
+            5
+          ],
+          "4.Systemic examination": [
+            5
+          ],
+          "5.Diagnostic approach": [
+            6,
+            7,
+            8
+          ],
+          "5.Initial investigation": [
+            6,
+            7
+          ],
+          "5.Diagnostic criteria": [
+            6
+          ],
+          "5.Histopathology": [
+            7
+          ],
+          "5.Functional testing": [
+            8
+          ],
+          "6.Diagnostic pitfalls": [
+            8
+          ],
+          "6.Common differential diagnoses": [
+            9
+          ],
+          "6.Dangerous differential diagnoses": [
+            9
+          ],
+          "6.Clinical differentiation": [
+            9
+          ],
+          "7.Risk stratification": [
+            10
+          ],
+          "7.Management implications": [
+            10
+          ],
+          "8.Conservative management": [
+            11
+          ],
+          "8.First-line treatment": [
+            11
+          ],
+          "14.Patient education": [
+            11,
+            22
+          ],
+          "8.Management algorithm": [
+            12,
+            13
+          ],
+          "8.Treatment endpoints": [
+            12,
+            21
+          ],
+          "8.Treatment escalation": [
+            12,
+            13
+          ],
+          "9.Generic name": [
+            14
+          ],
+          "9.Mechanism of action": [
+            14,
+            15
+          ],
+          "9.Adult dosage": [
+            14
+          ],
+          "9.Route of administration": [
+            14
+          ],
+          "9.Duration of treatment": [
+            14
+          ],
+          "9.Drug class": [
+            15
+          ],
+          "9.Alternative drugs": [
+            15
+          ],
+          "9.Contraindications": [
+            16
+          ],
+          "9.Withholding criteria": [
+            16
+          ],
+          "9.Drug interactions": [
+            16,
+            17
+          ],
+          "9.Adverse effects": [
+            17
+          ],
+          "9.Monitoring parameters": [
+            17
+          ],
+          "10.Pregnancy": [
+            18
+          ],
+          "10.Pediatric patients": [
+            18
+          ],
+          "10.Hepatic impairment": [
+            18
+          ],
+          "11.Emergency recognition": [
+            19
+          ],
+          "11.Immediate interventions": [
+            19
+          ],
+          "11.Deterioration criteria": [
+            19
+          ],
+          "12.Chronic complications": [
+            20
+          ],
+          "12.Early recognition": [
+            20
+          ],
+          "12.Management": [
+            20
+          ],
+          "14.Prognosis": [
+            21
+          ],
+          "14.Follow-up schedule": [
+            22
+          ],
+          "14.Secondary prevention": [
+            22
+          ],
+          "14.Return precautions": [
+            22
+          ],
+          "15.Practice MCQs": [
+            23,
+            24
+          ],
+          "15.Clinical case scenarios": [
+            23
+          ],
+          "15.Common examination traps": [
+            23,
+            24
+          ],
+          "15.High-yield facts": [
+            24
+          ],
+          "18.Indian guidelines": [
+            25
+          ],
+          "18.International guidelines": [
+            25
+          ],
+          "18.Guideline comparison": [
+            25
+          ],
+          "18.Clinical limitations": [
+            25
+          ],
+          "17.Related diseases": [
+            26
+          ],
+          "17.Complications": [
+            26
+          ],
+          "16.Pharmacology": [
+            26
+          ]
+        },
+        "unmapped": 240
       },
       "id": 618,
       "name": "Gastro-oesophageal reflux disease (GERD)",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and phenotypes",
+            "Risk factors and Indian context"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Typical symptoms and extraoesophageal presentations",
+            "Focused history and examination",
+            "Emergency recognition and referral",
+            "Natural history and expected response"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why symptoms and tissue injury may diverge",
+            "Antireflux barrier and transient sphincter relaxation"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Reassessment and prevention",
+            "Typical symptoms without alarm features",
+            "Endoscopy and mucosal sampling",
+            "Reflux monitoring off versus on therapy",
+            "Stratify severity for treatment and surveillance",
+            "Original MCQ: alarm symptom"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Differentiate cardiac, structural and functional disorders"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Reflux monitoring off versus on therapy",
+            "Stratify severity for treatment and surveillance",
+            "Safety and targeted monitoring during long-term therapy",
+            "Nonpharmacological care and initial strategy",
+            "Step-down versus sustained acid suppression",
+            "Persistent symptoms and intervention selection",
+            "Emergency recognition and referral",
+            "Original MCQ: unproven refractory reflux"
+          ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
+            "Omeprazole: adult delayed-release example",
+            "Other acid-suppressing and adjunct classes",
             "Omeprazole · symptomatic reflux"
           ]
         },
         "contraindications": {
           "status": "candidate",
           "candidates": [
+            "Avoid inappropriate escalation and drug-specific harm",
             "Omeprazole · symptomatic reflux"
           ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Pregnancy, paediatric, renal and hepatic contexts"
+          ]
         },
         "interactions": {
           "status": "candidate",
           "candidates": [
+            "Safety and targeted monitoring during long-term therapy",
             "Omeprazole · symptomatic reflux"
           ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Oesophagitis, peptic stricture and Barrett oesophagus"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Natural history and expected response"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Reflux monitoring off versus on therapy",
+            "Stratify severity for treatment and surveillance",
+            "Safety and targeted monitoring during long-term therapy",
+            "Reassessment and prevention"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Evidence and locally applicable practice",
+            "Integrated links and exam integration",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "dose_adjustments",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
@@ -41214,86 +41495,380 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0
+          ],
+          "1.Etiology": [
+            1
+          ],
+          "1.Risk factors": [
+            1
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "2.Normal physiology": [
+            2
+          ],
+          "2.Pathogenesis": [
+            2
+          ],
+          "2.Pathophysiology": [
+            2
+          ],
+          "2.Mechanism of symptoms": [
+            3
+          ],
+          "2.Mechanism of complications": [
+            3
+          ],
+          "3.Classical presentation": [
+            4
+          ],
+          "3.Atypical presentation": [
+            4
+          ],
+          "3.Red flags": [
+            4
+          ],
+          "4.History of presenting illness": [
+            5
+          ],
+          "4.Drug history": [
+            5
+          ],
+          "4.Vital signs": [
+            5
+          ],
+          "4.Systemic examination": [
+            5
+          ],
+          "5.Initial investigation": [
+            6
+          ],
+          "5.Diagnostic criteria": [
+            6
+          ],
+          "5.Diagnostic approach": [
+            6,
+            7
+          ],
+          "5.ECG findings": [
+            6
+          ],
+          "5.Functional testing": [
+            7,
+            8
+          ],
+          "6.Diagnostic pitfalls": [
+            7,
+            10
+          ],
+          "5.Laboratory investigations": [
+            8
+          ],
+          "5.Laboratory interpretation": [
+            8
+          ],
+          "6.Common differential diagnoses": [
+            9
+          ],
+          "6.Dangerous differential diagnoses": [
+            9
+          ],
+          "6.Clinical differentiation": [
+            9
+          ],
+          "7.Risk stratification": [
+            10
+          ],
+          "7.Management implications": [
+            10
+          ],
+          "8.Management algorithm": [
+            11,
+            12,
+            13
+          ],
+          "8.First-line treatment": [
+            11
+          ],
+          "8.Conservative management": [
+            11
+          ],
+          "8.Treatment escalation": [
+            12,
+            13,
+            16
+          ],
+          "8.Treatment endpoints": [
+            12,
+            22
+          ],
+          "17.Related diseases": [
+            13,
+            27
+          ],
+          "9.Generic name": [
+            14
+          ],
+          "9.Mechanism of action": [
+            14
+          ],
+          "9.Adult dosage": [
+            14,
+            15
+          ],
+          "9.Route of administration": [
+            14,
+            15
+          ],
+          "9.Monitoring parameters": [
+            14,
+            15,
+            17
+          ],
+          "9.Alternative drugs": [
+            15
+          ],
+          "9.Contraindications": [
+            16
+          ],
+          "9.Withholding criteria": [
+            16
+          ],
+          "9.Drug interactions": [
+            17
+          ],
+          "9.Adverse effects": [
+            17
+          ],
+          "10.Elderly patients": [
+            18
+          ],
+          "10.Renal impairment": [
+            18
+          ],
+          "10.Pediatric patients": [
+            18
+          ],
+          "10.Pregnancy": [
+            18
+          ],
+          "11.Emergency recognition": [
+            19
+          ],
+          "11.Immediate interventions": [
+            19
+          ],
+          "11.Deterioration criteria": [
+            19
+          ],
+          "11.Ward management": [
+            20
+          ],
+          "11.Monitoring frequency": [
+            20
+          ],
+          "11.ICU admission criteria": [
+            20
+          ],
+          "12.Acute complications": [
+            21
+          ],
+          "12.Treatment-related complications": [
+            21
+          ],
+          "12.Early recognition": [
+            21
+          ],
+          "12.Management": [
+            21
+          ],
+          "14.Prognosis": [
+            22
+          ],
+          "14.Follow-up schedule": [
+            23
+          ],
+          "14.Secondary prevention": [
+            23
+          ],
+          "14.Return precautions": [
+            23
+          ],
+          "14.Patient education": [
+            23
+          ],
+          "15.Practice MCQs": [
+            24,
+            25
+          ],
+          "15.Clinical case scenarios": [
+            24,
+            25
+          ],
+          "15.High-yield facts": [
+            24
+          ],
+          "15.Common examination traps": [
+            25
+          ],
+          "18.Indian guidelines": [
+            26
+          ],
+          "18.International guidelines": [
+            26
+          ],
+          "18.Guideline comparison": [
+            26
+          ],
+          "18.Clinical limitations": [
+            26
+          ],
+          "17.Complications": [
+            27
+          ],
+          "16.Pharmacology": [
+            27
+          ]
+        },
+        "unmapped": 235
       },
       "id": 1047,
       "name": "Sick sinus syndrome",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and phenotype spectrum",
+            "Intrinsic and reversible causes"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "History, examination and initial assessment",
+            "12-lead ECG recognition",
+            "Symptoms and unstable features"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Sinus pacemaker automaticity and exit conduction",
+            "Tachy-brady syndrome and chronotropic incompetence"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "History, examination and initial assessment",
+            "12-lead ECG recognition",
+            "Correlate symptoms with rhythm",
+            "Assess reversible causes and structural disease",
+            "Pacing thresholds: symptom correlation versus rate alone",
+            "Original MCQ: tachy-brady correlation"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Sinus pauses versus AV block and mimics"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Pacing thresholds: symptom correlation versus rate alone",
+            "Permanent pacing and device selection",
+            "Tachy-brady management and AF risk",
+            "When pacing is not indicated",
+            "Temporary pacing and handover",
+            "Stable patients and reversible precipitants",
+            "Emergency algorithm for symptomatic bradycardia with a pulse",
+            "Original MCQ: an asymptomatic nocturnal pause"
+          ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
+            "Atropine: adult symptomatic bradycardia with compromise",
+            "Dopamine and epinephrine infusions",
             "Atropine · symptomatic bradycardia"
           ]
         },
         "contraindications": {
           "status": "candidate",
           "candidates": [
+            "When pacing is not indicated",
             "Atropine · symptomatic bradycardia"
           ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Older adults and specialised populations"
+          ]
         },
         "interactions": {
           "status": "candidate",
           "candidates": [
+            "Medication review and infusion safety",
             "Atropine · symptomatic bradycardia"
           ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Consequences and device-related complications"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Expected outcomes"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Longitudinal care and device checks"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "India and international evidence comparison",
+            "Integrated cardiology links",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "dose_adjustments",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
