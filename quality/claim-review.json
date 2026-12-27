@@ -191,6 +191,123 @@
       "checkedOn": "2026-12-27",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 1044,
+      "heading": "Defibrillation energy and safe delivery",
+      "scope": "2025 adult arrest algorithm, defibrillation energy box",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-250527.pdf?sc_lang=en#page=1",
+          "locator": "2025 adult arrest algorithm, defibrillation energy box",
+          "access": "primary guideline text or visual algorithm retrieved via web search"
+        }
+      ],
+      "finding": "Initial biphasic manufacturer recommendation, maximum available if unknown, and monophasic energy checked against algorithm.",
+      "rowDigest": "5f3bd3af5f069c4fa0823a50b5347c652477cd471995127844e0c964b9bc24a8",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1044,
+      "heading": "AHA 2025 shockable sequence",
+      "scope": "2025 adult arrest algorithm, shockable pathway",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-250527.pdf?sc_lang=en#page=1",
+          "locator": "2025 adult arrest algorithm, shockable pathway",
+          "access": "primary guideline text or visual algorithm retrieved via web search"
+        }
+      ],
+      "finding": "CPR cycles, first epinephrine after second shock, antiarrhythmic after third checked against pathway.",
+      "rowDigest": "f194187259e76943f3fe56d1ccbd7fb24e9ff267280021bcc5133ca0ded8520d",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1044,
+      "heading": "Amiodarone or lidocaine for recurrent/persistent VF or pVT",
+      "scope": "2025 adult arrest algorithm, drug therapies box",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-250527.pdf?sc_lang=en#page=1",
+          "locator": "2025 adult arrest algorithm, drug therapies box",
+          "access": "primary guideline text or visual algorithm retrieved via web search"
+        }
+      ],
+      "finding": "Adult cardiac arrest doses and alternatives checked against current algorithm.",
+      "rowDigest": "76b02e22a9b44b4bb093d8466116773eec55438e55cdd04205d5a09d8459838f",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 215,
+      "heading": "Potassium before insulin: safety decision",
+      "scope": "2024 adult hyperglycemic crises consensus, potassium subsection",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/",
+          "locator": "2024 adult hyperglycemic crises consensus, potassium subsection",
+          "access": "primary guideline text or visual algorithm retrieved via web search"
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article-pdf/doi/10.2337/dci24-0032/773312/dci240032.pdf#page=6",
+          "locator": "2024 adult hyperglycemic crises consensus, potassium subsection",
+          "access": "primary guideline text or visual algorithm retrieved via web search"
+        }
+      ],
+      "finding": "Threshold to delay insulin and potassium replacement/monitoring decision checked against consensus.",
+      "rowDigest": "569d18bbafe3563a867b3f98bf165fa574bcc15d61e16541ea926771a1dbf327",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 215,
+      "heading": "Resolution and transition to subcutaneous insulin",
+      "scope": "2024 consensus resolution and transition; 2026 ADA hospital standards",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/",
+          "locator": "2024 consensus resolution and transition; 2026 ADA hospital standards",
+          "access": "primary guideline text or visual algorithm retrieved via web search"
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of",
+          "locator": "2024 consensus resolution and transition; 2026 ADA hospital standards",
+          "access": "primary guideline text or visual algorithm retrieved via web search"
+        }
+      ],
+      "finding": "Ketone and acid-base resolution criteria and IV-to-SC overlap checked; not glucose alone.",
+      "rowDigest": "56c0b7acb99a895fa61f2fce594899149fcbaf8e92c5a0573c456bdea962d28a",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 215,
+      "heading": "Indian workflow and updated consensus reconciliation",
+      "scope": "ICMR July 2022 workflow versus 2024 consensus potassium and transition subsections",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_diabetic_ketoacidosis.pdf",
+          "locator": "ICMR July 2022 workflow versus 2024 consensus potassium and transition subsections",
+          "access": "primary guideline text or visual algorithm retrieved via web search"
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/",
+          "locator": "ICMR July 2022 workflow versus 2024 consensus potassium and transition subsections",
+          "access": "primary guideline text or visual algorithm retrieved via web search"
+        }
+      ],
+      "finding": "Older local thresholds differ from newer consensus. Both are explicitly attributed rather than merged.",
+      "rowDigest": "21c685befd37291dc2731070c356e8851eb232ee24031fc42295722809e13a30",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }

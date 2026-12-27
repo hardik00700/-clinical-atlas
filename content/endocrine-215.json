@@ -1,0 +1,542 @@
+{
+  "id": 215,
+  "title": "Diabetic ketoacidosis • monitored adult care",
+  "related": [
+    1115,
+    1116,
+    213,
+    214,
+    1311,
+    114,
+    1310
+  ],
+  "refs": {
+    "dkICMR": [
+      "ICMR/DHR • DKA standard treatment workflow, July 2022",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_diabetic_ketoacidosis.pdf"
+    ],
+    "dk2024": [
+      "ADA/EASD/JBDS/AACE/DTS • adult hyperglycemic crises consensus, 2024",
+      "https://diabetesjournals.org/care/article/47/8/1257/156808/"
+    ],
+    "dkPDF": [
+      "Diabetes Care 2024 consensus • detailed figures and treatment text",
+      "https://diabetesjournals.org/care/article-pdf/doi/10.2337/dci24-0032/773312/dci240032.pdf#page=6"
+    ],
+    "dk2026": [
+      "ADA • Diabetes Care in the Hospital Standards of Care, 2026",
+      "https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of"
+    ],
+    "dkIns": [
+      "DailyMed • HUMULIN R US label, supervised IV use",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b519bd83-038c-4ec5-a231-a51ec5cc291f"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and clinical boundary",
+      "text": "Diabetic ketoacidosis is an acute metabolic emergency characterised by diabetes-related insulin insufficiency, excess ketogenesis and metabolic acidosis. It may occur in type 1 or type 2 diabetes and can be the initial recognition of diabetes. The glucose concentration can be below the traditional hyperglycaemic range. This chapter is a supervised adult inpatient reference; children and pregnancy require dedicated pathways.",
+      "sources": [
+        "dk2024",
+        "dk2026",
+        "dkICMR"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Precipitants and recurrence risk",
+      "text": "Identify insulin omission, inadequate access to medication, newly diagnosed diabetes, pump interruption, infection, myocardial ischaemia and other acute stress. Reduced oral intake, pregnancy and SGLT2 inhibitor exposure can contribute to ketoacidosis with less marked hyperglycaemia. Recurrent crises warrant a nonjudgmental review of education, financial barriers and psychosocial factors. The ICMR workflow prioritises early recognition and treatment of precipitants; an India-wide incidence estimate is not supplied here.",
+      "sources": [
+        "dk2024",
+        "dkICMR"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Insulin deficiency, hormones and ketone production",
+      "text": "Low effective insulin with increased counterregulatory signalling releases free fatty acids from adipose tissue and promotes hepatic ketogenesis. Beta-hydroxybutyrate and acetoacetate accumulate; buffering their acid load consumes bicarbonate. Concurrent hepatic glucose output and reduced utilisation contribute to hyperglycaemia. Acetone may be exhaled; it is not the major acid responsible for this crisis.",
+      "sources": [
+        "dk2024",
+        "dkPDF"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Molecular mechanisms",
+        "2.Pathophysiology",
+        "2.Biochemistry"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Water, potassium and acid-base physiology",
+      "text": "Glycosuria drives osmotic diuresis, with water and electrolyte loss, reduced perfusion and possible acute kidney injury. Insulin deficiency and acid–base changes may elevate extracellular potassium despite depleted total stores; fluids and insulin then lower the measured concentration. Deep rapid breathing is respiratory compensation for metabolic acidosis. It must not be mistaken for primary respiratory disease without assessment.",
+      "sources": [
+        "dk2024",
+        "dkICMR"
+      ],
+      "fields": [
+        "2.Mechanism of symptoms",
+        "2.Mechanism of complications",
+        "2.Normal physiology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Common symptoms and dangerous features",
+      "text": "Polyuria, thirst, weight loss, fatigue, vomiting, abdominal pain and deep breathing suggest DKA. Dehydration may manifest as dry mucosa, tachycardia, orthostatic or sustained hypotension and reduced urine output. Drowsiness or coma, shock and serious precipitating disease need urgent higher-acuity care. Fever may be absent despite infection. Consider an alternative or concurrent abdominal emergency when pain persists after metabolic improvement.",
+      "sources": [
+        "dkICMR",
+        "dk2024"
+      ],
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "History and examination in the first assessment",
+      "text": "Ask about diabetes type, last basal and meal insulin, pump function, recent glucose/ketone readings, SGLT2 medicines, vomiting, fasting, pregnancy possibility and symptoms of infection or ischaemia. Assess airway, breathing, mental status, BP, pulse, oxygenation, perfusion, hydration and urine output. Obtain ECG and laboratory samples while arranging monitored care; evaluate precipitating causes in parallel.",
+      "sources": [
+        "dk2024",
+        "dkICMR"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Vital signs",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Confirm three diagnostic components",
+      "text": "The 2024 adult consensus and ADA 2026 require diabetes history or glucose ≥200 mg/dL (11.1 mmol/L), plus significant ketosis (blood beta-hydroxybutyrate ≥3.0 mmol/L or urine ketones at least 2+ when blood testing is not available), plus metabolic acidosis (venous pH <7.3 or bicarbonate <18 mmol/L). Each component is required. In established diabetes, a glucose below 200 does not exclude DKA. Interpret the criteria and alternate ketosis syndromes in context.",
+      "sources": [
+        "dkPDF",
+        "dk2026"
+      ],
+      "fields": [
+        "5.Diagnostic criteria",
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Initial laboratory assessment and ECG",
+      "text": "Measure glucose, venous blood gas, electrolytes including potassium, blood ketones, urea/creatinine and blood count; obtain ECG for potassium-related changes or ischaemia. Check osmolality when HHS or overlap is possible. Assess infection, ischaemia or another precipitant with clinically directed cultures, imaging or biomarkers. A stress white-cell rise alone is not proof of infection. In shock, poor peripheral perfusion can compromise capillary glucose reliability.",
+      "sources": [
+        "dk2024",
+        "dkICMR"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.Laboratory investigations",
+        "5.ECG findings",
+        "5.Laboratory interpretation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Ketone testing and anion gap pitfalls",
+      "text": "Direct blood beta-hydroxybutyrate measures the major ketone in DKA. Nitroprusside urine strips principally reflect acetoacetate; they may underestimate early disease and appear worse during recovery as beta-hydroxybutyrate is converted. Calculate anion gap as Na − (Cl + HCO3), interpreting albumin and mixed disorders. Hyperchloraemic acidosis from saline treatment can persist after ketones clear, so the 2024 consensus advises against using anion gap as the principal resolution criterion.",
+      "sources": [
+        "dk2024",
+        "dkPDF"
+      ],
+      "fields": [
+        "5.Point-of-care testing",
+        "5.False-negative results",
+        "5.Laboratory interpretation",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "Differentiate DKA, HHS and other acidoses",
+      "text": "HHS involves marked hyperglycaemia and hyperosmolality with little ketosis or acidosis; mixed presentations occur. Starvation or alcohol-related ketosis, lactic acidosis, renal failure and toxic ingestion can cause acid–base derangements. Interpret diabetes history, beta-hydroxybutyrate, glucose, osmolality and precipitant together. Consider euglycaemic DKA when diabetes/SGLT2 exposure and compatible acidosis are present even with modest glucose.",
+      "sources": [
+        "dk2024",
+        "dk2026"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Laboratory differentiation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Adult severity and care setting",
+      "text": "Consensus classification uses ketonemia, acid–base status and alertness: mild examples include pH above 7.25 but below 7.30 or bicarbonate 15–18; moderate pH 7.0–7.25 or bicarbonate 10 to below 15; severe pH below 7.0 or bicarbonate below 10, often beta-hydroxybutyrate above 6 mmol/L or severe altered consciousness. Variables need not all align. Higher acuity is driven by instability, organ disease, mixed HHS and available monitoring; severe cases generally require ICU.",
+      "sources": [
+        "dkPDF",
+        "dkICMR"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Grading systems",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "First priorities: circulation, fluids and trigger",
+      "text": "Begin hospital DKA pathway with ABC assessment, monitoring, IV access, fluids and serial labs. Correct hypovolaemia while assessing cardiac/renal constraints. For adults without fluid-sensitive comorbidity, the 2024 consensus uses isotonic saline or balanced crystalloid at 500–1,000 mL/hour during the first 2–4 hours; then tailor to perfusion, sodium, output and deficit. Older adults, heart failure and dialysis may need smaller boluses, e.g. 250 mL, and frequent reassessment. Treat the precipitant alongside metabolic recovery.",
+      "sources": [
+        "dkPDF",
+        "dk2026"
+      ],
+      "fields": [
+        "8.Initial stabilization",
+        "8.Emergency management",
+        "11.Fluid management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Potassium before insulin: safety decision",
+      "text": "Assess serum potassium, renal function, urine output and ECG before starting insulin. The adult consensus delays insulin if potassium is below 3.5 mmol/L and starts monitored replacement until the level exceeds 3.5. Once potassium falls below 5.0 mmol/L, replacement is generally required if renal clearance permits, aiming for 4–5 mmol/L. Prescribe concentration and rate through the hospital electrolyte protocol with pump/line checks; concentrated potassium is never an IV push. Recheck two hours after starting insulin and thereafter at least every four hours, more often when unstable.",
+      "sources": [
+        "dkPDF",
+        "dkICMR"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "11.Electrolyte correction",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Insulin with dextrose and treatment endpoint",
+      "text": "When perfusion and potassium have been assessed and insulin is safe, use the monitored protocol to suppress ketogenesis. Glucose usually normalises earlier than ketonaemia; once it drops below 250 mg/dL, add dextrose and adjust insulin rather than stopping it solely for glucose normalisation. With euglycaemic DKA, dextrose may be needed from the beginning. Continue until biochemical resolution and safe subcutaneous transition.",
+      "sources": [
+        "dkPDF",
+        "dk2026"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "8.Treatment endpoints",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Regular insulin: supervised adult IV pathway",
+      "text": "Administer approved short-acting insulin through an infusion pump. The 2024 adult consensus uses an initial fixed infusion of 0.1 units/kg/hour in standard DKA; a loading bolus is considered where access is delayed, not an automatic extra dose. At glucose below 250 mg/dL, the usual rate becomes 0.05 units/kg/hour with 5–10% dextrose, continued until ketosis and acidosis resolve. Select formulation and concentration explicitly; insulin units, pump rate and patient weight require independent checks.",
+      "sources": [
+        "dkPDF",
+        "dkIns"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Infusion rate"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Insulin formulation and safety",
+      "text": "Avoid starting insulin while potassium is critically low under the chosen protocol; monitor for hypoglycaemia and further potassium decline. Do not substitute a basal insulin product in the IV infusion. The reviewed US HUMULIN R label specifies supervised IV use at 0.1–1 unit/mL in 0.9% sodium chloride; actual institution/product preparation governs, with precise pump and line checks. Hypersensitivity and hypoglycaemia considerations in the label require review, as does altered clearance with organ dysfunction.",
+      "sources": [
+        "dkIns",
+        "dkPDF"
+      ],
+      "fields": [
+        "9.IV preparation",
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "When an alternative insulin route may be used",
+      "text": "Selected adults with uncomplicated mild or moderate DKA can be treated with subcutaneous rapid-acting analogue protocols under frequent hospital monitoring. This route is unsuitable for severe or complicated DKA or HHS; treatment choice depends on staffing, perfusion, evidence and protocol. Detailed agent-specific subcutaneous dosing needs separate verification. Never use outpatient self-dosing instructions as a substitute for emergency treatment.",
+      "sources": [
+        "dkPDF",
+        "dk2026"
+      ],
+      "fields": [
+        "9.Alternative drugs",
+        "8.Conservative management",
+        "9.Route of administration"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Bicarbonate, phosphate and precipitating medicines",
+      "text": "Do not routinely give bicarbonate or phosphate. Under the 2024 consensus, severe acidosis with pH below 7.0 may justify bicarbonate after expert review; the ICMR 2022 box uses differing indications, so verify the chosen protocol rather than merging them. Phosphate may be required for selected severe depletion with compromised muscle function. Review SGLT2 exposure and discontinue it on admission with DKA. Medicines affecting glycaemia or electrolytes and renal function require reconciliation.",
+      "sources": [
+        "dkPDF",
+        "dkICMR",
+        "dk2026"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Withholding criteria",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Special populations",
+      "text": "Pregnancy may produce DKA at lower glucose and threatens both mother and fetus; arrange immediate multidisciplinary assessment. Children have distinct fluid, insulin and cerebral-injury protocols; do not extrapolate adult rates. Renal failure changes potassium clearance and volume tolerance, while heart failure and frailty increase overload risk. Adjust treatment through specialist monitoring; insulin requirements vary with renal function, nutrition and illness. Do not restart SGLT2 therapy automatically after an episode.",
+      "sources": [
+        "dkPDF",
+        "dk2024",
+        "dkIns"
+      ],
+      "fields": [
+        "10.Pregnancy",
+        "10.Pediatric patients",
+        "10.Elderly patients",
+        "10.Renal impairment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Hospital reassessment schedule",
+      "text": "Follow perfusion, mental state, ECG, hydration and strict intake/output. The adult consensus uses bedside glucose every 1–2 hours and serial venous pH, electrolytes, creatinine and beta-hydroxybutyrate approximately every four hours; potassium requires earlier repeat at two hours after starting insulin. Obtain more frequent testing if unstable or severe depletion. Low glucose with persistent ketoacidosis needs dextrose and insulin adjustment rather than unmonitored cessation. Escalate altered consciousness, shock or treatment failure.",
+      "sources": [
+        "dkPDF",
+        "dkICMR"
+      ],
+      "fields": [
+        "11.Monitoring frequency",
+        "11.Deterioration criteria",
+        "11.Ward management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Resolution and transition to subcutaneous insulin",
+      "text": "The 2024 adult consensus uses beta-hydroxybutyrate below 0.6 mmol/L together with pH ≥7.3 or bicarbonate ≥18 mmol/L; ideally glucose below 200 mg/dL. Confirm clinical recovery and treat precipitants. Plan a basal-containing subcutaneous regimen, taking usual doses, nutrition and hypoglycaemia risk into account. Give basal coverage with at least 1–2 hours of IV overlap before stopping the infusion per the protocol. Do not stop IV insulin based only on glucose or urine ketones.",
+      "sources": [
+        "dkPDF",
+        "dk2026"
+      ],
+      "fields": [
+        "11.Discharge criteria",
+        "8.Treatment de-escalation",
+        "8.Treatment endpoints"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Recognise metabolic treatment complications",
+      "text": "Hypoglycaemia reflects glucose falling before ketoacidosis clears or excess insulin; manage with glucose support and protocol-adjusted insulin. Hypokalaemia reflects intracellular shifts and ongoing/depleted stores, and may cause arrhythmia or respiratory weakness. Fluid overload and hyperchloraemic acidosis may complicate replacement; ongoing oliguria or worsening renal function needs reassessment. New neurologic decline warrants urgent investigation including rare cerebral oedema, particularly in young patients. Treat concurrent sepsis, ischaemia or thrombosis as appropriate.",
+      "sources": [
+        "dk2024",
+        "dkPDF",
+        "dkICMR"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications",
+        "12.Early recognition",
+        "12.Management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Prognosis and discharge planning",
+      "text": "Risk depends on severity, delays in treatment, precipitating illness, organ dysfunction and access to subsequent diabetes care. Before discharge ensure metabolic recovery, reliable supplies, education and an appropriate maintenance insulin plan. Arrange early follow-up and reassess the trigger, renal function, glycaemia and psychosocial barriers. Recurrence is preventable in many cases but cannot be predicted by a single glucose reading.",
+      "sources": [
+        "dk2024",
+        "dk2026"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Recurrence risk",
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Sick-day counselling and prevention",
+      "text": "Provide an individualized sick-day plan covering glucose and ketone testing, hydration, continuation of required basal insulin, contact with the treating team, and emergency warning symptoms. In people with insulin pumps, teach backup plans if delivery fails. Discuss medication affordability and supply interruptions. Educate patients on possible ketoacidosis despite modest glucose with SGLT2 medicines; clinicians should review drug-specific temporary withholding and restart advice.",
+      "sources": [
+        "dk2024",
+        "dk2026"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Patient education",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ: near-normal glucose",
+      "text": "A person with diabetes taking an SGLT2 inhibitor develops vomiting and deep breathing. Glucose 170 mg/dL, blood beta-hydroxybutyrate 4.2 mmol/L, venous pH 7.20. Which possibility is most important? A. DKA excluded; B. Euglycaemic DKA; C. Isolated hypoglycaemia; D. Pure compensated alkalosis. Answer B. History of diabetes, significant ketosis and acidosis fulfil the adult consensus diagnostic components even with glucose below 200.",
+      "sources": [
+        "dkPDF",
+        "dk2026"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "management",
+      "heading": "Original MCQ: potassium safety",
+      "text": "A monitored adult with confirmed DKA has potassium 3.1 mmol/L. Which principle applies under the 2024 consensus? A. Start fixed-rate insulin immediately regardless of potassium; B. Give undiluted potassium IV push; C. Correct potassium with monitoring before insulin; D. Stop fluids. Answer C. Insulin may drive potassium further into cells, risking dangerous arrhythmia. Follow the electrolyte/renal protocol and start insulin when safe.",
+      "sources": [
+        "dkPDF"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "investigations",
+      "heading": "Rapid recall: resolving ketosis",
+      "text": "Why may urine ketones remain positive or increase despite improvement? Conversion of beta-hydroxybutyrate into acetoacetate alters the nitroprusside signal. Use direct blood ketones and acid-base recovery. Remember that insulin treats ketogenesis while dextrose prevents hypoglycaemia and facilitates continuing the needed infusion. Check potassium before insulin and bridge basal therapy before stopping IV treatment.",
+      "sources": [
+        "dkPDF"
+      ],
+      "fields": [
+        "15.Rapid revision notes",
+        "15.High-yield facts"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Indian workflow and updated consensus reconciliation",
+      "text": "ICMR DHR July 2022 supports recognition, serial monitoring and treatment but uses a potassium threshold of 3.3 mEq/L before insulin, a shorter transition overlap and different resolution and bicarbonate guidance. The 2024 international consensus uses the more cautious 3.5 mmol/L threshold, direct blood ketones/acid-base endpoints and 1–2-hour overlap. ADA 2026 reinforces supervised fluid, insulin, electrolyte and transition care. Use an approved coherent institutional protocol; do not mix legacy dose instructions with newer thresholds. Independent clinician review remains pending.",
+      "sources": [
+        "dkICMR",
+        "dkPDF",
+        "dk2026"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Integrated knowledge and cross-links",
+      "text": "Compare DKA with HHS, hypoglycaemia, type 1 and type 2 diabetes, hypokalaemia and acute kidney injury. Biochemistry connects lipid oxidation and ketogenesis to metabolic acidosis; physiology connects water/sodium and intracellular potassium shifts to treatment complications. Pharmacology links short-acting insulin and SGLT2 inhibitors with monitoring. Emergency care connects dehydration, shock and rhythm risk.",
+      "sources": [
+        "dk2024",
+        "dkPDF",
+        "dk2026"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Complications",
+        "17.Associated medications",
+        "16.Biochemistry",
+        "16.Pharmacology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

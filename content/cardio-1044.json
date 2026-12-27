@@ -1,0 +1,544 @@
+{
+  "id": 1044,
+  "title": "Ventricular fibrillation: adult cardiac arrest and recovery",
+  "related": [
+    1043,
+    100,
+    96,
+    97,
+    1310,
+    1311,
+    1031
+  ],
+  "refs": {
+    "vfMSD": [
+      "MSD Professional • ventricular fibrillation, Nov 2026 review",
+      "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-fibrillation-vf"
+    ],
+    "vfAHA": [
+      "AHA 2025 adult cardiac arrest algorithm",
+      "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-250527.pdf?sc_lang=en#page=1"
+    ],
+    "vfBLS": [
+      "AHA 2025 adult basic life support",
+      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support-"
+    ],
+    "vfALS": [
+      "AHA 2025 adult advanced life support",
+      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/"
+    ],
+    "vfROSC": [
+      "AHA 2025 adult post-arrest care algorithm",
+      "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/PCAC-Algorithm-ACLS-PCAC-250527.pdf#page=1"
+    ],
+    "vfIndia": [
+      "MoHFW India • provider course manual for doctors, CCLS",
+      "https://mohfw.gov.in/sites/default/files/Provider%20course%20manual%20for%20Doctors.pdf#page=92"
+    ],
+    "vfAmio": [
+      "DailyMed • NEXTERONE amiodarone premixed IV label",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9108958-b8d7-4fba-87c3-9a32990de551"
+    ],
+    "vfLido": [
+      "DailyMed • lidocaine HCl injectable product label",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ad1ef0a8-88db-4648-c098-d009eaeb4e5b"
+    ],
+    "vfESC": [
+      "ESC 2022 ventricular arrhythmia and sudden cardiac death guideline, essential messages",
+      "https://dam-assets.escardio.org/download/3f3e4c36d04c11f0bb09b652c04c9087#page=4"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition and relationship to cardiac arrest",
+      "text": "Ventricular fibrillation (VF) is chaotic electrical activation of ventricular myocardium without coordinated ejection. The untreated rhythm produces cardiac arrest. It is classified with pulseless ventricular tachycardia (pVT) as a shockable arrest rhythm. An organised rhythm displayed on the monitor does not necessarily imply mechanical circulation. This chapter uses adult resuscitation pathways.",
+      "sources": [
+        "vfMSD",
+        "vfAHA"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Causes and clinical context",
+      "text": "Consider acute myocardial ischaemia, scar-related or other structural heart disease, inherited electrical disorders, electrolyte disturbance, drug toxicity and hypoxia. A patient may have no documented previous cardiac illness. When assessment after resuscitation finds no identified cause despite thorough testing, idiopathic VF is a diagnosis of exclusion. Indian CCLS training supports rapid recognition, resuscitation and post-arrest care; national VF-specific incidence is not asserted here.",
+      "sources": [
+        "vfMSD",
+        "vfALS",
+        "vfIndia"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Why fibrillation abolishes circulation",
+      "text": "Initiated wavefronts propagate irregularly through vulnerable ventricular tissue, sustaining re-entrant electrical activity. Without synchronous activation, effective stroke volume collapses. Coronary and cerebral perfusion decline dramatically and ongoing ischaemia makes successful recovery progressively harder. Chest compressions generate limited temporary forward flow while definitive rhythm treatment is delivered.",
+      "sources": [
+        "vfMSD",
+        "vfBLS"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "What a defibrillation shock achieves",
+      "text": "A defibrillation shock terminates disorganised ventricular activation so an organised pacemaking/conduction system may resume. It does not guarantee a perfusing rhythm after the shock. Current delivery depends on pad contact, pad position, waveform and thoracic impedance, in addition to selected energy. Immediate resumption of compressions supports perfusion while the rhythm and circulation recover.",
+      "sources": [
+        "vfALS",
+        "vfAHA"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "2.Mechanism of treatment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Recognition of sudden arrest",
+      "text": "Sudden collapse, lack of responsiveness, absent normal breathing or only agonal gasps, and no definite pulse in a trained clinician's brief assessment suggest cardiac arrest. Gasps are ineffective ventilation. Convulsive movements can accompany abrupt cerebral hypoperfusion. Begin resuscitation promptly while the rhythm is identified. Do not wait for a formal 12-lead ECG.",
+      "sources": [
+        "vfBLS",
+        "vfMSD"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Rapid clinical assessment and handover",
+      "text": "Confirm scene safety, assess responsiveness, activate local emergency response and obtain an AED or defibrillator. Trained providers check breathing and central pulse together for no longer than 10 seconds. If no definite pulse and breathing is absent or abnormal, begin CPR. Gather history of symptoms, drugs, collapse time, potential poisoning and prior illness without delaying lifesaving care.",
+      "sources": [
+        "vfBLS",
+        "vfIndia"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Vital signs",
+        "4.Drug history",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "ECG rhythm recognition",
+      "text": "VF has disorganised undulating ventricular electrical activity with irregular timing and shape; consistent P waves and QRS complexes are not identifiable. Coarse and fine appearances reflect amplitude differences. Fine VF may resemble asystole. In an arrest verify signal connections and assess another lead if uncertain, limiting interruptions. Do not deliver a shock to confirmed asystole.",
+      "sources": [
+        "vfMSD",
+        "vfALS",
+        "vfAHA"
+      ],
+      "fields": [
+        "5.ECG findings",
+        "5.Diagnostic approach",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "differential",
+      "heading": "VF, pVT, asystole and PEA",
+      "text": "The shockable pathway includes VF and VT with no pulse; organised electrical activity without perfusion is PEA when it does not represent pVT. Asystole has no discernible ventricular electrical activity. Artefact from movement or compressions may mimic a shockable rhythm: check the patient and tracing during planned rhythm checks. VT with a definite pulse follows the tachyarrhythmia pathway instead of the arrest algorithm.",
+      "sources": [
+        "vfAHA",
+        "vfALS"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Dangerous differential diagnoses"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Investigate the cause in parallel",
+      "text": "Assess possible reversible causes from clinical circumstances, blood gas, electrolytes and other targeted investigations where feasible without interfering with CPR or shocks. After return of spontaneous circulation (ROSC), obtain a 12-lead ECG, review medications and labs, and consider echocardiography, imaging and coronary assessment as indicated. Unexplained survivors may need specialist evaluation for structural, electrical or inherited disease.",
+      "sources": [
+        "vfAHA",
+        "vfROSC",
+        "vfMSD"
+      ],
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Imaging",
+        "5.Initial investigation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Risk and resuscitation markers",
+      "text": "Witnessed collapse, early bystander CPR, initial shockable rhythm, rapid defibrillation and reversible cause inform prognosis. During resuscitation monitor cycle timing, compression quality, rhythm and waveform capnography if available. Low or falling end-tidal carbon dioxide prompts reassessment of CPR and underlying causes. One monitor value alone is insufficient to predict outcome or decide termination.",
+      "sources": [
+        "vfALS",
+        "vfAHA",
+        "vfROSC"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "High-quality adult CPR",
+      "text": "Use a firm support surface if feasible, compress at 100–120/min at least 5 cm for an average adult while avoiding depths beyond 6 cm, allow full chest recoil and minimise pauses. Change compressor about every two minutes or earlier if fatigued. Without an advanced airway use 30 compressions to two ventilations; with an advanced airway use continuous compressions and one breath each six seconds. Avoid excess ventilation.",
+      "sources": [
+        "vfAHA",
+        "vfBLS"
+      ],
+      "fields": [
+        "8.Initial stabilization",
+        "8.Emergency management",
+        "11.Resuscitation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Defibrillation energy and safe delivery",
+      "text": "Use an AED's prompts or manual defibrillator by a trained team. For AHA adult arrest, use the manufacturer's biphasic energy recommendation (usually initial 120–200 J); use maximum available if unknown, with equivalent or higher subsequent shocks according to device/protocol. Monophasic energy is 360 J. Defibrillation is unsynchronised in VF or pVT. Confirm everyone is clear and immediately restart CPR after the shock.",
+      "sources": [
+        "vfAHA",
+        "vfALS"
+      ],
+      "fields": [
+        "8.Definitive management",
+        "8.Interventional management",
+        "13.Procedural principles"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "AHA 2025 shockable sequence",
+      "text": "Deliver the first indicated shock as soon as feasible. Follow it with two minutes of CPR and obtain vascular access. If rhythm remains shockable, shock again, resume CPR and introduce adrenaline. After a third indicated shock, CPR continues with amiodarone or lidocaine and reversible-cause assessment. Repeat rhythm-directed cycles: use the nonshockable branch if rhythm changes. Do not pause compressions to administer medication or wait for it before defibrillation.",
+      "sources": [
+        "vfAHA",
+        "vfALS"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.First-line treatment",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "management",
+      "heading": "Persisting shockable arrest",
+      "text": "Recheck pad contact and placement, shock device and energy selection, perfusion from compressions and underlying causes. The AHA 2025 ALS guideline considers benefit of switching shock vectors or double sequential external defibrillation after three or more shocks unestablished. These are not routine bedside innovations. Obtain senior resuscitation support; selected patients may qualify for specialist extracorporeal pathways in capable centres.",
+      "sources": [
+        "vfALS"
+      ],
+      "fields": [
+        "8.Refractory disease",
+        "8.Treatment failure"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Adrenaline during pulseless adult arrest",
+      "text": "Adrenaline provides adrenergic vasoconstriction that can support perfusion generated by CPR. AHA 2025 uses 1 mg IV/IO at intervals of 3–5 minutes. In shockable arrest prioritise defibrillation, with the first dose during CPR after the second shock in the algorithm; nonshockable arrest uses earlier administration when feasible. Confirm arrest indication, route and preparation. This regimen must never be substituted for IM treatment of anaphylaxis or an infusion for a patient with a pulse.",
+      "sources": [
+        "vfAHA",
+        "vfALS"
+      ],
+      "fields": [
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Frequency"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Amiodarone or lidocaine for recurrent/persistent VF or pVT",
+      "text": "For adult VF/pVT refractory to defibrillation, AHA 2025 allows one of these antiarrhythmics. Amiodarone IV/IO: initial 300 mg bolus, subsequent 150 mg. Lidocaine IV/IO alternative: first 1–1.5 mg/kg, second 0.5–0.75 mg/kg. Neither replaces CPR and shock. Amiodarone has multiple channel effects including potassium-channel blockade; lidocaine blocks voltage-gated sodium channels. Arrest dosing must not be applied to a stable perfusing tachycardia.",
+      "sources": [
+        "vfAHA",
+        "vfALS",
+        "vfAmio",
+        "vfLido"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Adult dosage",
+        "9.Alternative drugs"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "contraindications",
+      "heading": "Antiarrhythmic preparation and toxicity",
+      "text": "Verify drug, strength and formulation independently: the amiodarone premixed product label specifies infusion-related instructions and cautions; do not assume any premixed bag can be used as an arrest bolus. IV amiodarone may cause hypotension, bradycardia and conduction block, particularly after ROSC. Lidocaine accumulation can cause neurologic and cardiac toxicity; severe organ disease or low flow affects exposure. Use the locally approved arrest-compatible product and specialist protocol.",
+      "sources": [
+        "vfAmio",
+        "vfLido",
+        "vfAHA"
+      ],
+      "fields": [
+        "9.IV preparation",
+        "9.Adverse effects",
+        "9.Contraindications",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "interactions",
+      "heading": "Cause-directed drugs and monitoring",
+      "text": "Routine calcium, bicarbonate or magnesium are discouraged during adult arrest by AHA 2025. These agents may have targeted roles in specific causes, such as particular electrolyte or toxicological disorders; use the appropriate separate algorithm. Reconcile QT-prolonging and rate-slowing drugs and subsequent infusions after ROSC, monitor rhythm and avoid cumulative medication errors. Product-specific interactions and dose adjustments need full label review.",
+      "sources": [
+        "vfALS",
+        "vfAmio",
+        "vfLido"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Monitoring parameters",
+        "9.Withholding criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "dose_adjustments",
+      "heading": "Population-specific care",
+      "text": "This is an adult pathway. Children and neonates require different dosing, energy and compression algorithms. Pregnancy, hypothermia, poisoning and other special circumstances can modify arrest treatment; activate the relevant specialty response. For cardiac arrest do not delay essential resuscitation while seeking comorbidity details. After ROSC consider organ function and drug clearance when selecting continued antiarrhythmic therapy.",
+      "sources": [
+        "vfALS",
+        "vfLido"
+      ],
+      "fields": [
+        "10.Pediatric patients",
+        "10.Pregnancy",
+        "10.Critically ill patients"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Search for reversible causes during resuscitation",
+      "text": "AHA groups key causes as hypovolaemia, hypoxia, hydrogen ion excess/acidosis, potassium disturbance, hypothermia, tension pneumothorax, tamponade, toxins, pulmonary thrombosis and coronary thrombosis. Select evidence-based tests and cause-specific treatment with the resuscitation team. Use ultrasound only if it can be performed within the existing brief rhythm-check period by a competent operator. Record shocks, rhythms, times and drugs.",
+      "sources": [
+        "vfAHA",
+        "vfALS"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Immediate interventions",
+        "11.Clinical documentation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "management",
+      "heading": "Post-ROSC initial stabilisation",
+      "text": "After confirmed ROSC, support airway, ventilation and haemodynamics. AHA 2025 starts oxygen at 100% until saturation or arterial oxygen can be trusted, then targets SpO₂ 90–98% (PaO₂ 60–105 mmHg); target PaCO₂ 35–45 mmHg absent special acid–base needs and MAP at least 65 mmHg. Obtain 12-lead ECG and investigate the cause of arrest. Recurrent ventricular arrhythmias, shock or ongoing severe ischaemia warrant urgent specialist cardiac assessment.",
+      "sources": [
+        "vfROSC"
+      ],
+      "fields": [
+        "11.ICU admission criteria",
+        "11.Oxygen therapy",
+        "11.Monitoring frequency"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "complications",
+      "heading": "Resuscitation and post-arrest injury",
+      "text": "Complications include hypoxic-ischaemic brain injury, myocardial dysfunction, systemic reperfusion injury, aspiration, trauma from compressions and recurrence of malignant rhythm. In patients not following commands, use deliberate temperature management and evaluate seizures according to the ICU pathway. AHA 2025 uses a temperature control target range of 32–37.5 °C in eligible adults. Neurologic prognostication is multimodal and delayed; avoid premature conclusions during confounding sedation or temperature management.",
+      "sources": [
+        "vfROSC",
+        "vfALS"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "prognosis",
+      "heading": "Survival and secondary prevention",
+      "text": "Outcome varies with cause, no-flow/low-flow time, post-arrest organ injury and treatment. A VF survivor without a transient or reversible cause warrants specialist sudden-death risk assessment, commonly including consideration of an implantable cardioverter-defibrillator. Investigate structural and inherited disorders; referral for genetic evaluation or family screening may be appropriate. Tailor cardiac and neurologic rehabilitation and follow-up to deficits.",
+      "sources": [
+        "vfMSD",
+        "vfESC",
+        "vfROSC"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Follow-up schedule",
+        "14.Rehabilitation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Prevention and public-health links",
+      "text": "Recognise prodromal cardiac symptoms or syncope in high-risk patients and arrange appropriate evaluation. Community CPR training and public access AED programmes improve opportunities for early defibrillation. Review underlying ischaemia, cardiomyopathy, medicines and electrolyte disorders. Device recipients need planned follow-up and education about symptoms or shocks. Do not assume a transient rhythm correction eliminates recurrence risk.",
+      "sources": [
+        "vfESC",
+        "vfMSD",
+        "vfIndia"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "management",
+      "heading": "Original MCQ: first action in observed VF",
+      "text": "A monitored adult suddenly becomes unresponsive and pulseless with VF, and a defibrillator is ready. A. Wait for serum potassium; B. Deliver indicated unsynchronised shock and resume CPR; C. Give a synchronised shock; D. Wait for IV adrenaline first. Answer B. Prompt defibrillation plus continuous resuscitation is the immediate priority.",
+      "sources": [
+        "vfAHA"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Treatment of choice"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "pharmacology",
+      "heading": "Original MCQ: arrest versus perfusing rhythm",
+      "text": "After three indicated shocks in persistent pVT, which adjunct is included in AHA adult arrest guidance? A. Oral beta blocker; B. Routine bicarbonate; C. IV/IO amiodarone or lidocaine; D. IM adrenaline for anaphylaxis. Answer C. Choose a protocol-compatible preparation while continuing CPR and rhythm-directed shocks. The arrest regimen is distinct from treatment in patients with a pulse.",
+      "sources": [
+        "vfAHA",
+        "vfALS"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Guideline scope and review limits",
+      "text": "The 2025 AHA adult algorithms inform this chapter's CPR, shock, drug and post-ROSC parameters. MoHFW CCLS training supplies Indian implementation context; MSD is the catalog clinical reference and ESC provides sudden-death prevention context. Local defibrillator instructions, arrest-compatible injectable labels and institutional policy govern use. Paediatric/pregnancy, detailed long-term drug regimens and prevalence data remain additional review items. No independent clinician approval.",
+      "sources": [
+        "vfAHA",
+        "vfROSC",
+        "vfIndia",
+        "vfMSD",
+        "vfESC"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Link electrophysiology to bedside care",
+      "text": "Compare VF with VT, bradyarrhythmias and myocardial infarction; connect potassium disorders and cardiomyopathies to the substrate for arrhythmia, heart failure and circulatory arrest. Review physiology of electrical-mechanical coupling, receptor pharmacology of adrenaline, cardiac membrane currents targeted by antiarrhythmics and anaesthetic airway management. These links support integrated examinations as well as emergency study.",
+      "sources": [
+        "vfMSD",
+        "vfAHA",
+        "vfESC"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Emergency conditions",
+        "17.Relevant physiology",
+        "16.Pharmacology",
+        "16.Physiology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
