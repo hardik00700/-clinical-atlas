@@ -23,7 +23,7 @@ async function choose(p,topic,titles,ledger,write,send=fetch){
   if(key.startsWith('xai-'))throw Error('xAI Grok key detected. Use the correct provider key')
  }
  const entry=ledger[p]??={calls:0,until:0}
- if(entry.until>now())throw Error('cooldown')
+ if(entry.until>now())throw Error('cooldown after '+(entry.lastError||'earlier attempt'))
  if(local){
   url='http://127.0.0.1:11434/api/generate'
   body={model,prompt,format:'json',stream:false,think:false,keep_alive:'2m',options:{num_ctx:1536,num_predict:32,temperature:0}}
@@ -52,7 +52,9 @@ async function choose(p,topic,titles,ledger,write,send=fetch){
   if(!r.ok){
    const wait=Number(r.headers.get('retry-after'))
    entry.until=now()+1000*([401,403,404].includes(r.status)?86400:Math.max(60,wait||0,r.status===429?900:0))
-   throw Error('HTTP '+r.status)
+   const hint={400:'request rejected',401:'authentication failed',403:'access denied',404:'check endpoint or model',429:'rate or quota limit'}[r.status]
+   phase='HTTP '+r.status+(hint?' '+hint:'')
+   throw Error('provider rejected request')
   }
   phase='invalid JSON response'
   const j=await r.json()
@@ -100,7 +102,7 @@ async function run(args){
  save('queue.json',queue)
  const key='usage-'+new Date().toISOString().slice(0,10)+'.json'
  const ledger=read(key,{}),write=()=>save(key,ledger)
- if(args.includes('--check')){
+ if(args.includes('--check')&&!args.includes('--rerank-local')){
   for(const p of ['gemini','groq','anthropic']){
    if(!enabled(p)){console.log(p,'disabled');continue}
    try{const idx=await choose(p,'Dengue',['Dengue guideline','Basketball history'],ledger,write)
@@ -109,6 +111,27 @@ async function run(args){
   }
  }
  const jobs=read('screening.json',{})
+ if(args.includes('--rerank-local')){
+  let changed=0,invalid=0
+  for(const t of queue){
+   const job=jobs[t.version]
+   if(!job?.done||job.selection?.provider!=='Europe PMC default order')continue
+   const cached=read('literature-'+t.version+'.json')
+   if(!cached||digest(cached)!==job.sourceDigest){invalid++;continue}
+   const titles=cached.data.resultList.result.filter(x=>typeof x.title==='string'&&x.title.trim()).map(x=>x.title.slice(0,240))
+   if(!titles.length||digest(titles)!==digest(job.titles)){invalid++;continue}
+   if(os.freemem()<=1400*1024**2){console.log('Low memory, paused');break}
+   try{
+    const index=await choose('local',t.name,titles,ledger,write)
+    job.selection={provider:'local',model:models.local,index}
+    job.rankedAt=new Date().toISOString()
+    save('screening.json',jobs)
+    if(++changed>=12)break
+   }catch(e){console.log('Paused',e.message);break}
+  }
+  console.log({changed,invalid,publication:false})
+  return
+ }
  let blocked=false
  try{
   const r=await fetch('https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=dengue&format=json&pageSize=1',{redirect:'error',signal:AbortSignal.timeout(15000)})

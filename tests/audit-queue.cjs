@@ -27,3 +27,21 @@ assert.equal(state()[key].candidate,before[key].candidate)
 assert.equal(fs.readdirSync(dir).filter(x=>x.startsWith('candidate-')).length,2)
 assert(fs.readFileSync(path.join(temp,'index.html')).equals(fs.readFileSync(path.join(root,'index.html'))))
 console.log('PASS isolated pilot restart, deduplication and catalog preservation')
+
+const {audit}=require('../tools/audit-queue.cjs')
+const s=require('../tools/catalog.cjs').snapshot()
+const queue=audit(s)
+for(const t of queue){
+ const count=s.rx.filter(r=>String(r[0]).split(' ').includes(String(t.id))).length
+ assert.equal(t.regimenCount,count)
+ assert.equal(t.flags.includes('regimen'),count>0)
+}
+const shared=s.rx.find(r=>r[0].includes(' '))
+shared[1]+=' (synthetic test)'
+const updated=new Map(audit(s).map(t=>[t.id,t]))
+for(const t of queue){
+ const next=updated.get(t.id)
+ assert.equal(next.version,t.version)
+ assert.equal(next.reviewVersion!==t.reviewVersion,shared[0].split(' ').includes(String(t.id)))
+}
+console.log('PASS regimen coverage, shared review invalidation and stable literature keys')

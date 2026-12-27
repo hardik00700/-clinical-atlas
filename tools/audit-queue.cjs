@@ -14,7 +14,13 @@ function save(n,x){
 function audit(s){
  const v=validate(s)
  if(v.errors.length)throw Error(JSON.stringify(v.errors.slice(0,3)))
- const er=new Set(s.emergency.map(r=>r[0])),rx=new Set(s.rx.map(r=>r[0]))
+ const er=new Set(s.emergency.map(r=>r[0])),rx=new Map()
+ for(const row of s.rx){
+  for(const id of new Set(String(row[0]).trim().split(/\s+/).map(Number))){
+   if(!rx.has(id))rx.set(id,[])
+   rx.get(id).push(row)
+  }
+ }
  const index=new Map(s.topics.map(t=>[t.id,t]))
  return v.coverage.map(t=>{
   const a=index.get(t.id),missing=Object.keys(t.sections).filter(k=>t.sections[k].status==='missing')
@@ -34,6 +40,9 @@ function audit(s){
   }
   return {id:t.id,name:t.name,missing,weak,flags,issues,unmapped:t.curriculum.unmapped,
    priority:100*Number(er.has(t.id))+40*Number(rx.has(t.id))+Math.min(25,issues.length)+missing.length,
+   regimenCount:rx.get(t.id)?.length||0,
+   reviewVersion:digest([a,rx.get(t.id)||[],s.emergency.filter(r=>r[0]===t.id)]),
+   // Keep the original discovery key stable for cached bibliographies.
    version:digest([a,s.rx.filter(r=>r[0]===t.id),s.emergency.filter(r=>r[0]===t.id)]),clinical:'medical review pending'}
  }).sort((a,b)=>b.priority-a.priority||a.id-b.id)
 }
