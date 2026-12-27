@@ -1,0 +1,540 @@
+{
+  "id": 1305,
+  "title": "Snakebite envenomation",
+  "related": [
+    114,
+    160,
+    645,
+    1308,
+    1309
+  ],
+  "refs": {
+    "sbNAP": [
+      "India NCDC/MoHFW NAPSE • operational clinical guidance and antivenom chapter",
+      "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf#page=113"
+    ],
+    "sbDose": [
+      "India NAPSE • antivenom dose chapter",
+      "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf#page=125"
+    ],
+    "sbSTG": [
+      "India MoHFW/NCDC standard treatment guidelines for snakebite",
+      "https://www.ncdc.mohfw.gov.in/wp-content/uploads/2025/01/Standard-Treatment-Guidelines-for-Management-of-Snake-Bite.pdf"
+    ],
+    "sbWHO": [
+      "WHO South-East Asia snakebite guideline, 2nd ed. 2016",
+      "https://www.who.int/southeastasia/publications/i/item/9789290225300"
+    ],
+    "sbFirst": [
+      "WHO snakebite envenoming treatment and first aid",
+      "https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment"
+    ],
+    "sbEpi": [
+      "WHO 2020 summary of nationally representative mortality study 2000–2019",
+      "https://www.who.int/news-room/detail/10-07-2020-study-estimates-more-than-one-million-indians-died-from-snakebite-envenoming-over-past-two-decades"
+    ],
+    "sbNAPFull": [
+      "India NCDC NAPSE full document",
+      "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Definition, dry bite and syndromic classification",
+      "text": "Snakebite is exposure to a snake bite; envenomation means injection of venom causing local or systemic toxicity. Nonvenomous and dry bites occur but absence of early signs or marks does not rule out developing toxicity. Syndromes include neuromuscular paralysis, venom-induced consumption coagulopathy (VICC) with bleeding, local tissue injury, shock, renal injury and myotoxicity. Several syndromes may coexist. Do not assume that species identification by the patient is accurate.",
+      "sources": [
+        "sbNAP",
+        "sbWHO",
+        "sbSTG",
+        "sbNAPFull"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Indian burden, risk and medically important species",
+      "text": "A nationally representative analysis summarised by WHO in 2020 estimated 1.2 million snakebite deaths in India during 2000–2019, averaging 58,000 per year; these are historical estimates, not current reported annual deaths. Agricultural work, monsoon exposure, barefoot walking and sleeping on the floor can increase risk. Common cobra, common krait, Russell’s viper and saw-scaled viper are the traditional Big Four; many other species (including pit vipers and sea snakes) cause envenomation and may not be covered by Indian polyvalent antivenom.",
+      "sources": [
+        "sbEpi",
+        "sbNAP",
+        "sbDose"
+      ],
+      "fields": [
+        "1.Indian epidemiology",
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Neurotoxic venom",
+      "text": "Postsynaptic toxins may interfere with acetylcholine signalling at the neuromuscular junction; presynaptic toxins disrupt neurotransmitter release and may cause prolonged paralysis. Descending weakness commonly involves eyelids, extraocular muscles, bulbar muscles and respiratory muscles. Presynaptic injury is not rapidly reversed merely by neutralising circulating venom; ventilatory support can remain necessary. Anticholinesterase response varies by mechanism and species.",
+      "sources": [
+        "sbWHO",
+        "sbSTG",
+        "sbNAP"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Haemotoxic, renal and local injury",
+      "text": "Venom procoagulant enzymes may consume fibrinogen and clotting factors, leading to incoagulable blood and bleeding. Other toxins injure vascular endothelium and soft tissues; capillary leakage and bleeding may produce shock. AKI can arise from hypoperfusion, direct venom injury, haemolysis, rhabdomyolysis or other mechanisms. Local swelling or necrosis may progress; tissue swelling alone is not proof of compartment syndrome.",
+      "sources": [
+        "sbWHO",
+        "sbNAP",
+        "sbSTG"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Mechanism of complications",
+        "2.Biochemistry"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Recognise the dangerous clinical syndromes",
+      "text": "Local pain, swelling, blistering, bruising and bleeding may occur. Ptosis, diplopia, dysarthria, dysphagia, weak neck flexion or respiratory failure indicate neuroparalysis. Krait bites can have little noticeable local injury and present with abdominal pain or weakness after night-time exposure. Spontaneous gingival bleeding, haematuria or other distant bleeding, hypotension, oliguria, dark urine and rapidly progressive swelling demand urgent assessment. Mixed patterns occur, particularly with some Russell’s viper bites.",
+      "sources": [
+        "sbNAP",
+        "sbSTG",
+        "sbWHO"
+      ],
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Signs",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "Immediate history and focused examination",
+      "text": "Ask about bite time and site, activity, geography, evolution of pain/swelling, bleeding, weakness, urine and attempted first aid. Evaluate airway and respiratory effort, pulse, BP, oxygen saturation and mentation; assess pupils, ptosis, eye movements, speech, swallowing and neck weakness. Mark local swelling progression and examine distal perfusion. Look for bleeding away from the bite site. Arrange urgent airway support if signs of bulbar or respiratory weakness; do not wait for a species photograph.",
+      "sources": [
+        "sbNAP",
+        "sbSTG"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Vital signs",
+        "4.Systemic examination",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "20-minute whole blood clotting test (20WBCT)",
+      "text": "Place approximately 2 mL freshly drawn venous blood into a new clean, dry glass test tube; leave undisturbed at room temperature for 20 minutes, then tilt once to check for a complete clot. Persistently liquid blood supports VICC. Plastic, detergent residues, anticoagulant contamination or disturbed technique invalidate results. A clotted sample does not exclude evolving coagulopathy or neurotoxic envenomation. Repeat according to hospital protocol and obtain formal coagulation assays when available; never delay antivenom for unequivocal systemic envenomation.",
+      "sources": [
+        "sbNAP",
+        "sbSTG",
+        "sbFirst"
+      ],
+      "fields": [
+        "5.Point-of-care testing",
+        "5.Laboratory investigations",
+        "5.Laboratory interpretation",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Serial clinical and laboratory surveillance",
+      "text": "Baseline studies may include CBC, platelet count, PT/INR, aPTT, fibrinogen, creatinine, electrolytes, urinalysis and CK when myotoxicity suspected. ECG and blood gas can aid assessment of shock, electrolyte abnormalities or ventilatory failure. Trend urine output and renal function, clotting, neurological status and swelling. NAPSE clinical guidance provides examination at 2, 6, 12 and 24 hours and 20WBCT at 6, 12 and 24 hours when initially asymptomatic; older STG uses hourly tests for first three hours then six-hourly. Follow the local pathway, reassess immediately for new signs.",
+      "sources": [
+        "sbNAP",
+        "sbSTG"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.Laboratory investigations",
+        "5.Diagnostic approach",
+        "11.Monitoring frequency"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "differential",
+      "heading": "Differentiate envenomation and mimics",
+      "text": "Consider nonvenomous or dry bite, local trauma, cellulitis, anxiety/hyperventilation and other animal exposures. Anxiety can cause tachycardia and tingling but must not be used to dismiss an evolving bite. Guillain–Barré syndrome or other neuromuscular disorders may mimic neuroparalysis; coagulopathy from other systemic illness may confound haemotoxic assessment. Species recognition alone is unreliable; use epidemiology, clinical syndrome and serial tests.",
+      "sources": [
+        "sbNAP",
+        "sbWHO",
+        "sbSTG"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "investigations",
+      "heading": "Severity and indication assessment",
+      "text": "Identify airway/ventilatory compromise, shock, significant bleeding or VICC, AKI, progressive local swelling or dangerous digital injury. Antivenom indication depends on systemic envenomation or significant progressive local envenomation and likely product coverage, not bite history or small local marks alone. Initially asymptomatic patients require observation for delayed effects. Use serial tests and clinical deterioration, not a single wound or test result, for triage.",
+      "sources": [
+        "sbNAP",
+        "sbSTG"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Safe first aid and transfer",
+      "text": "Move away safely, reassure, minimise movement, immobilise the affected limb with a loose splint, remove rings and other constrictive items, and arrange urgent transport. Do not try to catch the snake, cut or suck the wound, apply ice, use tight tourniquets or delay for traditional remedies. If no normal breathing, start emergency resuscitation; if unconscious but breathing, protect the airway in an appropriate recovery position. Do not apply pressure immobilisation indiscriminately because local tissue-toxic bites can worsen; follow regional guidance.",
+      "sources": [
+        "sbFirst",
+        "sbNAP"
+      ],
+      "fields": [
+        "8.Initial stabilization",
+        "8.Emergency management",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Resuscitate while arranging definitive care",
+      "text": "Check ABCDE; provide oxygen for hypoxaemia, assisted ventilation and early airway management for respiratory paralysis by trained clinicians. Obtain IV access and monitor circulation; treat shock with appropriate fluid and further critical care. Identify envenomation and give indicated antivenom without waiting for laboratory confirmation when clear systemic signs exist. Have adrenaline and airway equipment ready. Refer to a centre with ventilation, dialysis, blood products and specialist care when needs exceed facilities; maintain support during transfer.",
+      "sources": [
+        "sbNAP",
+        "sbSTG",
+        "sbFirst"
+      ],
+      "fields": [
+        "8.Emergency management",
+        "8.Management algorithm",
+        "11.Resuscitation",
+        "11.Immediate interventions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Indications and coverage for antivenom",
+      "text": "ASV is specific therapy for relevant venom. Indications include neuroparalysis, clinically important VICC or bleeding, shock attributable to venom, and severe progressive local envenomation according to local guidance. Indian poly-specific ASV covers the Big Four, not every species; a confirmed noncovered species requires expert guidance and supportive treatment, not automatic repeated ASV. Do not use ASV prophylactically for suspected dry bites with normal serial assessment.",
+      "sources": [
+        "sbNAP",
+        "sbDose",
+        "sbSTG"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "8.Definitive management",
+        "8.Treatment endpoints"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Initial Indian polyvalent ASV regimen",
+      "text": "NAPSE antivenom chapter describes 10 vials for neuroparalytic and vasculotoxic envenomation as monitored IV infusion over 30–90 minutes. Older India STG PHC/CHC initial pathway uses 10 vials over 30 minutes. This assumes Indian poly-specific product appropriate to likely venom and protocol indication; verify product potency, reconstitution, fluid volume and hospital SOP. Never inject antivenom into the bite site or by IM route for systemic treatment. Prepare to manage reactions; do not delay ventilatory or haemodynamic support.",
+      "sources": [
+        "sbDose",
+        "sbSTG",
+        "sbNAP"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Infusion rate",
+        "9.IV preparation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Repeat ASV: use syndrome and product rather than automatic dosing",
+      "text": "NAPSE describes a second 10-vial infusion for neuroparalytic envenomation only if no improvement at one hour or worsening neuro/cardiovascular features at one to two hours, with a 20-vial maximum in that regimen. For vasculotoxic bites it describes reassessing clotting at six-hour intervals and repeats when indicated; older STG contains alternative low-dose and high-dose regimens, and NAPSE uses ambiguous intermittent bolus wording. Verify institutional infusion regimen with poison information/critical-care service; do not interpret this wording as rapid IV push, or continue blindly for persistent paralysis or swelling.",
+      "sources": [
+        "sbDose",
+        "sbSTG"
+      ],
+      "fields": [
+        "9.Frequency",
+        "9.Adult dosage",
+        "9.Monitoring parameters",
+        "9.Withholding criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "contraindications",
+      "heading": "Infusion reactions and test-dose error",
+      "text": "Do not give an ASV test dose or skin/conjunctival sensitivity test: they do not reliably predict reactions and delay indicated therapy. Monitor closely for new urticaria, cough, wheeze, hypotension, angioedema, fever or rigors. If anaphylaxis is suspected pause infusion, call help and treat promptly with IM adrenaline and ABC support. Adult RCUK regimen uses 0.5 mg (0.5 mL of 1 mg/mL) IM anterolateral thigh, repeat after five minutes if ABC compromise persists. Resume essential ASV only after stabilisation under clinical supervision and local protocol.",
+      "sources": [
+        "sbSTG",
+        "anaRCUK",
+        "anaWAO"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Withholding criteria",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "interactions",
+      "heading": "Neostigmine and supportive medicines",
+      "text": "Consider supervised atropine-neostigmine trial in suspected postsynaptic neuroparalysis according to Indian guideline/local protocol, especially cobra or unknown neuroparalytic bite. Presynaptic paralysis (e.g. typical krait) may respond poorly. This is adjunctive and never substitutes for antivenom/ventilation. Assess bradycardia, secretions and respiratory function. Use paracetamol when appropriate; avoid aspirin/NSAIDs and unnecessary IM injections in coagulopathy. Antibiotics are for clinically indicated infection rather than automatic prophylaxis; review tetanus prophylaxis and defer IM injection when unsafe due to coagulopathy.",
+      "sources": [
+        "sbSTG",
+        "sbNAP",
+        "sbFirst"
+      ],
+      "fields": [
+        "9.Alternative drugs",
+        "9.Drug interactions",
+        "9.Monitoring parameters",
+        "9.Withholding criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "dose_adjustments",
+      "heading": "Children, pregnancy and organ dysfunction",
+      "text": "NAPSE notes antivenom vial quantity for children and pregnant patients is generally the same as adults for an equivalent envenomation because dose targets venom quantity, not patient weight. Adjust dilution/fluid volumes and monitoring carefully in children, cardiac/renal disease and pregnancy; use paediatric weight-based resuscitation and reaction medicines. Do not withhold indicated ASV in pregnancy; arrange obstetric assessment and fetal monitoring as appropriate. Existing organ failure may need renal or respiratory support.",
+      "sources": [
+        "sbDose",
+        "sbNAP",
+        "sbSTG"
+      ],
+      "fields": [
+        "10.Pediatric patients",
+        "10.Pregnancy",
+        "10.Renal impairment",
+        "10.Critically ill patients"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Ongoing observation, referral and organ support",
+      "text": "India NAPSE and STG recommend at least 24-hour hospital observation after suspected snakebite, including initially asymptomatic patients. Repeat focused neurological and bleeding assessment, perfusion, respiratory status, clotting and renal/urine findings. Monitor antivenom during and after infusion. A patient with weak swallowing or respiratory muscles, shock, systemic bleeding, severe renal injury or rapidly progressive local damage needs higher-level monitored care. Arrange early referral and maintain airway/ventilation during travel.",
+      "sources": [
+        "sbNAP",
+        "sbSTG"
+      ],
+      "fields": [
+        "11.Monitoring frequency",
+        "11.ICU admission criteria",
+        "11.Ward management",
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Bleeding, AKI and local injury management",
+      "text": "Treat active relevant envenomation; for major bleeding or necessary urgent procedures involve critical care/haematology for targeted blood products after venom neutralisation is underway. Monitor renal function, fluid balance, potassium and ECG; arrange renal replacement therapy for conventional indications. Do not routinely force diuresis or operate for swelling alone. Wound and surgical review are indicated with necrosis, infection or suspected true compartment syndrome, with coagulation correction and specialist assessment before invasive treatment.",
+      "sources": [
+        "sbWHO",
+        "sbFirst",
+        "sbNAP",
+        "sbSTG"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "11.Electrolyte correction",
+        "11.Fluid management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "complications",
+      "heading": "Acute and delayed complications",
+      "text": "Potential complications include respiratory arrest, major bleeding including intracranial haemorrhage, shock, AKI, rhabdomyolysis, wound necrosis, infection and persistent disability. Treatment complications include early anaphylaxis, pyrogenic reactions and later serum sickness (fever, rash, arthralgia). During or after recovery, evaluate new breathing difficulty, bleeding, oliguria, fever or worsening wound rather than attributing symptoms automatically to anxiety or prior injury.",
+      "sources": [
+        "sbWHO",
+        "sbFirst",
+        "sbSTG"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications",
+        "12.Early recognition",
+        "12.Management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "prognosis",
+      "heading": "Discharge, recovery and follow-up",
+      "text": "Prognosis depends on venom syndrome/severity, appropriate antivenom, delays and access to ventilation or dialysis. Discharge only after required observation, sustained clinical stability and no emerging or unresolved systemic envenomation, with laboratory recovery/plan as indicated. Arrange wound, renal, neurological and rehabilitation follow-up based on injury. Counsel regarding late reactions and urgent return for breathlessness, bleeding, declining urine output, fever or new neurological signs.",
+      "sources": [
+        "sbNAP",
+        "sbSTG",
+        "sbFirst"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "11.Discharge criteria",
+        "14.Follow-up schedule",
+        "14.Rehabilitation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "follow_up",
+      "heading": "Public-health prevention in rural India",
+      "text": "Wear protective footwear, use a torch at night, avoid handling snakes, clear rodent-attracting clutter, and reduce exposed floor-sleeping; use properly tucked mosquito net when appropriate. Educate communities about prompt transport and harmful first aid, and support ASV availability, trained staff and referral capacity. Report cases through applicable health surveillance and avoid interpreting underreported hospital counts as population incidence.",
+      "sources": [
+        "sbNAP",
+        "sbEpi"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "investigations",
+      "heading": "Original MCQ: correct 20WBCT approach",
+      "text": "A patient with suspected viper bite has a bedside test in a plastic syringe showing no clot. Best next test technique? A. Add heparin; B. Repeatedly shake the sample; C. Fresh venous blood in clean dry glass, undisturbed 20 minutes then tilt; D. Wait for swelling to disappear. Answer C. A technically invalid test cannot establish VICC. Clinical systemic bleeding nevertheless requires urgent treatment, not delay for the repeat test.",
+      "sources": [
+        "sbSTG",
+        "sbFirst"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: neuroparalytic bite",
+      "text": "A patient awakens after sleeping on the floor with minimal local bite findings, abdominal pain, ptosis and impaired swallowing. Priority? A. Reassure because there is no swelling; B. Apply a tight tourniquet; C. Urgent airway/ventilatory assessment, supportive care and indicated antivenom; D. Wait for 20WBCT to become abnormal. Answer C. Neurotoxic envenomation, including possible krait bite, can occur without local swelling or coagulopathy.",
+      "sources": [
+        "sbNAP",
+        "sbSTG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.High-yield facts",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Document differences and remaining safety review",
+      "text": "Use NAPSE clinical sections and its ASV chapter alongside MoHFW standard treatment guidance and WHO Southeast Asia material. The NAPSE and older STG observation schedules and infusion/repeat wording differ. The initial 10-vial regimen is explicitly attributed; verify repeat regimens, product neutralisation, neostigmine dosing, concentrated infusion volumes and late renal management with local approved SOP and expert service. Do not infer a current label approval for all products or reconstruct an unverified species-specific dose. No independent clinician sign-off.",
+      "sources": [
+        "sbNAP",
+        "sbDose",
+        "sbSTG",
+        "sbWHO"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Integrated clinical links",
+      "text": "Link neuroparalysis to respiratory failure and neuromuscular junction physiology; VICC to bleeding/coagulation and shock; AKI to nephrology; ASV reaction to anaphylaxis pharmacology. Review differences between venom-mediated collapse, anaphylaxis and septic shock. Rapid recall: immobilise, transfer, serial examination and clotting assessment, appropriate early ASV, no test dose, monitor airway and renal function.",
+      "sources": [
+        "sbNAP",
+        "sbSTG",
+        "sbFirst",
+        "anaRCUK"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Emergency conditions",
+        "16.Physiology",
+        "16.Pharmacology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

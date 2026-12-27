@@ -1,0 +1,562 @@
+{
+  "id": 1309,
+  "title": "Septic shock",
+  "related": [
+    114,
+    117,
+    3,
+    4,
+    5,
+    6,
+    645,
+    215
+  ],
+  "refs": {
+    "ss2026": [
+      "SSC/SCCM/ESICM 2026 international adult sepsis and septic shock guidelines",
+      "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+    ],
+    "ssQuick": [
+      "SSC 2026 haemodynamic quick guide",
+      "https://www.sccm.org/SCCM/media/SCCM/PDFs/SSC-Adult-Quick-Guide-Infographic-2026.pdf#page=1"
+    ],
+    "ssTime": [
+      "SSC 2026 antibiotic timing framework",
+      "https://sccm.org/SCCM/media/SCCM/PDFs/SSC-Adult-Antibiotic-Timing-Framework-Infographic-2026.pdf#page=1"
+    ],
+    "ssDef": [
+      "Singer et al. 2016 Sepsis-3 consensus",
+      "https://pubmed.ncbi.nlm.nih.gov/26903338/?channel=MSN"
+    ],
+    "ssIndia": [
+      "ICMR AMRTG 2025 sepsis syndrome community/hospital acquired",
+      "https://amrtg.icmr.org.in/section-info/3/4"
+    ],
+    "ssICMR22": [
+      "ICMR 2022 antimicrobial therapy archive",
+      "https://amrtg.icmr.org.in/archive/2022/chapter3-antimicrobial-therapy.html"
+    ],
+    "ssNE": [
+      "DailyMed norepinephrine premixed infusion label Feb 2026",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6363e9b4-29df-4553-904d-a563e5adda6e"
+    ],
+    "ssVP": [
+      "DailyMed Vasostrict vasopressin injection / premix label",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1147beb-743e-4c62-8927-91192447f8b8"
+    ],
+    "ssMSD": [
+      "MSD Professional sepsis and septic shock, Nov 2026",
+      "https://www.msdmanuals.com/professional/critical-care-medicine/sepsis-and-septic-shock/sepsis-and-septic-shock"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Sepsis versus septic shock",
+      "text": "Sepsis is life-threatening acute organ dysfunction from a dysregulated response to infection. Sepsis-3 operationalises organ dysfunction as acute SOFA increase ≥2 points when infection is suspected. Septic shock is the subset with persistent vasopressor requirement to maintain MAP ≥65 mm Hg and lactate >2 mmol/L despite adequate volume resuscitation. These are classification criteria; urgent resuscitation and antimicrobials must not be delayed while waiting to satisfy both.",
+      "sources": [
+        "ssDef",
+        "ss2026",
+        "ssMSD"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "section": "definition",
+      "heading": "Infection sources and Indian context",
+      "text": "Common sources include lung, urinary tract, abdominal/biliary, skin and soft tissue, bloodstream and infected devices. Risks include advanced age, immunosuppression, recent surgery, admission, invasive devices and chronic organ failure. In India consider endemic infections (e.g. rickettsial infections, malaria, dengue and leptospirosis) in the appropriate exposure and season, and local multidrug resistance patterns; fever with shock is not automatically bacterial sepsis. Avoid unsupported incidence estimates.",
+      "sources": [
+        "ssIndia",
+        "ssICMR22",
+        "ss2026"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Dysregulated immunity and endothelial injury",
+      "text": "Microbial and damage signals trigger innate immune and inflammatory pathways; endothelial injury, vasodilatory mediators, capillary leakage and deranged coagulation disrupt tissue perfusion. The response is heterogeneous with both inflammatory injury and immune suppression. Vasoplegia and relative hypovolaemia often coexist, and myocardial dysfunction can reduce output. Organ injury can persist despite a corrected arterial pressure because microvascular dysfunction and metabolic stress are not captured fully by MAP.",
+      "sources": [
+        "ssDef",
+        "ss2026",
+        "ssMSD"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Lactate, oxygen delivery and shock physiology",
+      "text": "Oxygen delivery depends on blood flow, haemoglobin and oxygen saturation; inadequate delivery or abnormal utilisation contributes to organ stress. Lactate may rise from hypoperfusion, adrenergic-driven glycolysis or impaired clearance, so an isolated high lactate is not proof of volume depletion. Follow trends with capillary refill, mentation, BP, urine output and clinical findings; do not repeatedly give fluid solely to normalise lactate when evidence of responsiveness or safety is absent.",
+      "sources": [
+        "ssDef",
+        "ssQuick",
+        "ss2026"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "2.Mechanism of symptoms",
+        "2.Biochemistry"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "Clinical recognition and urgent red flags",
+      "text": "Suspect sepsis in infection accompanied by acute confusion, tachypnoea, hypoxaemia, oliguria, hypotension, mottling, prolonged capillary refill, or new laboratory evidence of organ injury. Fever may be absent, and hypothermia is concerning. Hypotension with signs of poor perfusion, rapidly rising oxygen need, reduced consciousness or rapidly progressive skin/soft tissue infection requires emergency escalation even before definitive testing. Examine for an infection focus and look for mixed causes of shock.",
+      "sources": [
+        "ssDef",
+        "ss2026",
+        "ssQuick"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags",
+        "3.Atypical presentation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "First assessment and directed history",
+      "text": "ABCDE, continuous oximetry and cardiac monitoring where available, repeated BP, mental status, temperature, urine output, and peripheral perfusion assessment. Obtain IV access and call critical-care support. Ask about infection symptoms, prior cultures/colonisation, antibiotic exposure, recent admission, lines, travel, antimicrobial allergies and organ disease. Examine lungs, abdomen, skin, urinary tract and device sites as appropriate; assessment and emergency interventions proceed in parallel.",
+      "sources": [
+        "ss2026",
+        "ssIndia"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Vital signs",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "SOFA, screening and clinical judgement",
+      "text": "SOFA assesses respiratory, coagulation, hepatic, circulatory, neurological and renal dysfunction; compare acute change from baseline. qSOFA uses systolic BP ≤100 mm Hg, respiratory rate ≥22/min and altered mentation for risk identification outside intensive care, not definitive diagnosis or sole screening criterion. A low score does not exclude sepsis. Use hospital screening and escalation protocol with clinical assessment; do not delay treatment waiting for a complete SOFA score.",
+      "sources": [
+        "ssDef",
+        "ss2026"
+      ],
+      "fields": [
+        "5.Diagnostic criteria",
+        "5.Diagnostic approach",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Cultures, lactate and source testing",
+      "text": "Obtain blood cultures promptly, ideally before antimicrobials if this does not delay emergency treatment. Sample the likely site as appropriate (urine, sputum, abscess, CSF only if safe). Check lactate, CBC, creatinine, electrolytes, liver tests, glucose, coagulation and blood gas as indicated. Use imaging (CXR, ultrasound, CT) guided by focus and clinical stability. Rapid tests may be useful case-by-case with local epidemiology; do not wait for culture positivity before treating shock.",
+      "sources": [
+        "ss2026",
+        "ssIndia"
+      ],
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Initial investigation",
+        "5.Imaging",
+        "5.Laboratory interpretation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "differential",
+      "heading": "Other causes of shock and tropical mimics",
+      "text": "Review haemorrhage/dehydration, acute coronary syndrome or cardiogenic shock, pulmonary embolism or tamponade, anaphylaxis, adrenal crisis, pancreatitis and toxic/metabolic causes. Mixed shock is common. Severe malaria, dengue, rickettsiosis or leptospirosis can resemble bacterial sepsis and may need disease-specific treatment. Reassess if no infection source is evident or the course is unexpected; a high lactate alone cannot distinguish these conditions.",
+      "sources": [
+        "ss2026",
+        "ssIndia",
+        "ssICMR22"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "section": "investigations",
+      "heading": "Risk and severity assessment",
+      "text": "Track organ dysfunction and signs of inadequate perfusion, vasopressor requirement, respiratory failure, urine output and lactate trend. Septic shock or escalating organ support needs urgent monitored/ICU care; SSC 2026 conditionally suggests ICU admission within six hours when required. Normal MAP does not guarantee perfusion; severe shock may coexist with hypovolaemia or myocardial dysfunction. Use dynamic findings rather than a single trigger to decide further fluid.",
+      "sources": [
+        "ss2026",
+        "ssQuick",
+        "ssDef"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Parallel resuscitation and antibiotics",
+      "text": "Treat as an emergency: establish vascular access, correct hypoxaemia, measure lactate and cultures, initiate appropriately selected IV antimicrobials and assess immediate source control. For suspected septic shock, give antimicrobials promptly, ideally within one hour of recognition. The SSC 2026 framework also applies to probable/definite sepsis without shock; possible sepsis without shock allows rapid investigation with treatment within three hours if concern persists. Do not use the latter pathway to delay treatment of shock.",
+      "sources": [
+        "ss2026",
+        "ssTime"
+      ],
+      "fields": [
+        "8.Initial stabilization",
+        "8.Emergency management",
+        "8.Management algorithm",
+        "8.First-line treatment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Initial crystalloid with individualized reassessment",
+      "text": "SSC 2026 conditionally suggests at least 30 mL/kg IV crystalloid during the first three hours for sepsis-induced hypoperfusion or septic shock. Prefer balanced crystalloid where appropriate; calculate by actual body weight or use adjusted/ideal body weight if BMI >30 kg/m². Examine frequently for response and overload; individualise volume and rate in heart or renal failure or other high-risk conditions. This is not an instruction to infuse blindly or defer vasopressors until a rigid volume is complete.",
+      "sources": [
+        "ss2026",
+        "ssQuick"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "11.Fluid management",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Persistent hypotension and perfusion target",
+      "text": "Norepinephrine is first-line vasopressor; in life-threatening hypoperfusion it may be started alongside fluid. SSC 2026 suggests starting through a suitable peripheral IV under close monitoring rather than waiting for central access. Initial MAP 65 mm Hg is recommended over higher targets; in adults age ≥65 years an initial 60–65 mm Hg range is conditionally suggested. Individualise to organ perfusion and clinical context; institute appropriate intensive monitoring, review other shock types, and plan access per local protocol.",
+      "sources": [
+        "ss2026",
+        "ssQuick"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "8.Treatment escalation",
+        "11.Monitoring frequency"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Source control and additional resuscitation",
+      "text": "Rapidly identify an anatomical source that requires intervention. SSC 2026 suggests early source control ideally within six hours after diagnosis of sepsis/shock requiring source control (e.g. drain abscess, relieve infected obstruction, debride necrotic tissue or remove infected device when appropriate). After initial fluids reassess with dynamic measures such as passive leg raise and stroke volume response or controlled fluid challenge. Additional fluids are guided by responsiveness and safety; seek critical-care, surgery or interventional support early.",
+      "sources": [
+        "ss2026",
+        "ssQuick"
+      ],
+      "fields": [
+        "8.Definitive management",
+        "8.Interventional management",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Norepinephrine monitored infusion",
+      "text": "Norepinephrine primarily increases vascular tone via alpha adrenergic activity with beta effects. SSC recommends it first-line and titrates to perfusion/MAP. A cited 2026 US premix label for acute hypotension starts at 8–12 micrograms/min IV, titrating to clinical effect; this is product-label fixed-unit guidance, not a universal weight-based septic shock regimen. Verify institutional dose units (micrograms/min versus micrograms/kg/min), concentration, pump, actual product and access. Do not give as an IV push for sepsis.",
+      "sources": [
+        "ss2026",
+        "ssNE"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Infusion rate",
+        "9.IV preparation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Additional agents and refractory shock",
+      "text": "SSC 2026 suggests adding vasopressin with escalating norepinephrine requirement, then epinephrine if pressure remains inadequate; in persistent hypoperfusion due to cardiac dysfunction despite adequate volume and pressure, consider dobutamine added to norepinephrine or epinephrine alone. IV corticosteroids are conditionally suggested for septic shock, especially ongoing vasopressor need. Use ICU protocols for specific drug doses, titration, steroid regimen and taper; check agent-specific concentrations and contraindications.",
+      "sources": [
+        "ss2026",
+        "ssQuick",
+        "ssVP"
+      ],
+      "fields": [
+        "9.Alternative drugs",
+        "9.Drug class",
+        "9.Monitoring parameters",
+        "8.Refractory disease"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "contraindications",
+      "heading": "Pressor preparation, route and adverse effects",
+      "text": "Pressors can cause excessive vasoconstriction, digital or mesenteric ischaemia, arrhythmia and local tissue injury with extravasation. Ensure trained staff, documented infusion concentration, frequent BP and site checks, and avoid abrupt unplanned withdrawal. Correct volume depletion while managing life-threatening hypotension. Vasopressin doses are in units/min, not micrograms/min; it has product-specific dilution and dosing. Suspected extravasation needs immediate local protocol response. Do not delay resuscitation when a monitored temporary peripheral route is the only safe available option.",
+      "sources": [
+        "ss2026",
+        "ssNE",
+        "ssVP"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.IV preparation",
+        "9.Withholding criteria",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "section": "interactions",
+      "heading": "Antimicrobial selection and stewardship",
+      "text": "Use source, acquisition setting, current antibiogram, prior organisms, local resistance, allergies, organ function and endemic exposure. SSC 2026 recommends prolonged maintenance beta-lactam infusion after loading; use local pharmacy compatibility/stability and renal or RRT dosing. Select MDR coverage when specific risk warrants; avoid indiscriminate antifungal or additional anaerobic agents. ICMR AMRTG 2025 includes separate community and hospital syndromes, and endemic rickettsial considerations. Review cultures daily, narrow or stop if alternative diagnosis established, and document duration by source and response.",
+      "sources": [
+        "ss2026",
+        "ssIndia",
+        "ssICMR22"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Monitoring parameters",
+        "9.Withholding criteria",
+        "9.Alternative drugs"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "section": "dose_adjustments",
+      "heading": "Special groups and organ failure",
+      "text": "This adult guideline is not a paediatric or neonatal shock algorithm. Pregnancy needs obstetric and critical-care input and urgent infection source assessment. Frailty, heart failure, renal failure and cirrhosis demand volume and pressor individualisation. Review antibiotic loading versus maintenance doses, renal replacement modality, liver clearance and interacting drugs with pharmacy/ID support. In obesity, SSC gives explicit fluid weight options; drug dosing weights are agent-specific and should not be assumed identical.",
+      "sources": [
+        "ss2026",
+        "ssIndia",
+        "ssNE"
+      ],
+      "fields": [
+        "10.Pediatric patients",
+        "10.Pregnancy",
+        "10.Elderly patients",
+        "10.Renal impairment",
+        "10.Critically ill patients"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "ICU monitoring and organ support",
+      "text": "Track BP (arterial line when indicated), ECG, capillary refill, urine output, lactate, oxygenation, glucose, fluid balance, renal function and evolving organ dysfunction. Support airway and respiration; for sepsis-associated ARDS SSC supports low tidal volume strategy (about 6 mL/kg predicted/ideal body weight) and plateau pressure limit 30 cm H2O. Assess VTE prophylaxis, nutrition, glycaemic management, delirium and renal support according to ICU protocol. Treat urgent complications and reassess infection source.",
+      "sources": [
+        "ss2026",
+        "ssQuick"
+      ],
+      "fields": [
+        "11.ICU admission criteria",
+        "11.Monitoring frequency",
+        "11.Oxygen therapy",
+        "11.Ward management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Refractory shock and de-escalation",
+      "text": "When shock persists evaluate ongoing source, inadequate antimicrobial activity, bleeding, myocardial dysfunction, obstructive shock or vasoplegia. Reassess fluid responsiveness, perfusion and overload before further boluses. Titrate vasoactive drugs under monitored care; use specialist ultrasound/echo, respiratory or renal support as required. As perfusion improves, de-escalate pressors and unnecessary fluids, and remove invasive lines when safe. Do not use fixed lactate target or normal BP alone as a discharge criterion.",
+      "sources": [
+        "ssQuick",
+        "ss2026"
+      ],
+      "fields": [
+        "8.Refractory disease",
+        "8.Treatment de-escalation",
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "complications",
+      "heading": "Acute and treatment-related complications",
+      "text": "Potential complications include AKI, ARDS, coagulopathy, delirium, hepatic injury, septic cardiomyopathy, myocardial injury, critical illness weakness and multiorgan failure. Treatment-related harms include fluid overload, antimicrobial toxicity or resistance, line infection and vasopressor-related ischaemia/extravasation. Early reassessment, source control and appropriate organ support limit secondary injury. Screen new symptoms during recovery rather than assuming infection resolution means physiological recovery.",
+      "sources": [
+        "ssDef",
+        "ss2026"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications",
+        "12.Early recognition",
+        "12.Management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "prognosis",
+      "heading": "Recovery and mortality risk",
+      "text": "Prognosis depends on severity of organ dysfunction, baseline reserve, source, timely effective therapy and access to intensive care. Survivors can have physical weakness, cognitive problems, mental health symptoms or recurrent infection. Communicate prognosis and goals of care honestly and review evolving organ needs. At discharge reconcile medication, plan follow-up for residual organ dysfunction and rehabilitation; provide clear reattendance criteria for new fever with deterioration, breathlessness, confusion or reduced urine output.",
+      "sources": [
+        "ssDef",
+        "ss2026"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Recurrence risk",
+        "14.Follow-up schedule",
+        "14.Rehabilitation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "section": "follow_up",
+      "heading": "Prevention and Indian systems of care",
+      "text": "Primary prevention includes infection prevention, immunisation as indicated, wound and device care, safe hospital practices and appropriate treatment of infections. Support antimicrobial stewardship, local susceptibility surveillance and clear referral routes. Explain early danger signs to patients and caregivers and arrange post-discharge assessment. In India consider community access, transport, laboratory turnaround and endemic disease patterns when implementing an emergency protocol.",
+      "sources": [
+        "ss2026",
+        "ssIndia"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Patient education",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: antibiotic clock",
+      "text": "An adult with suspected urinary infection, BP 78/44 mm Hg and confusion arrives in emergency care. Which is best? A. Wait three hours for culture; B. Prompt IV antibiotics ideally within one hour, cultures without delaying therapy, and parallel resuscitation; C. Oral treatment at home; D. Wait for SOFA ≥2. Answer B. Shock is a time-critical syndrome; determine source and initiate haemodynamic support concurrently.",
+      "sources": [
+        "ssTime",
+        "ss2026"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: first pressor and fluid",
+      "text": "A patient with septic shock remains hypotensive despite initial appropriately reassessed crystalloid. First-line vasopressor? A. Norepinephrine; B. Dopamine routinely; C. Phenylephrine for everyone; D. No pressor until central venous access. Answer A. SSC 2026 prefers norepinephrine; monitored peripheral initiation is suggested rather than unnecessary delay. Continue individualized assessment of volume and other shock contributors.",
+      "sources": [
+        "ss2026",
+        "ssQuick"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Treatment of choice",
+        "15.High-yield facts"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Guideline reconciliation and audit limits",
+      "text": "Use Sepsis-3 for definitions and SSC 2026 for current adult management, including older-adult MAP suggestion and antimicrobial timing. ICMR archived 2022 antimicrobial guidance and AMRTG 2025 provide India-specific syndromic considerations; do not apply an empiric broad combination indiscriminately or treat the 2022 recommendation as an updated universal rule. Antibiotic dosing, local resistance, individual source-specific regimens, all vasoactive doses and independent clinician review remain pending.",
+      "sources": [
+        "ssDef",
+        "ss2026",
+        "ssIndia",
+        "ssICMR22"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Integrated clinical links",
+      "text": "Connect AKI, UTI, pneumonia, dengue, malaria, leptospirosis, DKA and anaphylaxis with shock physiology and antimicrobial pharmacology. Distinguish distributive, hypovolaemic, cardiogenic and obstructive mechanisms and recognise that several may coexist. Rapid revision: infection with acute organ dysfunction is sepsis; formal septic shock requires persistent pressors plus elevated lactate after adequate volume, but emergency treatment precedes the formal label.",
+      "sources": [
+        "ssDef",
+        "ss2026",
+        "ssIndia"
+      ],
+      "fields": [
+        "17.Related diseases",
+        "17.Emergency conditions",
+        "16.Physiology",
+        "16.Pharmacology"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

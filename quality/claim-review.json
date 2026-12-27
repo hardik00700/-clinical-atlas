@@ -427,6 +427,125 @@
       "checkedOn": "2026-12-27",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 1309,
+      "heading": "Initial crystalloid with individualized reassessment",
+      "scope": "SSC 2026 fluid resuscitation recommendations and remarks",
+      "sources": [
+        {
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "locator": "SSC 2026 fluid resuscitation recommendations and remarks",
+          "access": "retrieved official recommendation text or visual PDF"
+        }
+      ],
+      "finding": "Conditional 30 mL/kg in 3 hours, weight calculation and repeated individualized reassessment checked.",
+      "rowDigest": "1e46e92780b6e502458b13286fe398ea9c6fa02481c97150659224bd7678a94a",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1309,
+      "heading": "Persistent hypotension and perfusion target",
+      "scope": "SSC 2026 MAP and peripheral vasopressor recommendations",
+      "sources": [
+        {
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "locator": "SSC 2026 MAP and peripheral vasopressor recommendations",
+          "access": "retrieved official recommendation text or visual PDF"
+        }
+      ],
+      "finding": "65 target, older adult conditional 60–65 range and prompt peripheral initiation checked.",
+      "rowDigest": "be7ed6457e72d303eb3ee3b69ee187deb31f6e6d763ecb8b315008327f5fb9db",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1309,
+      "heading": "Parallel resuscitation and antibiotics",
+      "scope": "SSC 2026 antibiotic timing framework",
+      "sources": [
+        {
+          "url": "https://sccm.org/SCCM/media/SCCM/PDFs/SSC-Adult-Antibiotic-Timing-Framework-Infographic-2026.pdf#page=1",
+          "locator": "SSC 2026 antibiotic timing framework",
+          "access": "retrieved official recommendation text or visual PDF"
+        }
+      ],
+      "finding": "Shock and probable/definite sepsis ideal 1 hour; possible without shock rapid assessment and up to 3 hours if concern persists.",
+      "rowDigest": "940b99a440e643a3f9fc0efba7f604c5c11888175fab8c0a0ea6019f06bfac36",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1309,
+      "heading": "Source control and additional resuscitation",
+      "scope": "SSC 2026 source control and dynamic assessment recommendations",
+      "sources": [
+        {
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "locator": "SSC 2026 source control and dynamic assessment recommendations",
+          "access": "retrieved official recommendation text or visual PDF"
+        }
+      ],
+      "finding": "Conditional source control ideally within 6 hours when indicated.",
+      "rowDigest": "6eabf5fb59d8a2e13115780137650002b79b1dc6c433399cc1347ec54cb0e9d2",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1305,
+      "heading": "20-minute whole blood clotting test (20WBCT)",
+      "scope": "India STG laboratory investigations and 20WBCT protocol",
+      "sources": [
+        {
+          "url": "https://www.ncdc.mohfw.gov.in/wp-content/uploads/2025/01/Standard-Treatment-Guidelines-for-Management-of-Snake-Bite.pdf",
+          "locator": "India STG laboratory investigations and 20WBCT protocol",
+          "access": "retrieved official recommendation text or visual PDF"
+        }
+      ],
+      "finding": "New clean dry glass, 20 minutes undisturbed, nonclotting result and evolving VICC limitations checked.",
+      "rowDigest": "3ed3daa6fef209e7f47285a5ad3d764116a879c599f0a0dee1198edae70c6e15",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1305,
+      "heading": "Initial Indian polyvalent ASV regimen",
+      "scope": "NAPSE ASV dose chapter pp 82–83",
+      "sources": [
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf#page=125",
+          "locator": "NAPSE ASV dose chapter pp 82–83",
+          "access": "retrieved official recommendation text or visual PDF"
+        }
+      ],
+      "finding": "10 vials as monitored IV infusion 30–90 min for neuroparalytic/vasculotoxic envenomation; product coverage and local implementation remain essential.",
+      "rowDigest": "c3b5dd64ab53002803c3895b41a9c312c6dbf6a6d452edaf7e6b9bdb16019916",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1305,
+      "heading": "Repeat ASV: use syndrome and product rather than automatic dosing",
+      "scope": "NAPSE ASV dose chapter pp 82–83",
+      "sources": [
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf#page=125",
+          "locator": "NAPSE ASV dose chapter pp 82–83",
+          "access": "retrieved official recommendation text or visual PDF"
+        }
+      ],
+      "finding": "Neuroparalytic repeat and maximum; six-hour coagulation reassessment. Ambiguous vasculotoxic bolus terminology explicitly flagged.",
+      "rowDigest": "5dae58ef4430121e3108369b4ed0465e602ed38d88b9b79cec7b8a43c38d6c17",
+      "checkedOn": "2026-12-27",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }

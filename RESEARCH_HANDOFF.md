@@ -5,11 +5,11 @@ Catalog snapshot: application-content checkpoint **archive without Git metadata*
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 38 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 40 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
 - 41 other expanded / partial records.
-- 486 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
+- 484 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 4142 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 4316 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -100,6 +100,8 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 1043 | Ventricular tachycardia | Cardiology | 15/15 | 79/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-tachycardia-vt |
 | 1044 | Ventricular fibrillation | Cardiology | 15/15 | 83/310 | https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-fibrillation-vf |
 | 1116 | Hypoglycaemia | Endocrinology | 15/15 | 88/310 | https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/hypoglycemia |
+| 1305 | Snakebite envenomation | Emergency medicine | 15/15 | 85/310 | https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf |
+| 1309 | Septic shock | Emergency medicine | 15/15 | 89/310 | https://www.msdmanuals.com/professional/critical-care-medicine/sepsis-and-septic-shock/sepsis-and-septic-shock |
 
 ### Expanded but partial or legacy chapters (preserve and deepen)
 | ID | Catalog name | Subject | Explicit groups | Mapped checklist fields | Catalog primary source URL |
@@ -625,11 +627,9 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 1302 | Carbon monoxide poisoning | Emergency medicine | 0/15 | 0/310 | https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/carbon-monoxide-poisoning |
 | 1303 | Organophosphate poisoning | Emergency medicine | 0/15 | 0/310 | https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/organophosphate-poisoning-and-carbamate-poisoning |
 | 1304 | Paracetamol poisoning | Emergency medicine | 0/15 | 0/310 | https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/acetaminophen-poisoning |
-| 1305 | Snakebite envenomation | Emergency medicine | 0/15 | 0/310 | https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf |
 | 1306 | Burns | Emergency medicine | 0/15 | 0/310 | https://www.msdmanuals.com/professional/injuries-poisoning/burns/burns |
 | 1307 | Drowning | Emergency medicine | 0/15 | 0/310 | https://www.msdmanuals.com/professional/injuries-poisoning/drowning/drowning |
 | 1308 | Hypovolaemic shock | Emergency medicine | 0/15 | 0/310 | https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock |
-| 1309 | Septic shock | Emergency medicine | 0/15 | 0/310 | https://www.msdmanuals.com/professional/critical-care-medicine/sepsis-and-septic-shock/sepsis-and-septic-shock |
 | 1310 | Hyperkalaemia | Emergency medicine | 0/15 | 0/310 | https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia |
 | 1311 | Hypokalaemia | Emergency medicine | 0/15 | 0/310 | https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia |
 | 1312 | Hypernatraemia | Emergency medicine | 0/15 | 0/310 | https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypernatremia |
