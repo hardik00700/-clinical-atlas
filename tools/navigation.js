@@ -20,7 +20,7 @@ function indexedStudy(i){
  detailsOf(i).forEach((p,j)=>add(sections[j]||'Recall',p,j<4?'overview':'recall'))
  ch?.rows.forEach(([heading,p,refs],j)=>{
   const m=ch.sectionMeta?.[j]
-  add(heading,p+' '+(m?[studyGroups[studyGroup(m)],...(m.fields||[]).map(x=>x.split('.').slice(1).join('.'))].join(' '):''),j)
+  add(heading,p+' '+(m?[readerSections8[readerSection8(m,heading)],...(m.fields||[]).map(x=>x.split('.').slice(1).join('.'))].join(' '):''),j)
   refs.forEach(k=>add('Evidence',refs6[k][0],'citations'))
  })
  add('Source',by(i)[4],'citations')
@@ -262,29 +262,6 @@ function subjectBrowse7(id){
  $('detail').querySelector('.coverage7').after(nav)
 }
 function enrichEntities(i){
- organizeStudy(i)
- studyPassages(i)
- const {targets,pattern}=entityLinks
- for(let el of $('detail').querySelectorAll('p,.soft,.chapter6 li')){
-  if(el.matches('.soft')&&el.querySelector('p'))continue
-  const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),nodes=[]
-  let n;while(n=walker.nextNode())if(!n.parentElement.closest('button,a,summary,textarea,svg,small,.quiz,select,option,.coverage7'))nodes.push(n)
-  const seen=new Set()
-  for(let node of nodes){
-   let txt=node.data,frag=document.createDocumentFragment(),at=0
-   for(let m of txt.matchAll(pattern)){
-    let key=m[0].toLowerCase(),target=targets.get(key)
-    if(!target||seen.has(key))continue
-    if(m[0].length<4&&m[0]!==m[0].toUpperCase())continue
-    seen.add(key);frag.append(txt.slice(at,m.index))
-    const a=document.createElement('a');a.href='#'+target.type+'-'+encodeURIComponent(target.query);a.className='wiki6 entity7'
-    a.title='Open '+(target.type==='drug'?'medicine reference':'laboratory reference')+' for '+target.query
-    a.textContent=m[0];a.onclick=e=>{e.preventDefault();visitEntity(target)}
-    frag.append(a);at=m.index+m[0].length
-   }
-   if(at){frag.append(txt.slice(at));node.replaceWith(frag)}
-  }
- }
  const row=coverage7[String(i)]
  if(!row)return
  const box=document.createElement('details');box.className='study7 coverage7'
@@ -351,6 +328,7 @@ function enrichEntities(i){
  search.addEventListener('input',renderChecklist)
  $('detail').querySelector('.guard6').after(box)
  subjectBrowse7(i)
+ renderReader8(i)
 }
 const entityLinks=buildEntityLinks()
 /* atlas-navigation-end */

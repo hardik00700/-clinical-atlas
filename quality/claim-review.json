@@ -812,6 +812,84 @@
       "reviewStatus": "limited source check",
       "independentClinicianReview": false,
       "rowDigest": "0878c13904dad999e5da0be94595349b97dfd48f340c4e50515f2e08abe1e9fa"
+    },
+    {
+      "topic": 618,
+      "heading": "Endoscopy: Los Angeles grading and what the grades mean",
+      "scope": "ASGE upper GI endoscopy quality indicators, LA figure; Lyon consensus endoscopy evidence",
+      "sources": [
+        {
+          "url": "https://giquic.org/wp-content/uploads/2025/04/quality_indicators_for_upper_gi_endoscopy.15.pdf#page=9",
+          "locator": "ASGE upper GI endoscopy quality indicators, LA figure; Lyon consensus endoscopy evidence",
+          "access": "Primary guideline or consensus publication retrieved; selected claims checked"
+        },
+        {
+          "url": "https://gut.bmj.com/content/73/2/361/",
+          "locator": "ASGE upper GI endoscopy quality indicators, LA figure; Lyon consensus endoscopy evidence",
+          "access": "Primary guideline or consensus publication retrieved; selected claims checked"
+        }
+      ],
+      "finding": "Grading size, fold bridging/circumferential involvement and Lyon conclusive evidence distinctions checked.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "33dcf607d96fbbceeaa68730dc415b8b1d4f8e99a44cdf2ef8ca6d4a7ee0d0ef"
+    },
+    {
+      "topic": 618,
+      "heading": "Interpret reflux monitoring: acid exposure time and symptom relationship",
+      "scope": "Lyon 2.0 prolonged wireless and catheter pH-impedance thresholds",
+      "sources": [
+        {
+          "url": "https://gut.bmj.com/content/73/2/361/",
+          "locator": "Lyon 2.0 prolonged wireless and catheter pH-impedance thresholds",
+          "access": "Primary guideline or consensus publication retrieved; selected claims checked"
+        }
+      ],
+      "finding": "Off-therapy AET below 4% all days or above 6% at least two days; symptom association distinction and episode count adjunct checked.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "d703d13cfedc489d6292c46b71d0fbc9b7339d7b4eeb137cce71b2c11fa6c5d3"
+    },
+    {
+      "topic": 618,
+      "heading": "Refractory symptoms: a clinical decision pathway",
+      "scope": "Lyon 2.0 on-treatment actionable refractory GERD; ACG refractory section",
+      "sources": [
+        {
+          "url": "https://gut.bmj.com/content/73/2/361/",
+          "locator": "Lyon 2.0 on-treatment actionable refractory GERD; ACG refractory section",
+          "access": "Primary guideline or consensus publication retrieved; selected claims checked"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/",
+          "locator": "Lyon 2.0 on-treatment actionable refractory GERD; ACG refractory section",
+          "access": "Primary guideline or consensus publication retrieved; selected claims checked"
+        }
+      ],
+      "finding": "On-treatment combined AET and episode count separated from off-treatment diagnostic thresholds and pragmatic symptom definition.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "4eaa848ed2376ae1442ff6618042af0909403e1b43c7efd72c9f7b5b38f49570"
+    },
+    {
+      "topic": 618,
+      "heading": "Barrett metaplasia, surveillance and cancer risk",
+      "scope": "ACG 2022 Barrett screening and nondysplastic Barrett length-based surveillance",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/",
+          "locator": "ACG 2022 Barrett screening and nondysplastic Barrett length-based surveillance",
+          "access": "Primary guideline or consensus publication retrieved; selected claims checked"
+        }
+      ],
+      "finding": "Three additional risk factors and three/five-year intervals checked; US screening scope explicitly identified.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "240daa6e0efb39bff8d2dad594edd01d44293c065c80171ed3466ffc5e9044c7"
     }
   ]
 }

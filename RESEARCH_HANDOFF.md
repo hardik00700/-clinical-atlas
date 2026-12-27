@@ -9,7 +9,7 @@ Catalog snapshot: application-content checkpoint **archive without Git metadata*
 - 39 other expanded / partial records.
 - 482 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 4600 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 4623 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -92,7 +92,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 144 | Severe pneumonia in children | Paediatrics | 15/15 | 266/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf |
 | 214 | Type 2 diabetes mellitus | Endocrinology | 15/15 | 78/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf |
 | 215 | Diabetic Ketoacidosis | Endocrinology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_diabetic_ketoacidosis.pdf |
-| 618 | Gastro-oesophageal reflux disease (GERD) | Gastroenterology | 15/15 | 70/310 | https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd |
+| 618 | Gastro-oesophageal reflux disease (GERD) | Gastroenterology | 15/15 | 93/310 | https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd |
 | 628 | Polycystic ovary syndrome (PCOS) | Obstetrics & Gynecology | 15/15 | 109/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/polyendocrine-metabolic-ovarian-syndrome-pmos |
 | 629 | Endometriosis | Obstetrics & Gynecology | 15/15 | 109/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/endometriosis/endometriosis |
 | 630 | Ectopic pregnancy | Obstetrics & Gynecology | 15/15 | 76/310 | https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/ectopic-pregnancy |

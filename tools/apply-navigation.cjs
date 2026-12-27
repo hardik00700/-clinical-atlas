@@ -3,13 +3,15 @@ const fs=require('node:fs'),path=require('node:path'),{root,snapshot}=require('.
 let report=validate(snapshot())
 if(report.errors.length)throw Error('Fix data validation errors first')
 let coverage=Object.fromEntries(report.coverage.map(t=>[t.id,schema.sections.map(x=>['missing','overview','candidate'].indexOf(t.sections[x.id].status))]))
-let block=fs.readFileSync(path.join(__dirname,'navigation.js'),'utf8').replace('/* atlas-navigation-start: generated coverage and navigation, no clinical content */','/* atlas-navigation-start: generated coverage and navigation, no clinical content */\nconst curriculum7='+JSON.stringify(require('./framework.cjs').groups)+'\nconst coverageLabels7='+JSON.stringify(schema.sections.map(x=>x.label))+'\nconst coverage7='+JSON.stringify(coverage)+'\n')
+let block=fs.readFileSync(path.join(__dirname,'navigation.js'),'utf8').replace('/* atlas-navigation-start: generated coverage and navigation, no clinical content */','/* atlas-navigation-start: generated coverage and navigation, no clinical content */\nconst curriculum7='+JSON.stringify(require('./framework.cjs').groups)+'\nconst coverageLabels7='+JSON.stringify(schema.sections.map(x=>x.label))+'\nconst coverage7='+JSON.stringify(coverage)+'\n').replace('/* atlas-navigation-end */',()=>fs.readFileSync(path.join(__dirname,'reader.js'),'utf8')+'\n/* atlas-navigation-end */')
 for(let f of ['index.html','standalone.html']){
  let file=path.join(root,f),h=fs.readFileSync(file,'utf8')
  let re=/\/\* atlas-navigation-start:[\s\S]*?\/\* atlas-navigation-end \*\//
  if(re.test(h))h=h.replace(re,()=>block)
  else{if(!h.includes('function desktop(i){')||!h.includes('wikify6(i);saveStudy(i);'))throw Error('App structure changed')
- h=h.replace('function desktop(i){',()=>block+'\nfunction desktop(i){').replace('wikify6(i);saveStudy(i);','wikify6(i);saveStudy(i);enrichEntities(i);')}
+ h=h.replace('function desktop(i){',()=>block+'\nfunction desktop(i){').replace('wikify6(i);saveStudy(i);','saveStudy(i);enrichEntities(i);')}
+ h=h.replace('wikify6(i);saveStudy(i);enrichEntities(i);','saveStudy(i);enrichEntities(i);')
+ h=h.replace("if(innerWidth<721)$('detail').scrollIntoView()","if(innerWidth<=1080)$('detail').scrollIntoView({block:'start'})")
  new Function(h.match(/<script>([\s\S]*?)<\/script>/)[1])
  fs.writeFileSync(file,h)
 }

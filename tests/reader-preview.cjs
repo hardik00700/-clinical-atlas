@@ -1,29 +1,27 @@
 'use strict'
-const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('node:path'),{pathToFileURL}=require('node:url')
+// Released universal reader, tested directly; no generated pilot/draft injection.
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('node:path'),{pathToFileURL}=require('node:url'),{snapshot}=require('../tools/catalog.cjs')
 ;(async()=>{
- const b=await chromium.launch({channel:'msedge'})
- try{
- for(const width of [390,820,1366]){
-  const page=await b.newPage({viewport:{width,height:850},colorScheme:width===820?'dark':'light'})
-  page.setDefaultTimeout(4000)
-  const errors=[]
+ const b=await chromium.launch({channel:'msedge'}),catalog=snapshot()
+ try{for(const width of [390,820,1366]){
+  const page=await b.newPage({viewport:{width,height:850},colorScheme:width===820?'dark':'light'}),errors=[]
   page.on('pageerror',e=>errors.push(e.message))
   await page.goto(pathToFileURL(path.resolve(__dirname,'../standalone.html')).href)
-  for(const id of [0,3,149]){
-   await page.evaluate(id=>go(id),id)
-   await page.locator('#readerLaunch').click()
-   const d=page.locator('#studyReader')
-   for(const m of ['Detailed Study','Rapid Revision','Clinical Reference']){
-    await d.getByText(m,{exact:true}).click()
-    assert(await d.evaluate(x=>x.scrollWidth<=x.clientWidth+1))
-    if(id!==149)assert(await d.getByText(/US CDC teaching example/).count())
-    if(m==='Clinical Reference')assert.equal(await d.locator('article p').count(),1)
+  for(const id of [618,0,149]){
+   await page.evaluate(id=>go(id),id);await page.getByRole('button',{name:'Detailed study',exact:true}).click()
+   const count=catalog.topics.find(t=>t.id===id).chapter?.rows.length
+   if(count)assert.equal(await page.locator('.readerBody8 .passage8').count(),count)
+   else assert((await page.locator('.readerStatus8').innerText()).includes('Brief overview'))
+   assert.equal(await page.locator('.passage8 a:visible').count(),0,'Links must be collapsed within passages')
+   if(count){const source=page.locator('.passage8 .sources8 > summary').first();await source.click();assert(await page.locator('.passage8 .sources8[open] a[href^=https]:visible').count()>0);await source.click()}
+   for(const name of ['Rapid revision','Clinical reference','Detailed study']){
+    await page.getByRole('button',{name,exact:true}).click();assert(await page.locator('.readerBody8 .passage8').count()>0)
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Horizontal page overflow at '+width+' '+id+' '+name)
    }
-   await d.getByText('Close',{exact:true}).click()
+   const mark=page.locator('.readMark8').first();await mark.click();assert.equal(await mark.getAttribute('aria-pressed'),'true');await page.evaluate(id=>go(id),id);assert.equal(await page.locator('.readMark8').first().getAttribute('aria-pressed'),'true');await page.locator('.readMark8').first().click()
+   const currentTheme=await page.locator('.reader8').getAttribute('data-theme');await page.getByRole('button',{name:currentTheme==='dark'?'Light mode':'Dark mode',exact:true}).click();assert.notEqual(await page.locator('.reader8').getAttribute('data-theme'),currentTheme)
+   await page.getByRole('button',{name:'Focus reading',exact:true}).click();assert(await page.locator('.library > aside').isHidden());await page.getByRole('button',{name:'Show library',exact:true}).click();assert(await page.locator('.library > aside').isVisible())
   }
-  assert.deepEqual(errors,[])
-  await page.close()
-  console.log('PASS',width)
- }
- }finally{await b.close()}
+  assert.deepEqual(errors,[]);await page.close();console.log('PASS universal reader at '+width+' px: modes, source disclosure, progress, focus, theme and no overflow')
+ }}finally{await b.close()}
 })().catch(e=>{console.error(e);process.exitCode=1})

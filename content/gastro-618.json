@@ -29,6 +29,26 @@
     "gerdOme": [
       "DailyMed omeprazole delayed-release capsule prescribing information",
       "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61eab342-61fd-471f-8f70-95f9cbca0097"
+    ],
+    "gerLyon": [
+      "Lyon consensus 2.0: modern diagnosis of GERD, Gut 2024",
+      "https://gut.bmj.com/content/73/2/361/"
+    ],
+    "gerASGE": [
+      "ASGE guideline on GERD diagnosis and management, 2025",
+      "https://www.asge.org/home/resources/publications/guidelines/american-society-for-gastrointestinal-endoscopy-guideline-on-the-diagnosis-and-management-of-gerd--summary-and-recommendations"
+    ],
+    "gerPath": [
+      "Pathophysiology of gastro-oesophageal reflux disease: implications for diagnosis and management, Nature Reviews Gastroenterology & Hepatology 2024",
+      "https://www.nature.com/articles/s41575-023-00883-z"
+    ],
+    "gerBarrett": [
+      "Updated ACG Barrett oesophagus guideline, 2022",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/"
+    ],
+    "gerLA": [
+      "ASGE quality indicators for upper gastrointestinal endoscopy, 2025; LA grading",
+      "https://giquic.org/wp-content/uploads/2025/04/quality_indicators_for_upper_gi_endoscopy.15.pdf#page=9"
     ]
   },
   "rows": [
@@ -67,6 +87,26 @@
       "reviewStatus": "source-reviewed"
     },
     {
+      "group": 1,
+      "section": "definition",
+      "heading": "Natural history and the disease progression model",
+      "text": "The useful way to think about GERD is as a disorder of exposure and susceptibility, not an inevitable linear journey from heartburn to cancer. Physiological reflux occurs even in health. When reflux burden increases or the mucosa and sensory pathways become more vulnerable, patients may develop recurrent symptoms without endoscopically visible injury (NERD) or erosive oesophagitis. Repeated injury, if inadequately controlled, can lead to ulceration, blood loss and healing with fibrosis and stricture. In some patients an adaptive metaplastic lining develops (Barrett oesophagus), which carries a risk of dysplasia and adenocarcinoma. Most patients do not progress through every stage. In particular, symptom intensity does not reliably indicate the presence or severity of mucosal damage. Follow-up and investigation should be tailored to objective phenotype and risk rather than a fixed timeline.",
+      "sources": [
+        "gerdACG",
+        "gerdMSD",
+        "gerPath",
+        "gerBarrett"
+      ],
+      "fields": [
+        "1.Natural history",
+        "1.Disease staging",
+        "3.Disease progression",
+        "12.Chronic complications"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
       "group": 2,
       "section": "pathophysiology",
       "heading": "Antireflux barrier and transient sphincter relaxation",
@@ -100,6 +140,42 @@
       "reviewStatus": "source-reviewed"
     },
     {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Relevant anatomy: oesophagogastric junction and clearance",
+      "text": "The distal oesophagus is lined by stratified squamous epithelium adapted to passage of a bolus rather than sustained acid exposure. The gastro-oesophageal junction is a functional barrier involving lower oesophageal sphincter smooth muscle and the surrounding crural diaphragm. During swallowing the sphincter relaxes while coordinated peristalsis transports the bolus; between swallows it normally limits retrograde flow. The crural diaphragm augments barrier pressure particularly during inspiration or strain. A sliding hiatus hernia separates the sphincter from the diaphragm, compromising their synergy and potentially retaining refluxate near the junction. Oesophageal peristalsis restores luminal clearance, and swallowed bicarbonate-containing saliva helps neutralise residual acid. At night, reduced swallowing and recumbency can prolong exposure. This links anatomy to symptom patterns and to the importance of assessing hiatal anatomy before surgery.",
+      "sources": [
+        "gerdACG",
+        "gerPath"
+      ],
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Histology",
+        "2.Normal physiology",
+        "2.Mechanism of symptoms"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "From reflux event to inflammation and pain: a stepwise mechanism",
+      "text": "- Transient sphincter relaxation unrelated to swallowing permits gastric contents to move proximally, particularly after a meal when the stomach is distended.\n- Frequency, volume and composition of refluxate, as well as its residence time, determine the burden experienced by the oesophageal surface.\n- Acid and pepsin exposure and impaired epithelial barrier function can activate inflammatory pathways and sensitise peripheral afferent nerves. Repeated injury may produce mucosal breaks visible on endoscopy.\n- A sensitised oesophagus may generate burning pain even when exposure is within physiological limits. Central processing, hypervigilance and accompanying functional disorders influence symptom burden. This is not evidence that the symptoms are imaginary.\n- Acid suppression changes the acidity of refluxate more effectively than it repairs the mechanical antireflux barrier. Consequently, burning may improve while effortless regurgitation persists. This is one reason persistent regurgitation merits phenotype-specific assessment and not simply escalating medication indefinitely.",
+      "sources": [
+        "gerPath",
+        "gerdACG"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Molecular mechanisms",
+        "2.Mechanism of symptoms",
+        "2.Mechanism of treatment"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
       "group": 3,
       "section": "presentation",
       "heading": "Typical symptoms and extraoesophageal presentations",
@@ -114,6 +190,26 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "section": "presentation",
+      "heading": "How to characterise heartburn, regurgitation and dysphagia",
+      "text": "Heartburn is a burning retrosternal sensation, commonly after meals or recumbency. Regurgitation is the perceived return of gastric or oesophageal material into the pharynx or mouth, usually without the coordinated retching of vomiting. Water brash reflects sudden increased salivation associated with reflux. Ask patients to describe the actual sensation rather than accepting labels such as 'gas' or 'acidity'. Dysphagia is difficulty transferring or passing food; odynophagia is painful swallowing. Food sticking after swallowing and progressive solid-food difficulty are distinct from a lump-in-throat sensation without true transit impairment. New dysphagia should not be attributed to uncomplicated GERD; investigate for structural inflammation, narrowing, malignancy or motility disorder. Reflux-like chest discomfort with exertion or accompanying circulatory symptoms requires appropriate cardiac assessment. Typical symptoms may be absent in some patients with complications.",
+      "sources": [
+        "gerdMSD",
+        "gerdACG",
+        "gerASGE"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Red flags",
+        "3.Asymptomatic disease"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
@@ -132,6 +228,26 @@
         "4.Systemic examination"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "section": "presentation",
+      "heading": "History and examination: a focused outpatient encounter",
+      "text": "Begin with onset, duration, frequency, posture, meal association, nocturnal waking, regurgitation, relation to exercise and effect on sleep or work. Ask specifically about swallowing, gastrointestinal bleeding, anaemia, persistent vomiting and unintentional weight loss. Review prescribed and over-the-counter medicines: some reduce LES pressure, while others cause pill injury; establish whether prior PPIs were taken consistently before meals, for how long and at which dose. Review prior endoscopy, treatment for H. pylori if relevant, upper GI surgery and family history of upper GI malignancy or Barrett oesophagus. In an uncomplicated presentation examination is often normal. Document weight and trend, blood pressure, pulse, pallor, hydration, abdominal findings and cardiopulmonary examination when clinically indicated. Examination is chiefly valuable for finding alternative diagnoses or complications, not for proving reflux. A trial of acid suppression should not delay indicated evaluation of alarm features.",
+      "sources": [
+        "gerdACG",
+        "gerdMSD",
+        "gerASGE"
+      ],
+      "fields": [
+        "4.Past medical history",
+        "4.Family history",
+        "4.Personal history",
+        "4.General physical examination",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
@@ -185,6 +301,64 @@
       "reviewStatus": "source-reviewed"
     },
     {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Endoscopy: Los Angeles grading and what the grades mean",
+      "text": "Describe reflux-related mucosal breaks rather than simply writing 'red oesophagus'. The LA system measures their length and continuity:\n- Grade A: break(s) up to 5 mm, confined without bridging adjacent fold crests.\n- Grade B: at least one break longer than 5 mm, still without bridging fold crests.\n- Grade C: a break extends between fold crests but occupies less than three quarters of the circumference.\n- Grade D: breaks involve at least three quarters of the circumference.\nLyon 2.0 considers grades B–D, biopsy-confirmed Barrett oesophagus and peptic stricture conclusive evidence of GERD in the appropriate setting. LA A alone is less specific; a normal examination does not exclude abnormal reflux. LA C/D has particular management implications because severe erosive disease frequently relapses when acid suppression is withdrawn. Histology, targeted biopsy of suspicious lesions and review of the differential remain important; grading is not a substitute for excluding malignancy.",
+      "sources": [
+        "gerLA",
+        "gerLyon",
+        "gerdACG"
+      ],
+      "fields": [
+        "5.Imaging",
+        "5.Diagnostic criteria",
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Interpret reflux monitoring: acid exposure time and symptom relationship",
+      "text": "Acid exposure time (AET) is the percentage of recording time with oesophageal pH below 4. For patients without established GERD, Lyon 2.0 interprets a properly performed prolonged wireless pH test off acid suppression as follows:\n- AET below 4% on every day plus negative reflux-symptom association argues against pathological GERD.\n- AET above 6% on at least two recorded days supports the diagnosis.\n- Physiological AET on all days but positive symptom association supports reflux hypersensitivity.\n- Mixed or borderline results require clinical context and adjunctive evidence rather than automatic diagnosis.\nOn an off-treatment catheter pH-impedance study, total AET above 6% supports GERD. Reflux counts below 40 or above 80 per day are adjunctive evidence and cannot replace AET and clinical interpretation; the intermediate range is inconclusive on its own. The test method, treatment status and technically adequate symptom recording matter. Do not apply off-treatment thresholds to a patient already on optimised PPI therapy.",
+      "sources": [
+        "gerLyon",
+        "gerdACG"
+      ],
+      "fields": [
+        "5.Functional testing",
+        "5.Confirmatory test",
+        "5.Diagnostic criteria",
+        "5.False-positive results",
+        "5.False-negative results"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "section": "investigations",
+      "heading": "Conclusive GERD versus unproven symptoms: practical testing sequence",
+      "text": "First identify whether alarm features or Barrett risk justify endoscopy; perform the appropriate urgent assessment if symptoms suggest cardiac illness, obstruction or bleeding. Typical uncomplicated symptoms may begin with a guideline-directed trial of therapy, while isolated laryngeal or respiratory symptoms usually require consideration of non-reflux causes before committing to prolonged acid suppression. If symptoms persist, check adherence and timing. In an unproven case with nondiagnostic endoscopy, prolonged wireless pH recording off therapy is preferred where available; catheter pH-impedance can provide additional characterization of regurgitation and belching. The on-therapy test in established GERD asks a different question: whether symptoms relate to residual reflux despite treatment. Refer for specialist interpretation, particularly where impedance/manometry access is limited. A barium contrast study may help answer a structural or motility question, but ACG discourages using it alone to diagnose GERD.",
+      "sources": [
+        "gerLyon",
+        "gerdACG",
+        "gerASGE",
+        "gerdIndia"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Investigation of choice",
+        "5.Investigations to avoid",
+        "5.Functional testing"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
       "group": 6,
       "section": "differential",
       "heading": "Differentiate cardiac, structural and functional disorders",
@@ -199,6 +373,25 @@
         "6.Clinical differentiation"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "section": "differential",
+      "heading": "Differential reasoning by clinical pattern",
+      "text": "- Acute coronary syndrome: chest discomfort may be burning or resemble indigestion. Exertional association, sweating, breathlessness, hypotension or cardiovascular risk increase concern, but absence of these features cannot safely rule it out. Appropriate ECG and cardiac assessment take priority.\n- Achalasia: swallowing difficulty for liquids as well as solids, weight loss and regurgitation of retained food may suggest impaired LES relaxation. Endoscopy excludes obstruction; manometry evaluates motility.\n- Eosinophilic oesophagitis: intermittent solid-food dysphagia or impaction, often with an atopic history; endoscopic changes can be subtle and biopsy is important.\n- Rumination: repeated effortless return of recent food shortly after eating, often with rechewing or reswallowing; this differs from acid-mediated heartburn and may need behavioural treatment.\n- Functional heartburn or reflux hypersensitivity: persistent burning can occur with physiological acid exposure. Reflux monitoring and symptom association, along with exclusion of other oesophageal disease, help distinguish these from pathological GERD.\nThese patterns are clues rather than mutually exclusive diagnostic rules.",
+      "sources": [
+        "gerdACG",
+        "gerLyon",
+        "gerdMSD"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
@@ -263,6 +456,62 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Initial management: tailor treatment to the phenotype",
+      "text": "The first branch is not the choice of drug but whether evaluation is required before treatment. Alarm symptoms, suspected cardiac pain or a complication warrant the appropriate referral first. In typical uncomplicated heartburn or acid regurgitation, explain the condition, review triggers and encourage individually applicable lifestyle changes; use the guideline-directed premeal PPI trial. Establish baseline frequency of troublesome symptoms and their impact on sleep. At review, classify response as satisfactory, partial or absent. A patient with satisfactory symptom control and no maintenance indication may attempt withdrawal or on-demand use. If partial or absent, confirm timing and adherence, review alternative diagnoses and consider selected optimisation or objective testing. Patients with documented severe erosive disease, peptic narrowing or Barrett oesophagus need a disease-specific ongoing plan even if symptoms improve. Avoid treating symptom intensity alone as evidence that more acid suppression is needed.",
+      "sources": [
+        "gerdACG",
+        "gerASGE",
+        "gerdIndia"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.First-line treatment",
+        "8.Treatment endpoints",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Refractory symptoms: a clinical decision pathway",
+      "text": "Persistent symptoms after initial treatment are common, but refractory symptoms do not necessarily mean persistent abnormal acid reflux. The ACG commonly uses persistent typical symptoms after eight weeks of twice-daily PPI as a pragmatic definition of refractory GERD. Verify the underlying diagnosis, adherence, premeal timing and dominant phenotype before escalation. In objectively established disease with continued typical symptoms, specialist on-treatment impedance-pH testing may reveal ongoing reflux. Conversely, normal testing and absent symptom association should prompt reconsideration rather than automatic invasive treatment. Lyon 2.0 describes the combination of AET above 4% and more than 80 reflux episodes per day on an optimised antisecretory regimen as evidence of actionable refractory GERD. Use this specialist interpretation alongside endoscopy, motility and anatomical evaluation. If objective tests refute a reflux diagnosis, discontinue unnecessary acid suppression when no other indication exists and address the alternative cause.",
+      "sources": [
+        "gerdACG",
+        "gerLyon"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "8.Management algorithm",
+        "5.Functional testing",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "section": "management",
+      "heading": "Procedural options and preoperative reasoning",
+      "text": "Fundoplication aims to strengthen the mechanical barrier, unlike PPIs which suppress gastric acidity. It may be useful for selected patients with objectively established troublesome reflux, especially severe oesophagitis, significant hiatus hernia or persistent regurgitation. Magnetic sphincter augmentation and selected endoscopic techniques are additional specialist options for anatomically suitable patients. Before antireflux intervention, evaluate for major motility disorders, including achalasia and absent contractility, with high-resolution manometry; review hiatus anatomy, objective reflux evidence, symptom phenotype, prior surgery and patient preferences. Explain tradeoffs such as postoperative dysphagia, gas-bloat, inability to belch or vomit in some patients and possible recurrence or need for medication. Symptoms unlinked to reflux are less likely to benefit. The ACG and ASGE pathways support shared decision making; procedure choice depends on expertise and availability.",
+      "sources": [
+        "gerdACG",
+        "gerASGE",
+        "gerLyon"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "8.Management algorithm",
+        "8.Treatment endpoints",
+        "12.Treatment-related complications"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
@@ -336,6 +585,26 @@
       "reviewStatus": "source-reviewed"
     },
     {
+      "group": 9,
+      "section": "pharmacology",
+      "heading": "Mechanism, therapeutic timing and limitations of PPI treatment",
+      "text": "Proton pump inhibitors are acid-labile prodrugs delivered in acid-protected formulations. After absorption they accumulate in acidic parietal-cell canaliculi and are activated, then inhibit active proton pumps. Meal-related activation of pumps explains why conventional PPIs generally work best when taken before a meal rather than at arbitrary bedtime. Recovery of acid output requires newly active pumps; maximum clinical effect may take repeated dosing rather than occurring instantly. In contrast, antacids neutralise acid already present and may relieve occasional symptoms rapidly but do not provide durable healing of severe erosive disease. H2 receptor antagonists reduce histamine-driven secretion but regular continuous use can be limited by reduced response over time. Select a regimen according to erosive injury, symptom pattern, indication, product label, renal or hepatic context and interacting drugs; never use a response to acid suppression as definitive exclusion of other conditions.",
+      "sources": [
+        "gerdACG",
+        "gerdOme",
+        "gerPath"
+      ],
+      "fields": [
+        "9.Mechanism of action",
+        "9.Duration of action",
+        "9.Onset of action",
+        "9.Drug class",
+        "2.Mechanism of treatment"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
       "group": 10,
       "section": "dose_adjustments",
       "heading": "Pregnancy, paediatric, renal and hepatic contexts",
@@ -387,6 +656,26 @@
       "reviewStatus": "source-reviewed"
     },
     {
+      "group": 12,
+      "section": "complications",
+      "heading": "Barrett metaplasia, surveillance and cancer risk",
+      "text": "Longstanding reflux can produce recurrent epithelial injury; the distal squamous mucosa may be replaced by metaplastic columnar epithelium with intestinal differentiation. Barrett oesophagus increases the risk of oesophageal adenocarcinoma, but diagnosis is not equivalent to cancer and malignant progression is not inevitable. The 2022 ACG guideline suggests screening once in patients with chronic GERD and at least three additional risk factors, including age over 50, male sex, smoking, obesity, White race or first-degree family history of Barrett or adenocarcinoma. This is a US risk framework, not a validated India-wide screening threshold. For adequately sampled nondysplastic Barrett, ACG recommends length-stratified surveillance: segments shorter than 3 cm at five years, and segments at least 3 cm at three years. Dysplasia requires expert histological confirmation and a specialist pathway. Any progressive swallowing difficulty, unexplained weight loss, bleeding or other alarm symptom warrants prompt clinical evaluation rather than waiting for a routine surveillance date.",
+      "sources": [
+        "gerBarrett",
+        "gerdACG",
+        "gerASGE"
+      ],
+      "fields": [
+        "12.Chronic complications",
+        "12.Management",
+        "14.Follow-up schedule",
+        "14.Secondary prevention",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
       "group": 13,
       "section": "prognosis",
       "heading": "Natural history and expected response",
@@ -421,6 +710,25 @@
       "reviewStatus": "source-reviewed"
     },
     {
+      "group": 13,
+      "section": "follow_up",
+      "heading": "Follow-up: what to document and how to prevent repeat visits",
+      "text": "Revisit the initial clinical phenotype; document change in the frequency of troublesome heartburn, regurgitation, nocturnal symptoms and functional impairment, plus any newly developed alarm features. Check exact drug formulation, use before meals, treatment duration, adherence, adverse effects and concurrent medicines. A clear follow-up plan includes whether to maintain, reduce or discontinue therapy; which conditions warrant continued treatment; and when to seek urgent assessment. Confirm objective indications such as LA C/D oesophagitis or Barrett before attempting withdrawal in patients whose symptoms have resolved. Discuss expectations: some patients continue to experience mechanical regurgitation or hypersensitivity, whereas symptom relief does not necessarily prove mucosal healing. For refractory symptoms, arrange appropriate specialist tests and avoid sequential empiric drug additions without revisiting the diagnosis. The goal is sustained symptom and complication control using an appropriate strategy, not the elimination of all physiological reflux.",
+      "sources": [
+        "gerdACG",
+        "gerdIndia",
+        "gerLyon"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Patient education",
+        "14.Return precautions",
+        "8.Treatment endpoints"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
       "group": 14,
       "section": "investigations",
       "heading": "Original MCQ: alarm symptom",
@@ -450,6 +758,23 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "investigations",
+      "heading": "Original MCQ: interpreting wireless pH monitoring",
+      "text": "A patient has troublesome heartburn, normal upper endoscopy and no prior objective diagnosis of GERD. A technically adequate prolonged wireless pH study off acid suppression shows acid exposure below 4% every recording day, with positive association between reflux events and burning. What is the best physiological interpretation? A: conclusive pathological acid exposure; B: reflux hypersensitivity; C: severe erosive oesophagitis; D: diagnosis of achalasia. Answer B. Physiological exposure plus positive symptom association fits reflux hypersensitivity in Lyon 2.0. This differs from physiological exposure with negative symptom association, which argues against pathological GERD. Clinical interpretation still needs the complete history and exclusion of relevant alternative disorders.",
+      "sources": [
+        "gerLyon",
+        "gerdACG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
