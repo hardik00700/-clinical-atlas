@@ -4,34 +4,38 @@ const {rank,parse,choose}=require('../tools/screen.cjs')
 const titles=['A','B'],write=()=>{},env=process.env
 delete env.ATLAS_FREE_ONLY
 delete env.ATLAS_CLAUDE_FREE
-env.ANTHROPIC_API_KEY='test-only'
+env.ANTHROPIC_API_KEY='test-only-placeholder-123456'
 delete env.ATLAS_ENABLE_8B
-env.GEMINI_API_KEY='test-only'
-env.GROQ_API_KEY='test-only'
+env.GEMINI_API_KEY='test-only-placeholder-123456'
+env.GROQ_API_KEY='test-only-placeholder-123456'
 ;(async()=>{
  const calls=[]
  const send=async(url,o)=>{
   calls.push(url)
   assert.equal(o.redirect,'error')
-  assert(!url.includes('test-only'))
+  assert(!url.includes('test-only-placeholder-123456'))
   if(url.includes('127.0.0.1'))return Response.json({response:'{"index":5}'})
   if(url.includes('googleapis')){
-   assert.equal(o.headers['x-goog-api-key'],'test-only')
+   assert.equal(o.headers['x-goog-api-key'],'test-only-placeholder-123456')
    return new Response('',{status:429,headers:{'retry-after':'1600'}})
   }
-  assert.equal(o.headers.Authorization,'Bearer test-only')
+  assert.equal(o.headers.Authorization,'Bearer test-only-placeholder-123456')
   return Response.json({choices:[{message:{content:'{"index":1}'}}]})
  }
  assert.throws(()=>parse('{"index":-1}',2))
  assert.equal((await rank('demo',titles,{},write,send,0)).index,0)
  assert.equal(calls.length,0)
  env.ATLAS_FREE_ONLY='YES'
+ env.GROQ_API_KEY='x'
+ await assert.rejects(choose('groq','demo',titles,{},write,send),/incomplete/)
+ env.GROQ_API_KEY='test-only-placeholder-123456'
+ await assert.rejects(choose('groq','demo',titles,{},write,async()=>{throw Error('sensitive',{cause:{code:'ENOTFOUND'}})}),/network ENOTFOUND/)
  const ledger={}
  const a=await rank('demo',titles,ledger,write,send,4e9)
  assert.equal(a.provider,'groq')
  assert.equal(calls.length,3)
  assert(ledger.gemini.until>Date.now()+1500000)
- assert(!JSON.stringify(ledger).includes('test-only'))
+ assert(!JSON.stringify(ledger).includes('test-only-placeholder-123456'))
  ledger.groq.calls=6
  assert.equal((await rank('demo',titles,ledger,write,send,0)).index,0)
  assert.equal(calls.length,3)
@@ -40,7 +44,7 @@ env.GROQ_API_KEY='test-only'
  env.ATLAS_CLAUDE_FREE='YES'
  const result=await rank('demo',titles,ledger,write,async(url,o)=>{
   assert.equal(url,'https://api.anthropic.com/v1/messages')
-  assert.equal(o.headers['x-api-key'],'test-only')
+  assert.equal(o.headers['x-api-key'],'test-only-placeholder-123456')
   assert.equal(o.headers['anthropic-version'],'2023-06-01')
   return Response.json({content:[{type:'text',text:'{"index":1}'}],usage:{input_tokens:12,output_tokens:4}})
  },0)
