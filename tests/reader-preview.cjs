@@ -1,8 +1,8 @@
 'use strict'
 // Released universal reader, tested directly; no generated pilot/draft injection.
-const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('node:path'),{pathToFileURL}=require('node:url'),{snapshot}=require('../tools/catalog.cjs')
+const assert=require('node:assert/strict'),path=require('node:path'),{pathToFileURL}=require('node:url'),{snapshot}=require('../tools/catalog.cjs'),{launchBrowser}=require('./browser-fixture.cjs')
 ;(async()=>{
- const b=await chromium.launch({channel:'msedge'}),catalog=snapshot()
+ const b=await launchBrowser(),catalog=snapshot()
  try{for(const width of [390,820,1366]){
   const page=await b.newPage({viewport:{width,height:850},colorScheme:width===820?'dark':'light'}),errors=[]
   page.on('pageerror',e=>errors.push(e.message))

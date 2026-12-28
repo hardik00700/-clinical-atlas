@@ -14,6 +14,8 @@ When the clinical gate has been released, run local mode on the Windows PC with 
 
 Read STATE.md, AGENTS.md, PRODUCT_ROADMAP.md and PRODUCT_PLAN.json, not the historical handover on every session. The user-approved usability-first gate pauses bulk clinical expansion and automated screening until the milestone is completed and release is approved. No additional setup or model downloads are required to work on UI and tests.
 
+Automatic browser testing: [BROWSER_QA.md](BROWSER_QA.md) describes the standard public GitHub Actions workflow, portable Playwright/Chromium regression and bounded visual captures in job logs. Relevant pushes run the tests automatically; do not require the user to install Playwright or manually test layouts. Smaller preview branches can be tested before merging; only observed successful runs establish browser-test status.
+
 # Clinical Atlas India — Study edition 7.2
 18 December 2026
 

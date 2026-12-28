@@ -61,7 +61,7 @@ function checkpoint(message,files){
  if(git(['diff','--cached','--name-only']))throw Error('Existing staged changes: reconcile manually')
  // Explicitly exclude private paths, raw research, and model output. Git ignore checks also apply.
  for(const f of files){
-  if(!/^(?:[A-Z_]+\.(?:md|json)|(?:index|standalone)\.html|(?:tools|tests|content|quality)\/[\w.-]+\.(?:cjs|js|json|py)|\.gitignore)$/.test(f)||f.includes('local-worker-')||f.includes('..'))throw Error('Not an allowed checkpoint path: '+f)
+  if(!/^(?:[A-Z_]+\.(?:md|json)|(?:index|standalone)\.html|(?:tools|tests|content|quality)\/[\w.-]+\.(?:cjs|js|json|py)|\.github\/workflows\/browser-qa\.yml|\.gitignore)$/.test(f)||f.includes('local-worker-')||f.includes('..'))throw Error('Not an allowed checkpoint path: '+f)
  }
  verify()
  if(files.some(f=>/^(?:index\.html|standalone\.html|content\/|tools\/(?:reader|outline|navigation|apply))/.test(f))){runTool('tests/reader-preview.cjs');runTool('tests/ui.cjs')}
