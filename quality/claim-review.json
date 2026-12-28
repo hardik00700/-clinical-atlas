@@ -1604,6 +1604,101 @@
       "reviewStatus": "limited source check",
       "independentClinicianReview": false,
       "rowDigest": "ae66b2e634895a4602a0d0fea0b6a47795caaedf63c45cf36ed8dab0635f25d8"
+    },
+    {
+      "topic": 631,
+      "heading": "Indian epidemiology: distinguish population and cohort",
+      "scope": "Prospective cohort, denominators and FOGSI pooled HDP estimate",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12258372/",
+          "locator": "Results, Table 2 and cohort exclusions",
+          "access": "Published source excerpt checked"
+        },
+        {
+          "url": "https://www.fogsi.org/wp-content/uploads/2026/01/Hypertensive-Disorders-in-Pregnancy-Final-pdf.pdf",
+          "locator": "Section 1, page 8",
+          "access": "Published source excerpt checked"
+        }
+      ],
+      "finding": "Verified 386/10,506, confidence interval, 180 and 140 pre-eclampsia cases and pooled estimate of HDP with heterogeneity.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "60d4dbe14c77cd9ceafe8e70005742c341d1a31f286eb6999a41638b282196b2"
+    },
+    {
+      "topic": 631,
+      "heading": "Risk factors at booking and later visits",
+      "scope": "NICE risk stratification for preventive aspirin",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancy-diagnosis-and-management-pdf-66141717671365#page=7",
+          "locator": "Recommendations 1.1.2 and 1.1.3",
+          "access": "Published source excerpt checked"
+        }
+      ],
+      "finding": "Checked high and moderate risk factors as listed in NICE.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "d473545e465c181c9c2ca679829919b5818fc12a5e84cbeecbb8b88fcf39875b"
+    },
+    {
+      "topic": 631,
+      "heading": "Proteinuria and units",
+      "scope": "NICE quantitative proteinuria thresholds",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng133/resources/assessment-of-proteinuria-and-care-plans-pdf-8720711391#page=1",
+          "locator": "Assessment of proteinuria visual summary, April 2023",
+          "access": "Published source excerpt checked"
+        }
+      ],
+      "finding": "Checked positive dipstick threshold, urine PCR and ACR thresholds and repeat testing; no routine 24-hour urine.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "290c5a12d78be217430c2526648a39e40bac4ba53737a0cabed55e5802b685d0"
+    },
+    {
+      "topic": 631,
+      "heading": "Severity and maternal risk models",
+      "scope": "NICE fullPIERS / PREP-S intended use and limitations",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancy-diagnosis-and-management-pdf-66141717671365#page=20",
+          "locator": "Recommendations 1.5.2–1.5.4",
+          "access": "Published source excerpt checked"
+        }
+      ],
+      "finding": "Checked maternal escalation findings, validated risk models and gestational limits; neither predicts neonatal outcomes.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "15bb5d93007de6e678248f10a9dcd23f8fee94a664f863d9048ce297629a703f"
+    },
+    {
+      "topic": 631,
+      "heading": "Indian prevention and screening reconciliation",
+      "scope": "FOGSI 2026 screening and preventive dosing compared with NICE",
+      "sources": [
+        {
+          "url": "https://www.fogsi.org/wp-content/uploads/2026/01/Hypertensive-Disorders-in-Pregnancy-Final-pdf.pdf",
+          "locator": "Sections 4–5, pages 12–14",
+          "access": "Published source excerpt checked"
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancy-diagnosis-and-management-pdf-66141717671365#page=7",
+          "locator": "Recommendations 1.1.2–1.1.3",
+          "access": "Published source excerpt checked"
+        }
+      ],
+      "finding": "Checked distinct screening and aspirin frameworks, timing and duration; calcium context, without assuming equivalence.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "30d2ec86a8a91a7508afe7f895e29a20ef01f9bed55fab6ab5c9dc7f843e5656"
     }
   ]
 }

@@ -26,6 +26,30 @@
     "ob24mg": [
       "DailyMed • magnesium sulfate infusion",
       "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a"
+    ],
+    "ob26cohort": [
+      "India/Tanzania prospective nulliparous pregnancy cohorts, 2025; PMCID PMC12258372",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12258372/"
+    ],
+    "ob26fogsi": [
+      "FOGSI-GESTOSIS-ICOG Good Clinical Practice Recommendations: Hypertensive Disorders in Pregnancy (2026)",
+      "https://www.fogsi.org/wp-content/uploads/2026/01/Hypertensive-Disorders-in-Pregnancy-Final-pdf.pdf"
+    ],
+    "ob26niceRisk": [
+      "NICE NG133, risk factors and preventive aspirin, recommendations 1.1.2–1.1.3",
+      "https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancy-diagnosis-and-management-pdf-66141717671365#page=7"
+    ],
+    "ob26niceProtein": [
+      "NICE NG133 visual summary: proteinuria assessment, April 2023",
+      "https://www.nice.org.uk/guidance/ng133/resources/assessment-of-proteinuria-and-care-plans-pdf-8720711391#page=1"
+    ],
+    "ob26niceScore": [
+      "NICE NG133, risk prediction, recommendations 1.5.3–1.5.4",
+      "https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancy-diagnosis-and-management-pdf-66141717671365#page=20"
+    ],
+    "ob26niceBirth": [
+      "NICE NG133 Table 3, timing of birth and postpartum BP",
+      "https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancy-diagnosis-and-management-pdf-66141717671365#page=24"
     ]
   },
   "rows": [
@@ -43,6 +67,41 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed",
+      "outline": 1
+    },
+    {
+      "group": 1,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Indian epidemiology: distinguish population and cohort",
+      "text": "A 2025 analysis of prospective nulliparous pregnancy cohorts reported 386 hypertensive disorders among 10,506 Indian pregnancies (3.7%, 95% CI 3.3–4.1%), excluding chronic hypertension. Within the 386 cases, 180 had pre-eclampsia without severe features and 140 with severe features. The cohort excluded participants with pregnancy loss before 28 weeks and certain other outcomes; these estimates are not a national prevalence or a measure of all pregnancies. FOGSI 2026 cites a pooled Indian HDP prevalence of 9% (95% CI 5–17%) across heterogeneous studies; different ascertainment and sampling explain why these are not directly comparable.",
+      "sources": [
+        "ob26cohort",
+        "ob26fogsi"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Risk factors at booking and later visits",
+      "text": "NICE places a prior hypertensive pregnancy, pre-existing hypertension, renal disease, type 1 or type 2 diabetes, lupus and antiphospholipid syndrome in its higher-risk group. Its moderate-risk criteria include first pregnancy, age at least 40 years, BMI at booking at least 35 kg/m², interval since last pregnancy over 10 years, family history and multiple gestation. Risk assessment can guide prevention, but absence of risk factors does not rule out disease. Repeat antenatal assessment for newly developing risks and objectively measure BP.",
+      "sources": [
+        "ob26niceRisk",
+        "ob26fogsi"
+      ],
+      "fields": [
+        "1.Risk factors",
+        "1.Predisposing factors"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
@@ -58,7 +117,8 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 2,
@@ -73,6 +133,25 @@
         "16.Physiology"
       ],
       "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed",
+      "outline": 4
+    },
+    {
+      "group": 2,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Variable progression before and after delivery",
+      "text": "Placental disease may be detected during otherwise routine antenatal surveillance or present suddenly with maternal or fetal complications. The early-onset pattern (before 34 completed weeks) often creates difficult decisions about organ risk, fetal growth and prematurity. Later presentation may still deteriorate rapidly. New neurological symptoms, worsening renal or liver indices, falling platelets, pulmonary oedema or fetal compromise change the management plan; progression need not track with the degree of proteinuria. Birth removes the placental trigger but does not immediately remove maternal risk; continue postpartum surveillance.",
+      "sources": [
+        "ob26fogsi",
+        "ob24n"
+      ],
+      "fields": [
+        "1.Natural history",
+        "1.Disease staging",
+        "2.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
@@ -89,7 +168,8 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -105,7 +185,8 @@
         "4.Clinical assessment"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -121,22 +202,25 @@
         "11.Clinical documentation"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 5,
       "section": "investigations",
       "heading": "Proteinuria and units",
-      "text": "After a positive dipstick of 1+ or more, quantify urine protein using a protein-to-creatinine or albumin-to-creatinine ratio. NICE uses 30 mg/mmol for significant protein-to-creatinine ratio. If uncertain repeat with clinical review. Do not apply this number to the albumin ratio.",
+      "text": "A screening dipstick of 1+ or higher should prompt quantitative testing. In NICE NG133, significant proteinuria corresponds to a protein/creatinine ratio of at least 30 mg/mmol; the alternative albumin/creatinine ratio threshold is at least 8 mg/mmol. Check numerator, denominator and units before interpreting. When a borderline or positive result leaves uncertainty, repeat a fresh sample with clinical review. Routine 24-hour collection is not required in this guideline. Never defer urgent evaluation of organ dysfunction or severe BP for urine confirmation.",
       "sources": [
-        "ob24n"
+        "ob24n",
+        "ob26niceProtein"
       ],
       "fields": [
         "5.Laboratory interpretation",
         "5.Diagnostic criteria"
       ],
-      "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -152,7 +236,8 @@
         "5.Monitoring investigations"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -168,6 +253,25 @@
         "6.Dangerous differential diagnoses"
       ],
       "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed",
+      "outline": 8
+    },
+    {
+      "group": 7,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Severity and maternal risk models",
+      "text": "Severe systolic or diastolic hypertension, concerning neurological findings, pulmonary oedema, renal or hepatic deterioration, thrombocytopenia or fetal compromise should trigger rapid escalation. NICE suggests considering fullPIERS or PREP-S to support maternal care-location and intervention decisions. fullPIERS can be used across pregnancy; PREP-S is intended only through 34 weeks. Neither model predicts the baby’s outcome. Use validated implementations, not improvised scoring; never wait for a score before treating severe hypertension or seizures.",
+      "sources": [
+        "ob26niceScore",
+        "ob26fogsi"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
@@ -184,7 +288,8 @@
         "8.Initial stabilization"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 6,
@@ -199,7 +304,8 @@
         "9.Alternative drugs"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 6,
@@ -215,7 +321,8 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -232,7 +339,8 @@
         "9.Duration of treatment"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -249,7 +357,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 7,
@@ -266,7 +375,8 @@
         "16.Anesthesiology"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -282,7 +392,8 @@
         "9.Withholding criteria"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -297,7 +408,8 @@
         "12.Iatrogenic complications"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -313,7 +425,8 @@
         "11.Referral criteria"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 10,
@@ -329,7 +442,8 @@
         "12.Early recognition"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 11,
@@ -344,7 +458,8 @@
         "14.Return precautions"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 11,
@@ -359,7 +474,8 @@
         "5.Monitoring investigations"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 12,
@@ -374,6 +490,25 @@
         "14.Chemoprophylaxis"
       ],
       "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed",
+      "outline": 14
+    },
+    {
+      "group": 13,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Indian prevention and screening reconciliation",
+      "text": "FOGSI 2026 recommends screening all pregnancies and describes the HDP Gestosis risk checklist for repeat antenatal assessment. Its aspirin approach uses 75 mg daily for women screening positive on that checklist, with 150 mg an option after positive multimodal screening; optimal initiation is before 16 weeks, with continuation through at least 36 completed weeks. NICE uses a different risk framework and 75–150 mg from week 12 until birth. These are preventive, clinician-prescribed schedules, not treatment for established severe disease; avoid mixing them or assuming one dose fits everyone. FOGSI also recommends elemental calcium supplementation; assess diet, supplementation already received and local antenatal protocol.",
+      "sources": [
+        "ob26fogsi",
+        "ob26niceRisk"
+      ],
+      "fields": [
+        "14.Screening recommendations",
+        "14.Chemoprophylaxis",
+        "14.Primary prevention"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
@@ -410,6 +545,106 @@
     },
     {
       "group": 14,
+      "section": "management",
+      "heading": "Original MCQ • which urine ratio?",
+      "text": "A hypertensive patient at 30 weeks has urine PCR 35 mg/mmol. What is the interpretation using NICE? A. Significant proteinuria threshold crossed; B. Normal because it is below 300 mg/mmol; C. Must use the ACR cutoff as PCR; D. Excludes pre-eclampsia. Answer A. PCR and ACR use different thresholds and must be interpreted in the overall clinical assessment.",
+      "sources": [
+        "ob26niceProtein"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ • maternal risk models",
+      "text": "At 36 weeks, a referral unit considers PREP-S to decide maternal place of care. Which is correct? A. PREP-S validated throughout pregnancy; B. PREP-S intended up to 34 weeks; fullPIERS can be considered at any gestation; C. Both predict neonatal outcomes; D. Scoring replaces emergency treatment. Answer B. Neither estimates fetal outcome; do not delay stabilisation.",
+      "sources": [
+        "ob26niceScore"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ • timing at term",
+      "text": "A monitored patient with confirmed pre-eclampsia reaches 37 weeks and has no earlier indication for delivery. According to NICE, which is preferred? A. Routine expectant care to 41 weeks; B. Initiate birth within 24–48 hours; C. All patients require immediate caesarean without assessment; D. Treat only with magnesium. Answer B. Mode of birth is selected by obstetric assessment; unstable maternal or fetal features can require earlier action.",
+      "sources": [
+        "ob26niceBirth",
+        "ob24n"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ • new symptoms after birth",
+      "text": "On postpartum day four, a woman with previous pre-eclampsia develops a new severe headache with visual symptoms. Best next step? A. Routine antenatal visit next month; B. Urgent reassessment for hypertensive and neurological emergencies; C. Reassure because the placenta was delivered; D. Diagnose migraine without BP. Answer B. Delivery is not an assurance of immediate recovery.",
+      "sources": [
+        "ob24n",
+        "ob26niceBirth",
+        "ob26fogsi"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ • aspirin risk assessment",
+      "text": "At 12 weeks a woman has chronic hypertension but no symptoms. Which is appropriate under NICE? A. Discuss prescribed low-dose aspirin after checking contraindications; B. Wait for seizures; C. Recommend aspirin as treatment of acute eclampsia; D. No risk assessment needed. Answer A. Chronic hypertension qualifies as high risk; prophylaxis does not replace antenatal monitoring.",
+      "sources": [
+        "ob26niceRisk"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Rapid revision: maternal emergency and prevention",
+      "text": "Recognize hypertension using either BP component. Proteinuria is neither obligatory for diagnosis when qualifying organ dysfunction is present nor a reason to postpone urgent care. Treat severe BP and seizures as separate, parallel emergencies. Magnesium needs renal, respiratory and reflex monitoring; suspect toxicity early. Stabilise before birth planning, continue postpartum vigilance and review renal and cardiovascular risk. Use the local antenatal protocol for screening and prevention.",
+      "sources": [
+        "ob24n",
+        "ob24ind",
+        "ob26fogsi"
+      ],
+      "fields": [
+        "15.Rapid revision notes",
+        "15.High-yield facts"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
       "section": "references",
       "heading": "Keep regimens separate",
       "text": "The illustrated IV schedule is NICE guidance. Indian emergency training supplies withdrawal checks and toxicity rescue. A unit using an IM maintenance schedule must use its complete protocol. Avoid combining the maintenance arms or assuming identical product strengths.",
@@ -423,7 +658,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -439,7 +675,8 @@
         "17.Related diseases"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 8,
@@ -456,7 +693,8 @@
         "16.Anesthesiology"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     }
   ]
 }

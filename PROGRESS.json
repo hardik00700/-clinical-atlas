@@ -79,11 +79,11 @@
     1309
   ],
   "summary": {
-    "explicitFullOutlines": 12,
+    "explicitFullOutlines": 13,
     "allReadingSections": 50,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 4902,
+    "linkedItems": 4916,
     "topics": 565,
     "expanded": 88,
     "short": 477,
@@ -92,7 +92,7 @@
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1393,
+    "referenceSyntaxChecks": 1399,
     "errors": 0,
     "warnings": 344,
     "missingSections": 4450
@@ -33069,10 +33069,26 @@
         14,
         15
       ],
-      "outlineGroups": [],
+      "outlineGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "reviewStages": {
         "draft": 0,
-        "recordedSourceReview": 27,
+        "recordedSourceReview": 38,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
@@ -33083,168 +33099,226 @@
           ],
           "1.Classification": [
             0,
+            3
+          ],
+          "1.Epidemiology": [
             1
           ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Risk factors": [
+            2
+          ],
+          "1.Predisposing factors": [
+            2
+          ],
           "3.Red flags": [
-            1,
-            3
+            3,
+            6
           ],
           "2.Pathophysiology": [
-            2
+            4
           ],
           "16.Physiology": [
-            2
+            4
+          ],
+          "1.Natural history": [
+            5
+          ],
+          "1.Disease staging": [
+            5
+          ],
+          "2.Mechanism of complications": [
+            5
           ],
           "3.Symptoms": [
-            3
+            6
           ],
           "4.Vital signs": [
-            4
-          ],
-          "4.Clinical assessment": [
-            4
-          ],
-          "4.Systemic examination": [
-            5
-          ],
-          "11.Clinical documentation": [
-            5
-          ],
-          "5.Laboratory interpretation": [
-            6
-          ],
-          "5.Diagnostic criteria": [
-            6
-          ],
-          "5.Laboratory investigations": [
             7
           ],
+          "4.Clinical assessment": [
+            7
+          ],
+          "4.Systemic examination": [
+            8
+          ],
+          "11.Clinical documentation": [
+            8
+          ],
+          "5.Laboratory interpretation": [
+            9
+          ],
+          "5.Diagnostic criteria": [
+            9
+          ],
+          "5.Laboratory investigations": [
+            10
+          ],
           "5.Monitoring investigations": [
-            7,
-            20
+            10,
+            24
           ],
           "6.Clinical differentiation": [
-            8
+            11
           ],
           "6.Dangerous differential diagnoses": [
-            8
+            11
+          ],
+          "7.Risk stratification": [
+            12
+          ],
+          "7.Management implications": [
+            12
+          ],
+          "7.Limitations": [
+            12
           ],
           "8.Emergency management": [
-            9
+            13
           ],
           "8.Initial stabilization": [
-            9
+            13
           ],
           "8.First-line treatment": [
-            10
+            14
           ],
           "9.Alternative drugs": [
-            10
+            14
           ],
           "8.Definitive management": [
-            11
+            15
           ],
           "8.Treatment escalation": [
-            11
+            15
           ],
           "9.Loading dose": [
-            12
+            16
           ],
           "9.Maintenance dose": [
-            12
+            16
           ],
           "9.Infusion rate": [
-            12
+            16
           ],
           "9.Duration of treatment": [
-            12
+            16
           ],
           "9.Toxicity": [
-            13
+            17
           ],
           "9.Antidote": [
-            13
+            17
           ],
           "9.Monitoring parameters": [
-            13
+            17
           ],
           "4.Drug history": [
-            14
+            18
           ],
           "9.Patient counselling": [
-            14
+            18
           ],
           "16.Anesthesiology": [
-            14,
-            26
+            18,
+            37
           ],
           "10.Renal impairment": [
-            15
+            19
           ],
           "9.Withholding criteria": [
-            15
+            19
           ],
           "11.Fluid management": [
-            16
-          ],
-          "12.Iatrogenic complications": [
-            16
-          ],
-          "11.ICU admission criteria": [
-            17
-          ],
-          "11.Referral criteria": [
-            17
-          ],
-          "12.Life-threatening complications": [
-            18
-          ],
-          "12.Early recognition": [
-            18
-          ],
-          "14.Monitoring targets": [
-            19
-          ],
-          "14.Return precautions": [
-            19
-          ],
-          "14.Follow-up schedule": [
             20
           ],
-          "14.Primary prevention": [
+          "12.Iatrogenic complications": [
+            20
+          ],
+          "11.ICU admission criteria": [
             21
+          ],
+          "11.Referral criteria": [
+            21
+          ],
+          "12.Life-threatening complications": [
+            22
+          ],
+          "12.Early recognition": [
+            22
+          ],
+          "14.Monitoring targets": [
+            23
+          ],
+          "14.Return precautions": [
+            23
+          ],
+          "14.Follow-up schedule": [
+            24
+          ],
+          "14.Primary prevention": [
+            25,
+            26
           ],
           "14.Chemoprophylaxis": [
-            21
+            25,
+            26
+          ],
+          "14.Screening recommendations": [
+            26
           ],
           "15.Clinical case scenarios": [
-            22,
-            23
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
           ],
           "15.Practice MCQs": [
-            22,
-            23
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "15.Common examination traps": [
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "15.Rapid revision notes": [
+            34
+          ],
+          "15.High-yield facts": [
+            34
           ],
           "18.Guideline comparison": [
-            24
+            35
           ],
           "18.Clinical limitations": [
-            24
+            35
           ],
           "17.Complications": [
-            25
+            36
           ],
           "17.Related diseases": [
-            25
+            36
           ],
           "9.Contraindications": [
-            26
+            37
           ],
           "11.Emergency recognition": [
-            26
+            37
           ]
         },
-        "unmapped": 257
+        "unmapped": 243
       },
       "id": 631,
       "name": "Pre-eclampsia and eclampsia",
@@ -33254,6 +33328,8 @@
           "status": "candidate",
           "candidates": [
             "Hypertension after 20 weeks",
+            "Indian epidemiology: distinguish population and cohort",
+            "Risk factors at booking and later visits",
             "When to suspect eclampsia"
           ]
         },
@@ -33269,20 +33345,25 @@
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
-            "Connect the placenta to the examination"
+            "Connect the placenta to the examination",
+            "Variable progression before and after delivery"
           ]
         },
         "investigations": {
           "status": "candidate",
           "candidates": [
             "Organ involvement can establish the diagnosis",
+            "Indian prevention and screening reconciliation",
+            "Original MCQ • aspirin risk assessment",
             "Proteinuria and units",
+            "Severity and maternal risk models",
             "Original MCQ • the negative dipstick"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
+            "Indian epidemiology: distinguish population and cohort",
             "Chronic hypertension or superimposed disease?",
             "Related decisions"
           ]
@@ -33296,7 +33377,12 @@
             "Treat severe hypertension separately",
             "Timing of birth",
             "Account for fluid from every infusion",
-            "When higher care is needed"
+            "When higher care is needed",
+            "Original MCQ • which urine ratio?",
+            "Original MCQ • maternal risk models",
+            "Original MCQ • timing at term",
+            "Original MCQ • new symptoms after birth",
+            "Original MCQ • aspirin risk assessment"
           ]
         },
         "pharmacology": {
@@ -33338,6 +33424,7 @@
         "prognosis": {
           "status": "candidate",
           "candidates": [
+            "Variable progression before and after delivery",
             "After birth"
           ]
         },
@@ -33345,12 +33432,15 @@
           "status": "candidate",
           "candidates": [
             "Prevention in the next pregnancy",
+            "Indian prevention and screening reconciliation",
+            "Rapid revision: maternal emergency and prevention",
             "Persistent renal findings"
           ]
         },
         "references": {
           "status": "candidate",
           "candidates": [
+            "Rapid revision: maternal emergency and prevention",
             "Keep regimens separate",
             "Chapter row citation keys"
           ]
