@@ -1,0 +1,616 @@
+{
+  "id": 158,
+  "title": "Asthma in adults",
+  "related": [
+    159,
+    1245,
+    618,
+    645,
+    97,
+    608,
+    613
+  ],
+  "refs": {
+    "asthmaGINA26": [
+      "GINA 2026 Strategy Report",
+      "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"
+    ],
+    "asthmaDiagnosis26": [
+      "GINA 2026 Summary Guide, diagnosis table",
+      "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8"
+    ],
+    "asthmaControl26": [
+      "GINA 2026 Summary Guide, control and risk",
+      "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=12"
+    ],
+    "asthmaTrack26": [
+      "GINA 2026 Strategy Report, treatment tracks",
+      "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=84"
+    ],
+    "asthmaAcute26": [
+      "GINA 2026 Summary Guide, acute management",
+      "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=36"
+    ],
+    "asthmaFU26": [
+      "GINA 2026 Summary Guide, review",
+      "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=18"
+    ],
+    "asthmaICMR19": [
+      "ICMR Standard Treatment Workflow, asthma (2019)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_all.pdf#page=9"
+    ],
+    "asthmaWHO26": [
+      "WHO asthma fact sheet, April 2026",
+      "https://www.who.int/news-room/fact-sheets/detail/asthma"
+    ],
+    "asthmaSevere26": [
+      "GINA 2026 Strategy Report, difficult-to-treat asthma",
+      "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=157"
+    ],
+    "asthmaOCS26": [
+      "GINA 2026 Strategy Report, acute treatment",
+      "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=181"
+    ],
+    "asthmaICMRStandalone19": [
+      "ICMR asthma workflow, October 2019",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_asthma.pdf"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Recognize variable airway disease",
+      "text": "Asthma is a chronic airway disorder with episodic respiratory symptoms and demonstrable variability in expiratory airflow. Between episodes the patient may feel normal. Asthma is not synonymous with wheezing: alternative diagnoses must be considered. Distinguish allergic, nonallergic, adult-onset, obesity-associated and cough-predominant presentations; inflammatory endotypes are not interchangeable with clinical phenotypes.",
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "sources": [
+        "asthmaGINA26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Burden and access to treatment",
+      "text": "WHO's April 2026 fact sheet estimates 363 million people living with asthma and 442,000 deaths worldwide in 2023. Deaths disproportionately occur in lower-income settings with limited access to diagnosis and controller treatment. Indian prevalence varies by population, age, geography and case definition. No nationally representative adult prevalence estimate is asserted here. In Indian primary care consider spirometry availability, inhaler affordability, air pollution and household smoke exposure.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "sources": [
+        "asthmaWHO26",
+        "asthmaICMR19"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Susceptibility versus triggers",
+      "text": "Familial atopy, allergic rhinitis, tobacco exposure, early respiratory infections, obesity and workplace sensitizers increase susceptibility or worsen asthma. Viral respiratory illness, aeroallergens, particulate pollution, exercise and cold air can precipitate symptoms. Aspirin/other COX-1 inhibiting NSAIDs can trigger bronchospasm in susceptible patients; nonselective beta blockers including ophthalmic preparations may also do so. Take a medication and exposure history before attributing new symptoms to idiopathic asthma.",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Drug history"
+      ],
+      "sources": [
+        "asthmaGINA26",
+        "asthmaWHO26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Variable obstruction and airway inflammation",
+      "text": "Contraction of airway smooth muscle, mucosal edema, inflammatory infiltrates and mucus narrow the bronchial lumen, especially during expiration. Increased resistance prolongs expiration; severe obstruction prevents complete exhalation before the next breath, causing dynamic hyperinflation and increased work of breathing. Type 2 inflammation may involve IL-4/IL-13 signaling, IgE and IL-5 driven eosinophils; non-type-2 disease also exists. Beta2 agonists relax airway smooth muscle quickly; inhaled corticosteroids address inflammation and reduce risk rather than simply masking symptoms.",
+      "fields": [
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms",
+        "2.Mechanism of treatment",
+        "2.Immunology"
+      ],
+      "sources": [
+        "asthmaGINA26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Trajectory from intermittent symptoms to persistent obstruction",
+      "text": "Attacks may follow otherwise symptom-free intervals and occasionally become life-threatening. Repeated exacerbations, long-standing inflammation and exposures can contribute to persistent airflow limitation; recovery may remain incomplete. Rapid improvement with a bronchodilator does not establish prevention of the next attack. The clinical goals are sustained function and lower future risk, not simply disappearance of wheeze.",
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression"
+      ],
+      "sources": [
+        "asthmaGINA26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "History at the bedside",
+      "text": "Ask about episodic wheeze, cough, chest tightness and dyspnoea, nocturnal or early morning symptoms, exercise-associated symptoms and symptom-free periods. Explore past steroid bursts, emergency visits or ventilation, current inhalers, ability to obtain refills, work-day versus holiday pattern and comorbid rhinitis. Isolated cough may be asthma, but sputum, fever, constitutional symptoms, haemoptysis or focal symptoms broaden the differential.",
+      "fields": [
+        "3.Classical presentation",
+        "4.History of presenting illness",
+        "4.Past medical history"
+      ],
+      "sources": [
+        "asthmaGINA26",
+        "asthmaICMR19"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Examine airflow and work of breathing",
+      "text": "Look for tachypnoea, prolonged expiration, expiratory wheeze, accessory muscle recruitment and reduced air entry. Document saturation, pulse, speech, position and alertness; auscultate both lungs and assess the cardiovascular examination. Normal examination between attacks is possible. Markedly diminished breath sounds in a distressed patient may mean critical obstruction rather than improvement.",
+      "fields": [
+        "4.General physical examination",
+        "4.Vital signs",
+        "4.Systemic examination",
+        "3.Red flags"
+      ],
+      "sources": [
+        "asthmaAcute26",
+        "asthmaICMR19"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Adult spirometry: document variability",
+      "text": "When feasible obtain objective evidence before starting controller therapy; do not withhold urgent treatment to obtain a test. GINA 2026 considers a post-bronchodilator FEV1 or FVC rise of at least 12% AND at least 200 mL from baseline supportive in adults with compatible symptoms. Assess obstruction using the FEV1/FVC ratio and appropriate lower limit of normal; a normal test during remission does not exclude asthma. Repeat during symptoms or after appropriate safe bronchodilator withholding; specialist bronchial challenge may be needed.",
+      "fields": [
+        "5.Diagnostic criteria",
+        "5.Investigation of choice",
+        "5.Functional testing"
+      ],
+      "sources": [
+        "asthmaDiagnosis26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Peak flow and biomarkers",
+      "text": "When spirometry is inaccessible, use serial PEF with the same meter. Compute daily variation as the difference between high and low readings divided by their mean; average the daily percentages over two weeks. A mean above 10% in adults supports variable obstruction. Elevated FeNO (above 50 ppb in adults/adolescents) or blood eosinophils may support type 2 asthma but can occur in other conditions; normal biomarkers cannot exclude asthma. Interpret in light of steroid use and atopy.",
+      "fields": [
+        "5.Point-of-care testing",
+        "5.Biomarkers",
+        "5.Laboratory interpretation"
+      ],
+      "sources": [
+        "asthmaDiagnosis26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "When to order additional tests",
+      "text": "Chest radiography is not obligatory in typical stable asthma. Consider imaging for fever, focal findings, suspected pneumonia, pneumothorax, TB or unexpected treatment failure. Consider allergy testing when the result changes avoidance or specialist treatment; evaluate ECG/cardiac disease when symptoms suggest a different explanation. In a severe attack, blood gases may be needed if exhaustion, deterioration or concern for ventilatory failure develops; do not delay initial treatment.",
+      "fields": [
+        "5.Imaging",
+        "5.Investigations to avoid",
+        "5.Diagnostic approach"
+      ],
+      "sources": [
+        "asthmaICMR19",
+        "asthmaGINA26",
+        "asthmaOCS26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Find the mimic instead of escalating blindly",
+      "text": "COPD often has sustained exertional limitation and long exposure history, whereas asthma frequently fluctuates, but overlap occurs. Inducible laryngeal obstruction often has inspiratory noise and throat tightness; consider laryngoscopy during symptoms. Upper airway cough syndrome, reflux, ACE inhibitor use and eosinophilic bronchitis may present with cough. Focal wheeze, purulence or haemoptysis suggest obstruction, bronchiectasis, infection or TB; orthopnoea and oedema raise cardiac failure. Sudden unilateral pain, hypoxemia or collapse demand assessment for pneumothorax, embolism or anaphylaxis.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "asthmaGINA26",
+        "asthmaICMR19",
+        "asthmaAcute26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "management",
+      "heading": "Control is different from asthma severity",
+      "text": "Review recent symptom burden over four weeks: daytime symptoms on more than two days weekly, night awakening, restricted activities and frequent SABA reliever use (exclude pre-exercise use; do not apply this question to ICS-formoterol). Zero, one to two, and three to four positive items correspond to controlled, partly controlled and uncontrolled symptoms in GINA. Separately identify past severe attacks, low lung function, medication underuse and overreliance on relievers. Control can be poor because of incorrect diagnosis or inhaler technique.",
+      "fields": [
+        "7.Severity scores",
+        "7.Risk stratification",
+        "7.Score interpretation"
+      ],
+      "sources": [
+        "asthmaControl26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "management",
+      "heading": "Difficult-to-treat and severe asthma",
+      "text": "Assess severity retrospectively by the treatment required to achieve control. Persistent problems despite prescribed medium/high intensity controller treatment are not automatically severe asthma. Verify adherence, technique, environmental exposures, diagnosis and comorbidities before classifying severe refractory disease. Specialist review of inflammatory phenotype is essential before selecting biological agents.",
+      "fields": [
+        "7.Grading systems",
+        "7.Management implications"
+      ],
+      "sources": [
+        "asthmaSevere26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Choose an anti-inflammatory reliever strategy",
+      "text": "Use an ICS-containing regimen for adults with asthma rather than SABA alone. Preferred GINA Track 1 uses low-dose ICS-formoterol on demand for Steps 1–2; for Steps 3–4 add scheduled maintenance ICS-formoterol while keeping the same combination for breakthrough symptoms (MART). Step 5 requires specialist assessment and consideration of phenotype-directed add-on therapy. This approach couples symptom relief with anti-inflammatory medication, reducing the risk of severe attacks. Choose dose/device with severity, lung function, prior attacks, access and local prescribing information.",
+      "fields": [
+        "8.First-line treatment",
+        "8.Management algorithm",
+        "8.Chronic disease management"
+      ],
+      "sources": [
+        "asthmaTrack26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Controller and reliever are not interchangeable",
+      "text": "ICS reduces airway inflammation; counsel regarding oral rinsing after maintenance inhalations and spacer use for compatible metered-dose devices. Formoterol has sufficiently rapid onset for appropriate ICS-formoterol AIR/MART products. Never use LABA alone for asthma; a salmeterol-containing combination is not a MART reliever. SABA relieves bronchospasm but does not control inflammation. Tremor, palpitations and hypokalemia are potential beta agonist adverse effects; high corticosteroid exposure carries local and systemic risks. Check product-specific strengths and interactions, including strong CYP3A4 inhibitors with susceptible ICS products.",
+      "fields": [
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Adverse effects",
+        "9.Drug interactions"
+      ],
+      "sources": [
+        "asthmaGINA26",
+        "asthmaTrack26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Alternative track and resource-limited practice",
+      "text": "Where the preferred combination is unavailable or unsuitable, Track 2 provides ICS with every reliever use or regular ICS-based maintenance, escalating to ICS-LABA as indicated; use the applicable ICS-SABA or SABA reliever regimen. If using separate SABA, ensure maintenance ICS adherence to avoid functional SABA monotherapy. Demonstrate the selected device and ask the patient to show the method back. Document affordability and supply rather than prescribing an inaccessible inhaler.",
+      "fields": [
+        "8.Second-line treatment",
+        "9.Cost and availability",
+        "9.Patient counselling"
+      ],
+      "sources": [
+        "asthmaTrack26",
+        "asthmaICMR19"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Escalate only after correcting reversible factors",
+      "text": "Review diagnoses, device technique, adherence, smoking and occupational exposures. Treat symptomatic comorbidities and reassess. If asthma remains uncontrolled at significant treatment intensity, refer for specialist assessment; additional LAMA or phenotype-directed biological therapy may be appropriate. Maintenance oral corticosteroids are a last resort because cumulative harms are substantial. Decide biologic eligibility and dosing using current specialist guidance and the exact product label rather than an interchangeable class dose.",
+      "fields": [
+        "8.Treatment escalation",
+        "8.Refractory disease",
+        "9.Monitoring parameters"
+      ],
+      "sources": [
+        "asthmaSevere26",
+        "asthmaGINA26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Pregnancy, older adults and comorbidity",
+      "text": "Continue appropriate ICS-containing treatment during pregnancy and arrange frequent review; uncontrolled disease and exacerbations put the mother and fetus at risk. Avoid reflexively stopping controllers in pregnancy. In older adults assess ability to operate the device and cardiovascular comorbidity. Individualize drug choices using current product-specific pregnancy, lactation, renal and hepatic guidance; no universal dose adjustment rule is inferred.",
+      "fields": [
+        "10.Pregnancy",
+        "10.Elderly patients",
+        "9.Pregnancy considerations"
+      ],
+      "sources": [
+        "asthmaGINA26",
+        "asthmaFU26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Emergency triage: identify the patient who needs transfer",
+      "text": "Assess oxygenation, air entry, respiratory effort, speech and alertness while starting treatment. Under GINA 2026 primary-care criteria, an adult with room-air SpO2 below 92%, respiratory rate above 30/min, PEF below 50% of best/predicted, inability to speak/drink/lie down or a very quiet chest needs emergency transfer. Confusion, drowsiness or cyanosis suggests imminent danger. Do not require every criterion or delay care for PEF in an exhausted patient. Treat anaphylaxis with emergency epinephrine first when present.",
+      "fields": [
+        "8.Emergency management",
+        "3.Red flags",
+        "8.Initial stabilization"
+      ],
+      "sources": [
+        "asthmaAcute26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "pharmacology",
+      "heading": "Initial bronchodilator and oxygen during transfer",
+      "text": "In a severe attack under clinical supervision, GINA 2026 specifies salbutamol 100 micrograms per actuation, 6–10 puffs via pMDI and spacer (one at a time), or 5 mg nebulized; repeat as required at 20–30 minute intervals during escalation. Add inhaled ipratropium 20 micrograms/actuation, four puffs with salbutamol for up to three administrations if available. Give systemic corticosteroid promptly and oxygen when needed, titrated to SpO2 92–95%. This is an updated 2026 target, not the older 93–95% figure. Monitor closely; oximetry can overestimate oxygenation with darker skin pigmentation. Do not delay emergency transport.",
+      "fields": [
+        "9.Adult dosage",
+        "9.Route of administration",
+        "8.Initial stabilization"
+      ],
+      "sources": [
+        "asthmaAcute26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "pharmacology",
+      "heading": "Systemic steroid and escalation",
+      "text": "For a moderate/severe exacerbation, promptly start systemic corticosteroid: GINA 2026 adult prednisolone guidance is generally 40–50 mg orally each morning for 5–7 days (full report: about 1 mg/kg/day up to 50 mg). Individualize with clinical assessment; route depends on ability to take oral treatment. Monitor glucose and adverse effects. A patient failing initial therapy requires hospital assessment and possible ICU involvement; IV magnesium may be considered by experienced clinicians for selected poor responders. Do not give sedatives or routine antibiotics. Evidence-based hospital protocol and specialist review are required for ventilation or parenteral regimens.",
+      "fields": [
+        "9.Adult dosage",
+        "9.Duration of treatment",
+        "8.Treatment escalation",
+        "9.Adverse effects"
+      ],
+      "sources": [
+        "asthmaOCS26",
+        "asthmaAcute26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Discharge is a clinical decision, not just a saturation reading",
+      "text": "Reassess response and objective airflow after initial therapy when safe. The GINA 2026 primary-care pathway considers discharge only after sustained mild clinical findings for 1–2 hours after last salbutamol, room-air saturation at least 92%, PEF improving and above 70% of baseline/predicted, and adequate home resources. Review history of severe attacks, relapse risk and local admission criteria. Ensure ICS-containing therapy, written action plan, device teaching and follow-up within 2–7 days; escalate if worsening.",
+      "fields": [
+        "8.Treatment endpoints",
+        "8.Treatment failure"
+      ],
+      "sources": [
+        "asthmaAcute26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Exacerbations and treatment-related harm",
+      "text": "Untreated or poorly controlled attacks may cause hypoxemia, fatigue, hypercapnic respiratory failure and death. Severe air trapping can contribute to barotrauma during ventilation. Frequent attacks impair quality of life, work and school attendance, and may accelerate persistent limitation. Repeated systemic corticosteroid exposure increases cumulative metabolic, bone, infective and other adverse effects; preventing attacks reduces this burden.",
+      "fields": [
+        "2.Mechanism of complications",
+        "9.Adverse effects"
+      ],
+      "sources": [
+        "asthmaOCS26",
+        "asthmaWHO26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Follow patients beyond resolution of symptoms",
+      "text": "Check response after initiating or changing controller therapy, ordinarily within 1–3 months, then individualize subsequent visits every 3–12 months; pregnancy generally warrants review every 4–6 weeks. After an exacerbation, arrange earlier review. Reassess symptoms, attacks, adverse effects, technique, adherence, access and spirometry periodically. Consider gradual step-down after good control for 2–3 months, with close monitoring; do not stop ICS completely in adults.",
+      "fields": [
+        "5.Monitoring investigations",
+        "8.Treatment de-escalation"
+      ],
+      "sources": [
+        "asthmaFU26",
+        "asthmaGINA26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention and case finding",
+      "text": "Help patients avoid tobacco and relevant workplace or household exposures, remain active with controlled symptoms, and seek recommended vaccinations. Teach recognition of deterioration and provide an individualized written action plan specifying reliever use, when to seek help and how to contact emergency care. No population spirometry screening rule is implied; investigate recurring respiratory symptoms and occupational patterns promptly.",
+      "fields": [
+        "1.Protective factors",
+        "8.Non-pharmacological treatment",
+        "9.Patient counselling"
+      ],
+      "sources": [
+        "asthmaGINA26",
+        "asthmaWHO26",
+        "asthmaICMR19"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Guideline interpretation and local gaps",
+      "text": "GINA 2026 full strategy and summary guide provide the international framework; use diagnosis table 1, control table 2 and primary-care exacerbation figure 9. The ICMR 2019 workflow is a relevant Indian feasibility reference but predates important GINA updates: do not treat their drug targets and regimens as identical. Verify device-specific strengths, licensed indications, exact dose limits, local hospital protocol and drug availability before clinical use. The WHO 2026 fact sheet supplies global burden, not an Indian national prevalence estimate. Educational chapter, independent clinical review pending.",
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "asthmaGINA26",
+        "asthmaDiagnosis26",
+        "asthmaAcute26",
+        "asthmaICMR19",
+        "asthmaWHO26",
+        "asthmaICMRStandalone19"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Rapid revision: asthma essentials",
+      "text": "Think variable symptoms plus objective variable flow; asthma can have normal spirometry between episodes. An adult bronchodilator rise needs both percentage and volume criteria. ICS-containing treatment prevents attacks; SABA-only and LABA-only treatment are unsafe. MART uses appropriate ICS-formoterol, not any ICS-LABA. Quiet chest with distress or altered consciousness means danger. Recheck diagnosis, technique and adherence before escalating.",
+      "fields": [
+        "15.Rapid revision notes"
+      ],
+      "sources": [
+        "asthmaDiagnosis26",
+        "asthmaTrack26",
+        "asthmaAcute26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Original MCQ 1: spirometry",
+      "text": "A 27-year-old has nocturnal wheezing. FEV1 increases from 1.80 L to 2.08 L after bronchodilator. Which is most appropriate? A. No significant response B. Supports variable airflow obstruction C. Confirms COPD D. Excludes asthma. Answer B: 280 mL and about 15.6% meet both GINA adult response thresholds in the appropriate clinical context.",
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "sources": [
+        "asthmaDiagnosis26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Original MCQ 2: reliever strategy",
+      "text": "A patient with infrequent asthma symptoms uses only salbutamol. Which principle best reduces future attack risk? A. Regular antibiotic B. SABA alone indefinitely C. ICS-containing reliever strategy if suitable D. LABA monotherapy. Answer C: anti-inflammatory therapy accompanies relief and addresses the underlying risk.",
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "sources": [
+        "asthmaTrack26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Original MCQ 3: quiet chest",
+      "text": "A previously wheezing patient is now drowsy with very poor bilateral air entry. What is the next priority? A. Discharge because wheezing resolved B. Spirometry before therapy C. Immediate emergency escalation and respiratory support assessment D. Sedative. Answer C: critically impaired flow and fatigue may abolish wheeze.",
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "sources": [
+        "asthmaAcute26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Original MCQ 4: persistent symptoms",
+      "text": "A patient reports ongoing symptoms despite prescribed ICS-LABA; they cannot demonstrate inhaler use. Next step? A. Diagnose severe asthma immediately B. Correct technique and assess adherence and diagnosis C. Start indefinite oral steroid D. Stop all ICS. Answer B: a remediable delivery problem must be addressed before assigning refractory severity.",
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "sources": [
+        "asthmaSevere26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Original MCQ 5: alternative diagnosis",
+      "text": "A runner develops abrupt throat tightness and inspiratory noise during maximal exertion, resolving shortly after stopping. Which mimic warrants evaluation? A. Inducible laryngeal obstruction B. Uncomplicated allergic rhinitis alone C. Pulmonary edema in every case D. Isolated eosinophilia. Answer A: inspiratory symptoms localized to the throat support upper airway dysfunction; objective evaluation is needed.",
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "sources": [
+        "asthmaGINA26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
