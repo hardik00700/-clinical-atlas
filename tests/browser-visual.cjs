@@ -1,6 +1,7 @@
 'use strict'
 // Synthetic, educational-only browser smoke test. No patient/record content or external requests.
 const assert=require('node:assert/strict'),{launchBrowser,startDesktop,standaloneURL}=require('./browser-fixture.cjs')
+const asthmaClaimChecks=require('../tools/apply-reader-polish.cjs').readerClaimSummary(require('../tools/check-evidence.cjs').loadClaims(require('../tools/catalog.cjs').snapshot()))[158]?.current||0
 async function noOverflow(page,label){
  const dimensions=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}))
  assert(dimensions.scroll<=dimensions.width+1,`${label}: horizontal overflow ${dimensions.scroll} > ${dimensions.width}`)
@@ -37,6 +38,7 @@ async function smoke(browser,url,variant,width){
   await page.locator('#find').fill('asthma');await page.locator('#find').press('Enter');assert.match(await page.locator('#detail h2').first().innerText(),/asthma/i);
   const first=page.locator('#results button').first();await first.waitFor();assert.match(await first.innerText(),/asthma/i);await first.click()
   await page.locator('.readerBody8 .passage8').first().waitFor();assert.match(await page.locator('#detail h2').first().innerText(),/asthma/i)
+  const expectedChecks=asthmaClaimChecks;assert.match(await page.locator('.readerClaimStatus8').innerText(),expectedChecks?new RegExp('^'+expectedChecks+' matching limited claim-check record'):/^No matching limited claim-check records/);await page.getByRole('button',{name:'Chapter sources',exact:true}).click();assert.equal(await page.locator('#readerSection8-14 h3').evaluate(e=>document.activeElement===e),true);assert(await page.locator('#readerSection8-14 .references8 a').count()>0)
   for(const mode of ['Detailed study','Rapid revision','Clinical reference']){await page.getByRole('button',{name:mode,exact:true}).click();assert(await page.locator('.readerBody8 .passage8').count()>0);await noOverflow(page,`${variant} ${width} ${mode}`)}
   await page.getByRole('button',{name:'Detailed study',exact:true}).click();const theme=await page.locator('.reader8').getAttribute('data-theme');if(theme!=='dark')await page.getByRole('button',{name:'Dark mode',exact:true}).click();assert.equal(await page.locator('.reader8').getAttribute('data-theme'),'dark');await noOverflow(page,variant+' dark '+width)
   if(width===820){await page.locator('.reader8').scrollIntoViewIfNeeded();await capture(page,`${variant}-${width}-reader-dark`)}

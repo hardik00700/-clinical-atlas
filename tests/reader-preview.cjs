@@ -2,14 +2,16 @@
 // Released universal reader, tested directly; no generated pilot/draft injection.
 const assert=require('node:assert/strict'),path=require('node:path'),{pathToFileURL}=require('node:url'),{snapshot}=require('../tools/catalog.cjs'),{launchBrowser}=require('./browser-fixture.cjs')
 ;(async()=>{
- const b=await launchBrowser(),catalog=snapshot()
+ const b=await launchBrowser(),catalog=snapshot(),claimCounts=require('../tools/apply-reader-polish.cjs').readerClaimSummary(require('../tools/check-evidence.cjs').loadClaims(catalog))
  try{for(const width of [390,820,1366]){
   const page=await b.newPage({viewport:{width,height:850},colorScheme:width===820?'dark':'light'}),errors=[]
   page.on('pageerror',e=>errors.push(e.message))
   await page.goto(pathToFileURL(path.resolve(__dirname,'../standalone.html')).href)
-  for(const id of [158,208,218,127,645,100,1309,631,115,618,1047,1048,1066,0,149]){
+  for(const id of [158,208,218,127,645,100,1309,631,115,618,1047,1048,1066,0,101,149]){
    await page.evaluate(id=>go(id),id);await page.getByRole('button',{name:'Detailed study',exact:true}).click()
    const count=catalog.topics.find(t=>t.id===id).chapter?.rows.length
+   const matched=claimCounts[id]?.current||0,display=page.locator('.readerClaimStatus8');assert.equal(await display.count(),1);assert.match(await display.innerText(),matched?new RegExp('^'+matched+' matching limited claim-check record'):/^No matching limited claim-check records/);assert(await page.locator('.readerWarning8').isVisible());
+   if([158,101,149].includes(id)){await page.getByRole('button',{name:'Chapter sources',exact:true}).click();assert.equal(await page.locator('#readerSection8-14 h3').evaluate(e=>document.activeElement===e),true);assert(await page.locator('#readerSection8-14 .references8 a').count()>0)}
    if(count)assert.equal(await page.locator('.readerBody8 .passage8').count(),count)
    if([158,208,218,127,645,100,1309,631,115,618,1047,1048,1066].includes(id)){assert.equal(await page.locator('.readerBody8 .readerGroup8').count(),[1048,1066].includes(id)?15:16);assert((await page.locator('.readerStatus8').last().innerText()).includes('15/15 headings with passages'))}
    if(!count)assert((await page.locator('.readerStatus8').last().innerText()).includes('Brief overview'))
