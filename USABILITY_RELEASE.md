@@ -20,3 +20,6 @@ Date: 28 December 2026. Scope: the existing educational medical library and desk
 
 ## Release instruction
 After the technical checks pass, keep phase usability-first and bulkClinicalExpansion false. No routine manual testing, large handover or repeated prompt is needed. The user must explicitly approve releasing the usability hold before changing the gate; record that approval in PRODUCT_PLAN.json. Until then no disease packets, bulk generation, or local screening. Independent clinical review is separate and never implied by this release.
+
+## Release recorded — 28 December 2026
+Main checkpoint 58edd518123688f90083e3d2119be809fc0a11d3 passed [browser QA run 52334898772](https://github.com/hardik00700/-clinical-atlas/actions/runs/52334898772). The owner explicitly requested resuming medical content development. PRODUCT_PLAN.json records authorization and enables the bounded clinical queue; independent clinical review remains pending.

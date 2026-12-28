@@ -10,6 +10,6 @@ for(const [f,tabs] of [['index.html',['Library','India data','Medicines','Recall
   const e=data.emergency.findIndex(x=>x[0]===id),q=data.quiz.findIndex(x=>x[0]===id)
   assert.deepEqual(route.emergency,e<0?null:{tab:tabs.indexOf('ER'),index:e});assert.deepEqual(route.mcq,q<0?null:{tab:tabs.includes('MCQs')?tabs.indexOf('MCQs'):tabs.indexOf('Recall'),index:q})
  }
- assert(h.includes('trail6.push(captureProductReader())'));assert(h.includes('restoreProductReader(trail6.pop())'));assert(h.includes('restoreProductReader(state.context)'));assert(h.includes('not an independently approved or complete clinical protocol'))
+ assert(h.includes('trail6.push(captureProductReader())'));assert(h.includes('restoreProductReader(trail6.pop())'));const entity=h.slice(h.indexOf('function visitEntity(target)'),h.indexOf('root.prepend(back)',h.indexOf('function visitEntity(target)')));assert(entity.includes('returnEntity={active,context:captureProductReader()}'));assert(entity.includes('restoreProductReader(state.context)'));assert(!entity.includes('query=state.query'));assert(h.includes('not an independently approved or complete clinical protocol'))
 }
 console.log('PASS contextual journeys: route plan for 565 topics in both builds, no invented emergency or MCQ coverage, back/context and idempotent generator')

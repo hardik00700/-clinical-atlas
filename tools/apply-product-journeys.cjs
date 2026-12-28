@@ -8,7 +8,12 @@ function patchJourneyHtml(h,source){
  swap("trail6.push([active,query,field,mode,scrollY,$('results').scrollTop])","trail6.push(captureProductReader())")
  swap("let y,s;[active,query,field,mode,y,s]=trail6.pop();show(0);$('results').scrollTop=s;window.scrollTo(0,y)","restoreProductReader(trail6.pop())")
  swap("returnEntity={active,query,field,mode,view:current7,y:scrollY,listY:$('results').scrollTop}","returnEntity={active,context:captureProductReader()}")
- swap("active=state.active;query=state.query;field=state.field;mode=state.mode;current7=state.view;show(0)\r\n  $('results').scrollTop=state.listY;window.scrollTo(0,state.y)","restoreProductReader(state.context)")
+ const oldEntityReturn=/active=state\.active;query=state\.query;field=state\.field;mode=state\.mode;current7=state\.view;show\(0\)\r?\n  \$\('results'\)\.scrollTop=state\.listY;window\.scrollTo\(0,state\.y\)/
+ const entityStart=h.indexOf('function visitEntity(target)'),entityEnd=h.indexOf('root.prepend(back)',entityStart)
+ if(entityStart<0||entityEnd<0)throw Error('Missing entity return renderer')
+ const entity=h.slice(entityStart,entityEnd),patched=entity.replace(oldEntityReturn,'restoreProductReader(state.context)')
+ if(!patched.includes('restoreProductReader(state.context)')||patched.includes('query=state.query'))throw Error('Unpatched entity return context')
+ if(patched!==entity)h=h.slice(0,entityStart)+patched+h.slice(entityEnd)
  swap("reader.append(top,controls);const hits=matchesStudy(i)","reader.append(top,controls,productReaderJourneys(i));const hits=matchesStudy(i)")
  if(!h.includes('function desktop(i){if(productJourneyReturn&&i!==productJourneyReturn.tab)productJourneyReturn=null;'))swap('function desktop(i){','function desktop(i){if(productJourneyReturn&&i!==productJourneyReturn.tab)productJourneyReturn=null;')
  swap("Teaching pathway · ${k+1} / ${erCases.length}</small><h2>${n}</h2>","Teaching pathway · ${k+1} / ${erCases.length}</small><h2>${n}</h2><div class=note>Existing educational sequence, not an independently approved or complete clinical protocol. Verify current institutional guidance.</div>")
