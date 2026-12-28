@@ -5,26 +5,26 @@ Generated from canonical app data using `node tools/workflow.cjs refresh-state`.
 ## Current counts (structure only)
 
 - topics: 565
-- explicit15: 13
-- legacyExpanded: 75
+- explicit15: 14
+- legacyExpanded: 74
 - brief: 477
 - expanded: 88
 - structuralErrors: 0
 - legacyWarnings: 344
-- mappedCurriculumLinks: 4916
+- mappedCurriculumLinks: 4932
 - missingSectionTags: 4450
-- limitedCurrentClaimChecks: 89
+- limitedCurrentClaimChecks: 95
 - independentClinicianApprovals: 0
 
 ## Latest checked topic
 
-Topic 631; 2026-12-28; selected claims only, not clinician approval.
+Topic 135; 2026-12-28; selected claims only, not clinician approval.
 
 ## Next action
 
-Usability milestones recorded; await user release approval.
+1305 - Snakebite envenomation
 
-Bulk clinical expansion is paused. Review USABILITY_RELEASE.md and the latest GitHub Actions run. All technical usability milestones are recorded; only explicit user release approval can enable the clinical queue. No manual QA or bulk generation is required. Preserve existing content. No parallel chats/subagents, no paid APIs.
+Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs prepare` for a single-topic review packet. Independently verify primary sources before integration. No parallel chats/subagents, no paid APIs.
 
 ## Blockers and limits
 

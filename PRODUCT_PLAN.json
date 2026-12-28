@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "phase": "usability-first",
-  "bulkClinicalExpansion": false,
+  "phase": "clinical-expansion",
+  "bulkClinicalExpansion": true,
   "tasks": [
     {
       "id": "UX-01",
@@ -52,5 +52,6 @@
       "deliverable": "Full regression and representative user journeys; user feedback, remaining limitations, checked checkpoint",
       "evidence": "Technical acceptance in USABILITY_RELEASE.md; final preview Actions 52334017132 passed full structural, evidence, immutable baseline, responsive and reader QA, with representative real screenshots inspected. Both catalog snapshots identical to original, 83 existing protected files unchanged. Owner priorities and prior feedback incorporated; no manual post-change trial or independent clinical approval claimed. Explicit user release approval remains required before enabling clinical queue."
     }
-  ]
+  ],
+  "releaseApproval": "2026-12-28: Owner explicitly approved continuing medical content development after confirmed usability completion and main browser QA run 52334898772; use small prioritized batches, local models for nonclinical work, no paid APIs, preserve existing content and independent clinical review boundary."
 }

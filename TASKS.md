@@ -1,5 +1,5 @@
 # Clinical backlog (preserved — paused)
-The active product backlog is PRODUCT_PLAN.json; the approved direction is PRODUCT_ROADMAP.md. `node tools/workflow.cjs next` chooses product tasks while usability-first is active. The clinical backlog below remains intact; do not resume mass chapter preparation, local screening or expansion until the usability release gate is approved.
+The owner released the usability gate on 28 December 2026 after main QA passed. PRODUCT_PLAN.json records approval. `node tools/workflow.cjs next` selects one prioritized incomplete outline. Preserve existing chapters and continue bounded local screening and clinical research; no wholesale regeneration.
 The first three numbered IDs are the immediate priorities established in the current workflow. After these, the live queue prioritizes emergency flags, this common-disease order, then audit priority and stable ID. The selector skips only explicitly complete outlines for drafting; the review tail remains active. **Outline completion is not clinical approval.**
 
 ## Common, emergency and high-yield

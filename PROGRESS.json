@@ -79,11 +79,11 @@
     1309
   ],
   "summary": {
-    "explicitFullOutlines": 13,
+    "explicitFullOutlines": 14,
     "allReadingSections": 50,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 4916,
+    "linkedItems": 4932,
     "topics": 565,
     "expanded": 88,
     "short": 477,
@@ -92,7 +92,7 @@
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1399,
+    "referenceSyntaxChecks": 1412,
     "errors": 0,
     "warnings": 344,
     "missingSections": 4450
@@ -10265,10 +10265,26 @@
         14,
         15
       ],
-      "outlineGroups": [],
+      "outlineGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "reviewStages": {
         "draft": 0,
-        "recordedSourceReview": 31,
+        "recordedSourceReview": 52,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
@@ -10284,13 +10300,16 @@
             0
           ],
           "1.Classification": [
-            0
+            0,
+            31
           ],
           "1.Etiology": [
-            1
+            1,
+            31
           ],
           "15.Mnemonics": [
-            1
+            1,
+            51
           ],
           "16.Obstetrics and Gynaecology": [
             1
@@ -10299,7 +10318,8 @@
             2
           ],
           "2.Pathophysiology": [
-            2
+            2,
+            34
           ],
           "16.Physiology": [
             2
@@ -10311,7 +10331,8 @@
             3
           ],
           "11.Emergency recognition": [
-            3
+            3,
+            38
           ],
           "4.History of presenting illness": [
             4
@@ -10323,7 +10344,8 @@
             4
           ],
           "11.Clinical documentation": [
-            4
+            4,
+            38
           ],
           "4.Systemic examination": [
             5
@@ -10353,26 +10375,31 @@
             7
           ],
           "5.Laboratory investigations": [
-            8
+            8,
+            39
           ],
           "5.Monitoring investigations": [
             8
           ],
           "11.Immediate interventions": [
             8,
-            21
+            21,
+            38
           ],
           "6.Dangerous differential diagnoses": [
-            9
+            9,
+            35
           ],
           "6.Clinical differentiation": [
             9
           ],
           "6.Diagnostic pitfalls": [
-            9
+            9,
+            35
           ],
           "8.Management algorithm": [
-            10
+            10,
+            38
           ],
           "8.Initial stabilization": [
             10
@@ -10412,16 +10439,21 @@
           ],
           "9.Adult dosage": [
             14,
-            15
+            15,
+            37
           ],
           "9.Route of administration": [
-            14
+            14,
+            36,
+            37
           ],
           "9.IV preparation": [
             14
           ],
           "9.Indications": [
-            15
+            15,
+            36,
+            41
           ],
           "9.Infusion rate": [
             15
@@ -10430,14 +10462,17 @@
             15
           ],
           "9.Maximum dose": [
-            15
+            15,
+            37
           ],
           "9.Contraindications": [
             16,
-            19
+            19,
+            37
           ],
           "9.Adverse effects": [
-            16
+            16,
+            37
           ],
           "9.Withholding criteria": [
             16
@@ -10449,7 +10484,8 @@
             17
           ],
           "9.Monitoring parameters": [
-            17
+            17,
+            36
           ],
           "9.Drug class": [
             17
@@ -10458,7 +10494,8 @@
             18
           ],
           "18.Clinical limitations": [
-            18
+            18,
+            42
           ],
           "10.Cardiovascular disease": [
             19
@@ -10467,7 +10504,8 @@
             19
           ],
           "11.Resuscitation": [
-            20
+            20,
+            39
           ],
           "11.Fluid management": [
             20
@@ -10476,19 +10514,23 @@
             20
           ],
           "11.Referral criteria": [
-            21
+            21,
+            35
           ],
           "11.Monitoring frequency": [
-            22
+            22,
+            39
           ],
           "11.Deterioration criteria": [
-            22
+            22,
+            34
           ],
           "12.Life-threatening complications": [
             23
           ],
           "12.Management": [
-            23
+            23,
+            39
           ],
           "12.Early recognition": [
             23
@@ -10497,7 +10539,8 @@
             24
           ],
           "14.Monitoring targets": [
-            24
+            24,
+            40
           ],
           "16.Psychiatry": [
             24
@@ -10506,42 +10549,74 @@
             25
           ],
           "14.Patient education": [
-            25
+            25,
+            40
           ],
           "11.Follow-up instructions": [
             25
           ],
           "14.Primary prevention": [
-            26
+            26,
+            33,
+            41
           ],
           "16.PSM": [
-            26
+            26,
+            32,
+            41
           ],
           "15.Clinical case scenarios": [
             27,
-            28
+            28,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
           ],
           "15.Practice MCQs": [
             27,
-            28
+            28,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
           ],
           "15.Integrated questions": [
             27
           ],
           "15.Common examination traps": [
-            28
+            28,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
           ],
           "18.Indian guidelines": [
-            29
+            29,
+            42
           ],
           "18.International guidelines": [
             29
           ],
           "18.Guideline comparison": [
-            29
+            29,
+            42
           ],
           "18.Guideline publication date": [
-            29
+            29,
+            42
           ],
           "17.Related diseases": [
             30
@@ -10554,9 +10629,58 @@
           ],
           "17.Clinical scoring tools": [
             30
+          ],
+          "1.Natural history": [
+            31,
+            34
+          ],
+          "1.Epidemiology": [
+            32
+          ],
+          "1.Indian epidemiology": [
+            32
+          ],
+          "14.Mortality": [
+            32
+          ],
+          "1.Risk factors": [
+            33
+          ],
+          "1.Predisposing factors": [
+            33
+          ],
+          "1.Associated conditions": [
+            33
+          ],
+          "12.Mechanism of complications": [
+            34
+          ],
+          "8.First-line treatment": [
+            36
+          ],
+          "8.Second-line treatment": [
+            37
+          ],
+          "8.Treatment endpoints": [
+            39
+          ],
+          "14.Follow-up schedule": [
+            40
+          ],
+          "14.Screening recommendations": [
+            41
+          ],
+          "18.Current clinical guidelines": [
+            42
+          ],
+          "15.Rapid revision notes": [
+            51
+          ],
+          "15.High-yield facts": [
+            51
           ]
         },
-        "unmapped": 218
+        "unmapped": 202
       },
       "id": 135,
       "name": "Post partum haemorrhage(PPH)",
@@ -10566,13 +10690,19 @@
           "status": "candidate",
           "candidates": [
             "Primary postpartum haemorrhage (PPH)",
-            "The four Ts guide simultaneous checks"
+            "The four Ts guide simultaneous checks",
+            "Primary versus secondary postpartum bleeding",
+            "Burden in India and worldwide",
+            "Risk recognition and universal preparation",
+            "Original MCQ • PPH case 3"
           ]
         },
         "presentation": {
           "status": "candidate",
           "candidates": [
             "Calculate shock index at the bedside",
+            "Risk recognition and universal preparation",
+            "Rapid revision • PPH recognition and response",
             "Recognise compromise before collapse",
             "The one-minute handover",
             "Examine the uterus and birth canal"
@@ -10581,7 +10711,8 @@
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
-            "Why a soft uterus matters"
+            "Why a soft uterus matters",
+            "Progression from bleeding to organ hypoperfusion"
           ]
         },
         "investigations": {
@@ -10590,7 +10721,8 @@
             "WHO 2025 first-response criteria",
             "Calculate shock index at the bedside",
             "Send blood while resuscitating",
-            "Original MCQ • 320 mL at 20 minutes"
+            "Original MCQ • 320 mL at 20 minutes",
+            "Original MCQ • PPH case 4"
           ]
         },
         "differential": {
@@ -10598,7 +10730,8 @@
           "candidates": [
             "Persistent blood loss after repair",
             "Original MCQ • firm fundus",
-            "Connect the acute event to ongoing care"
+            "Connect the acute event to ongoing care",
+            "Delayed bleeding and concealed haemorrhage"
           ]
         },
         "management": {
@@ -10607,11 +10740,20 @@
             "Send blood while resuscitating",
             "Match source control to the cause",
             "After control of atonic bleeding",
+            "Treatment oxytocin after prophylaxis",
+            "Anaemia and functional recovery after control",
             "Start the first-response bundle together",
             "When balloon tamponade is appropriate",
             "Escalate before resources run out",
             "Coordinate circulation and monitoring",
-            "Transfer from a facility without theatre or blood"
+            "Transfer from a facility without theatre or blood",
+            "Parallel bundle and readiness",
+            "Major haemorrhage and laboratory-guided blood support",
+            "Original MCQ • PPH case 5",
+            "Original MCQ • PPH case 6",
+            "Original MCQ • PPH case 7",
+            "Original MCQ • PPH case 8",
+            "Original MCQ • PPH case 9"
           ]
         },
         "pharmacology": {
@@ -10619,6 +10761,8 @@
           "candidates": [
             "Oxytocin in the Indian workflow",
             "Tranexamic acid • start the clock at birth",
+            "Treatment oxytocin after prophylaxis",
+            "Additional uterotonics and exclusions",
             "Tranexamic acid · diagnosed postpartum haemorrhage"
           ]
         },
@@ -10652,7 +10796,9 @@
         "prognosis": {
           "status": "candidate",
           "candidates": [
-            "Recovery after haemostasis"
+            "Recovery after haemostasis",
+            "Progression from bleeding to organ hypoperfusion",
+            "Anaemia and functional recovery after control"
           ]
         },
         "follow_up": {
@@ -10661,13 +10807,18 @@
             "Coordinate circulation and monitoring",
             "After control of atonic bleeding",
             "Before going home",
-            "Prepare before delivery"
+            "Prepare before delivery",
+            "Anaemia and functional recovery after control",
+            "Antenatal preparation and universal prophylaxis",
+            "Original MCQ • PPH case 10"
           ]
         },
         "references": {
           "status": "candidate",
           "candidates": [
             "Compare the decision rules",
+            "2025 guideline and 2026 implementation update",
+            "Rapid revision • PPH recognition and response",
             "Chapter row citation keys"
           ]
         }

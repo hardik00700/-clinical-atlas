@@ -25,6 +25,58 @@
     "ppLabel": [
       "DailyMed • tranexamic acid injection safety",
       "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1553f7eb-d5a8-4274-9762-5bcc5ffcf809"
+    ],
+    "ppNHM24": [
+      "India NHM • CEmONC 2024, Part 2, Ch 11",
+      "https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_2.pdf#page=35"
+    ],
+    "ppGlobal25": [
+      "WHO/FIGO/ICM • burden, October 2025",
+      "https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage?x=1"
+    ],
+    "ppBackground24": [
+      "StatPearls • PPH, July 2024 (background)",
+      "https://www.ncbi.nlm.nih.gov/books/NBK499988/"
+    ],
+    "ppBundle25": [
+      "WHO 2025 • recommendation 29",
+      "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab33/"
+    ],
+    "ppOxy25": [
+      "WHO 2025 • recommendation 24",
+      "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab28/"
+    ],
+    "ppAlt25": [
+      "WHO 2025 • recommendation 25",
+      "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab29/"
+    ],
+    "ppBlood25": [
+      "WHO 2025 • recommendation 41",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/table/ch3.tab45/?report=objectonly"
+    ],
+    "ppIron25": [
+      "WHO 2025 • recommendation 2",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/table/ch3.tab2/"
+    ],
+    "ppPostIron25": [
+      "WHO 2025 • recommendation 42",
+      "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab46/"
+    ],
+    "ppPrevent25": [
+      "WHO 2025 • recommendation 7",
+      "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab7/"
+    ],
+    "ppImplement26": [
+      "WHO • PPH implementation guide, 22 February 2026",
+      "https://www.who.int/publications/i/item/9789240116115"
+    ],
+    "ppMain25": [
+      "WHO/FIGO/ICM • consolidated guideline 5 October 2025",
+      "https://www.who.int/publications/i/item/9789240115637"
+    ],
+    "ppErgoLabel26": [
+      "DailyMed • methylergonovine, March 2026 US label",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9a3079e-b62b-4858-920e-d8f5cb38481e"
     ]
   },
   "related": [
@@ -50,7 +102,8 @@
       ],
       "group": 1,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
       "section": "definition",
@@ -66,7 +119,8 @@
       ],
       "group": 1,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
       "section": "pathophysiology",
@@ -83,7 +137,8 @@
       ],
       "group": 2,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "section": "presentation",
@@ -100,7 +155,8 @@
       ],
       "group": 3,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "section": "presentation",
@@ -118,7 +174,8 @@
       ],
       "group": 4,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "section": "presentation",
@@ -134,7 +191,8 @@
       ],
       "group": 4,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "section": "investigations",
@@ -150,7 +208,8 @@
       ],
       "group": 5,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "section": "investigations",
@@ -167,7 +226,8 @@
       ],
       "group": 5,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "section": "investigations",
@@ -184,7 +244,8 @@
       ],
       "group": 5,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "section": "differential",
@@ -200,7 +261,8 @@
       ],
       "group": 5,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "section": "management",
@@ -217,7 +279,8 @@
       ],
       "group": 6,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "section": "management",
@@ -233,7 +296,8 @@
       ],
       "group": 6,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "section": "management",
@@ -250,7 +314,8 @@
       ],
       "group": 6,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "section": "management",
@@ -266,7 +331,8 @@
       ],
       "group": 6,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "section": "pharmacology",
@@ -283,7 +349,8 @@
       ],
       "group": 7,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "section": "pharmacology",
@@ -302,7 +369,8 @@
       ],
       "group": 7,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "section": "contraindications",
@@ -320,7 +388,8 @@
       ],
       "group": 7,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "section": "interactions",
@@ -337,7 +406,8 @@
       ],
       "group": 7,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "section": "dose_adjustments",
@@ -353,7 +423,8 @@
       ],
       "group": 8,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "section": "contraindications",
@@ -369,7 +440,8 @@
       ],
       "group": 8,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "section": "management",
@@ -386,7 +458,8 @@
       ],
       "group": 9,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "section": "management",
@@ -401,7 +474,8 @@
       ],
       "group": 9,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "section": "follow_up",
@@ -416,7 +490,8 @@
       ],
       "group": 9,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "section": "complications",
@@ -433,7 +508,8 @@
       ],
       "group": 10,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "section": "prognosis",
@@ -449,7 +525,8 @@
       ],
       "group": 11,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "section": "follow_up",
@@ -466,7 +543,8 @@
       ],
       "group": 11,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "section": "follow_up",
@@ -482,7 +560,8 @@
       ],
       "group": 12,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
       "section": "investigations",
@@ -498,7 +577,8 @@
       ],
       "group": 13,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "section": "differential",
@@ -514,7 +594,8 @@
       ],
       "group": 13,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "section": "references",
@@ -533,7 +614,8 @@
       ],
       "group": 14,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "section": "differential",
@@ -551,6 +633,403 @@
       ],
       "group": 15,
       "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 8
+    },
+    {
+      "outline": 1,
+      "group": 1,
+      "section": "definition",
+      "heading": "Primary versus secondary postpartum bleeding",
+      "text": "Primary PPH occurs within 24 hours of birth. The 2024 Indian CEmONC curriculum defines secondary PPH as occurring after 24 hours through 6 weeks; some references extend this to 12 weeks. Later bleeding may involve retained products, infection or abnormal involution. Do not extrapolate the immediate TXA window to delayed presentation. Severe bleeding or instability at any time needs urgent obstetric assessment.",
+      "sources": [
+        "ppNHM24",
+        "ppBackground24",
+        "ppTX"
+      ],
+      "fields": [
+        "1.Classification",
+        "1.Natural history",
+        "1.Etiology"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 2,
+      "group": 1,
+      "section": "definition",
+      "heading": "Burden in India and worldwide",
+      "text": "India’s 2024 CEmONC curriculum estimates PPH frequency at approximately 5–8%. This is a training estimate under its older definition, not current national surveillance or incidence under WHO 2025 criteria. WHO/FIGO/ICM reported nearly 45,000 global maternal deaths from PPH in October 2025. Differences in ascertainment and definitions limit direct comparisons; a recent national measured-incidence estimate remains a gap.",
+      "sources": [
+        "ppNHM24",
+        "ppGlobal25"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "14.Mortality",
+        "16.PSM"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 3,
+      "group": 1,
+      "section": "definition",
+      "heading": "Risk recognition and universal preparation",
+      "text": "Atony is associated with overdistension (multiple pregnancy, polyhydramnios, large fetus), fibroids, prolonged or rapid labour, augmentation and chorioamnionitis. Consider trauma after instrumental birth and tissue after abnormal placental attachment or incomplete delivery. A bleeding disorder increases concern for impaired haemostasis. Absence of recognized risk does not justify omitting universal prevention.",
+      "sources": [
+        "ppBackground24",
+        "ppPrevent25"
+      ],
+      "fields": [
+        "1.Risk factors",
+        "1.Predisposing factors",
+        "1.Associated conditions",
+        "14.Primary prevention"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 5,
+      "group": 2,
+      "section": "pathophysiology",
+      "heading": "Progression from bleeding to organ hypoperfusion",
+      "text": "After placental separation, deficient uterine contraction or another untreated source permits continued loss. Visible bleeding can miss concealed blood; vital signs and haemoglobin can initially be misleading. Falling circulating volume compromises perfusion and continued loss may be amplified by coagulopathy. Trend measured loss, uterine tone, vital signs, mental status and urine output while controlling the source.",
+      "sources": [
+        "ppDx",
+        "ppBlood25"
+      ],
+      "fields": [
+        "1.Natural history",
+        "2.Pathophysiology",
+        "12.Mechanism of complications",
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 8,
+      "group": 5,
+      "section": "differential",
+      "heading": "Delayed bleeding and concealed haemorrhage",
+      "text": "Excessive bleeding after initial recovery raises retained tissue, infection, placental-site subinvolution and coagulation disorders. Evaluate for infection and physiological compromise rather than assuming atony. Deterioration after an operative birth with little external loss may reflect concealed bleeding and requires urgent senior assessment.",
+      "sources": [
+        "ppBackground24",
+        "ppDx",
+        "ppNHM24"
+      ],
+      "fields": [
+        "6.Dangerous differential diagnoses",
+        "6.Diagnostic pitfalls",
+        "11.Referral criteria"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 10,
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Treatment oxytocin after prophylaxis",
+      "text": "WHO recommendation 24 favours IV oxytocin in PPH even when prophylactic oxytocin was given. The ICMR workflow separately specifies infusion preparation and warns against IV bolus. Verify prior administration, preparation, pump, and local emergency protocol. Prophylactic IM oxytocin alone is not definitive treatment of ongoing bleeding.",
+      "sources": [
+        "ppOxy25",
+        "ppIN"
+      ],
+      "fields": [
+        "9.Indications",
+        "9.Route of administration",
+        "9.Monitoring parameters",
+        "8.First-line treatment"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 10,
+      "group": 7,
+      "section": "pharmacology",
+      "heading": "Additional uterotonics and exclusions",
+      "text": "ICMR December 2025: carboprost 250 micrograms IM, repeat at 20-minute intervals, maximum eight doses (2 mg); avoid in asthma. Methyl ergometrine 0.2 mg IM or slow IV, repeat after 15 minutes up to five doses (1 mg); avoid in hypertension, severe anaemia and heart disease. The US methylergonovine label warns against routine IV use because of hypertensive/cerebrovascular events. WHO recommendation 25 includes 800 micrograms sublingual misoprostol if IV oxytocin is unavailable or ineffective; additional dosing after prophylactic misoprostol is uncertain. India also lists rectal use. Verify local product/protocol, contraindications and cumulative dose; escalate rather than repeatedly cycling agents.",
+      "sources": [
+        "ppIN",
+        "ppAlt25",
+        "ppErgoLabel26"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Maximum dose",
+        "9.Contraindications",
+        "9.Adverse effects",
+        "8.Second-line treatment"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 11,
+      "group": 9,
+      "section": "management",
+      "heading": "Parallel bundle and readiness",
+      "text": "WHO recommendation 29 supports coordinated response for vaginal births: objective measurement, uterine massage, uterotonic and IV TXA, IV fluid, source examination and escalation. Aim to start the elements within 15 minutes of recognition. Prepare stocked haemorrhage equipment, role allocation and blood access. For caesarean birth coordinate analogous individual interventions with the surgical/anaesthetic team; the bundle trial evidence is primarily vaginal births.",
+      "sources": [
+        "ppBundle25",
+        "ppDx",
+        "ppImplement26"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "11.Immediate interventions",
+        "11.Emergency recognition",
+        "11.Clinical documentation"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 11,
+      "group": 9,
+      "section": "management",
+      "heading": "Major haemorrhage and laboratory-guided blood support",
+      "text": "WHO recommendation 41 uses physiological findings, ongoing loss, repeat tests and local transfusion pathways, not a single Hb. Activate blood bank and major haemorrhage arrangements for severe ongoing loss or instability. Follow CBC, coagulation and fibrinogen while pursuing haemostasis. WHO describes a fibrinogen target at least 2 g/L, replacement below this, and consideration of platelets below 50 × 10^9/L with microvascular bleeding. Local haematology guidance and product availability determine quantities; these are not standalone automatic transfusion orders.",
+      "sources": [
+        "ppBlood25"
+      ],
+      "fields": [
+        "11.Resuscitation",
+        "5.Laboratory investigations",
+        "11.Monitoring frequency",
+        "8.Treatment endpoints",
+        "12.Management"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 13,
+      "group": 11,
+      "section": "follow_up",
+      "heading": "Anaemia and functional recovery after control",
+      "text": "After haemostasis assess anaemia, functional symptoms and response to treatment. WHO recommendation 42 describes postpartum oral iron with or without folate for 6–12 weeks where gestational anaemia is a public health concern; diagnosed anaemia requires treatment under national policy. Counsel on adherence and tolerance, plan follow-up and reassess inadequate recovery.",
+      "sources": [
+        "ppPostIron25",
+        "ppWHO"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Patient education",
+        "14.Monitoring targets"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 14,
+      "group": 12,
+      "section": "follow_up",
+      "heading": "Antenatal preparation and universal prophylaxis",
+      "text": "Assess and treat anaemia before birth. WHO recommendation 2 describes preventive daily elemental iron 30–60 mg plus folic acid 400 micrograms; therapeutic anaemia regimens are separate. At birth WHO recommendation 7 recommends one quality-assured prophylactic uterotonic (oxytocin, carbetocin or misoprostol depending on setting). Prepare blood availability, referral and accurate loss measurement.",
+      "sources": [
+        "ppIron25",
+        "ppPrevent25",
+        "ppImplement26"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Screening recommendations",
+        "9.Indications",
+        "16.PSM"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 15,
+      "group": 14,
+      "section": "references",
+      "heading": "2025 guideline and 2026 implementation update",
+      "text": "WHO/FIGO/ICM released the consolidated guideline on 5 October 2025; the February 2026 implementation guide supports adoption into local care systems and is not a separate dosing guideline. Read recommendations 22 (diagnosis), 24–25 (uterotonics), 27 (TXA), 29 (bundle), 41 (blood support) and 42 (postpartum iron). ICMR is the Indian workflow; older NHM training definitions are contextual. Selected checks and independent review are separate.",
+      "sources": [
+        "ppMain25",
+        "ppImplement26",
+        "ppIN",
+        "ppNHM24"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.Guideline publication date",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 3,
+      "group": 13,
+      "section": "definition",
+      "heading": "Original MCQ • PPH case 3",
+      "text": "Twins and prolonged labour precede a boggy uterus with bleeding. A atony; B isolated thrombocytopenia; C tear alone; D secondary PPH. Answer A. Overdistension and labour history favour impaired contraction, but multiple causes can coexist.",
+      "sources": [
+        "ppBackground24",
+        "ppIN"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 9,
+      "group": 13,
+      "section": "investigations",
+      "heading": "Original MCQ • PPH case 4",
+      "text": "At 320 mL measured loss, pulse 92 and BP 92/70. A initiate response; B wait for 1000 mL; C wait for tachycardia; D exclude PPH. Answer A. Systolic pressure below 100 qualifies under the WHO rule despite pulse below 100.",
+      "sources": [
+        "ppDx"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 10,
+      "group": 13,
+      "section": "management",
+      "heading": "Original MCQ • PPH case 5",
+      "text": "PPH despite prophylactic oxytocin. A no further uterotonic; B IV oxytocin per treatment protocol; C wait for crossmatch; D only iron. Answer B. Prior prophylaxis does not exclude first-line treatment.",
+      "sources": [
+        "ppOxy25"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 10,
+      "group": 13,
+      "section": "management",
+      "heading": "Original MCQ • PPH case 6",
+      "text": "Atony with asthma and hypertension. A methyl ergometrine; B carboprost; C obtain senior protocol-directed alternative and escalate; D observe. Answer C: the Indian workflow contraindicates the first two in these respective conditions.",
+      "sources": [
+        "ppIN",
+        "ppAlt25"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 11,
+      "group": 13,
+      "section": "management",
+      "heading": "Original MCQ • PPH case 7",
+      "text": "Which starts the initial TXA time window? A diagnosis; B onset of bleeding; C birth; D referral. Answer C. The three-hour window begins at birth, not recognition or transfer.",
+      "sources": [
+        "ppTX"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 11,
+      "group": 13,
+      "section": "management",
+      "heading": "Original MCQ • PPH case 8",
+      "text": "Ongoing major loss and hypotension with initial normal Hb. A exclude PPH; B defer blood bank; C major haemorrhage assessment and protocol; D iron alone. Answer C. Early Hb can mislead; clinical status and serial tests guide care.",
+      "sources": [
+        "ppBlood25"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 11,
+      "group": 13,
+      "section": "management",
+      "heading": "Original MCQ • PPH case 9",
+      "text": "Continued loss at a centre lacking surgery and blood. A delay referral for repeat measures; B arrange referral and continue resuscitation; C discharge after uterotonic; D await labs. Answer B. Temporary measures cannot substitute for definitive access.",
+      "sources": [
+        "ppIN"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 14,
+      "group": 13,
+      "section": "follow_up",
+      "heading": "Original MCQ • PPH case 10",
+      "text": "Future pregnancy after PPH: A omit antenatal care; B anaemia assessment, birth plan and universal prophylaxis; C TXA routinely for all births; D omit loss measurement if low-risk. Answer B. Universal preparation remains important.",
+      "sources": [
+        "ppIron25",
+        "ppPrevent25",
+        "ppImplement26"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "outline": 15,
+      "group": 13,
+      "section": "references",
+      "heading": "Rapid revision • PPH recognition and response",
+      "text": "Four Ts: tone, trauma, tissue and thrombin. Firm uterus does not exclude haemorrhage. Combine measured loss with physiology; start prompt concurrent care and source control. TXA timing begins at birth. One early Hb does not rule out major loss. Ensure access to blood and definitive care, reassess recovery and plan future pregnancy.",
+      "sources": [
+        "ppDx",
+        "ppTX",
+        "ppIN",
+        "ppBlood25",
+        "ppBundle25"
+      ],
+      "fields": [
+        "15.Rapid revision notes",
+        "15.High-yield facts",
+        "15.Mnemonics"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     }
   ]

@@ -1699,6 +1699,133 @@
       "reviewStatus": "limited source check",
       "independentClinicianReview": false,
       "rowDigest": "30d2ec86a8a91a7508afe7f895e29a20ef01f9bed55fab6ab5c9dc7f843e5656"
+    },
+    {
+      "topic": 135,
+      "heading": "Burden in India and worldwide",
+      "scope": "Indian CEmONC estimate and WHO global burden",
+      "sources": [
+        {
+          "url": "https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_2.pdf#page=35",
+          "locator": "Ch 11 introduction",
+          "access": "Indexed official PDF excerpt"
+        },
+        {
+          "url": "https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage?x=1",
+          "locator": "Joint news release, 5 October 2025",
+          "access": "Official indexed source or directly retrieved PDF"
+        }
+      ],
+      "finding": "Historical training estimate, not recent national measured incidence. WHO joint release separately checked.",
+      "rowDigest": "521bb31262d37eb6a5010c125c6ba70add4233e5fe000f5ff6d669d9bacb4bad",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Treatment oxytocin after prophylaxis",
+      "scope": "IV oxytocin even after prophylaxis",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab28/",
+          "locator": "WHO recommendation 24",
+          "access": "Indexed primary guideline table"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf",
+          "locator": "ICMR workflow, pharmacotherapy and initial assessment",
+          "access": "Official indexed source or directly retrieved PDF"
+        }
+      ],
+      "finding": "Matches recommendation; ICMR infusion/bolus distinction directly checked.",
+      "rowDigest": "1c7fbd31fcc01b89b3ab1718a530ce3f860cc8c0a839afe6a18f07bce4abcd66",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Additional uterotonics and exclusions",
+      "scope": "ICMR dose, repeat, maximum and exclusions; WHO alternative and IV caution",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf",
+          "locator": "ICMR pharmacotherapy",
+          "access": "Direct official PDF text"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab29/",
+          "locator": "WHO recommendation 25, remarks",
+          "access": "Official indexed source or directly retrieved PDF"
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9a3079e-b62b-4858-920e-d8f5cb38481e",
+          "locator": "DailyMed March 2026 warnings and contraindications",
+          "access": "Official indexed source or directly retrieved PDF"
+        }
+      ],
+      "finding": "Matches ICMR; WHO recommendation 25 and US label IV warning separately checked. Local prescribing information remains necessary.",
+      "rowDigest": "f0cb731a0beae97d97c1a75536118c3666660376662c0b28b0b603e634a21d1b",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Parallel bundle and readiness",
+      "scope": "Bundle, 15-minute goal and scope",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab33/",
+          "locator": "WHO recommendation 29, remarks",
+          "access": "Direct table and indexed remarks"
+        }
+      ],
+      "finding": "Scope is vaginal births; no caesarean trial claim.",
+      "rowDigest": "4d413bc0934e0b203537dea7bc6d3aaab62d712ce6b8fba7a666d8f26f3c15bf",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Major haemorrhage and laboratory-guided blood support",
+      "scope": "Early Hb limitations, fibrinogen and platelet criteria",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/table/ch3.tab45/?report=objectonly",
+          "locator": "WHO recommendation 41, remarks",
+          "access": "Direct primary guideline table"
+        }
+      ],
+      "finding": "Targets and clinical qualifications match; not automatic transfusion orders.",
+      "rowDigest": "ebbfb3afab633b665376503d1a26c781040de5a0ead4951b0d3581e71b06f60d",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "2025 guideline and 2026 implementation update",
+      "scope": "Publication dates and scope",
+      "sources": [
+        {
+          "url": "https://www.who.int/publications/i/item/9789240116115",
+          "locator": "WHO publication overview, 22 February 2026",
+          "access": "Indexed official publication overview"
+        },
+        {
+          "url": "https://www.who.int/publications/i/item/9789240115637",
+          "locator": "WHO guideline publication, 5 October 2025",
+          "access": "Official indexed source or directly retrieved PDF"
+        }
+      ],
+      "finding": "Implementation guide supports uptake; not a new dosing guideline.",
+      "rowDigest": "20aecf1670ff6ba501d83daf8930afba7912ef6cda4c6f900480a0af8d33ce2d",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }
