@@ -20,6 +20,7 @@ figure{margin:18px 0;padding:18px;background:#f4f8fa;border-radius:12px}figcapti
 @media(max-width:850px){.productHeader .productHeaderInner{align-items:flex-start;flex-direction:column;gap:10px;padding:13px 4%}.productHeader #nav{width:100%;justify-content:flex-start}.productHeader #nav>button,.productHeader .productMenu{flex:1 1 auto}.productHeader .productMenu>summary{width:100%}.productHeader .productMenuPanel{right:0}}
 @media(max-width:480px){.productHeader #nav{gap:5px;align-items:stretch}.productHeader #nav>button,.productHeader .productMenu>summary{padding:8px 9px;font-size:13px;min-height:44px}.productHeader .productMenu[open]{flex:1 1 100%}.productHeader .productMenuPanel{position:static;width:100%;margin-top:6px;box-shadow:none}.productBrand strong{font-size:19px}}
 /* atlas-product-style-end */</style>
+<style id="productSearchStyle">#results button{overflow-wrap:anywhere}#results button[aria-current=true]{font-weight:700}#results button:focus-visible,#find:focus-visible{outline:2px solid #167d74;outline-offset:-2px}#studyTools button{overflow-wrap:anywhere}#detail h2:focus-visible{outline:2px solid #167d74;outline-offset:3px}@media(max-width:1080px){.library:has(.reader8)>aside #results{max-height:118px}.library>aside #results{max-height:118px}.library>aside #results button{padding:9px 10px;min-height:40px}}</style>
 <header class="productHeader"><div class="productHeaderInner"><div class="productBrand"><strong>Clinical Atlas</strong><small>India</small></div><nav id="nav" aria-label="Main navigation"></nav></div></header>
 <main><div class="row" id="atlasContext"><label>Surveillance region &nbsp;<select id=region></select></label></div><div id=root></div><footer>Teaching prototype · Educational prototype · fictional records only · Unreviewed study notes · Regional snapshot through 2025 · 18 Dec 2026</footer></main>
 <script>
@@ -83,23 +84,72 @@ if(chapters[i])for(let k of new Set(chapters[i].rows.flatMap(x=>x[2])))r.push([k
 return '<div class=refgrid>'+['India','International'].map(g=>`<div><small>${g}</small>${r.filter(x=>x[0]===g).map(x=>'<div>'+link(x[2],x[1])+'</div>').join('')||'<p>No matched source verified.</p>'}</div>`).join('')+'</div>'
 }
 function atlas(){
-root.innerHTML=`<div class="row hero"><div><h1>Clinical library</h1><p>565 study topics &nbsp; · &nbsp; 160 ICMR workflows &nbsp; · &nbsp; 565 recall cards</p></div><button onclick="show(3)">Start revision →</button></div><div class="filters row"><input id=find autocomplete=off placeholder="Search topics, medicines, tests, cases or tools…" aria-label="Search"><select id=field aria-label="Specialty"><option value="">All specialties</option>${[...new Set(catalog.map(x=>x[0]))].sort().map(s=>`<option>${s}</option>`).join('')}</select><select id=mode aria-label="Collection"><option value="">All topics</option><option>Ward essentials</option><option>Expanded chapters</option><option>Brief reviews</option><option>Dose cards</option><option>Saved topics</option><option>ICMR topics</option><option>2026 ICMR</option><option>NEET-PG review</option></select><button onclick="go(101)">Reset</button></div><div class="grid library"><aside class=list><div id=studyTools></div><small id=count></small><div id=results></div></aside><article id=detail></article></div>`
-for(let [id,val] of [['find',query],['field',field],['mode',mode]]){$(id).value=val;$(id).oninput=()=>{query=$('find').value;field=$('field').value;mode=$('mode').value;listing(true)}}listing()
+root.innerHTML=`<div class="row hero"><div><h1>Clinical library</h1><p>565 study topics &nbsp; · &nbsp; 160 ICMR workflows &nbsp; · &nbsp; 565 recall cards</p></div><button onclick="show(3)">Start revision →</button></div><div class="filters row"><input id=find autocomplete=off placeholder="Search topics, medicines, tests, cases or tools…" aria-label="Search"><select id=field aria-label="Specialty"><option value="">All specialties</option>${[...new Set(catalog.map(x=>x[0]))].sort().map(s=>`<option>${s}</option>`).join('')}</select><select id=mode aria-label="Collection"><option value="">All topics</option><option>Ward essentials</option><option>Expanded chapters</option><option>Brief reviews</option><option>Dose cards</option><option>Saved topics</option><option>ICMR topics</option><option>2026 ICMR</option><option>NEET-PG review</option></select><button onclick="go(101)">Reset</button></div><div class="grid library"><aside class=list><div id=studyTools></div><small id=count role=status aria-live=polite></small><div id=results></div></aside><article id=detail></article></div>`
+for(let [id,val] of [['find',query],['field',field],['mode',mode]]){$(id).value=val;$(id).oninput=()=>{query=$('find').value;field=$('field').value;mode=$('mode').value;listing(true)}}
+$('find').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();const first=$('results').querySelector('button')||$('studyTools').querySelector('button');first?.click()}};listing()
 }
+/* atlas-product-search-start */
+'use strict'
+// Search presentation only. All aliases below already occur in the original catalog synonyms.
+// Keep multiword aliases intact instead of interpreting each word as an exact abbreviation.
+const productPhraseAliases={101:['blood pressure'],1310:['high potassium'],1311:['low potassium'],213:['diabetes type 1'],214:['diabetes type 2']}
+let productAliases
+function searchHasPhrase(text,phrase){return (' '+text+' ').includes(' '+phrase+' ')}
+function productAliasIndex(){
+ if(productAliases)return productAliases
+ productAliases=new Map()
+ const add=(id,value)=>{
+  const a=norm(value);if(!a)return
+  if(!productAliases.has(id))productAliases.set(id,new Set())
+  productAliases.get(id).add(a)
+ }
+ for(const [id,flat] of Object.entries(synonyms)){
+  let rest=norm(flat)
+  for(const phrase of productPhraseAliases[id]||[]){const key=norm(phrase);if(searchHasPhrase(rest,key)){add(+id,key);rest=(' '+rest+' ').replace(' '+key+' ',' ').trim()}}
+  for(const token of rest.split(' ').filter(Boolean))add(+id,token)
+ }
+ for(const [label,id] of titles6)add(id,label)
+ return productAliases
+}
+// Scores are lexical retrieval priorities, not relevance to a patient's diagnosis.
+function productSearchRank(q,title,aliases,body){
+ if(!q)return 0
+ const words=q.split(' '),terms=title.split(' ')
+ if(title===q)return 1000
+ if(aliases.includes(q))return 950
+ if(searchHasPhrase(title,q))return title.startsWith(q+' ')?850:800
+ if(aliases.some(x=>searchHasPhrase(x,q)))return 760
+ if(words.every(w=>terms.includes(w)))return 650
+ if(words.every(w=>terms.some(t=>t===w||(w.length>=3&&t.startsWith(w)))))return 550
+ const haystack=title+' '+aliases.join(' ')+' '+body
+ if(!words.every(w=>w.length<=3?searchHasPhrase(haystack,w):haystack.includes(w)))return -1
+ if(searchHasPhrase(body,q))return 100
+ return 10+words.filter(w=>terms.includes(w)).length*5
+}
+function rankProductTopic(q,x){
+ const [,name,id]=x
+ return productSearchRank(q,norm(name),[...(productAliasIndex().get(id)||[])],q?indexedStudy(id).body:'')
+}
+function openProductTopic(id){
+ active=id;listing()
+ const heading=$('detail').querySelector('h2')
+ if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}
+ if(innerWidth<=1080)$('detail').scrollIntoView({block:'start'})
+}
+/* atlas-product-search-end */
 function listing(reset=false){
 let q=norm(query),words=q.split(' ').filter(Boolean)
 searchTools(words)
 let a=catalog.filter(([s,n,i,v,u,d])=>(!field||field===s)&&(!mode||({'Expanded chapters':!!chapters[i],'Brief reviews':!chapters[i],'Dose cards':rxFor(i).length>0,'Ward essentials':sortList.includes(i),'Saved topics':saved[-i-1]==='1','ICMR topics':i>=95&&i<500,'2026 ICMR':i>=95&&i<500&&d.includes('2026'),'NEET-PG review':i>=600||sortList.includes(i)})[mode])).map(x=>{
-let [s,n,i]=x,alias=norm(synonyms[i]||''),t=norm(n),body=indexedStudy(i).body
-return [x,!words.every(w=>body.includes(w))?-1:q?(t===q||alias.split(' ').includes(q)?100:t.startsWith(q)?70:t.includes(q)?50:words.filter(w=>t.includes(w)).length*5):0]
+return [x,rankProductTopic(q,x)]
 }).filter(x=>x[1]>=0).sort((a,b)=>b[1]-a[1]||a[0][1].localeCompare(b[0][1])).map(x=>x[0])
 if(reset||!a.some(x=>x[2]===active))active=a[0]?.[2]
 $('count').textContent=a.length+' topics'
-$('results').innerHTML=a.map(([s,n,i])=>`<button class="${active===i?'on':''}" onclick="active=${i};listing();if(innerWidth<=1080)$('detail').scrollIntoView({block:'start'})">${saved[-i-1]==='1'?'★ ':''}${esc(n)}<br><small>${esc(s)}${chapters[i]?" · Expanded":""}</small></button>`).join('')
+$('results').innerHTML=a.map(([s,n,i])=>`<button class="${active===i?'on':''}" data-topic="${i}" ${active===i?'aria-current="true"':''} onclick="openProductTopic(${i})">${saved[-i-1]==='1'?'★ ':''}${esc(n)}<br><small>${esc(s)}${chapters[i]?" · Expanded":""}</small></button>`).join('')
 if(!a.length&&$('studyTools').childElementCount){$('detail').innerHTML='<h2>Matching tools</h2><p>Choose a tool in the results list.</p>';return}
 if(!a.length){$('detail').innerHTML='<h2>No matching topic</h2><p>Try a shorter term or reset the filters.</p>';return}
 let [s,n,i,v,url,d]=by(active),b=detailsOf(i)
-let which=$('results').querySelector('.on');if(which.offsetTop-$('results').offsetTop>240)$('results').scrollTop=which.offsetTop-$('results').offsetTop-90
+let list=$('results'),which=list.querySelector('.on');if(which&&(reset||which.offsetTop<list.scrollTop||which.offsetTop+which.offsetHeight>list.scrollTop+list.clientHeight))list.scrollTop=Math.max(0,which.offsetTop-4)
 $('detail').innerHTML=`<div class=row><small>${esc(s)} · ${v}</small><button id=star>${saved[-i-1]==='1'?'★ Saved':'☆ Save'}</button></div><h2>${esc(n)}</h2><div class=actions><button onclick="document.getElementById('citations').scrollIntoView()">Sources ↓</button><button onclick="deck=pool.indexOf(${i});show(3)">Recall</button></div>
 ${panel7(i)}${chapter6(i)}${i<2?context(i):''}${[101,214,143,234,6,501,502].includes(i)?'<p><button onclick="show(1)">Explore Indian population data →</button></p>':''}
 <div class=base7><div class=mechanism><small>Pathophysiology & rationale</small><p>${esc(b[3])}</p></div>

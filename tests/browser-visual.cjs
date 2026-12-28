@@ -32,7 +32,10 @@ async function smoke(browser,url,variant,width){
    await page.keyboard.press('Escape');assert.equal(await page.locator('.productMenu[open]').count(),0)
   }
   if(width!==820)await capture(page,`${variant}-${width}-home-light`)
-  await page.locator('#find').fill('asthma');const first=page.locator('#results button').first();await first.waitFor();assert.match(await first.innerText(),/asthma/i);await first.click()
+  for(const [query,id] of [['blood pressure',101],['high potassium',1310],['low potassium',1311],['COPD',159],['CKD',115],['MI',100],['rifapentine noninferiority',6]]){await page.locator('#find').fill(query);assert.equal(await page.locator('#results button').first().getAttribute('data-topic'),String(id),query+' top result');assert.equal(await page.locator('#results button').first().getAttribute('aria-current'),'true')}
+  await page.locator('#find').fill('zzzznomatch');assert.equal(await page.locator('#results button').count(),0);assert.match(await page.locator('#detail h2').innerText(),/no matching topic/i)
+  await page.locator('#find').fill('asthma');await page.locator('#find').press('Enter');assert.match(await page.locator('#detail h2').first().innerText(),/asthma/i);
+  const first=page.locator('#results button').first();await first.waitFor();assert.match(await first.innerText(),/asthma/i);await first.click()
   await page.locator('.readerBody8 .passage8').first().waitFor();assert.match(await page.locator('#detail h2').first().innerText(),/asthma/i)
   for(const mode of ['Detailed study','Rapid revision','Clinical reference']){await page.getByRole('button',{name:mode,exact:true}).click();assert(await page.locator('.readerBody8 .passage8').count()>0);await noOverflow(page,`${variant} ${width} ${mode}`)}
   await page.getByRole('button',{name:'Detailed study',exact:true}).click();const theme=await page.locator('.reader8').getAttribute('data-theme');if(theme!=='dark')await page.getByRole('button',{name:'Dark mode',exact:true}).click();assert.equal(await page.locator('.reader8').getAttribute('data-theme'),'dark');await noOverflow(page,variant+' dark '+width)

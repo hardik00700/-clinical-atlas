@@ -2,7 +2,7 @@ name: Clinical Atlas free browser QA
 
 on:
   push:
-    branches: [main, ux-navigation-preview]
+    branches: [main, 'ux-*-preview']
     paths:
       - 'index.html'
       - 'standalone.html'
