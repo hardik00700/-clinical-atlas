@@ -3,7 +3,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const corpus=atlasAiPublicPassages(snapshot()),by=new Map(corpus.map(r=>[r.key,r]))
 assert.equal(corpus.length,by.size);assert(corpus.length>2000)
 const valid=atlasAiStudyQuery('asthma diagnostic criteria');assert(valid.ok)
-const results=atlasAiRank(corpus,valid.terms,158);assert(results.length&&results.every(x=>x.topic===158))
+const results=atlasAiRank(corpus,valid.terms,158);assert(results.length&&results.every(x=>x.topic===158));assert.equal(results[0].section,'Diagnostic criteria and investigations');assert.equal(atlasAiRank(corpus,atlasAiStudyQuery('asthma emergency management').terms,158)[0].section,'Emergency management and red flags')
 assert(atlasAiRank(corpus,valid.terms,158)[0].source,'Stored source identity required')
 assert.equal(atlasAiRank(corpus,['zzzznomatch'],158).length,0)
 for(const q of ['My patient has asthma, what should I give?','45-year-old with cough','Patient ID ABC123','A patient has cough, prescribe medication','please prescribe for me','mail example@example.test','myself with hypertension'])assert(!atlasAiStudyQuery(q).ok,q)

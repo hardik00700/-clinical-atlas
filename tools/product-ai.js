@@ -3,10 +3,11 @@
 function atlasAiNorm(s){return String(s||'').toLowerCase().replaceAll('ae','e').replaceAll('oe','e').replace(/[^a-z0-9]+/g,' ').trim()}
 function atlasAiPublicPassages(data){
  const out=[]
- const add=(topic,kind,index,label,body,source)=>{if(typeof body==='string'&&body.trim())out.push({key:topic.id+':'+kind+':'+index,topic:topic.id,name:topic.name,subject:topic.subject,kind,index,label,body,source})}
+ const add=(topic,kind,index,label,body,source,section='')=>{if(typeof body==='string'&&body.trim())out.push({key:topic.id+':'+kind+':'+index,topic:topic.id,name:topic.name,subject:topic.subject,kind,index,label,body,source,section})}
  const summaries=['Clinical presentation','Tests and diagnosis','Treatment overview','Pathophysiology']
+ const outlines=['Definition and classification','Epidemiology','Etiology and risk factors','Pathophysiology','Disease progression','Clinical features and examination findings','Diagnostic criteria and investigations','Differential diagnosis','Severity assessment and clinical scores','Management and treatment','Emergency management and red flags','Complications','Prognosis and follow-up','Prevention and screening','Clinical guidelines and references']
  for(const t of data.topics){
-  if(t.chapter?.rows?.length)t.chapter.rows.forEach(([label,body,keys],j)=>add(t,'chapter',j,label,body,keys))
+  if(t.chapter?.rows?.length)t.chapter.rows.forEach(([label,body,keys],j)=>{const m=t.chapter.sectionMeta?.[j]||{};const section=outlines[m.outline-1]||m.section||'';add(t,'chapter',j,label,body,keys,section)})
   else t.summary.slice(0,4).forEach((body,j)=>add(t,'brief',j,summaries[j],body,t.url))
   data.rx.forEach((r,j)=>{if(String(r[0]).split(' ').includes(String(t.id)))add(t,'rx',j,r[1],r.slice(2,6).join('\n'),r[6])})
   data.meds.forEach((r,j)=>{if(r[0]===t.id)add(t,'med',j,r[1],r[3],r[4]||t.url)})
@@ -27,15 +28,15 @@ function atlasAiStudyQuery(raw){
 function atlasAiWord(text,w){return (' '+text+' ').includes(' '+w+' ')}
 function atlasAiRank(records,terms,scope=-1,aliases={}){
  return records.filter(r=>scope===-1||r.topic===scope).map(r=>{
-  const title=atlasAiNorm(r.name+' '+(aliases[r.topic]||'')),heading=atlasAiNorm(r.label),body=atlasAiNorm(r.body)
+  const title=atlasAiNorm(r.name+' '+(aliases[r.topic]||'')),heading=atlasAiNorm(r.label),section=atlasAiNorm(r.section),body=atlasAiNorm(r.body)
   const match=(s,w)=>w.length<=3?atlasAiWord(s,w):s.includes(w)
   let score=0,hit=0
-  for(const w of terms){const a=match(title,w),b=match(heading,w),c=match(body,w);if(a||b||c)hit++;score+=(a?5:0)+(b?7:0)+(c?2:0)}
+  for(const w of terms){const a=match(title,w),b=match(heading,w),c=match(body,w),d=match(section,w);if(a||b||c||d)hit++;score+=(a?3:0)+(b?7:0)+(c?2:0)+(d?9:0)}
   return {r,score:hit?score+3*hit:-1}
  }).filter(x=>x.score>=0).sort((a,b)=>b.score-a.score||a.r.topic-b.r.topic||a.r.key.localeCompare(b.r.key)).slice(0,8).map(x=>x.r)
 }
 function atlasAiPublicTerms(records,terms){
- const words=new Set(records.flatMap(r=>atlasAiNorm([r.name,r.subject,r.label,r.body].join(' ')).split(' ')))
+ const words=new Set(records.flatMap(r=>atlasAiNorm([r.name,r.subject,r.label,r.section,r.body].join(' ')).split(' ')))
  return [...new Set(terms)].filter(w=>/^[a-z]{2,30}$/.test(w)&&words.has(w)).slice(0,8)
 }
 function atlasAiModelRequest(input,corpus){
@@ -44,7 +45,7 @@ function atlasAiModelRequest(input,corpus){
  const selected=input.ids.map(id=>{if(typeof id!=='string'||!map.has(id))throw Error('Unknown public passage');return map.get(id)})
  const safe=atlasAiPublicTerms(selected,input.terms)
  if(safe.length!==input.terms.length||safe.some((x,i)=>x!==input.terms[i]))throw Error('Only matched public study terms are allowed')
- const prompt='Select the single stored educational passage most relevant to the public study terms. Return JSON integer id only; use 0 if none answers. Do not generate treatment or other text.\nStudy terms: '+safe.join(', ')+'\n'+selected.map((r,i)=>(i+1)+'. '+(r.name+' / '+r.label+' / '+r.body).slice(0,750)).join('\n')
+ const prompt='Select the single stored educational passage most relevant to the public study terms. Return JSON integer id only; use 0 if none answers. Do not generate treatment or other text.\nStudy terms: '+safe.join(', ')+'\n'+selected.map((r,i)=>(i+1)+'. '+(r.name+' / '+r.section+' / '+r.label+' / '+r.body).slice(0,750)).join('\n')
  return {prompt,count:selected.length}
 }
 if(typeof module==='object'&&module.exports)module.exports={atlasAiNorm,atlasAiPublicPassages,atlasAiStudyQuery,atlasAiRank,atlasAiPublicTerms,atlasAiModelRequest}

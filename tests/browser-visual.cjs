@@ -75,7 +75,7 @@ async function smoke(browser,url,variant,width){
     return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({id:reply})})
    })
    await page.locator('#scope').selectOption('158');await page.locator('#question').fill('asthma diagnostic criteria');await page.locator('#ask').click()
-   assert(await page.locator('#answers .atlasAiPassage').count()>0);assert(await page.locator('#answers a[href^=https]').count()>0);assert.equal(calls,0)
+   assert(await page.locator('#answers .atlasAiPassage').count()>0);assert(await page.locator('#answers a[href^=https]').count()>0);assert.equal(calls,0);if(width===390){const box=await page.locator('#answers').boundingBox();assert(box&&box.y>=0&&box.y<850,'Mobile results enter viewport')}
    await noOverflow(page,variant+' offline AI '+width)
    if(width===390||width===1366)await capture(page,variant+'-'+width+'-offline-ai')
    await page.locator('#askLocal').click();await page.waitForFunction(()=>document.querySelector('#answers')?.textContent.includes('Ollama selected a stored passage'));assert.equal(calls,1);assert(await page.locator('#answers a[href^=https]').count()>0)

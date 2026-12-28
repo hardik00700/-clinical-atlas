@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "checkpoint": "e40b8a0ea03dcb93cccb71282150ce61a7da1304",
+  "scope": "Canonical catalog, chapters, medicines, labs, emergency, quiz, aliases, and reference metadata during usability hold",
+  "hashes": {
+    "index.html": "f1e7e4d122b1983f6d9a0a028b75f75444109ae62ec431be98f7f219d72b3e6a",
+    "standalone.html": "f1e7e4d122b1983f6d9a0a028b75f75444109ae62ec431be98f7f219d72b3e6a"
+  },
+  "topics": 565
+}
