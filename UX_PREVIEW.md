@@ -1,0 +1,13 @@
+# Navigation preview — not a released interface
+
+Base: main `8a50662745841c1a2bf5cd094c0d4d7a9215a159`. UX-01 remains in progress until browser baseline/viewport testing. This is a reversible UX-02 candidate, not a completed milestone or clinical release. No medical content was edited; the canonical snapshots of both HTML builds matched the base data exactly.
+
+## Change
+The original 11 desktop and 10 standalone destinations keep their indices and functions. The primary navigation is Library, Emergency, Learning, Ask AI (desktop only), and More; More contains every original secondary module, including MCQs in standalone, medicines, India data, calculators, labs, heart lab, records (desktop), and About. The active destination is marked with `aria-current`, the group and current menu target are highlighted, keyboard Escape closes the menu, and the existing Records lock remains. Region selection is retained in Library and India data; the redundant edition strip is removed. The layout introduces an original calmer responsive header, not a proprietary UI reproduction.
+
+`tools/product-nav.js` is the presentation source; `node tools/apply-product-nav.cjs` regenerates the scoped HTML changes for both variants, idempotently. `node tests/product-nav.cjs` validates all destination IDs, variant-specific features, active and keyboard states, and preservation of the Records lock. `node tools/workflow.cjs verify` runs the full non-browser regression suite. Existing browser UI tests have been adjusted for More; they still require Playwright or an authorized usable browser environment. The separate local Ollama Qwen 2.5 Coder 3B review was used solely to flag nonclinical logic issues; its empty-array concern was checked directly by a deterministic test.
+
+## Verification boundary
+Technical tests: source generation, code parse, plan/destination behavior, canonical dataset parity, idempotence, existing structural/evidence regression. Browser limitations: Playwright unavailable; the supported browser rejected local file URLs. No visual test or viewport pass is claimed. Main must not be updated with this preview until full applicable reader/UI browser checks and visual inspection have been performed. Keep bulk expansion paused.
+
+Manual preview: open the standalone HTML from the isolated local preview folder or an authorized checked-out draft branch. Inspect 390, 820 and 1366 px widths. Check all primary/More destinations, especially mobile wrapping, menu focus, Library/India surveillance selection, Recall/MCQs, and the desktop-only AI/Records routes. Compare data and reader behavior with main. Record screenshots/observations in USABILITY_AUDIT.md before merging.

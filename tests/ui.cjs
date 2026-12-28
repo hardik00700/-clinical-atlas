@@ -102,9 +102,9 @@ async function test(browser,url,isDesktop){
  await p.evaluate(()=>go(0))
  assert(await p.evaluate(()=>out6[0].includes(2)))
  for(let j of [1,2,0])await p.locator('.switch8 button').nth(j).click()
- await p.locator('nav button').filter({hasText:'Calculators'}).click();assert(await p.locator('h1').count())
- await p.locator('nav button').filter({hasText:'Heart lab'}).click();assert(await p.locator('h1').count())
- if(isDesktop){await p.locator('nav button').filter({hasText:'Records'}).click();assert(await p.locator('h1').count())}
+ await p.locator('nav .productMenu > summary').click();await p.locator('nav button').filter({hasText:'Calculators'}).click();assert(await p.locator('h1').count())
+ await p.locator('nav .productMenu > summary').click();await p.locator('nav button').filter({hasText:'Heart lab'}).click();assert(await p.locator('h1').count())
+ if(isDesktop){await p.locator('nav .productMenu > summary').click();await p.locator('nav button').filter({hasText:'Records'}).click();assert(await p.locator('h1').count())}
  assert.deepEqual(errors,[])
  console.log('PASS: '+(isDesktop?'desktop':'standalone')+' modes, entity navigation and back, dengue, calculators, heart lab'+(isDesktop?', register':''))
  }finally{await p.close()}
