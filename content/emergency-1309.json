@@ -47,6 +47,14 @@
     "ssMSD": [
       "MSD Professional sepsis and septic shock, Nov 2026",
       "https://www.msdmanuals.com/professional/critical-care-medicine/sepsis-and-septic-shock/sepsis-and-septic-shock"
+    ],
+    "ssWHO": [
+      "WHO sepsis fact sheet (3 May 2024; 2017 global estimates)",
+      "https://www.who.int/news-room/fact-sheets/detail/sepsis/"
+    ],
+    "ssRegistry": [
+      "SEPSIS INDIA prospective ICU registry, Critical Care 2024; DOI 10.1186/s13054-024-05176-8",
+      "https://link.springer.com/article/10.1186/s13054-024-05176-8"
     ]
   },
   "rows": [
@@ -65,6 +73,42 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 1
+    },
+    {
+      "group": 1,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Global burden and limits of case estimates",
+      "text": "WHO cites estimates for 2017 of 48.9 million sepsis episodes and 11 million associated deaths worldwide. These estimates concern sepsis at all ages, not exclusively septic shock, and are not current annual counts or India-specific rates. Burden is disproportionate in lower-resource settings; population-level ascertainment is difficult because definitions, access to care, case coding and death attribution differ.",
+      "sources": [
+        "ssWHO"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Demographics"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Indian ICU evidence and local resistance",
+      "text": "The SEPSIS INDIA prospective registry (19 ICUs, August 2022–July 2023, adults, excluding COVID-19) analysed 1,172 sepsis admissions: 500 with shock and 672 without. In-hospital mortality was 36.3% overall, 50.8% with shock and 25.6% without shock. Pulmonary infection was the leading source. Half of Gram-negative blood culture isolates were carbapenem-resistant in this cohort; this supports obtaining cultures and using the local ICU antibiogram, not automatic carbapenem or combination prescribing for every patient. ICU-selected data are not community incidence, national prevalence or an individual prognosis.",
+      "sources": [
+        "ssRegistry",
+        "ssIndia"
+      ],
+      "fields": [
+        "1.Indian epidemiology",
+        "1.Epidemiology",
+        "14.Mortality",
+        "2.Microbiology"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
@@ -83,7 +127,8 @@
         "1.Indian epidemiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
       "group": 2,
@@ -101,7 +146,8 @@
         "2.Mechanism of complications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 2,
@@ -119,6 +165,27 @@
         "2.Biochemistry"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 4
+    },
+    {
+      "group": 2,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Disease progression and reassessment",
+      "text": "Infection may remain localized or progress to acute organ dysfunction; circulatory, respiratory, renal, neurological and coagulation abnormalities can evolve together. Vasodilation, leaky microvasculature and myocardial dysfunction may combine to impair perfusion; a temporarily acceptable blood pressure does not exclude organ injury. Persistent pressor dependence with hyperlactataemia after volume resuscitation identifies a particularly high-risk subset, but these criteria are not prerequisites to begin treatment. Trajectories vary: effective antimicrobials, drainage when indicated and organ support can reverse shock, whereas uncontrolled infection or treatment-associated injury can lead to multiorgan dysfunction. Reassess mental state, urine output, perfusion, oxygenation and laboratory trends; investigate deterioration rather than simply increasing fluids. Survivors can have persistent physical or cognitive limitations.",
+      "sources": [
+        "ssDef",
+        "ssWHO",
+        "ss2026"
+      ],
+      "fields": [
+        "1.Natural history",
+        "1.Disease staging",
+        "2.Mechanism of complications",
+        "14.Morbidity"
+      ],
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
@@ -138,7 +205,8 @@
         "3.Atypical presentation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -156,7 +224,8 @@
         "4.Clinical assessment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 5,
@@ -173,7 +242,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 5,
@@ -191,7 +261,8 @@
         "5.Laboratory interpretation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 6,
@@ -209,7 +280,8 @@
         "6.Clinical differentiation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 7,
@@ -227,7 +299,8 @@
         "7.Limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 8,
@@ -245,7 +318,8 @@
         "8.First-line treatment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 8,
@@ -262,7 +336,8 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -279,7 +354,8 @@
         "11.Monitoring frequency"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -296,7 +372,8 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -316,7 +393,8 @@
         "9.IV preparation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -335,7 +413,8 @@
         "8.Refractory disease"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -355,7 +434,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -374,7 +454,8 @@
         "9.Alternative drugs"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 10,
@@ -394,7 +475,8 @@
         "10.Critically ill patients"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 11,
@@ -412,7 +494,8 @@
         "11.Ward management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 11,
@@ -429,7 +512,8 @@
         "11.Deterioration criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 12,
@@ -447,7 +531,8 @@
         "12.Management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 13,
@@ -465,7 +550,8 @@
         "14.Rehabilitation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 13,
@@ -483,7 +569,8 @@
         "14.Return precautions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
       "group": 14,
@@ -520,6 +607,105 @@
       "reviewStatus": "source-reviewed"
     },
     {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: classification versus treatment",
+      "text": "An adult with pneumonia develops acute kidney injury and altered mentation. After adequate resuscitation, a pressor maintains MAP 67 mm Hg but lactate is 1.6 mmol/L. Which statement is best? A. Meets both formal shock criteria; B. No sepsis because lactate is normal; C. Does not meet both Sepsis-3 shock criteria, yet ongoing circulatory failure needs urgent management; D. Stop the pressor immediately. Answer C. The definition is a prognostic classification, not a threshold for withholding care. Lactate alone neither establishes nor excludes infection-associated organ dysfunction.",
+      "sources": [
+        "ssDef",
+        "ss2026"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: infected obstructed system",
+      "text": "A patient in shock with fever has unilateral hydronephrosis and an obstructed infected collecting system. What is the next parallel priority after starting resuscitation and antibiotics? A. Await final susceptibility report; B. Urgently involve urology for source control; C. Stop fluids regardless of perfusion; D. Discharge once fever falls. Answer B. Antibiotics cannot reliably resolve an undrained focus; seek an appropriate intervention promptly rather than waiting for full haemodynamic recovery.",
+      "sources": [
+        "ss2026"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: persistent lactate",
+      "text": "An adequately resuscitated patient has improving blood pressure and capillary refill but lactate remains elevated; new bilateral pulmonary crackles are present. Best next principle? A. Repeat large boluses until lactate normal; B. Assess alternative causes, perfusion and fluid responsiveness before further fluid; C. Ignore serial lactate; D. Stop all infection therapy. Answer B. Residual lactate is not an automatic indication for more volume. Re-evaluate organ support, sources and response; avoid fluid overload.",
+      "sources": [
+        "ss2026"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: escalating norepinephrine",
+      "text": "Shock persists on increasing norepinephrine in monitored critical care despite reassessment. Which adjunct does the SSC conditionally support? A. Vasopressin; B. Routine replacement with dopamine; C. Oral antihypertensive; D. Terlipressin as routine first-line. Answer A. Additional agents are not substitutes for seeking ongoing infection, hypovolaemia, mixed shock and complications.",
+      "sources": [
+        "ss2026"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "management",
+      "heading": "Original MCQ: antibiotic timing without shock",
+      "text": "A stable adult has possible sepsis without shock and an uncertain infectious diagnosis. What is appropriate? A. Mandatory wait for all cultures; B. Rapid, time-limited investigation, with antimicrobial therapy within three hours if concern persists; C. Automatically use this pathway for severe hypotensive shock; D. Treat all noninfectious causes with antibiotics. Answer B. Probable or definite sepsis and suspected shock require more immediate therapy; reassess promptly if the patient deteriorates.",
+      "sources": [
+        "ss2026",
+        "ssTime"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "section": "references",
+      "heading": "Rapid revision: five decisions",
+      "text": "Recognize organ dysfunction early rather than waiting for the formal shock definition. Obtain cultures quickly without delaying urgent antibiotics. Use tailored crystalloid and repeat perfusion assessment; norepinephrine is the preferred initial pressor. Search actively for a drainable or removable focus and organize early source control. Follow organ function and perfusion trends, not one laboratory value in isolation. Distinguish case definitions, conditional recommendations and local antibiotic selection.",
+      "sources": [
+        "ssDef",
+        "ss2026",
+        "ssIndia"
+      ],
+      "fields": [
+        "15.Rapid revision notes",
+        "15.High-yield facts"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
       "group": 15,
       "section": "references",
       "heading": "Guideline reconciliation and audit limits",
@@ -537,7 +723,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -556,7 +743,8 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     }
   ]
 }

@@ -1536,6 +1536,74 @@
       "reviewStatus": "limited source check",
       "independentClinicianReview": false,
       "rowDigest": "e29ba8ec074c2704cfa05d261c2816eebd2e4f2d9fd6ae35bc95867298ef2b21"
+    },
+    {
+      "topic": 1309,
+      "heading": "Global burden and limits of case estimates",
+      "scope": "WHO global burden estimate and year",
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis/",
+          "locator": "Key facts; 2017 estimates published in 2020",
+          "access": "Published source excerpt checked"
+        }
+      ],
+      "finding": "Verified global all-age sepsis burden estimates; not a septic-shock estimate or current Indian incidence.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "92b2f055c31cba20686024a35b43b154d6f4c5782501c698db5fa4c24a702248"
+    },
+    {
+      "topic": 1309,
+      "heading": "Indian ICU evidence and local resistance",
+      "scope": "2024 SEPSIS INDIA cohort design, denominators, mortality and resistance",
+      "sources": [
+        {
+          "url": "https://link.springer.com/article/10.1186/s13054-024-05176-8",
+          "locator": "Abstract, Method and Results; DOI 10.1186/s13054-024-05176-8",
+          "access": "Published source excerpt checked"
+        }
+      ],
+      "finding": "Checked enrolment period, 19 ICUs, 1172 total, 500 shock, 672 without shock, case mortality and Gram-negative blood isolate resistance. This is a selected cohort.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "0f9fde22489de3ae2c32d75f06ea02b1e6a782a0b7e7fb3c125042b891f58b00"
+    },
+    {
+      "topic": 1309,
+      "heading": "Sepsis versus septic shock",
+      "scope": "Sepsis-3 diagnostic definition",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26903338/?channel=MSN",
+          "locator": "Abstract, Recommendations",
+          "access": "Published source excerpt checked"
+        }
+      ],
+      "finding": "Checked acute SOFA rise and both criteria for shock in absence of hypovolaemia.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "da0bb35b57e2d2819b81e7c9e9f5b404feb16a716c9f2e2210856d1177b6e13b"
+    },
+    {
+      "topic": 1309,
+      "heading": "Original MCQ: persistent lactate",
+      "scope": "Serial lactate and individualized further resuscitation",
+      "sources": [
+        {
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "locator": "Serial lactate, Capillary refill, Resuscitation recommendations",
+          "access": "Published source excerpt checked"
+        }
+      ],
+      "finding": "Checked conditional recommendation for serial lactate and explicit caution against fluids until lactate normalization.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "ae66b2e634895a4602a0d0fea0b6a47795caaedf63c45cf36ed8dab0635f25d8"
     }
   ]
 }
