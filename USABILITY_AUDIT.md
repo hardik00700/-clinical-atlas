@@ -28,3 +28,11 @@ Audit started on 28 December 2026 against GitHub main `14bb9c47b51224d42f6940dba
 ## Next action: UX-03 search
 
 The exact tested preview navigation is now adopted on main; the earlier manual-testing request is superseded. UX-03 is in progress. Audit and improve deterministic title/alias/phrase ranking and keyboard discoverability. Retain medicine, test, passage, tool and specialty search. Address mobile list prominence and awkward long-name wrapping without changing clinical content. Keep dark-theme expansion as a separate reader/presentation improvement; preserve source warnings, emergency links, all existing modules and offline behavior. Add representative query regressions (asthma, COPD, CKD, MI/STEMI, medicine/test/tool, no-result) and use the automated browser workflow for subsequent verified checkpoints. Do not resume bulk clinical expansion.
+
+### Search baseline probe (both builds)
+A deterministic VM probe of the existing listing rank using its actual catalog and indexedStudy body (without invoking the DOM) confirmed identical results in both builds:
+- Exact asthma, COPD, CKD, MI and STEMI return the expected indexed topic first; chronic kidney disease returns topic 115 first.
+- The query "blood pressure" returns encephalitis, AKI and acute paralysis ahead of hypertension (all tied at score 0). "high potassium" returns asthma, bradyarrhythmias and CKD before hyperkalaemia (all score 0). This is an alias-ranking problem, not evidence that those results are diagnoses.
+- MI ranks STEMI first but also scores unrelated titles beginning with "mi" at 70; STEMI matches the substring mi in other names. Treat short aliases as whole terms where feasible, while preserving discovery of non-title terms; check regression impact instead of assuming all abbreviations are unambiguous.
+- Existing salbutamol and creatinine searches yield results, and a deliberately unmatched query returns none. Retain this behavior; validate tool/passage navigation separately in Chromium.
+Next code checkpoint should add small deterministic title and phrase-alias scores with tests using these examples, preserve full text/body fallback and medical catalog hashes, then verify both browser variants automatically. No AI model calls needed for search ranking.
