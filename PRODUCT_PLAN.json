@@ -41,14 +41,16 @@
     {
       "id": "UX-06",
       "name": "Refine local AI retrieval and offline fallback",
-      "status": "in_progress",
-      "deliverable": "Passage citations, no patient data or unsupported treatment output, offline and connected tests"
+      "status": "done",
+      "deliverable": "Passage citations, no patient data or unsupported treatment output, offline and connected tests",
+      "evidence": "Final preview 443cac9ff31c6c953c4a6d161a941fd46a4402f4, Actions 52334017132 succeeded: both builds at 390/820/1366px, offline exact-source retrieval, optional numeric local ranking, simulated fallback/refusal, actual mobile first-passage visibility, full reader and regression checks; real qwen2.5-coder:3b selected 1 of 5 via loopback HTTP 200 and old raw-text payload rejected. Canonical content preserved."
     },
     {
       "id": "UX-07",
       "name": "Validate usability milestone and release gate",
-      "status": "pending",
-      "deliverable": "Full regression and representative user journeys; user feedback, remaining limitations, checked checkpoint"
+      "status": "done",
+      "deliverable": "Full regression and representative user journeys; user feedback, remaining limitations, checked checkpoint",
+      "evidence": "Technical acceptance in USABILITY_RELEASE.md; final preview Actions 52334017132 passed full structural, evidence, immutable baseline, responsive and reader QA, with representative real screenshots inspected. Both catalog snapshots identical to original, 83 existing protected files unchanged. Owner priorities and prior feedback incorporated; no manual post-change trial or independent clinical approval claimed. Explicit user release approval remains required before enabling clinical queue."
     }
   ]
 }

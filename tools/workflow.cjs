@@ -36,11 +36,11 @@ function runTool(file,args=[]){
  const r=cp.spawnSync(process.execPath,[path.join(root,file),...args],{cwd:root,stdio:'inherit',env:localEnv(process.env)})
  if(r.error||r.status!==0)throw Error(file+' failed; stop before checkpoint')
 }
-const checks=['tests/validation.cjs','tests/outline.cjs','tests/audit-queue.cjs','tests/research-import.cjs','tests/local-pipeline.cjs','tests/screen.cjs','tests/review-packets.cjs','tests/check-evidence.cjs','tests/workflow.cjs','tests/product-nav.cjs','tests/product-search.cjs','tests/reader-evidence.cjs','tests/product-journeys.cjs']
+const checks=['tests/validation.cjs','tests/outline.cjs','tests/audit-queue.cjs','tests/research-import.cjs','tests/local-pipeline.cjs','tests/screen.cjs','tests/review-packets.cjs','tests/check-evidence.cjs','tests/workflow.cjs','tests/product-nav.cjs','tests/product-search.cjs','tests/reader-evidence.cjs','tests/product-journeys.cjs','tests/product-ai.cjs','tests/usability-preservation.cjs']
 function verify(){for(const f of checks)runTool(f);runTool('tools/check-evidence.cjs',['--strict'])}
 function stateText(c){
  const next=c.next?c.next.id+' - '+c.next.name:c.product.paused?'Usability milestones recorded; await user release approval.':'No outline migrations remain; continue evidence and curriculum review.'
- const instruction=c.product.paused?'Bulk clinical expansion is paused. Read PRODUCT_ROADMAP.md and PRODUCT_PLAN.json; run `node tools/workflow.cjs next` and execute the next product task. Do not run disease packet or local screening commands until the usability release gate is approved. Preserve existing chapters and the clinical backlog.':'Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs prepare` for a single-topic review packet. Independently verify primary sources before integration.'
+ const instruction=c.product.paused?(c.next?'Bulk clinical expansion is paused. Read PRODUCT_ROADMAP.md and PRODUCT_PLAN.json; run `node tools/workflow.cjs next` and execute the next product task. Do not run disease packet or local screening commands until the usability release gate is approved. Preserve existing chapters and the clinical backlog.':'Bulk clinical expansion is paused. Review USABILITY_RELEASE.md and the latest GitHub Actions run. All technical usability milestones are recorded; only explicit user release approval can enable the clinical queue. No manual QA or bulk generation is required. Preserve existing content.'):'Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs prepare` for a single-topic review packet. Independently verify primary sources before integration.'
  return '# Clinical Atlas - current state\n\n'+
  'Generated from canonical app data using `node tools/workflow.cjs refresh-state`. Git history is the checkpoint authority; use `git log -1 --oneline` and `git status --short`.\n\n'+
  '## Current counts (structure only)\n\n'+Object.entries(c.counts).map(([k,v])=>'- '+k+': '+v).join('\n')+
@@ -61,7 +61,7 @@ function checkpoint(message,files){
  if(git(['diff','--cached','--name-only']))throw Error('Existing staged changes: reconcile manually')
  // Explicitly exclude private paths, raw research, and model output. Git ignore checks also apply.
  for(const f of files){
-  if(!/^(?:[A-Z_]+\.(?:md|json)|(?:index|standalone)\.html|(?:tools|tests|content|quality)\/[\w.-]+\.(?:cjs|js|json|py)|\.github\/workflows\/browser-qa\.yml|\.gitignore)$/.test(f)||f.includes('local-worker-')||f.includes('..'))throw Error('Not an allowed checkpoint path: '+f)
+  if(!/^(?:[A-Z_]+\.(?:md|json)|(?:index|standalone)\.html|desktop\.cjs|(?:tools|tests|content|quality)\/[\w.-]+\.(?:cjs|js|json|py)|\.github\/workflows\/browser-qa\.yml|\.gitignore)$/.test(f)||f.includes('local-worker-')||f.includes('..'))throw Error('Not an allowed checkpoint path: '+f)
  }
  verify()
  if(files.some(f=>/^(?:index\.html|standalone\.html|content\/|tools\/(?:reader|outline|navigation|apply))/.test(f))){runTool('tests/reader-preview.cjs');runTool('tests/ui.cjs')}

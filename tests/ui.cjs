@@ -116,6 +116,7 @@ async function test(browser,url,isDesktop){
  server=spawn(process.execPath,[path.join(root,'desktop.cjs'),'--test'],{cwd:root,stdio:['ignore','pipe','inherit']})
  const url=await Promise.race([new Promise((res,rej)=>{server.stdout.once('data',d=>res(String(d).trim()));server.once('error',rej)}),new Promise((_,rej)=>setTimeout(()=>rej(Error('Server timeout')),10000).unref())])
  assert.equal((await fetch(new URL(url).origin+'/read')).status,403)
+ const base=new URL(url);assert.equal((await fetch(base.origin+'/ask',{method:'POST',headers:{'content-type':'application/json','origin':base.origin,'x-atlas':base.pathname.slice(1)},body:JSON.stringify({q:'synthetic raw question',choices:['arbitrary data']})})).status,400)
  assert.equal(await (await fetch(url)).text(),fs.readFileSync(path.join(root,'index.html'),'utf8'))
  await test(b,url,true)
  }finally{if(server)server.kill();if(b)await b.close()}

@@ -66,6 +66,24 @@ async function smoke(browser,url,variant,width){
   await navButton(page,improved?'Emergency':'ER');assert.match(await page.locator('h1').first().innerText(),/emergency/i);await noOverflow(page,variant+' emergency '+width)
   await navButton(page,improved?'Learning':'Recall');assert(await page.locator('h1').count()>0);await noOverflow(page,variant+' learning '+width)
   await navButton(page,'Calculators');assert.match(await page.locator('h1').first().innerText(),/calculator/i)
+  if(variant==='desktop'){
+   await navButton(page,'Ask AI')
+   let calls=0,reply=1
+   await page.route('**/ask',async route=>{
+    calls++;const body=route.request().postDataJSON();assert.deepEqual(Object.keys(body).sort(),['ids','terms']);assert(body.ids.every(v=>/^\d+:(chapter|brief|rx|med|lab|emergency):\d+$/.test(v)));assert(body.terms.every(v=>/^[a-z]{2,30}$/.test(v)))
+    if(reply<0)return route.fulfill({status:503,contentType:'application/json',body:'{}'})
+    return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({id:reply})})
+   })
+   await page.locator('#scope').selectOption('158');await page.locator('#question').fill('asthma diagnostic criteria');await page.locator('#ask').click()
+   assert(await page.locator('#answers .atlasAiPassage').count()>0);assert(await page.locator('#answers a[href^=https]').count()>0);assert.equal(calls,0);if(width===390){await page.waitForFunction(()=>{const r=document.querySelector('#answers .atlasAiPassage')?.getBoundingClientRect();return r&&r.top>=-1&&r.top<innerHeight-60&&r.bottom>0},null,{timeout:4000})}
+   await noOverflow(page,variant+' offline AI '+width)
+   if(width===390||width===1366)await capture(page,variant+'-'+width+'-offline-ai')
+   await page.locator('#askLocal').click();await page.waitForFunction(()=>document.querySelector('#answers')?.textContent.includes('Ollama selected a stored passage'));assert.equal(calls,1);assert(await page.locator('#answers a[href^=https]').count()>0)
+   reply=-1;await page.locator('#askLocal').click();await page.waitForFunction(()=>document.querySelector('#answers')?.textContent.includes('offline keyword matches only'));assert.equal(calls,2);assert(await page.locator('#answers .atlasAiPassage').count()>0)
+   reply=0;await page.locator('#askLocal').click();await page.waitForFunction(()=>document.querySelector('#answers')?.textContent.includes('No supported passage selected'));assert.equal(calls,3)
+   await page.locator('#question').fill('my patient has symptoms, prescribe for me');await page.locator('#askLocal').click();assert.match(await page.locator('#answers').innerText(),/cannot assess an individual or prescribe/);assert.equal(calls,3)
+   await page.locator('#question').fill('zzzznomatch');await page.locator('#ask').click();assert.match(await page.locator('#answers').innerText(),/No matching stored passage/);assert.equal(calls,3)
+  }
   await navButton(page,'Library');await page.locator('#find').waitFor();assert.deepEqual(errors,[],variant+' JavaScript errors')
   console.log(`PASS ${variant} ${width}px: home, menu, search, reader modes, light/dark, emergency, learning and tools`)
  }finally{await page.close()}

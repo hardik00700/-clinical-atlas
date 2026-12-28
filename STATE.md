@@ -22,9 +22,9 @@ Topic 631; 2026-12-28; selected claims only, not clinician approval.
 
 ## Next action
 
-UX-06 - Refine local AI retrieval and offline fallback
+Usability milestones recorded; await user release approval.
 
-Bulk clinical expansion is paused. Read PRODUCT_ROADMAP.md and PRODUCT_PLAN.json; run `node tools/workflow.cjs next` and execute the next product task. Do not run disease packet or local screening commands until the usability release gate is approved. Preserve existing chapters and the clinical backlog. No parallel chats/subagents, no paid APIs.
+Bulk clinical expansion is paused. Review USABILITY_RELEASE.md and the latest GitHub Actions run. All technical usability milestones are recorded; only explicit user release approval can enable the clinical queue. No manual QA or bulk generation is required. Preserve existing content. No parallel chats/subagents, no paid APIs.
 
 ## Blockers and limits
 
