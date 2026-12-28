@@ -20,13 +20,14 @@
     {
       "id": "UX-03",
       "name": "Improve medical search and navigation",
-      "status": "in_progress",
-      "deliverable": "Deterministic representative query and navigation regression checks"
+      "status": "done",
+      "deliverable": "Deterministic representative query and navigation regression checks",
+      "evidence": "Search preview fd3d66244c5abec45226a530cfe8001b8c9f0388, Actions run 52286292686: both builds 390/820/1366px, 14 representative lexical and passage queries, whole short-token controls, no-match/empty results, keyboard Enter, selected topic visibility, full regression and six screenshots inspected. Both canonical medical snapshots unchanged; Qwen local nonclinical review and deterministic tests."
     },
     {
       "id": "UX-04",
       "name": "Polish disease reader using existing content",
-      "status": "pending",
+      "status": "in_progress",
       "deliverable": "Pilot existing explicit outlines and brief entries; evidence/completion labels and 15-section parity"
     },
     {
