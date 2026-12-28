@@ -22,6 +22,7 @@ figure{margin:18px 0;padding:18px;background:#f4f8fa;border-radius:12px}figcapti
 /* atlas-product-style-end */</style>
 <style id="productSearchStyle">#results button{overflow-wrap:anywhere}#results button[aria-current=true]{font-weight:700}#results button:focus-visible,#find:focus-visible{outline:2px solid #167d74;outline-offset:-2px}#studyTools button{overflow-wrap:anywhere}#detail h2:focus-visible{outline:2px solid #167d74;outline-offset:3px}@media(max-width:1080px){.library:has(.reader8)>aside #results{max-height:118px}.library>aside #results{max-height:118px}.library>aside #results button{padding:9px 10px;min-height:40px}}</style>
 <style id="productReaderPolishStyle">.reader8 .readerEvidence8{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;margin:9px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}.reader8 .readerSourceJump8{font-size:13px;padding:6px 10px;color:var(--accent);min-height:34px;white-space:normal}.reader8 .readerClaimStatus8{color:var(--muted)}.reader8 .find8::placeholder{color:var(--muted);opacity:1}.reader8 button:focus-visible,.reader8 summary:focus-visible,.reader8 .find8:focus-visible,.reader8 h3:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.reader8 .readMark8{min-height:32px}@media(max-width:540px){.reader8 .readerSourceJump8{font-size:12px;min-height:36px}.reader8 .readerEvidence8{font-size:12px}.reader8 .readerTop8 h2{overflow-wrap:anywhere}.reader8 .readMark8{min-height:40px}}</style>
+<style id="productJourneyStyle">.reader8 .readerJourneys8{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px clamp(16px,3vw,38px);border-bottom:1px solid var(--line)}.reader8 .readerJourneys8 button{font-size:13px;padding:7px 10px;min-height:34px;color:var(--accent)}.reader8 .readerJourneyGap8{font-size:12px;color:var(--muted)}.reader8 .readerEmergency8{border-color:var(--warn);color:var(--warn)!important}.productJourneyBack{position:sticky;top:8px;z-index:30;margin-bottom:12px;min-height:36px;max-width:100%;white-space:normal;overflow-wrap:anywhere}.productJourneyBack+#ecase,#ecase{scroll-margin-top:64px}.reader8 .readerJourneys8 button:focus-visible,.productJourneyBack:focus-visible{outline:2px solid #167d74;outline-offset:3px}@media(max-width:540px){.reader8 .readerJourneys8{padding:9px 14px;gap:6px}.reader8 .readerJourneys8 button{min-height:40px;font-size:12px}}</style>
 <header class="productHeader"><div class="productHeaderInner"><div class="productBrand"><strong>Clinical Atlas</strong><small>India</small></div><nav id="nav" aria-label="Main navigation"></nav></div></header>
 <main><div class="row" id="atlasContext"><label>Surveillance region &nbsp;<select id=region></select></label></div><div id=root></div><footer>Teaching prototype · Educational prototype · fictional records only · Unreviewed study notes · Regional snapshot through 2025 · 18 Dec 2026</footer></main>
 <script>
@@ -198,7 +199,7 @@ const erCases=[
 [1305,'Snakebite in India','Document time and progression. A normal initial examination does not exclude later envenoming.','Keep still, remove constricting jewellery, immobilise the limb and transport promptly. Do not cut, suck or apply tight tourniquets.','Urgent airway, breathing and haemostasis assessment. Look for ptosis, progressive swelling and bleeding.','Use current local antivenom indications with monitored reaction preparedness. Continue serial assessments.','erRef1305']
 ]
 function emergency(){root.innerHTML=`<h1>Emergency room</h1><p>Adult teaching sequences · Use the institution’s current full protocol and activate emergency help for actual cases.</p><article><small>Primary survey</small><div class=flow>${['Airway','Breathing','Circulation','Disability','Exposure'].map(x=>'<b>'+x+'</b>').join(' → ')}</div>Address immediate threats as encountered. Repeat assessment after intervention. ${rl('er')}</article><div class="grid library"><aside class=list id=emenu></aside><article id=ecase></article></div>`;em(0)}
-function em(k){$('emenu').innerHTML=erCases.map((x,j)=>`<button class="${j===k?'on':''}" onclick="em(${j})">${x[1]}</button>`).join('');let [i,n,a,b,c,d,r]=erCases[k];$('ecase').innerHTML=`<small>Teaching pathway · ${k+1} / ${erCases.length}</small><h2>${n}</h2>`+[a,b,c,d].map((s,j)=>`<div class=soft><b>${['Recognise','Immediate priorities','Decision','Reassess & escalate'][j]}</b><br>${s}</div>`).join('')+rl(r)+refsFor(i)+goto(i)+rxFor(i).map(prescription).join('')}
+function em(k){$('emenu').innerHTML=erCases.map((x,j)=>`<button class="${j===k?'on':''}" onclick="em(${j})">${x[1]}</button>`).join('');let [i,n,a,b,c,d,r]=erCases[k];$('ecase').innerHTML=`<small>Teaching pathway · ${k+1} / ${erCases.length}</small><h2>${n}</h2><div class=note>Existing educational sequence, not an independently approved or complete clinical protocol. Verify current institutional guidance.</div>`+[a,b,c,d].map((s,j)=>`<div class=soft><b>${['Recognise','Immediate priorities','Decision','Reassess & escalate'][j]}</b><br>${s}</div>`).join('')+rl(r)+refsFor(i)+goto(i)+rxFor(i).map(prescription).join('')}
 const labs=[
 ['Haemoglobin','Men 13–18 · Women 12–16 g/dL','Interpret with hydration, pregnancy, MCV and reticulocytes. Acute haemorrhage can precede a measurable fall.',501],
 ['Haematocrit','Men 40–55 · Women 36–48%','Plasma volume changes affect the result. Interpret serially with perfusion and fluids.',0],
@@ -297,9 +298,9 @@ const quiz=[
 [645,'Wheezing and hypotension develop rapidly after a drug. Which emergency treatment is first-line?','Intramuscular adrenaline','An oral antihistamine alone','An inhaled steroid alone','Adrenaline addresses airway and circulatory compromise. Emergency support is also required.']
 ]
 let qi=0
-function practise(){let [i,q,yes,b,c,why]=quiz[qi];let options=[yes,b,c].sort(()=>Math.random()-.5);root.innerHTML=`<div class=row><h1>Clinical questions</h1><button onclick="show(3)">Recall cards</button></div><article><small>Original practice · ${qi+1} / ${quiz.length}</small><h2>${q}</h2><div class=list>${options.map((o,k)=>`<button data-opt="${k}">${'ABC'[k]} &nbsp; ${o}</button>`).join('')}</div><div id=why role=status></div></article>`;root.querySelectorAll('[data-opt]').forEach(b=>b.onclick=()=>{$('why').innerHTML=`<div class=soft><b>${options[+b.dataset.opt]===yes?'Correct':'Review'} · ${yes}</b><p>${why}</p>${goto(i,'Read lesson')} <button class=primary onclick="qi=(qi+1)%quiz.length;practise()">Next question →</button></div>${source(i)}`})}
+function practise(){let [i,q,yes,b,c,why]=quiz[qi];let options=[yes,b,c].sort(()=>Math.random()-.5);root.innerHTML=`<div class=row><h1>Clinical questions</h1><button onclick="show(3)">Recall cards</button></div><article><small>Original practice · ${qi+1} / ${quiz.length}</small><h2>${q}</h2><div class=list>${options.map((o,k)=>`<button data-opt="${k}">${'ABC'[k]} &nbsp; ${o}</button>`).join('')}</div><div id=why role=status></div></article>`;root.querySelectorAll('[data-opt]').forEach(b=>b.onclick=()=>{$('why').innerHTML=`<div class=soft><b>${options[+b.dataset.opt]===yes?'Correct':'Review'} · ${yes}</b><p>${why}</p>${goto(i,'Read lesson')} <button class=primary onclick="qi=(qi+1)%quiz.length;practise()">Next question →</button></div>${source(i)}`});renderProductJourneyReturn()}
 
-function recall(){let i=pool[deck],a=i<7?db[i].slice(7,9):lessons[i].slice(3);root.innerHTML=`<div class=row><h1>Recall practice</h1><button class=primary onclick="practise()">Try 12 clinical MCQs →</button></div><article><small>${deck+1} / ${pool.length} · ${by(i)[1]}</small><h2>${a[0]}</h2><details><summary>Reveal explanation</summary><p>${a[1]}</p>${goto(i,'Review evidence')}</details><hr><button onclick="deck=(deck+pool.length-1)%pool.length;recall()">Previous</button> <button class=primary onclick="deck=(deck+1)%pool.length;recall()">Next question →</button></article><p>Questions are original learning exercises. They are not recalled examination papers.</p>`}
+function recall(){let i=pool[deck],a=i<7?db[i].slice(7,9):lessons[i].slice(3);root.innerHTML=`<div class=row><h1>Recall practice</h1><button class=primary onclick="practise()">Try 12 clinical MCQs →</button></div><article><small>${deck+1} / ${pool.length} · ${by(i)[1]}</small><h2>${a[0]}</h2><details><summary>Reveal explanation</summary><p>${a[1]}</p>${goto(i,'Review evidence')}</details><hr><button onclick="deck=(deck+pool.length-1)%pool.length;recall()">Previous</button> <button class=primary onclick="deck=(deck+1)%pool.length;recall()">Next question →</button></article><p>Questions are original learning exercises. They are not recalled examination papers.</p>`;renderProductJourneyReturn()}
 
 reg.onchange=()=>show(1)
 const tok=location.pathname.slice(1)
@@ -820,16 +821,74 @@ for(let [,name,i] of catalog){
  out6[i]=[...new Set([...(c?.related||[]),...matches6(text,i).map(m=>titles6.get(m[0].toLowerCase()))])]
  for(let dest of out6[i])in6[dest].push(i)
 }
+/* atlas-product-journeys-start */
+'use strict'
+// Resumable, in-memory educational reading context. No network call or clinical data mutation.
+let productJourneyReturn=null
+function productDisclosureKey(d){const row=d.closest('.passage8')?.id||'';return row+'|'+(d.querySelector(':scope > summary')?.textContent.trim()||'')}
+function captureProductReader(){
+ const detail=$('detail'),library=detail?.closest('.library')
+ return [active,query,field,mode,scrollY,$('results')?.scrollTop||0,current7,detail?.querySelector('.find8')?.value||'',!!library?.classList.contains('focus8'),[...(detail?.querySelectorAll('.readerOutline8[open],.readerSupplement8[open],.passage8 details[open]')||[])].map(productDisclosureKey)]
+}
+function restoreProductReader(context){
+ let y,listY,chapterFind,focus,disclosures
+ ;[active,query,field,mode,y,listY,current7,chapterFind,focus,disclosures]=context
+ const id=active
+ show(0)
+ const detail=$('detail'),find=detail?.querySelector('.find8')
+ if(find&&chapterFind){find.value=chapterFind;find.dispatchEvent(new Event('input'))}
+ if(focus&&!detail?.closest('.library')?.classList.contains('focus8'))[...detail.querySelectorAll('.titleActions8 button')].find(b=>b.textContent==='Focus reading')?.click()
+ for(const d of detail?.querySelectorAll('.readerOutline8,.readerSupplement8,.passage8 details')||[])if(disclosures?.includes(productDisclosureKey(d)))d.open=true
+ $('results').scrollTop=listY
+ window.scrollTo(0,y)
+ // Lazy related-resource disclosures may expand on the following frame.
+ requestAnimationFrame(()=>{if(page===0&&active===id){$('results').scrollTop=listY;window.scrollTo(0,y)}})
+}
+function productJourneyPlan(id,paths,recallPool,questions,labels){
+ const er=paths.findIndex(r=>r[0]===id),recall=recallPool.indexOf(id),mcq=questions.findIndex(r=>r[0]===id)
+ return {emergency:er>=0?{tab:labels.indexOf('ER'),index:er}:null,recall:recall>=0?{tab:labels.indexOf('Recall'),index:recall}:null,mcq:mcq>=0?{tab:labels.includes('MCQs')?labels.indexOf('MCQs'):labels.indexOf('Recall'),index:mcq}:null}
+}
+function openProductJourney(kind,id){
+ const target=productJourneyPlan(id,erCases,pool,quiz,tabs)[kind]
+ if(!target||target.tab<0||active!==id)return
+ if($('memo')&&$('memo').value!==(saved[active]||'')&&!confirm('Leave without saving this study note?'))return
+ productJourneyReturn={tab:target.tab,context:captureProductReader()}
+ if(kind==='recall'){deck=target.index;show(target.tab)}
+ else if(kind==='emergency'){show(target.tab);em(target.index)}
+ else if(kind==='mcq'){qi=target.index;show(target.tab);practise()}
+ renderProductJourneyReturn()
+ const destination=kind==='emergency'?$('ecase'):null
+ const heading=destination?.querySelector('h2')||root.querySelector('h1')
+ if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}
+ if(destination)destination.scrollIntoView({block:'start'});else window.scrollTo(0,0)
+}
+function renderProductJourneyReturn(){
+ if(!productJourneyReturn||page!==productJourneyReturn.tab||$('productJourneyBack'))return
+ const back=readerButton8('Return to chapter: '+by(productJourneyReturn.context[0])[1],()=>{
+  const state=productJourneyReturn;if(!state)return
+  productJourneyReturn=null;restoreProductReader(state.context)
+ },'productJourneyBack')
+ back.id='productJourneyBack';root.prepend(back)
+}
+function productReaderJourneys(id){
+ const targets=productJourneyPlan(id,erCases,pool,quiz,tabs),row=readerNode8('div',undefined,'readerJourneys8')
+ if(targets.recall)row.append(readerButton8('Topic recall',()=>openProductJourney('recall',id)))
+ if(targets.mcq)row.append(readerButton8('Topic MCQ',()=>openProductJourney('mcq',id)))
+ if(targets.emergency)row.append(readerButton8('Emergency pathway',()=>openProductJourney('emergency',id),'readerEmergency8'))
+ else row.append(readerNode8('span','No dedicated emergency pathway','readerJourneyGap8'))
+ return row
+}
+/* atlas-product-journeys-end */
 function jump6(i){
  if($('memo')&&$('memo').value!==(saved[active]||'')&&!confirm('Leave without saving this study note?'))return
- trail6.push([active,query,field,mode,scrollY,$('results').scrollTop])
+ trail6.push(captureProductReader())
  if(trail6.length>60)trail6.shift()
  go(i);$('detail').scrollIntoView({block:'start'})
 }
 function back6(){
  if(!trail6.length)return
  if($('memo')&&$('memo').value!==(saved[active]||'')&&!confirm('Leave without saving this study note?'))return
- let y,s;[active,query,field,mode,y,s]=trail6.pop();show(0);$('results').scrollTop=s;window.scrollTo(0,y)
+ restoreProductReader(trail6.pop())
 }
 function wikify6(i){
  const area=$('detail')
@@ -1042,7 +1101,7 @@ function buildEntityLinks(){
 let returnEntity=null
 function visitEntity(target){
  if($('memo')&&$('memo').value!==(saved[active]||'')&&!confirm('Leave without saving this study note?'))return
- returnEntity={active,query,field,mode,view:current7,y:scrollY,listY:$('results').scrollTop}
+ returnEntity={active,context:captureProductReader()}
  const tab=tabs.indexOf(target.type==='drug'?'Medicines':'Labs')
  show(tab)
  let input=$(target.type==='drug'?'drug':'labq')
@@ -1051,8 +1110,7 @@ function visitEntity(target){
  back.onclick=()=>{
   if(!returnEntity)return
   const state=returnEntity;returnEntity=null
-  active=state.active;query=state.query;field=state.field;mode=state.mode;current7=state.view;show(0)
-  $('results').scrollTop=state.listY;window.scrollTo(0,state.y)
+  restoreProductReader(state.context)
  }
  root.prepend(back)
 }
@@ -1325,7 +1383,7 @@ function renderReader8(i){
  })
  const studyTools=readerNode8('div');if(compare){compare.hidden=false;compare.ontoggle=()=>{if(compare.open&&!$('pairs7')?.innerHTML)compare7(i,+compare.querySelector('select').value)};studyTools.append(compare)}if(background?.firstElementChild)studyTools.append(background.firstElementChild);if(ch&&oldBrief)studyTools.append(readerDetails8('Earlier brief review (may be superseded)',[oldBrief],'study7'));if(oldRecall.length)studyTools.append(readerDetails8('Earlier recall cards',[...oldRecall],'study7'));if(ch&&meta.some((m,j)=>ch.rows[j][2].includes('icmrTB'+i))){const p=readerNode8('p','Site-focused TB chapter. For the underlying infection and drug safety, read the main TB chapter.');studyTools.append(p,readerButton8('Read the main tuberculosis chapter',()=>jump6(6)))}if(coverage)studyTools.append(coverage);for(const node of oldData)if(node.querySelector('button'))studyTools.append(node)
  const notesBody=readerNode8('div');const notesLabel=readerNode8('label','Study notes — stored locally, no patient data');notesLabel.htmlFor='memo';notesBody.append(notesLabel,memo,save,readerButton8('Export notes',exportNotes),state)
- reader.append(top,controls);const hits=matchesStudy(i);if(hits.length){const box=readerNode8('div',undefined,'studyMatches');box.append(readerNode8('strong','Search matches in this chapter'));for(const hit of hits){const b=readerButton8(hit.label,()=>{if(typeof hit.target==='object')return visitEntity(hit.target);if(hit.target==='quiz'){qi=quiz.findIndex(r=>r[0]===i&&r[1]===hit.body);practise();return}setMode(hit.target==='er'||hit.target==='dose6'?2:hit.target==='recall'?1:0);const target=typeof hit.target==='number'?$('row6'+hit.target):$('readerSection8-'+(hit.target==='citations'?14:hit.target==='er'?10:hit.target==='dose6'?9:hit.target==='recall'?15:0));target?.scrollIntoView({block:'center'});target?.animate?.([{backgroundColor:'#ffe89b'},{backgroundColor:'transparent'}],1000)});box.append(b)}reader.append(box)}
+ reader.append(top,controls,productReaderJourneys(i));const hits=matchesStudy(i);if(hits.length){const box=readerNode8('div',undefined,'studyMatches');box.append(readerNode8('strong','Search matches in this chapter'));for(const hit of hits){const b=readerButton8(hit.label,()=>{if(typeof hit.target==='object')return visitEntity(hit.target);if(hit.target==='quiz'){qi=quiz.findIndex(r=>r[0]===i&&r[1]===hit.body);practise();return}setMode(hit.target==='er'||hit.target==='dose6'?2:hit.target==='recall'?1:0);const target=typeof hit.target==='number'?$('row6'+hit.target):$('readerSection8-'+(hit.target==='citations'?14:hit.target==='er'?10:hit.target==='dose6'?9:hit.target==='recall'?15:0));target?.scrollIntoView({block:'center'});target?.animate?.([{backgroundColor:'#ffe89b'},{backgroundColor:'transparent'}],1000)});box.append(b)}reader.append(box)}
  reader.append(grid,relationDetails,readerDetails8('More study tools & coverage ('+mapped.size+'/310 fields linked)',[studyTools],'readerSupplement8'),readerDetails8('My study notes',[notesBody],'readerSupplement8'))
  area.replaceChildren(reader);area.dataset.view='0';search.oninput=draw;draw()
 }
@@ -1366,7 +1424,7 @@ function renderProductNav(active){
  nav.replaceChildren(...nodes)
 }
 /* atlas-product-navigation-end */
-function desktop(i){stopSound();if(page===5&&i!==5){page=i;lock()}page=i;renderProductNav(i);[atlas,population,drugs,recall,askView,vault,emergency,calculators,labView,cardio,manual][i]()}
+function desktop(i){if(productJourneyReturn&&i!==productJourneyReturn.tab)productJourneyReturn=null;stopSound();if(page===5&&i!==5){page=i;lock()}page=i;renderProductNav(i);[atlas,population,drugs,recall,askView,vault,emergency,calculators,labView,cardio,manual][i]()}
 show=desktop;openTopic=go
 api('init').then(x=>{saved=x.notes;exists=x.exists;show(0)}).catch(()=>root.textContent='Start with Launch Atlas.cmd. This session is no longer connected.')
 

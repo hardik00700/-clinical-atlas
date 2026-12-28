@@ -34,13 +34,14 @@
     {
       "id": "UX-05",
       "name": "Improve contextual links, emergency reference and learning",
-      "status": "in_progress",
-      "deliverable": "Source-linked journeys, back navigation, exam and emergency coverage tests"
+      "status": "done",
+      "deliverable": "Source-linked journeys, back navigation, exam and emergency coverage tests",
+      "evidence": "Journey preview 4f647bcf9082e9a1836db01f2bc0cd0a5944fe2c corrected mobile case placement and passed Actions 52332283713; both builds at 390/820/1366px, 565 route plans, selected emergency focus/viewport, topic recall/MCQ with explanation/source, back to prior query and mode, explicit pathway gaps, full UI and reader regressions and inspected emergency/learning screenshots. Catalog parity."
     },
     {
       "id": "UX-06",
       "name": "Refine local AI retrieval and offline fallback",
-      "status": "pending",
+      "status": "in_progress",
       "deliverable": "Passage citations, no patient data or unsupported treatment output, offline and connected tests"
     },
     {
