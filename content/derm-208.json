@@ -1,0 +1,395 @@
+{
+  "id": 208,
+  "title": "Urticaria and angioedema",
+  "related": [
+    645,
+    207,
+    209,
+    158,
+    218
+  ],
+  "refs": {
+    "urt2026": [
+      "International guideline for definition, classification, diagnosis and management of urticaria, Allergy (2026), DOI 10.1111/all.70210",
+      "https://onlinelibrary.wiley.com/doi/10.1111/all.70210"
+    ],
+    "hae2025": [
+      "World Allergy Organization 2025 guidelines for hereditary angioedema (2026 publication)",
+      "https://www.worldallergyorganizationjournal.org/article/S1939-4551%2826%2900168-7/fulltext"
+    ],
+    "ana2024": [
+      "American Heart Association/American Red Cross 2024 First Aid Guidelines, anaphylaxis",
+      "https://cpr.heart.org/en/resuscitation%20science/2024%20first%20aid%20guidelines"
+    ],
+    "icmr2022": [
+      "ICMR Standard Treatment Workflow: Urticaria and angioedema (July 2022; local practice comparison, original not independently examined in this session)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_urticaria_and_angioedema.pdf"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Definitions, lesion duration, and classification",
+      "text": "Urticaria is a mast-cell driven disorder presenting with superficial pruritic wheals, deeper angioedema, or both. Individual wheals usually resolve within 24 hours without bruising; angioedema generally takes longer to resolve. Acute disease lasts up to six weeks; chronic disease persists or recurs beyond six weeks. Chronic spontaneous urticaria (CSU) occurs without a consistent specific inducible trigger, whereas chronic inducible urticaria (CIndU) is reproducibly provoked by cold, pressure, heat, exercise/sweating, light, water or friction. Isolated angioedema may instead be bradykinin mediated and requires a different pathway.",
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Synonyms"
+      ],
+      "sources": [
+        "urt2026"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Burden and Indian applicability",
+      "text": "Acute urticaria is common in the general population, while chronic urticaria can substantially disrupt sleep, productivity, school and quality of life. Do not infer a single Indian prevalence or mortality estimate from international surveys; age, ascertainment and chronic-versus-acute case definitions differ. At Indian primary-care visits assess medication affordability, continuity and access to specialist/allergy services rather than assuming biologic availability.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "sources": [
+        "urt2026"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Triggers are not synonymous with chronic causes",
+      "text": "Acute episodes may follow viral infections, foods, medication exposure or stings; many are idiopathic. CSU is usually not explained by a persistent dietary allergy. NSAIDs, infections and stress may exacerbate disease in some patients, while physical triggers define inducible subtypes. ACE-inhibitor-associated angioedema and C1-inhibitor deficiency are particularly important when swelling occurs without itchy wheals. Ask about recent drug starts, family episodes, abdominal attacks and response to previous treatment.",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Drug history"
+      ],
+      "sources": [
+        "urt2026"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Mast-cell versus bradykinin mechanisms",
+      "text": "Mast-cell degranulation releases histamine and other mediators that cause dermal vasodilation, vascular leakage, itch and wheals; CSU may have autoallergic or type IIb autoimmune mechanisms. Histamine-mediated angioedema may accompany hives. Bradykinin-mediated swelling from deficient/dysfunctional C1 inhibitor or ACE inhibition commonly lacks wheals and itch and may not respond to H1-antihistamines, corticosteroids or adrenaline. Mechanism-based differentiation is essential, particularly at airway-risk presentations.",
+      "fields": [
+        "2.Pathophysiology",
+        "2.Immunology",
+        "2.Mechanism of treatment"
+      ],
+      "sources": [
+        "urt2026",
+        "hae2025"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Time course and recurrence",
+      "text": "Individual wheals appear and disappear rapidly, but new lesions can recur over days or years. Acute urticaria often resolves after the provoking illness or exposure. CSU follows an unpredictable relapsing course; a severe current symptom score does not by itself predict lifelong disease. Recurrent laryngeal or abdominal angioedema without wheals can signal hereditary or acquired bradykinin-mediated disease and merits targeted evaluation rather than repetitive symptomatic treatment.",
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression"
+      ],
+      "sources": [
+        "urt2026",
+        "hae2025"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "History, skin examination and red-flag questioning",
+      "text": "Document onset, itch, frequency, lesion lifespan, triggers and photographs because wheals may disappear before examination. Palpate/inspect for migratory elevated erythematous wheals and deeper nonpitting swelling. Ask specifically about breathing difficulty, stridor, altered voice, dysphagia, faintness, hypotension, wheeze and rapidly progressive tongue swelling. Determine whether lesions persist over 24 hours at a fixed site, burn or hurt, leave purpura, or accompany fever and arthralgia, which suggests a mimic.",
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "4.History of presenting illness",
+        "4.Systemic examination",
+        "3.Red flags"
+      ],
+      "sources": [
+        "urt2026",
+        "hae2025",
+        "ana2024"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Clinical diagnosis and selective testing",
+      "text": "Typical acute spontaneous urticaria is diagnosed clinically; routine laboratory or allergy panels are not indicated without a convincing history. For CSU, the 2026 guideline supports a limited baseline differential blood count and CRP and/or ESR, with specialist total IgE and IgG anti-TPO where useful. Request additional targeted tests only when clinical features indicate them. Reproducible inducible disease may require supervised provocation and threshold testing. For recurrent isolated angioedema, consider C4 plus C1-INH antigen and function and specialist assessment; a normal single result cannot safely overrule strong suspicion.",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations",
+        "5.Investigations to avoid",
+        "5.Confirmatory test"
+      ],
+      "sources": [
+        "urt2026",
+        "hae2025"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Mimics that alter management",
+      "text": "Urticarial vasculitis typically has longer-lasting painful or burning lesions and possible post-inflammatory staining; consider biopsy when indicated. Erythema multiforme has fixed target lesions; autoinflammatory syndromes bring systemic inflammation; mast-cell disorders have other systemic clues. Distinguish histaminergic angioedema from ACE-inhibitor or C1-INH-related bradykinin angioedema, which often occurs without wheals. Anaphylaxis is a systemic emergency, not simply extensive urticaria. Scabies, contact dermatitis and insect bites have different distribution and lesion persistence.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "urt2026",
+        "hae2025",
+        "ana2024"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "management",
+      "heading": "Use validated activity and control measures",
+      "text": "For CSU, UAS7 sums daily wheal and itch activity over seven days (range 0–42); 0 signifies no activity and higher scores more symptoms. UCT uses four patient-reported items over four weeks (range 0–16); 12 or more generally indicates controlled disease. For recurrent angioedema consider AAS and AECT; use the correct instrument for the phenotype. Scores quantify burden and therapeutic response, but do not establish the aetiology or replace immediate ABC assessment in a swollen patient.",
+      "fields": [
+        "7.Severity scores",
+        "7.Score calculation",
+        "7.Score interpretation"
+      ],
+      "sources": [
+        "urt2026"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Stepwise CSU treatment and escalation",
+      "text": "First-line treatment is a regular standard-dose, non-sedating second-generation H1-antihistamine. If inadequately controlled, a clinician may increase a single second-generation agent up to fourfold, considering local labeling, potential adverse effects and renal/hepatic circumstances; this higher-dose strategy is not universally product-licensed. Persistent refractory CSU requires specialist shared decision-making about approved add-on therapies, including omalizumab and newer options such as dupilumab or remibrutinib where licensed and available; ciclosporin is a specialist option with renal, blood-pressure and interaction surveillance. Differentiate historical algorithms from the 2026 update. Do not use long-term systemic corticosteroids as routine maintenance.",
+      "fields": [
+        "8.First-line treatment",
+        "8.Second-line treatment",
+        "8.Third-line treatment",
+        "8.Management algorithm"
+      ],
+      "sources": [
+        "urt2026"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Medication cautions, monitoring and special populations",
+      "text": "Second-generation antihistamines are preferred to sedating first-generation drugs for ongoing control because sedation, impaired attention and anticholinergic effects matter. Higher-than-labeled doses require individual review; check kidney/liver disease, pregnancy, age, driving risk, comedication and local product information. Omalizumab and other advanced therapies require eligibility, monitoring and access review; ciclosporin requires blood-pressure, renal and drug-interaction monitoring. Pregnant patients and children need specific specialist/product-label guidance rather than routine adult-dose extrapolation.",
+      "fields": [
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Renal dose adjustment",
+        "9.Pregnancy considerations",
+        "9.Monitoring parameters"
+      ],
+      "sources": [
+        "urt2026"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Emergency ABC assessment: never miss anaphylaxis",
+      "text": "Any rapid throat/tongue swelling, voice change, stridor, dyspnoea, wheeze, syncope or circulatory collapse mandates emergency evaluation and airway/resuscitation readiness. In suspected anaphylaxis promptly give intramuscular adrenaline in the anterolateral thigh per local protocol; summon emergency assistance and reassess. Antihistamines and corticosteroids are not substitutes for adrenaline. Airway-threatening bradykinin angioedema also requires urgent expert airway management and, where available/indicated, specific on-demand therapy; do not await laboratory results or assume it will respond to antihistamines.",
+      "fields": [
+        "11.Emergency recognition",
+        "11.ABCDE assessment",
+        "11.Immediate interventions",
+        "11.Referral criteria"
+      ],
+      "sources": [
+        "ana2024",
+        "hae2025",
+        "urt2026"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Clinical and treatment-related complications",
+      "text": "The main immediate danger is upper-airway compromise or systemic anaphylaxis in susceptible presentations. Chronic urticaria contributes to sleep impairment, anxiety, school/work disruption and reduced quality of life. Repeated systemic steroid use increases iatrogenic risks, while ciclosporin can cause nephrotoxicity and hypertension. Repeatedly mislabeling bradykinin angioedema as simple allergy can delay effective treatment and familial evaluation.",
+      "fields": [
+        "12.Life-threatening complications",
+        "12.Treatment-related complications",
+        "12.Long-term sequelae"
+      ],
+      "sources": [
+        "urt2026",
+        "hae2025",
+        "ana2024"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Follow-up and response-guided care",
+      "text": "Arrange review after initiating or altering treatment, document UAS7/UCT and, for significant angioedema, an appropriate swelling score. Recheck adherence, correct drug administration, adverse events, relevant exposures, diagnosis, psychosocial burden and access. Escalate uncontrolled disease through an agreed pathway; reduce therapy cautiously after sustained control as disease may remit or relapse. Refer recurrent angioedema without wheals for C1-INH evaluation and an individualized emergency plan.",
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "urt2026",
+        "hae2025"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention and patient education",
+      "text": "Educate patients that an itchy wheal outbreak is not by itself evidence of a food allergy; avoid indiscriminate restrictive diets and repeated unvalidated allergy testing. Minimize reproducible aggravators such as NSAIDs only when the history supports them. For cold urticaria discuss potentially severe reactions with swimming or whole-body cold exposure. Provide written emergency precautions for rapidly progressing swelling or any respiratory/circulatory features and ensure accessibility of indicated rescue medication.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Patient education",
+        "14.Lifestyle modifications"
+      ],
+      "sources": [
+        "urt2026",
+        "ana2024"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Evidence hierarchy and local limitations",
+      "text": "Primary international urticaria source: 2026 consensus guideline, DOI 10.1111/all.70210 (definition, selective investigations, treatment pathway and monitoring). For isolated/recurrent angioedema use the 2025 WAO hereditary-angioedema guidance published in 2026, and for anaphylaxis use the AHA/Red Cross 2024 first-aid recommendations. The catalog links the ICMR July 2022 standard treatment workflow for Indian context, but this edition has not been independently checked line-by-line in this session; verify local drug labels, formularies and access. Review date: 2026-12-28. This chapter is educational, not independently clinician-approved; medication-specific doses and special-population regimens require direct product-label and specialist verification.",
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.International guidelines",
+        "18.References",
+        "18.Last reviewed date"
+      ],
+      "sources": [
+        "urt2026",
+        "hae2025",
+        "ana2024"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original exam scenario — Case: fixed painful purpuric plaques",
+      "text": "An adult has urticaria-like plaques lasting 48 hours at the same site, with burning and residual pigment. The best next consideration is urticarial vasculitis, not simple evanescent CSU; evaluate systemic symptoms and seek appropriate biopsy/testing.",
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "urt2026"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original exam scenario — Case: recurrent swelling without wheals",
+      "text": "A patient has recurrent abdominal pain and tongue swelling, no itch or hives, and a family history. Prioritize hereditary angioedema evaluation with C4 and C1-INH concentration/function and specialist referral; do not rely on routine antihistamines alone.",
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "urt2026"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original exam scenario — Case: acute airway and circulatory signs",
+      "text": "After a drug exposure, a patient develops widespread wheals, wheeze and hypotension. This is suspected anaphylaxis: intramuscular adrenaline promptly and emergency resuscitation take priority over antihistamines.",
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "urt2026",
+        "ana2024"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original exam scenario — Case: persistent CSU despite labeled H1 therapy",
+      "text": "An adult with confirmed CSU remains symptomatic on a standard dose second-generation H1 agent. Recheck adherence and diagnosis; guideline-supported up-dosing up to fourfold under clinical supervision may precede specialist add-on therapy.",
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "urt2026"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original exam scenario — Case: tests in uncomplicated new hives",
+      "text": "An otherwise well patient has 3 days of typical migrating itchy wheals after a viral illness without red flags. Extensive allergy panels and routine investigations are unlikely to help; focus on history, examination and symptom-directed care.",
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "urt2026"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    }
+  ]
+}
