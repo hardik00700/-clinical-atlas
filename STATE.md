@@ -22,7 +22,7 @@ Topic 631; 2026-12-28; selected claims only, not clinician approval.
 
 ## Next action
 
-UX-01 - Audit existing interface and product journeys
+UX-03 - Improve medical search and navigation
 
 Bulk clinical expansion is paused. Read PRODUCT_ROADMAP.md and PRODUCT_PLAN.json; run `node tools/workflow.cjs next` and execute the next product task. Do not run disease packet or local screening commands until the usability release gate is approved. Preserve existing chapters and the clinical backlog. No parallel chats/subagents, no paid APIs.
 

@@ -3,12 +3,49 @@
   "phase": "usability-first",
   "bulkClinicalExpansion": false,
   "tasks": [
-    {"id":"UX-01","name":"Audit existing interface and product journeys","status":"in_progress","deliverable":"USABILITY_AUDIT.md; source and browser findings, testable defect priorities"},
-    {"id":"UX-02","name":"Consolidate responsive navigation and visual hierarchy","status":"pending","deliverable":"Preserve both builds and every module; mobile/tablet/desktop and keyboard checks"},
-    {"id":"UX-03","name":"Improve medical search and navigation","status":"pending","deliverable":"Deterministic representative query and navigation regression checks"},
-    {"id":"UX-04","name":"Polish disease reader using existing content","status":"pending","deliverable":"Pilot existing explicit outlines and brief entries; evidence/completion labels and 15-section parity"},
-    {"id":"UX-05","name":"Improve contextual links, emergency reference and learning","status":"pending","deliverable":"Source-linked journeys, back navigation, exam and emergency coverage tests"},
-    {"id":"UX-06","name":"Refine local AI retrieval and offline fallback","status":"pending","deliverable":"Passage citations, no patient data or unsupported treatment output, offline and connected tests"},
-    {"id":"UX-07","name":"Validate usability milestone and release gate","status":"pending","deliverable":"Full regression and representative user journeys; user feedback, remaining limitations, checked checkpoint"}
+    {
+      "id": "UX-01",
+      "name": "Audit existing interface and product journeys",
+      "status": "done",
+      "deliverable": "USABILITY_AUDIT.md; source and browser findings, testable defect priorities",
+      "evidence": "Baseline Actions run 52284407780 and preview run 52284154306 passed structural, functional and viewport QA; baseline mobile/desktop and all six preview screenshots inspected. Findings and remaining priorities documented in USABILITY_AUDIT.md."
+    },
+    {
+      "id": "UX-02",
+      "name": "Consolidate responsive navigation and visual hierarchy",
+      "status": "done",
+      "deliverable": "Preserve both builds and every module; mobile/tablet/desktop and keyboard checks",
+      "evidence": "Preview d9e304c90122b6a5a710d1a181c1477fb9745061, Actions run 52284154306: both builds at 390/820/1366 px passed, six actual screenshot captures inspected, all destinations and boundaries preserved, canonical medical snapshots equal baseline, complete UI and reader regressions passed."
+    },
+    {
+      "id": "UX-03",
+      "name": "Improve medical search and navigation",
+      "status": "in_progress",
+      "deliverable": "Deterministic representative query and navigation regression checks"
+    },
+    {
+      "id": "UX-04",
+      "name": "Polish disease reader using existing content",
+      "status": "pending",
+      "deliverable": "Pilot existing explicit outlines and brief entries; evidence/completion labels and 15-section parity"
+    },
+    {
+      "id": "UX-05",
+      "name": "Improve contextual links, emergency reference and learning",
+      "status": "pending",
+      "deliverable": "Source-linked journeys, back navigation, exam and emergency coverage tests"
+    },
+    {
+      "id": "UX-06",
+      "name": "Refine local AI retrieval and offline fallback",
+      "status": "pending",
+      "deliverable": "Passage citations, no patient data or unsupported treatment output, offline and connected tests"
+    },
+    {
+      "id": "UX-07",
+      "name": "Validate usability milestone and release gate",
+      "status": "pending",
+      "deliverable": "Full regression and representative user journeys; user feedback, remaining limitations, checked checkpoint"
+    }
   ]
 }
