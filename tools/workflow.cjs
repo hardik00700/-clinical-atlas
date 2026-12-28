@@ -2,6 +2,7 @@
 // Resumable project entry point. Research preparation only; never authors or approves clinical claims.
 const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process')
 const {snapshot,root}=require('./catalog.cjs')
+const {validate}=require('./validate.cjs')
 const {audit,dir,read,save,digest}=require('./audit-queue.cjs')
 const {prioritize}=require('./priority-queue.cjs')
 const {buildPackets}=require('./review-packets.cjs')
@@ -9,10 +10,10 @@ const {loadClaims}=require('./check-evidence.cjs')
 const {localEnv}=require('./local-pipeline.cjs')
 const compact=t=>({id:t.id,name:t.name,stage:t.stage,outline:t.outline,missingOutline:t.missingOutline,flags:t.flags,reviewVersion:t.reviewVersion})
 function current(s=snapshot()){
- const queue=prioritize(s,audit(s))
+ const queue=prioritize(s,audit(s)),report=validate(s),claims=loadClaims(s)
  return {s,queue,counts:{topics:queue.length,explicit15:queue.filter(t=>t.outline===15).length,
   legacyExpanded:queue.filter(t=>t.passages&&t.outline<15).length,brief:queue.filter(t=>!t.passages).length,
-  independentClinicianApprovals:0},next:queue.find(t=>t.outline<15)||null}
+  expanded:report.summary.expanded,structuralErrors:report.summary.errors,legacyWarnings:report.summary.warnings,mappedCurriculumLinks:report.summary.linkedItems,missingSectionTags:report.summary.missingSections,limitedCurrentClaimChecks:claims.filter(r=>r.identityStatus.startsWith('current')).length,independentClinicianApprovals:0},lastClaim:claims.at(-1)||null,next:queue.find(t=>t.outline<15)||null}
 }
 function packet(s,t,jobs,cache,claims){
  const p=buildPackets(s,[t],jobs,cache,1,claims)[0]
@@ -35,12 +36,12 @@ function runTool(file,args=[]){
 const checks=['tests/validation.cjs','tests/outline.cjs','tests/audit-queue.cjs','tests/research-import.cjs','tests/local-pipeline.cjs','tests/screen.cjs','tests/review-packets.cjs','tests/check-evidence.cjs','tests/workflow.cjs']
 function verify(){for(const f of checks)runTool(f);runTool('tools/check-evidence.cjs',['--strict'])}
 function stateText(c){
- const next=c.next?c.next.id+' — '+c.next.name:'No outline migrations remain; continue evidence and curriculum review.'
- return '# Clinical Atlas — current state\n\n'+
+ const next=c.next?c.next.id+' - '+c.next.name:'No outline migrations remain; continue evidence and curriculum review.'
+ return '# Clinical Atlas - current state\n\n'+
  'Generated from canonical app data using `node tools/workflow.cjs refresh-state`. Git history is the checkpoint authority; use `git log -1 --oneline` and `git status --short`.\n\n'+
  '## Current counts (structure only)\n\n'+Object.entries(c.counts).map(([k,v])=>'- '+k+': '+v).join('\n')+
- '\n\n## Next action\n\n'+next+'\n\nRun `node tools/workflow.cjs next`, then `node tools/workflow.cjs prepare` for a single-topic review packet. Independently verify primary sources before integration. No parallel chats/subagents, no paid APIs.\n\n'+
- '## Blockers and limits\n\nIndependent clinician review remains pending. Local screening and model suggestions are not medical evidence. Live Ollama and Europe PMC availability depend on the machine; offline queue/packet preparation works without either. Historical state and earlier decisions remain in PROJECT_STATE.md and HANDOFF.md.\n'
+ '\n\n## Latest checked topic\n\n'+(c.lastClaim?`Topic ${c.lastClaim.topic}; ${c.lastClaim.checkedOn}; selected claims only, not clinician approval.`:'No limited claim record.')+'\n\n## Next action\n\n'+next+'\n\nRun `node tools/workflow.cjs next`, then `node tools/workflow.cjs prepare` for a single-topic review packet. Independently verify primary sources before integration. No parallel chats/subagents, no paid APIs.\n\n'+
+ '## Blockers and limits\n\nIndependent clinician review remains pending. Local screening and model suggestions are not medical evidence. Live Ollama and Europe PMC availability depend on the machine; offline queue/packet preparation works without either. Historical documents are compact pointers to the original Git baseline. Treat all source and outline status as educational; independent approval pending.\n'
 }
 function refresh(c){
  const file=path.join(root,'STATE.md'),tmp=file+'.'+process.pid+'.tmp'
@@ -56,7 +57,7 @@ function checkpoint(message,files){
  if(git(['diff','--cached','--name-only']))throw Error('Existing staged changes: reconcile manually')
  // Explicitly exclude private paths, raw research, and model output. Git ignore checks also apply.
  for(const f of files){
-  if(!/^(?:[A-Z_]+\.(?:md|json)|(?:index|standalone)\.html|(?:tools|tests|content|quality)\/[\w.-]+\.(?:cjs|js|json)|\.gitignore)$/.test(f)||f.includes('local-worker-')||f.includes('..'))throw Error('Not an allowed checkpoint path: '+f)
+  if(!/^(?:[A-Z_]+\.(?:md|json)|(?:index|standalone)\.html|(?:tools|tests|content|quality)\/[\w.-]+\.(?:cjs|js|json|py)|\.gitignore)$/.test(f)||f.includes('local-worker-')||f.includes('..'))throw Error('Not an allowed checkpoint path: '+f)
  }
  verify()
  if(files.some(f=>/^(?:index\.html|standalone\.html|content\/|tools\/(?:reader|outline|navigation|apply))/.test(f))){runTool('tests/reader-preview.cjs');runTool('tests/ui.cjs')}

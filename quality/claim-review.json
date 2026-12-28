@@ -1000,6 +1000,113 @@
       "reviewStatus": "limited source check",
       "independentClinicianReview": false,
       "rowDigest": "82c6f3fb0820cd6edb32b348b78f4f35176ae29e329a1626bf4297a52057f1c6"
+    },
+    {
+      "topic": 158,
+      "heading": "Adult spirometry: document variability",
+      "scope": "GINA 2026 Summary Guide table 1",
+      "sources": [
+        {
+          "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8",
+          "locator": "GINA 2026 Summary Guide table 1",
+          "access": "Official primary guideline retrieved; selected numeric or safety claims checked"
+        }
+      ],
+      "finding": "Both percentage and absolute FEV1 or FVC response criteria confirmed; compatible symptom history also required.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "774da7b4c86d60954bf0fdececf7b6a6a48e24e66e4be6ebb6e5519803144f5d"
+    },
+    {
+      "topic": 158,
+      "heading": "Peak flow and biomarkers",
+      "scope": "GINA 2026 Summary Guide table 1",
+      "sources": [
+        {
+          "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8",
+          "locator": "GINA 2026 Summary Guide table 1",
+          "access": "Official primary guideline retrieved; selected numeric or safety claims checked"
+        }
+      ],
+      "finding": "Adult mean daily PEF variation above 10%, two-week period and FeNO above 50 ppb as supportive not exclusionary confirmed.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "64dc32be6d9b4eeab397eb93581c7ea7dd1ebe8d402d8d26fe1fbf31bb2ec040"
+    },
+    {
+      "topic": 158,
+      "heading": "Emergency triage: identify the patient who needs transfer",
+      "scope": "GINA 2026 Summary Guide figure 9",
+      "sources": [
+        {
+          "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=36",
+          "locator": "GINA 2026 Summary Guide figure 9",
+          "access": "Official primary guideline retrieved; selected numeric or safety claims checked"
+        }
+      ],
+      "finding": "Verified transfer criteria for severe attacks and neurological danger signs.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "42ac1e8800877d33a9f2469e912d7b0ac4c2bf9626dfc0e5b41d75db914e1f54"
+    },
+    {
+      "topic": 158,
+      "heading": "Initial bronchodilator and oxygen during transfer",
+      "scope": "GINA 2026 Summary Guide figure 9",
+      "sources": [
+        {
+          "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=36",
+          "locator": "GINA 2026 Summary Guide figure 9",
+          "access": "Official primary guideline retrieved; selected numeric or safety claims checked"
+        }
+      ],
+      "finding": "Verified adult severe-attack salbutamol, ipratropium, oxygen target 92–95%, and oximetry limitation.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "dfce2a816269be6ed4f13808ef1467c36327b3208abd1dfc0c301c1996c0818b"
+    },
+    {
+      "topic": 158,
+      "heading": "Systemic steroid and escalation",
+      "scope": "GINA 2026 Strategy Report chapter 9 and Summary Guide acute care",
+      "sources": [
+        {
+          "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=181",
+          "locator": "GINA 2026 Strategy Report chapter 9 and Summary Guide acute care",
+          "access": "Official primary guideline retrieved; selected numeric or safety claims checked"
+        },
+        {
+          "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=36",
+          "locator": "GINA 2026 Strategy Report chapter 9 and Summary Guide acute care",
+          "access": "Official primary guideline retrieved; selected numeric or safety claims checked"
+        }
+      ],
+      "finding": "Verified adult prednisolone course and maximum, and avoid sedatives/routine antibiotics; not a full pharmacology review.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "286c25af82f78843d7363f9464cb05d8c7dd52bb6581c55aa4c8009f73406659"
+    },
+    {
+      "topic": 158,
+      "heading": "Discharge is a clinical decision, not just a saturation reading",
+      "scope": "GINA 2026 Summary Guide figure 9",
+      "sources": [
+        {
+          "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=36",
+          "locator": "GINA 2026 Summary Guide figure 9",
+          "access": "Official primary guideline retrieved; selected numeric or safety claims checked"
+        }
+      ],
+      "finding": "Verified sustained clinical improvement, oxygenation, PEF and follow-up criteria; not clearance for individual discharge.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "cc1213ae00bdcb53fe6304c2e51553eb19aadf04046ec7771e0daa3426ff9b6f"
     }
   ]
 }

@@ -3,8 +3,10 @@
 const {audit: outlineAudit}=require('./outline-audit.cjs')
 // Existing TASKS order first, followed by commonly encountered/high-yield topics.
 // An emergency flag takes precedence over routine topics after that immediate list.
-const immediate=[158,208,218]
-const common=[101,214,97,127,159,613,213,0,1,6,3,4,5,139,142,144]
+const fs=require('node:fs'),path=require('node:path')
+const priorities=[...fs.readFileSync(path.join(__dirname,'../TASKS.md'),'utf8').matchAll(/^- (\d+)(?:\s|$)/gm)].map(m=>Number(m[1]))
+const immediate=priorities.slice(0,3),common=priorities.slice(3)
+if(new Set(priorities).size!==priorities.length)throw Error('Duplicate topic in TASKS priority list')
 function prioritize(s,audited){
  const outlines=new Map(outlineAudit(s).entries.map(t=>[t.id,t]))
  const entries=audited.map(t=>{
