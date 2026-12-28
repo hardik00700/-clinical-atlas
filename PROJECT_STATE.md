@@ -1,3 +1,5 @@
+> Historical record: start with AGENTS.md and STATE.md, then use this file only for relevant history or existing release procedures. Current priority and counts come from the live workflow. Older chat/provider instructions are superseded by the current no-parallel/no-paid policy.
+
 ## CKD library update, 28 December 2026
 115 migrated with all eight earlier passages retained, new risk and referral reasoning, rapid revision and five original practice questions. KDIGO 2024, focused update notice and ICMR July 2026 consulted. Separate chat draft unavailable through context retrieval. Five explicit chapters, 80 legacy expanded, 480 brief. Next asthma 158, then common cardiometabolic and infectious topics. No clinician approval. Parent cbce57d.
 

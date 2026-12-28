@@ -1,3 +1,18 @@
+## Resume development without a handover
+
+From the repository root (Node 22+):
+
+- `node tools/workflow.cjs next` — compact live state and next priority chapter.
+- `node tools/workflow.cjs prepare` — one cached, versioned review packet; optional topic ID.
+- `node tools/workflow.cjs local 3` — bounded keyless research preparation (no medical authorship).
+- `node tools/workflow.cjs verify` — deterministic regression suite.
+- `node tools/workflow.cjs refresh-state` — update STATE.md after reviewed changes.
+- `node tools/workflow.cjs checkpoint "message" FILE...` — explicitly checkpoint verified selected files locally. Review changes and run applicable UI tests before release; push only with authorization.
+
+Run local mode on the Windows PC with Ollama running; optional `ATLAS_ENABLE_8B=YES` enables the existing memory-gated 8B fallback. For unattended bounded screening use `node tools/local-pipeline.cjs --loop --batch 3` (up to 60 cycles, stops at idle or failure). No model downloads, API keys or paid providers are required. If Ollama is unavailable, keep working offline with the packet command; literature discovery requires Europe PMC access. The local cache survives restart in research-import/inbox/audit and stays out of Git. It never certifies clinical accuracy or auto-imports medical content.
+
+Read AGENTS.md and STATE.md, not the historical handover on every session.
+
 # Clinical Atlas India — Study edition 7.2
 18 December 2026
 

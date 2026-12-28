@@ -1,3 +1,5 @@
+> Historical record: start with AGENTS.md and STATE.md, then use this file only for relevant history or existing release procedures. Current priority and counts come from the live workflow. Older chat/provider instructions are superseded by the current no-parallel/no-paid policy.
+
 ## Next session
 Start with a progress and efficiency report. CKD 115 now has 32 passages including revision and five original questions. The Instant CKD risk section was subsequently retrieved directly and checked. Asthma 158 requested in the same Instant chat. Use targeted extracts, local scripted checks and shared guideline searches. Both Qwen 3B Coder and 4B missed exact JSON format in a small ordering test. Review suggestions manually. Prioritize common diseases one at a time.
 

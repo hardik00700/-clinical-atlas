@@ -1,3 +1,8 @@
+# Active task queue
+Use `node tools/workflow.cjs next` to derive the next migration from the live catalog; `queue` lists every topic. Priority override: asthma (158), urticaria/angioedema (208), hypothyroidism (218), then emergency and common topics according to tools/priority-queue.cjs. All other chapters remain eligible, including a separate review tail for those with all 15 explicit outline sections. Maintain claim-review records and verify current sources independently. No parallel agents or paid APIs.
+ 
+The following notes are historical; do not use old counts or repeat completed work.
+
 ## CKD library update, 28 December 2026
 115 migrated with all eight earlier passages retained, new risk and referral reasoning, rapid revision and five original practice questions. KDIGO 2024, focused update notice and ICMR July 2026 consulted. Separate chat draft unavailable through context retrieval. Five explicit chapters, 80 legacy expanded, 480 brief. Next asthma 158, then common cardiometabolic and infectious topics. No clinician approval. Parent cbce57d.
 

@@ -63,8 +63,8 @@ env.GROQ_API_KEY='test-only-placeholder-123456'
  fs.writeFileSync(preload,`
  const a=require(${JSON.stringify(require.resolve('../tools/audit-queue.cjs'))})
  a.dir=__dirname
- a.audit=()=>[{version:'bad'},{version:'good',name:'synthetic'}]
- require(${JSON.stringify(require.resolve('../tools/catalog.cjs'))}).snapshot=()=>({})
+ a.audit=()=>[{id:1,version:'bad',flags:[],priority:0},{id:2,version:'good',name:'synthetic',flags:[],priority:0}]
+ require(${JSON.stringify(require.resolve('../tools/catalog.cjs'))}).snapshot=()=>({topics:[{id:1,name:'bad'},{id:2,name:'synthetic'}]})
  require('node:os').freemem=()=>4e9
  const bundle={data:{resultList:{result:[{title:'A'},{title:'B'}]}}}
  const job={done:true,selection:{provider:'Europe PMC default order'},titles:['A','B'],sourceDigest:a.digest(bundle)}

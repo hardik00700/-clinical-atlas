@@ -2,6 +2,7 @@
 const fs=require('node:fs'),os=require('node:os'),path=require('node:path')
 const {audit,collect,dir,read,save,digest}=require('./audit-queue.cjs')
 const {snapshot}=require('./catalog.cjs')
+const {prioritize}=require('./priority-queue.cjs')
 const models={anthropic:'claude-haiku-4-5-20251001',local:'qwen2.5-coder:3b',large:'qwen3:8b',gemini:'gemini-3.1-flash-lite',groq:'openai/gpt-oss-20b'}
 const env=process.env
 const enabled=p=>env.ATLAS_FREE_ONLY==='YES'&&(p!=='anthropic'||env.ATLAS_CLAUDE_FREE==='YES')&&!!env[p.toUpperCase()+'_API_KEY']
@@ -98,7 +99,9 @@ async function run(args){
  }
  fs.writeFileSync(lock,String(process.pid),{flag:'wx'})
  process.on('exit',()=>{try{fs.unlinkSync(lock)}catch{}})
- const queue=audit(snapshot())
+ const s=snapshot(),queue=prioritize(s,audit(s))
+ const limit=args.includes('--limit')?Number(args[args.indexOf('--limit')+1]):12
+ if(!Number.isInteger(limit)||limit<1||limit>12)throw Error('Invalid batch limit')
  save('queue.json',queue)
  const key='usage-'+new Date().toISOString().slice(0,10)+'.json'
  const ledger=read(key,{}),write=()=>save(key,ledger)
@@ -126,7 +129,7 @@ async function run(args){
     job.selection={provider:'local',model:models.local,index}
     job.rankedAt=new Date().toISOString()
     save('screening.json',jobs)
-    if(++changed>=12)break
+    if(++changed>=limit)break
    }catch(e){console.log('Paused',e.message);break}
   }
   console.log({changed,invalid,publication:false})
@@ -140,7 +143,7 @@ async function run(args){
  }catch{blocked=true;console.log('Europe PMC unavailable. Cached results only. No attempts consumed.')}
  let count=0
  for(const t of queue){
-  if(count>=12)break
+  if(count>=limit)break
   const k=t.version,prev=jobs[k]
   if(prev?.done||prev?.retryAfter>now()||prev?.attempts>=3)continue
   if(blocked&&!read('literature-'+k+'.json'))continue

@@ -14,6 +14,9 @@ function progressKey(jobs){
 }
 function run(args){
  const loop=args.includes('--loop'),env=localEnv(process.env)
+ const size=args.includes('--batch')?Number(args[args.indexOf('--batch')+1]):12
+ if(!Number.isInteger(size)||size<1||size>12)throw Error('Invalid batch size')
+ const batchArgs=['--limit',String(size)]
  function call(file,extra=[]){
   const p=cp.spawnSync(process.execPath,[path.join(root,'tools',file),...extra],{cwd:root,stdio:'inherit',env})
   if(p.error)console.error(file,p.error.code||'unable to start')
@@ -22,8 +25,8 @@ function run(args){
  const limit=loop?60:1
  for(let batch=1;batch<=limit;batch++){
   const before=progressKey(read('screening.json',{}))
-  const screen=call('screen.cjs')
-  const rerank=screen&&call('screen.cjs',['--rerank-local'])
+  const screen=call('screen.cjs',batchArgs)
+  const rerank=screen&&call('screen.cjs',['--rerank-local',...batchArgs])
   const packets=call('review-packets.cjs')
   if(!screen||!rerank||!packets){console.log('Local batch stopped. Cached results preserved.');return 1}
   const after=progressKey(read('screening.json',{}))

@@ -1,0 +1,91 @@
+'use strict'
+// Resumable project entry point. Research preparation only; never authors or approves clinical claims.
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process')
+const {snapshot,root}=require('./catalog.cjs')
+const {audit,dir,read,save,digest}=require('./audit-queue.cjs')
+const {prioritize}=require('./priority-queue.cjs')
+const {buildPackets}=require('./review-packets.cjs')
+const {loadClaims}=require('./check-evidence.cjs')
+const {localEnv}=require('./local-pipeline.cjs')
+const compact=t=>({id:t.id,name:t.name,stage:t.stage,outline:t.outline,missingOutline:t.missingOutline,flags:t.flags,reviewVersion:t.reviewVersion})
+function current(s=snapshot()){
+ const queue=prioritize(s,audit(s))
+ return {s,queue,counts:{topics:queue.length,explicit15:queue.filter(t=>t.outline===15).length,
+  legacyExpanded:queue.filter(t=>t.passages&&t.outline<15).length,brief:queue.filter(t=>!t.passages).length,
+  independentClinicianApprovals:0},next:queue.find(t=>t.outline<15)||null}
+}
+function packet(s,t,jobs,cache,claims){
+ const p=buildPackets(s,[t],jobs,cache,1,claims)[0]
+ const topic=s.topics.find(x=>x.id===t.id)
+ return {...p,outlineStatus:compact(t),existingChapter:topic.chapter,existingSummary:topic.summary,
+  instructionFiles:['AGENTS.md','DISEASE_SCHEMA.md','RESEARCH_PROMPT.md'],publication:false}
+}
+function prepare(s,t){
+ fs.mkdirSync(dir,{recursive:true})
+ const p=packet(s,t,read('screening.json',{}),read,loadClaims(s))
+ const hash=digest(p),name='task-'+t.id+'-'+hash+'.json'
+ if(fs.existsSync(path.join(dir,name))){if(digest(read(name))!==hash)throw Error('Task cache integrity mismatch')}
+ else save(name,p)
+ return {id:t.id,name:t.name,file:path.relative(root,path.join(dir,name)),status:p.status,missingOutline:t.missingOutline}
+}
+function runTool(file,args=[]){
+ const r=cp.spawnSync(process.execPath,[path.join(root,file),...args],{cwd:root,stdio:'inherit',env:localEnv(process.env)})
+ if(r.error||r.status!==0)throw Error(file+' failed; stop before checkpoint')
+}
+const checks=['tests/validation.cjs','tests/outline.cjs','tests/audit-queue.cjs','tests/research-import.cjs','tests/local-pipeline.cjs','tests/screen.cjs','tests/review-packets.cjs','tests/check-evidence.cjs','tests/workflow.cjs']
+function verify(){for(const f of checks)runTool(f);runTool('tools/check-evidence.cjs',['--strict'])}
+function stateText(c){
+ const next=c.next?c.next.id+' — '+c.next.name:'No outline migrations remain; continue evidence and curriculum review.'
+ return '# Clinical Atlas — current state\n\n'+
+ 'Generated from canonical app data using `node tools/workflow.cjs refresh-state`. Git history is the checkpoint authority; use `git log -1 --oneline` and `git status --short`.\n\n'+
+ '## Current counts (structure only)\n\n'+Object.entries(c.counts).map(([k,v])=>'- '+k+': '+v).join('\n')+
+ '\n\n## Next action\n\n'+next+'\n\nRun `node tools/workflow.cjs next`, then `node tools/workflow.cjs prepare` for a single-topic review packet. Independently verify primary sources before integration. No parallel chats/subagents, no paid APIs.\n\n'+
+ '## Blockers and limits\n\nIndependent clinician review remains pending. Local screening and model suggestions are not medical evidence. Live Ollama and Europe PMC availability depend on the machine; offline queue/packet preparation works without either. Historical state and earlier decisions remain in PROJECT_STATE.md and HANDOFF.md.\n'
+}
+function refresh(c){
+ const file=path.join(root,'STATE.md'),tmp=file+'.'+process.pid+'.tmp'
+ fs.writeFileSync(tmp,stateText(c));fs.renameSync(tmp,file)
+}
+function git(args,inherit=false){
+ const r=cp.spawnSync('git',args,{cwd:root,encoding:'utf8',stdio:inherit?'inherit':'pipe'})
+ if(r.error||r.status!==0)throw Error('Git '+args[0]+' failed: '+(r.stderr||'').trim())
+ return (r.stdout||'').trim()
+}
+function checkpoint(message,files){
+ if(!message||!files.length)throw Error('checkpoint requires a message and explicit file paths')
+ if(git(['diff','--cached','--name-only']))throw Error('Existing staged changes: reconcile manually')
+ // Explicitly exclude private paths, raw research, and model output. Git ignore checks also apply.
+ for(const f of files){
+  if(!/^(?:[A-Z_]+\.(?:md|json)|(?:index|standalone)\.html|(?:tools|tests|content|quality)\/[\w.-]+\.(?:cjs|js|json)|\.gitignore)$/.test(f)||f.includes('local-worker-')||f.includes('..'))throw Error('Not an allowed checkpoint path: '+f)
+ }
+ verify()
+ if(files.some(f=>/^(?:index\.html|standalone\.html|content\/|tools\/(?:reader|outline|navigation|apply))/.test(f))){runTool('tests/reader-preview.cjs');runTool('tests/ui.cjs')}
+ // Refuse partial tracked checkpoints when another edit is present.
+ const changed=git(['diff','--name-only']).split('\n').filter(Boolean)
+ if(changed.some(f=>!files.includes(f)))throw Error('Unlisted tracked changes; preserve and reconcile before checkpoint')
+ git(['add','--',...files])
+ git(['diff','--cached','--check'])
+ git(['commit','-m',message],true)
+ console.log('Local recoverable checkpoint: '+git(['rev-parse','HEAD'])+'. Push only with user authorization.')
+}
+function main(args){
+ const cmd=args[0]||'status'
+ if(cmd==='verify'){verify();return}
+ if(cmd==='checkpoint'){checkpoint(args[1],args.slice(2));return}
+ const c=current()
+ if(cmd==='status'||cmd==='next')console.log(JSON.stringify({counts:c.counts,next:c.next?compact(c.next):null,nextReview:c.queue.find(t=>t.outline===15)?compact(c.queue.find(t=>t.outline===15)):null},null,2))
+ else if(cmd==='queue')console.log(JSON.stringify(c.queue.map(compact),null,2))
+ else if(cmd==='prepare'){
+  const id=args[1]===undefined?(c.next||c.queue[0])?.id:Number(args[1]),t=c.queue.find(x=>x.id===id)
+  if(!t)throw Error('Select a valid catalog topic ID')
+  console.log(JSON.stringify(prepare(c.s,t),null,2))
+ }else if(cmd==='refresh-state'){refresh(c);console.log('STATE.md refreshed; review and checkpoint explicitly.')}
+ else if(cmd==='local'){
+  const n=Number(args[1]||3)
+  if(!Number.isInteger(n)||n<1||n>12)throw Error('local batch size must be 1–12')
+  runTool('tools/local-pipeline.cjs',['--batch',String(n)])
+  if(c.next)console.log(JSON.stringify(prepare(c.s,c.next),null,2))
+ }else throw Error('Usage: node tools/workflow.cjs [status|next|queue|prepare [ID]|local [1–12]|refresh-state|verify|checkpoint MESSAGE FILE...]')
+}
+module.exports={current,compact,packet,stateText}
+if(require.main===module){try{main(process.argv.slice(2))}catch(e){console.error(e.message);process.exitCode=1}}

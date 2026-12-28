@@ -1,3 +1,5 @@
+> Full project scope and acceptance criteria. AGENTS.md and STATE.md define the current execution protocol; later user instructions (canonical 15-section outline, no parallel chats/subagents and no paid APIs) supersede historical workflow preferences here.
+
 ## Current priority override (28 December 2026)
 
 Redo all disease chapters in the exact uniform 15-section outline at the top of DISEASE_SCHEMA.md. Keep the uncluttered reader and existing content; do not mark legacy chapters complete based on inferred headings. Follow RESEARCH_PROMPT.md for every Instant research session and require independently checked primary-source claims before integration. Keep per-disease gaps and source review dates visible.
