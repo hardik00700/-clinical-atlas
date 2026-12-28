@@ -16,6 +16,7 @@ async function test(browser,url,isDesktop){
   },ids.slice(j,j+25))
  }
  await p.evaluate(()=>go(149))
+ await p.getByRole('button',{name:'Rapid revision',exact:true}).click();await p.locator('.find8').fill('example')
  await p.locator('.readerSupplement8 > summary').filter({hasText:'Related topics, medicines and tests'}).click()
  const sibling=p.locator('.subjectBrowse7 button').last()
  const next=Number(await sibling.getAttribute('data-topic'))
@@ -24,6 +25,7 @@ async function test(browser,url,isDesktop){
  assert.equal(await p.evaluate(()=>active),150)
  await p.evaluate(()=>back6())
  assert.equal(await p.evaluate(()=>active),149)
+ assert.equal(await p.locator('.find8').inputValue(),'example');assert.equal(await p.getByRole('button',{name:'Rapid revision',exact:true}).getAttribute('aria-pressed'),'true');await p.getByRole('button',{name:'Detailed study',exact:true}).click()
  await p.evaluate(()=>go(124))
  const fullCount=await p.locator('.readerBody8 .passage8').count();assert(fullCount>=24)
  const chapterSearch=p.getByRole('searchbox',{name:'Find within this chapter'})

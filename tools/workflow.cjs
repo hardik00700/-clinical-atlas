@@ -36,7 +36,7 @@ function runTool(file,args=[]){
  const r=cp.spawnSync(process.execPath,[path.join(root,file),...args],{cwd:root,stdio:'inherit',env:localEnv(process.env)})
  if(r.error||r.status!==0)throw Error(file+' failed; stop before checkpoint')
 }
-const checks=['tests/validation.cjs','tests/outline.cjs','tests/audit-queue.cjs','tests/research-import.cjs','tests/local-pipeline.cjs','tests/screen.cjs','tests/review-packets.cjs','tests/check-evidence.cjs','tests/workflow.cjs','tests/product-nav.cjs','tests/product-search.cjs','tests/reader-evidence.cjs']
+const checks=['tests/validation.cjs','tests/outline.cjs','tests/audit-queue.cjs','tests/research-import.cjs','tests/local-pipeline.cjs','tests/screen.cjs','tests/review-packets.cjs','tests/check-evidence.cjs','tests/workflow.cjs','tests/product-nav.cjs','tests/product-search.cjs','tests/reader-evidence.cjs','tests/product-journeys.cjs']
 function verify(){for(const f of checks)runTool(f);runTool('tools/check-evidence.cjs',['--strict'])}
 function stateText(c){
  const next=c.next?c.next.id+' - '+c.next.name:c.product.paused?'Usability milestones recorded; await user release approval.':'No outline migrations remain; continue evidence and curriculum review.'
