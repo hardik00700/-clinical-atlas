@@ -49,6 +49,7 @@ async function smoke(browser,url,variant,width){
   await page.getByRole('button',{name:'Emergency pathway',exact:true}).click()
   assert.match(await page.locator('#ecase h2').innerText(),/anaphylaxis/i);assert.match(await page.locator('#ecase .note').first().innerText(),/not an independently approved or complete clinical protocol/i);assert(await page.locator('#ecase a[href^=https]').count()>0)
   await noOverflow(page,variant+' topic emergency '+width)
+  const selectedEmergency=await page.locator('#ecase h2').boundingBox();assert(selectedEmergency&&selectedEmergency.y>=0&&selectedEmergency.y<850,variant+' selected emergency case must enter viewport');assert.equal(await page.locator('#ecase h2').evaluate(e=>document.activeElement===e),true)
   if(width===390)await capture(page,variant+'-390-topic-emergency')
   await page.locator('#productJourneyBack').click()
   assert.equal(await page.locator('#find').inputValue(),'anaphylaxis');assert.equal(await page.locator('.find8').inputValue(),'adrenaline');assert.equal(await page.getByRole('button',{name:'Clinical reference',exact:true}).getAttribute('aria-pressed'),'true')

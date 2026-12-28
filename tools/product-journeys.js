@@ -33,9 +33,10 @@ function openProductJourney(kind,id){
  else if(kind==='emergency'){show(target.tab);em(target.index)}
  else if(kind==='mcq'){qi=target.index;show(target.tab);practise()}
  renderProductJourneyReturn()
- const heading=root.querySelector('h1')
+ const destination=kind==='emergency'?$('ecase'):null
+ const heading=destination?.querySelector('h2')||root.querySelector('h1')
  if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}
- window.scrollTo(0,0)
+ if(destination)destination.scrollIntoView({block:'start'});else window.scrollTo(0,0)
 }
 function renderProductJourneyReturn(){
  if(!productJourneyReturn||page!==productJourneyReturn.tab||$('productJourneyBack'))return
