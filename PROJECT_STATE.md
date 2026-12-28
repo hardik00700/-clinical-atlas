@@ -1,3 +1,6 @@
+## CKD library update, 28 December 2026
+115 migrated with all eight earlier passages retained, new risk and referral reasoning, rapid revision and five original practice questions. KDIGO 2024, focused update notice and ICMR July 2026 consulted. Separate chat draft unavailable through context retrieval. Five explicit chapters, 80 legacy expanded, 480 brief. Next asthma 158, then common cardiometabolic and infectious topics. No clinician approval. Parent cbce57d.
+
 ## 28 December 2026 | Barrett oesophagus uniform expansion
 Added adult Barrett oesophagus (1066) from Instant candidate: 24 passages / 1700 words, all 15 outline headings; 2016 catalog URL explicitly historical, ACG 2022, ESGE 2023, AGA 2024/2025 and ISG 2019 cited, diagnostic and surveillance claims cross-checked. One legacy validation section (dose adjustments) remains missing; no fabricated drug specifics. 565 topics, 85 expanded, 46 legacy grouped, 4 explicit outline, 81 legacy expanded, 480 brief, 4717 checklist links, 4467 missing legacy sections, 344 warnings, 0 errors and no clinician approvals. Two more limited claim checks (52 total). Parent 6dc3fc5. Instant CKD draft requested.
 

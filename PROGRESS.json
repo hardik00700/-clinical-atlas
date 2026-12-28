@@ -10,6 +10,7 @@
     109,
     110,
     111,
+    115,
     116,
     117,
     118,
@@ -75,10 +76,10 @@
     1309
   ],
   "summary": {
-    "allReadingSections": 46,
+    "allReadingSections": 47,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 4717,
+    "linkedItems": 4742,
     "topics": 565,
     "expanded": 85,
     "short": 480,
@@ -87,10 +88,10 @@
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1360,
+    "referenceSyntaxChecks": 1363,
     "errors": 0,
     "warnings": 344,
-    "missingSections": 4467
+    "missingSections": 4465
   },
   "errors": [],
   "warnings": [
@@ -3929,10 +3930,109 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            1
+          ],
+          "1.Epidemiology": [
+            2
+          ],
+          "1.Risk factors": [
+            3
+          ],
+          "2.Pathophysiology": [
+            4
+          ],
+          "2.Pathogenesis": [
+            5
+          ],
+          "14.Prognosis": [
+            6,
+            22,
+            23
+          ],
+          "3.Symptoms": [
+            7
+          ],
+          "5.Diagnostic approach": [
+            8
+          ],
+          "5.Laboratory investigations": [
+            9
+          ],
+          "5.Diagnostic criteria": [
+            10
+          ],
+          "6.Clinical differentiation": [
+            11
+          ],
+          "7.Risk stratification": [
+            12
+          ],
+          "8.Goals of treatment": [
+            13
+          ],
+          "8.Management algorithm": [
+            14,
+            18
+          ],
+          "8.First-line treatment": [
+            15
+          ],
+          "4.Drug history": [
+            16
+          ],
+          "10.Renal impairment": [
+            17
+          ],
+          "8.Definitive management": [
+            19
+          ],
+          "11.Emergency recognition": [
+            20
+          ],
+          "12.Chronic complications": [
+            21
+          ],
+          "5.Screening test": [
+            24
+          ],
+          "18.Guideline comparison": [
+            25
+          ],
+          "15.Rapid revision notes": [
+            26
+          ],
+          "15.Practice MCQs": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        "unmapped": 285
       },
       "id": 115,
       "name": "Chronic Kidney Disease(CKD)",
@@ -3942,37 +4042,57 @@
           "status": "candidate",
           "candidates": [
             "Confirm chronicity",
-            "Classify by cause, GFR and albuminuria"
+            "Classify by cause, GFR and albuminuria",
+            "Worked example of classification",
+            "Who is missed by symptom-based detection",
+            "Identify the initiating lesion"
           ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "History and examination at the bedside"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why symptoms emerge at different times",
+            "From nephron loss to albumin leakage"
+          ]
         },
         "investigations": {
           "status": "candidate",
           "candidates": [
             "Confirm chronicity",
-            "Investigate the cause"
+            "Investigate the cause",
+            "Targeted screening and prevention",
+            "What a discordant result means",
+            "Worked example of classification",
+            "Kidney Failure Risk Equation in practice"
           ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Distinguish a trend from an acute event",
+            "Acute injury, glomerular inflammation or obstruction"
+          ]
         },
         "management": {
           "status": "candidate",
           "candidates": [
-            "Kidney-protective therapy"
+            "Kidney-protective therapy",
+            "Slow progression",
+            "SGLT2 inhibitors beyond diabetes",
+            "Does G5 automatically require dialysis?",
+            "When routine follow-up is unsafe"
           ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
+            "Kidney-protective therapy",
             "Empagliflozin · cardiorenal protection",
             "Lisinopril · hypertension"
           ]
@@ -3980,6 +4100,7 @@
         "contraindications": {
           "status": "candidate",
           "candidates": [
+            "Renin–angiotensin blockade and potassium",
             "Empagliflozin · cardiorenal protection",
             "Lisinopril · hypertension"
           ]
@@ -3987,6 +4108,7 @@
         "dose_adjustments": {
           "status": "candidate",
           "candidates": [
+            "Select the correct dosing estimate",
             "Empagliflozin · cardiorenal protection",
             "Lisinopril · hypertension"
           ]
@@ -3994,6 +4116,7 @@
         "interactions": {
           "status": "candidate",
           "candidates": [
+            "Reconcile prescriptions and over-the-counter drugs",
             "Empagliflozin · cardiorenal protection",
             "Lisinopril · hypertension"
           ]
@@ -4001,31 +4124,41 @@
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Complications and referral",
-            "Complications and related conditions"
+            "Complications and related conditions",
+            "Complications and referral"
           ]
         },
         "prognosis": {
           "status": "candidate",
           "candidates": [
-            "Slow progression"
+            "Slow progression",
+            "Distinguish a trend from an acute event"
           ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "When routine follow-up is unsafe",
+            "Targeted screening and prevention",
+            "Complications and referral",
+            "Indian referral pathway and visit checklist"
+          ]
         },
         "references": {
           "status": "candidate",
           "candidates": [
+            "How to use these recommendations",
+            "Rapid revision for NEET-PG",
+            "Original MCQ 1",
+            "Original MCQ 2",
+            "Original MCQ 3",
+            "Original MCQ 4",
+            "Original MCQ 5",
             "Chapter row citation keys"
           ]
         }
       },
-      "missing": [
-        "differential",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {

@@ -1,3 +1,9 @@
+## Next session
+Start with a progress and efficiency report. CKD 115 now has 32 passages including revision and five original questions. The Instant CKD risk section was subsequently retrieved directly and checked. Asthma 158 requested in the same Instant chat. Use targeted extracts, local scripted checks and shared guideline searches. Both Qwen 3B Coder and 4B missed exact JSON format in a small ordering test. Review suggestions manually. Prioritize common diseases one at a time.
+
+## CKD library update, 28 December 2026
+115 migrated with all eight earlier passages retained, new risk and referral reasoning, rapid revision and five original practice questions. KDIGO 2024, focused update notice and ICMR July 2026 consulted. Separate chat draft unavailable through context retrieval. Five explicit chapters, 80 legacy expanded, 480 brief. Next asthma 158, then common cardiometabolic and infectious topics. No clinician approval. Parent cbce57d.
+
 ## Current: Barrett integrated; continue CKD
 Parent 6dc3fc5. Barrett (1066) has 24 passages in 15 explicit headings; dose-adjustment item still open. CKD draft requested from Instant at https://chatgpt.com/c/6b3163dc-e764-83ee-870d-27d7ec9ee063. Verify KDIGO 2024 and any current updates before import. Four uniform chapters (618, 1047, 1048, 1066), 81 other expanded and 480 brief to migrate. Continue without paid APIs or additional cloud agents.
 

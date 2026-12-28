@@ -1,3 +1,6 @@
+## CKD library update, 28 December 2026
+115 migrated with all eight earlier passages retained, new risk and referral reasoning, rapid revision and five original practice questions. KDIGO 2024, focused update notice and ICMR July 2026 consulted. Separate chat draft unavailable through context retrieval. Five explicit chapters, 80 legacy expanded, 480 brief. Next asthma 158, then common cardiometabolic and infectious topics. No clinician approval. Parent cbce57d.
+
 ## Next: CKD (Instant research already requested)
 Review CKD against KDIGO and Indian guidance, then asthma, urticaria/angioedema, hypothyroidism and remaining diseases. Four explicit uniform outline chapters, 81 expanded pending, 480 brief. Preserve previous passages; fill gaps with reviewed disease-specific content, no false completeness.
 

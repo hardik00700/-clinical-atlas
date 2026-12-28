@@ -5,11 +5,11 @@ Catalog snapshot: application-content checkpoint **archive without Git metadata*
 ## 1. Scope and status
 
 - 565 catalog topics (including diseases, syndromes, clinical presentations and procedures).
-- 46 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
-- 39 other expanded / partial records.
+- 47 expanded records with all 15 explicit reading groups, **not** fully completed checklist or clinician-approved monographs.
+- 38 other expanded / partial records.
 - 480 concise-only records; these are not empty, but detailed chapters have not yet been expanded.
 - Clinician-signed-off topics: 0.
-- Current checklist: 310 fields; 4717 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
+- Current checklist: 310 fields; 4742 linked topic-field pairs. Mapped is not equivalent to fully verified or complete.
 
 ## 2. Instructions for the research session
 
@@ -107,6 +107,7 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 5 | Scrub typhus | Fever series | 15/15 | 60/310 | https://www.cdc.gov/typhus/hcp/clinical-overview/clinical-overview-of-scrub-typhus.html |
 | 96 | Bradyarrhythmias | Cardiology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492063_bradyarrthymia13_2_2.pdf |
 | 100 | STEMI | Cardiology | 15/15 | 87/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf |
+| 115 | Chronic Kidney Disease(CKD) | Nephrology | 15/15 | 25/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_chronickidneydisease-updated.pdf |
 | 117 | Urinary Tract Infection(UTI) | Nephrology | 15/15 | 81/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807340_uti.pdf |
 | 122 | Acute paralysis | Neurology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf |
 | 123 | Dementia | Neurology | 15/15 | 89/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf |
@@ -163,7 +164,6 @@ Review remaining ID 3 and 5 gaps per START_HERE.md. Next IDs 4 (leptospirosis), 
 | 110 | Otorrhoea | ENT | 0/15 | 17/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_otorrhoea.pdf |
 | 111 | Pharyngitis and Sore Throat | ENT | 0/15 | 20/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952349_ent_pharyngitis_and_sore_throat.pdf |
 | 114 | Acute Kidney Injury(AKI) | Nephrology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807239_acutekidneyinjury-updated.pdf |
-| 115 | Chronic Kidney Disease(CKD) | Nephrology | 0/15 | 0/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_chronickidneydisease-updated.pdf |
 | 116 | Glomerular Diseases | Nephrology | 0/15 | 16/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_glomerulardiseases-updated.pdf |
 | 118 | Hemodialysis | Nephrology | 0/15 | 15/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807343_hemodialysis-new2.pdf |
 | 119 | Peritoneal Dialysis | Nephrology | 0/15 | 17/310 | https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807341_peritonealdialysis-new1.pdf |

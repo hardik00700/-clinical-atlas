@@ -1,0 +1,542 @@
+{
+  "id": 115,
+  "title": "Chronic kidney disease in adults",
+  "related": [
+    114,
+    1113,
+    101,
+    501,
+    1310
+  ],
+  "refs": {
+    "kd": [
+      "KDIGO CKD 2024",
+      "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+    ],
+    "anaemia": [
+      "KDIGO • Anaemia 2026",
+      "https://kdigo.org/guidelines/anemia-in-ckd/"
+    ],
+    "ckIndia": [
+      "ICMR CKD workflow, July 2026",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_chronickidneydisease-updated.pdf"
+    ],
+    "ckSummary": [
+      "KDIGO 2024 executive summary",
+      "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf"
+    ],
+    "ckUpdate": [
+      "KDIGO focused update announcement, March 2026",
+      "https://kdigo.org/kdigo-announces-update-to-2024-ckd-guideline/"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Confirm chronicity",
+      "text": "Persistently reduced filtration below 60 mL/min/1.73 m² or kidney damage such as albuminuria, abnormal sediment or structural disease for at least three months supports CKD. Review prior tests and imaging. A single low eGFR may be AKI and needs timely reassessment. Loss of nephrons increases workload in surviving units, sustaining intraglomerular stress and fibrosis.",
+      "fields": [
+        "1.Definition"
+      ],
+      "sources": [
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Classify by cause, GFR and albuminuria",
+      "text": "G1 ≥90, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29 and G5 <15 mL/min/1.73 m². Urine ACR in mg/g is A1 <30, A2 30–300 and A3 >300 in the KDIGO table. G1 and G2 alone do not diagnose CKD. Document cause and both axes. Albumin leakage adds prognostic information at any filtration level.",
+      "fields": [
+        "1.Classification"
+      ],
+      "sources": [
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Who is missed by symptom-based detection",
+      "text": "Early disease may be silent. A clinic treating diabetes, vascular disease or hypertension will encounter a different risk distribution from a community screening programme. Counting only people receiving dialysis misses earlier disease and people without access to replacement therapy. Indian primary care should actively look for prior acute kidney injury, urinary abnormalities, longstanding metabolic disease and a family history. These workflow criteria cannot establish a national prevalence.",
+      "fields": [
+        "1.Epidemiology"
+      ],
+      "sources": [
+        "ckIndia",
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Identify the initiating lesion",
+      "text": "Diabetes and hypertension commonly coexist with CKD. Establish their duration and look for a compatible clinical course before assigning cause. Blood in the urine, sudden heavy protein loss or rapid loss of filtration should prompt investigation for an additional process. Ask about recurrent stones, childhood infections, urinary obstruction, systemic inflammatory symptoms, family members with kidney failure and potentially nephrotoxic remedies.",
+      "fields": [
+        "1.Risk factors"
+      ],
+      "sources": [
+        "ckIndia",
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "From nephron loss to albumin leakage",
+      "text": "A surviving nephron can increase its filtration when neighbouring units fail. This adaptation can initially mask loss of reserve. Persistent glomerular pressure and injury to the filtration barrier permit albumin to enter urine. Tubular injury and interstitial scarring further reduce functional mass. A person can therefore have substantial albuminuria while estimated filtration remains relatively preserved. Conversely, vascular or tubulointerstitial disease may reduce filtration with little albumin leakage.",
+      "fields": [
+        "2.Pathophysiology"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Why symptoms emerge at different times",
+      "text": "Reduced sodium excretion can expand extracellular volume, increasing blood pressure and causing oedema. Impaired potassium and acid handling become especially important during acute illness or medication changes. Reduced erythropoietin production contributes to fatigue through anaemia. Disturbed phosphate balance and vitamin D metabolism can drive secondary hyperparathyroidism. These processes evolve at different rates, so a single creatinine result cannot predict the entire complication profile.",
+      "fields": [
+        "2.Pathogenesis"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Distinguish a trend from an acute event",
+      "text": "Plot filtration and albuminuria alongside admissions, illnesses and treatment changes. Stable impairment over years differs from a steep fall over weeks even when the final eGFR is identical. KDIGO flags an eGFR change exceeding 20% on repeat measurement or a doubling of urine ACR for evaluation. Look for dehydration, infection, obstruction and drug effects. An early haemodynamic fall after protective treatment needs interpretation in context.",
+      "fields": [
+        "14.Prognosis"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "History and examination at the bedside",
+      "text": "Ask about change in urine volume, nocturia, frothy urine, haematuria, breathlessness, reduced appetite, itch and reduced exercise capacity. Document blood pressure, weight trend, peripheral oedema, jugular venous pressure and pulmonary crackles. Look for pallor and signs of systemic disease. Assess perfusion as well as congestion. Oedema alone cannot establish intravascular volume or a renal cause.",
+      "fields": [
+        "3.Symptoms"
+      ],
+      "sources": [
+        "ckIndia",
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Investigate the cause",
+      "text": "Check BP, diabetes history, hereditary disease, urinary symptoms and exposure to NSAIDs or unregulated preparations. Repeat an elevated random ACR with a first-morning sample. Examine sediment and use ultrasound for suspected structural disease. Consider combined creatinine–cystatin C estimation where unusual muscle mass distorts creatinine and a dosing or referral decision depends on it.",
+      "fields": [
+        "5.Diagnostic approach"
+      ],
+      "sources": [
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "What a discordant result means",
+      "text": "A creatinine-based estimate assumes relatively stable kidney function. In rapidly evolving illness, use serial creatinine and urine output to assess acute injury. Low muscle mass may make creatinine falsely reassuring. A negative conventional protein dipstick can miss moderate albuminuria. Request quantitative urine albumin-to-creatinine ratio and confirm an unexpected elevation after transient contributors such as infection or strenuous exercise resolve.",
+      "fields": [
+        "5.Laboratory investigations"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Worked example of classification",
+      "text": "An adult with established diabetic kidney disease has eGFR 52 mL/min/1.73 m² and urine ACR 420 mg/g on repeated testing over five months. Record diabetic kidney disease G3a A3. The filtration category alone would hide severe albuminuria. Recheck the trajectory, review kidney-protective treatment and assess referral needs. If the same results first appeared during sepsis, assess acute kidney injury promptly before assuming chronicity.",
+      "fields": [
+        "5.Diagnostic criteria"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Acute injury, glomerular inflammation or obstruction",
+      "text": "A recent normal creatinine with abrupt oliguria favours acute injury. Prior sustained abnormalities support CKD, and both can coexist. Dysmorphic red cells or red cell casts with proteinuria suggest glomerular inflammation and warrant urgent specialist assessment when function is falling. Retention, stones or hydronephrosis raise concern for obstruction. Small scarred kidneys support chronicity, but normal size does not exclude CKD.",
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Kidney Failure Risk Equation in practice",
+      "text": "For adults with G3–G5 disease use an externally validated prediction equation appropriate to the population. The four-variable KFRE uses age, sex, eGFR and urine ACR. Check units and time horizon. A five-year risk of 3–5% can inform referral. A two-year risk above 40% can guide modality education and preparation for access or transplantation. These are planning thresholds. Do not extrapolate to G1–G2, use unstable AKI values or delay referral for urgent findings.",
+      "fields": [
+        "7.Risk stratification"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Slow progression",
+      "text": "Individualize BP control, address smoking and cardiovascular risk, and support a tolerable diet. KDIGO suggests sodium below 2 g/day and about 0.8 g protein/kg/day in adults with G3–G5 who are metabolically stable and not on dialysis. Frailty, wasting and salt-losing states need tailored advice. Monitor potassium before imposing dietary restriction.",
+      "fields": [
+        "8.Goals of treatment"
+      ],
+      "sources": [
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Kidney-protective therapy",
+      "text": "Use an ACE inhibitor or ARB where indicated by albuminuria and comorbidity. Review BP, creatinine and potassium after initiation or titration in 2–4 weeks, earlier in high-risk patients. Investigate a creatinine rise over 30% within four weeks for depletion, drug effects or renovascular disease. KDIGO recommends SGLT2 inhibition in CKD with eGFR ≥20 and ACR ≥200 mg/g or with heart failure independent of albuminuria. Diabetes adds other indications.",
+      "fields": [
+        "8.Management algorithm"
+      ],
+      "sources": [
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "contraindications",
+      "heading": "Renin–angiotensin blockade and potassium",
+      "text": "Use one appropriate ACE inhibitor or ARB for eligible albuminuric disease. Avoid combining ACE inhibitor, ARB and direct renin inhibitor classes. Check for hypotension, volume loss and potassium elevation. Where feasible address contributors to hyperkalaemia before withdrawing effective therapy. Symptomatic hypotension or potassium that remains uncontrolled despite treatment may require reduction or cessation. A fall below eGFR 30 alone does not mandate withdrawal.",
+      "fields": [
+        "8.First-line treatment"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "interactions",
+      "heading": "Reconcile prescriptions and over-the-counter drugs",
+      "text": "A diuretic can contribute to volume depletion during vomiting. An NSAID can impair compensatory renal blood flow, and concurrent renin–angiotensin blockade can further lower filtration pressure. Ask specifically about pain medicines, supplements, salt substitutes and recently added prescriptions. Document which drugs were interrupted, the reason and who will review restarting them after recovery.",
+      "fields": [
+        "4.Drug history"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "dose_adjustments",
+      "heading": "Select the correct dosing estimate",
+      "text": "Check the individual medicine label for the required kidney function estimate and dosing interval. Body surface area indexing can matter at extremes of body size. If a narrow therapeutic margin makes the decision sensitive to estimation error, obtain a more accurate estimate or measured filtration where available. Reassess dosing during acute illness and after dialysis begins because clearance can change substantially.",
+      "fields": [
+        "10.Renal impairment"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "SGLT2 inhibitors beyond diabetes",
+      "text": "KDIGO 2024 also suggests treatment for adults with eGFR 20–45 mL/min/1.73 m² and ACR below 200 mg/g. The evidence strength differs from the higher-albuminuria recommendation. A modest initial reversible dip in filtration is expected. Assess a marked or symptomatic fall. Withhold during prolonged fasting, surgery or critical illness when ketosis risk is higher and provide a clear reassessment plan.",
+      "fields": [
+        "8.Management algorithm"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Does G5 automatically require dialysis?",
+      "text": "No. Consider symptoms, pericarditis, resistant electrolyte or volume problems, nutritional decline, quality of life and preferences. Discuss transplant, dialysis and comprehensive conservative care early.",
+      "fields": [
+        "8.Definitive management"
+      ],
+      "sources": [
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "When routine follow-up is unsafe",
+      "text": "New severe breathlessness with pulmonary oedema, suspected severe hyperkalaemia, profound acidosis, confusion suggestive of uraemia or suspected uraemic pericarditis require emergency evaluation. Assess airway, breathing, circulation and oxygenation, obtain ECG and urgent electrolytes, assess urine output and involve emergency and renal teams. Treat life-threatening abnormalities immediately under local protocols. Refractory electrolyte, acid–base or fluid problems may require urgent dialysis.",
+      "fields": [
+        "11.Emergency recognition"
+      ],
+      "sources": [
+        "ckIndia",
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Complications and related conditions",
+      "text": "Anaemia — Reduced erythropoietin and limited iron availability can coexist. Review CBC, reticulocytes, ferritin and transferrin saturation before attributing anaemia to CKD.\nHyperkalaemia — Reduced excretion and potassium-retaining medicines can combine. Review supplements and interacting medicines before decisions on long-term kidney protection.\nAcute Kidney Injury(AKI) — Low reserve increases susceptibility to acute injury during sepsis, volume loss or nephrotoxic exposure.",
+      "fields": [
+        "12.Chronic complications"
+      ],
+      "sources": [
+        "kd",
+        "anaemia"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Complications and referral",
+      "text": "Track eGFR and ACR at least annually, more often with higher risk. Assess anaemia, acidosis, hyperkalaemia, fluid overload and mineral disease. Persistent eGFR under 30, rapid decline, active sediment or resistant BP merits specialist evaluation. A validated five-year kidney failure risk of 3–5% can guide referral in G3–G5. Plan care before symptoms force an emergency start.",
+      "fields": [
+        "14.Prognosis"
+      ],
+      "sources": [
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Indian referral pathway and visit checklist",
+      "text": "ICMR July 2026 lists newly diagnosed cases for initial referral as well as rapid progression, new complications and replacement therapy discussions. Use the local pathway even if a calculated risk appears low. At review compare blood pressure, weight, symptoms, eGFR and ACR with previous results, reconcile medications and arrange potassium monitoring after treatment changes. Record the next test date and who will act on abnormal results.",
+      "fields": [
+        "14.Prognosis"
+      ],
+      "sources": [
+        "ckIndia",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Targeted screening and prevention",
+      "text": "Pair an estimate of filtration with urine ACR in people at risk, including those with diabetes, hypertension, prior AKI or a family history. Check abnormal findings for persistence while investigating acute danger promptly. Review vaccination status, smoking, cardiovascular risk and avoidable nephrotoxic exposures. Explain why symptom improvement alone cannot establish kidney recovery.",
+      "fields": [
+        "5.Screening test"
+      ],
+      "sources": [
+        "ckIndia",
+        "kd"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "How to use these recommendations",
+      "text": "The Indian workflow covers recognition, stabilisation and levels of referral. KDIGO 2024 supplies the classification, risk equations and treatment recommendations. KDIGO announced a focused revision of the treatment chapter in March 2026. Check for final revisions before applying treatment thresholds. This chapter addresses adults outside specialised transplant, pregnancy and paediatric pathways.",
+      "fields": [
+        "18.Guideline comparison"
+      ],
+      "sources": [
+        "ckIndia",
+        "kd",
+        "ckSummary",
+        "ckUpdate"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Rapid revision for NEET-PG",
+      "text": "- Establish duration first. A new abnormal result can be acute.\n- Write cause, G category and A category together.\n- G2 requires evidence of damage. A3 can occur with preserved eGFR.\n- KFRE estimates future risk. Current complications determine emergency action.\n- G5 alone cannot decide dialysis timing.",
+      "fields": [
+        "15.Rapid revision notes"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Original MCQ 1",
+      "text": "Repeated eGFR 76 with ACR 95 mg/g for six months. Which category applies?\nA. G1 A2 | B. G2 A2 | C. G3a A1 | D. CKD excluded\nAnswer B. Filtration is in G2 and persistent moderate albuminuria establishes kidney damage despite eGFR above 60.",
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Original MCQ 2",
+      "text": "A patient has creatinine elevation and oliguria during sepsis with no old results. What comes first?\nA. Label G5 | B. Wait three months | C. Assess and manage AKI now | D. Calculate KFRE\nAnswer C. Acute injury requires immediate evaluation. Chronicity can be investigated concurrently. KFRE assumes an appropriate chronic disease population.",
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Original MCQ 3",
+      "text": "Which change warrants evaluation during stable CKD follow-up?\nA. ACR doubles | B. ACR falls 5% | C. eGFR changes 2% | D. Unchanged ACR\nAnswer A. Doubling exceeds expected variability. Confirm and seek transient or pathological causes before inferring progression.",
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Original MCQ 4",
+      "text": "A clinically stable adult starts an ARB for albuminuric CKD. What monitoring is central?\nA. Only annual urine testing | B. BP, creatinine and potassium within 2–4 weeks | C. Routine biopsy | D. Add ACE inhibitor\nAnswer B. Check sooner when risk is high. Combining renin–angiotensin inhibitors increases adverse effects.",
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Original MCQ 5",
+      "text": "Which finding most strongly supports urgent dialysis assessment?\nA. Stable G5 alone | B. Isolated A2 | C. Controlled hypertension | D. Refractory pulmonary oedema\nAnswer D. Refractory fluid overload threatens gas exchange. Disease stage or albumin category alone cannot define the timing.",
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
