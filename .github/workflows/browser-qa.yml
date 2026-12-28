@@ -1,0 +1,67 @@
+name: Clinical Atlas free browser QA
+
+on:
+  push:
+    branches: [main, ux-navigation-preview]
+    paths:
+      - 'index.html'
+      - 'standalone.html'
+      - 'desktop.cjs'
+      - 'content/**'
+      - 'quality/**'
+      - 'tools/**'
+      - 'tests/**'
+      - 'PRODUCT_PLAN.json'
+      - '.github/workflows/browser-qa.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'standalone.html'
+      - 'desktop.cjs'
+      - 'content/**'
+      - 'quality/**'
+      - 'tools/**'
+      - 'tests/**'
+      - 'PRODUCT_PLAN.json'
+      - '.github/workflows/browser-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atlas-browser-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  browser-qa:
+    # Fail closed on costs: only run on a public repository on a standard hosted runner.
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ATLAS_TEST_BROWSER_MODE: chromium
+      ATLAS_BROWSER_SCREENSHOTS: log
+      CI: 'true'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Install pinned test-only Playwright and Chromium
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund playwright@1.66.1
+          npx --no-install playwright install --with-deps chromium
+      - name: Structural and evidence regression
+        run: node tools/workflow.cjs verify
+      - name: Responsive visual and navigation smoke tests
+        run: node tests/browser-visual.cjs
+      - name: Full browser and desktop regression
+        run: node tests/ui.cjs
+      - name: Universal reader regression (all three widths)
+        run: node tests/reader-preview.cjs
+      # Screenshots are small, bounded JPEGs in the smoke test job log. No artifact uploads,
+      # cache allocations, larger runners, third-party APIs, credentials or local-model calls.

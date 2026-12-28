@@ -1,0 +1,48 @@
+'use strict'
+// Synthetic, educational-only browser smoke test. No patient/record content or external requests.
+const assert=require('node:assert/strict'),{launchBrowser,startDesktop,standaloneURL}=require('./browser-fixture.cjs')
+async function noOverflow(page,label){
+ const dimensions=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}))
+ assert(dimensions.scroll<=dimensions.width+1,`${label}: horizontal overflow ${dimensions.scroll} > ${dimensions.width}`)
+}
+async function capture(page,name){
+ if(process.env.ATLAS_BROWSER_SCREENSHOTS!=='log')return
+ // Bound log size and publish only a screenshot of the synthetic learning view, never an address/token or records.
+ let jpg=await page.screenshot({type:'jpeg',quality:45,animations:'disabled',fullPage:false})
+ if(jpg.length>65000)jpg=await page.screenshot({type:'jpeg',quality:25,animations:'disabled',fullPage:false})
+ if(jpg.length>65000){console.log('ATLAS_SCREENSHOT_SKIPPED '+name+' exceeds 65KB limit');return}
+ const encoded=jpg.toString('base64'),size=2500,total=Math.ceil(encoded.length/size)
+ for(let i=0;i<total;i++)console.log(`ATLAS_JPEG ${name} ${i+1}/${total} ${encoded.slice(i*size,(i+1)*size)}`)
+}
+async function navButton(page,name){
+ const button=page.locator('#nav button').filter({hasText:new RegExp('^'+name+'$')}).first()
+ if(!await button.isVisible()){const summary=page.locator('#nav .productMenu > summary');assert(await summary.isVisible(),`Missing destination ${name}`);await summary.click()}
+ await button.click()
+}
+async function smoke(browser,url,variant,width){
+ const page=await browser.newPage({viewport:{width,height:850},colorScheme:'light'}),errors=[]
+ try{
+  page.on('pageerror',e=>errors.push(e.message));await page.route('**/*',route=>{const u=new URL(route.request().url());return u.protocol==='file:'||u.protocol==='data:'||u.protocol==='blob:'||u.hostname==='127.0.0.1'?route.continue():route.abort()})
+  await page.goto(url);await page.locator('#find').waitFor();await page.locator('#count').waitFor();await noOverflow(page,variant+' home '+width)
+  const primary=page.locator('#nav > button'),menu=page.locator('#nav .productMenu > summary'),improved=await menu.count()>0
+  assert(await primary.count()>=3);assert(await primary.first().isVisible())
+  if(improved){
+   await menu.click();assert(await page.locator('.productMenu[open]').count()===1);await noOverflow(page,variant+' menu '+width)
+   const bounds=await page.locator('.productMenuPanel').boundingBox();assert(bounds&&bounds.x>=-1&&bounds.x+bounds.width<=width+1,variant+' menu clips viewport')
+   await page.keyboard.press('Escape');assert.equal(await page.locator('.productMenu[open]').count(),0)
+  }
+  if(width!==820)await capture(page,`${variant}-${width}-home-light`)
+  await page.locator('#find').fill('asthma');const first=page.locator('#results button').first();await first.waitFor();assert.match(await first.innerText(),/asthma/i);await first.click()
+  await page.locator('.readerBody8 .passage8').first().waitFor();assert.match(await page.locator('#detail h2').first().innerText(),/asthma/i)
+  for(const mode of ['Detailed study','Rapid revision','Clinical reference']){await page.getByRole('button',{name:mode,exact:true}).click();assert(await page.locator('.readerBody8 .passage8').count()>0);await noOverflow(page,`${variant} ${width} ${mode}`)}
+  await page.getByRole('button',{name:'Detailed study',exact:true}).click();const theme=await page.locator('.reader8').getAttribute('data-theme');if(theme!=='dark')await page.getByRole('button',{name:'Dark mode',exact:true}).click();assert.equal(await page.locator('.reader8').getAttribute('data-theme'),'dark');await noOverflow(page,variant+' dark '+width)
+  if(width===820){await page.locator('.reader8').scrollIntoViewIfNeeded();await capture(page,`${variant}-${width}-reader-dark`)}
+  await page.getByRole('button',{name:'Light mode',exact:true}).click();assert.notEqual(await page.locator('.reader8').getAttribute('data-theme'),'dark')
+  await navButton(page,improved?'Emergency':'ER');assert.match(await page.locator('h1').first().innerText(),/emergency/i);await noOverflow(page,variant+' emergency '+width)
+  await navButton(page,improved?'Learning':'Recall');assert(await page.locator('h1').count()>0);await noOverflow(page,variant+' learning '+width)
+  await navButton(page,'Calculators');assert.match(await page.locator('h1').first().innerText(),/calculator/i)
+  await navButton(page,'Library');await page.locator('#find').waitFor();assert.deepEqual(errors,[],variant+' JavaScript errors')
+  console.log(`PASS ${variant} ${width}px: home, menu, search, reader modes, light/dark, emergency, learning and tools`)
+ }finally{await page.close()}
+}
+;(async()=>{const browser=await launchBrowser();let server;try{server=await startDesktop();for(const [variant,url] of [['standalone',standaloneURL()],['desktop',server.url]])for(const width of [390,820,1366])await smoke(browser,url,variant,width)}finally{server?.close();await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1})
