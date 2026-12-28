@@ -27,6 +27,10 @@
     "thyPreg26": [
       "ATA November 2026 summary on hypothyroidism in pregnancy",
       "https://www.thyroid.org/patient-thyroid-information/ct-for-patients/november-2026/vol-19-issue-11-p-3-4/"
+    ],
+    "thyICMR22": [
+      "ICMR/DHR Standard Treatment Workflow: Hypothyroidism, July 2022; local diagnostic comparison",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_hypothyroidism.pdf"
     ]
   },
   "rows": [
@@ -149,7 +153,8 @@
       ],
       "sources": [
         "thyNICE",
-        "thyATA14"
+        "thyATA14",
+        "thyICMR22"
       ],
       "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
@@ -305,19 +310,21 @@
       "group": 15,
       "outline": 15,
       "heading": "Primary sources and limitations",
-      "text": "Core references: NICE NG145, 2025 European Thyroid Association levothyroxine guideline, 2014 ATA replacement guideline and updated 2026 ATA pregnancy guidance. Primary nonpregnancy and pregnancy protocols must not be conflated. This educational chapter was prepared on 2026-12-28. No recent authoritative India-specific prevalence estimate, IV myxoedema regimen or pregnancy dosing algorithm was independently verified for this record; these remain review gaps, not implied permissions to prescribe. Independent clinical review remains pending.",
+      "text": "Core references: NICE NG145, 2025 European Thyroid Association levothyroxine guideline, 2014 ATA replacement guideline and updated 2026 ATA pregnancy guidance. Primary nonpregnancy and pregnancy protocols must not be conflated. This educational chapter was prepared on 2026-12-28. No recent authoritative India-specific prevalence estimate, IV myxoedema regimen or pregnancy dosing algorithm was independently verified for this record; these remain review gaps, not implied permissions to prescribe. Independent clinical review remains pending. The July 2022 ICMR workflow was retrieved and checked for the distinction between overt, subclinical and central disease. Its dosing and follow-up targets are not interchangeable with NICE guidance and remain a separate review task.",
       "section": "references",
       "fields": [
         "18.Current clinical guidelines",
         "18.International guidelines",
         "18.References",
-        "18.Last reviewed date"
+        "18.Last reviewed date",
+        "18.Indian guidelines"
       ],
       "sources": [
         "thyNICE",
         "thyETA25",
         "thyATA14",
-        "thyATA26"
+        "thyATA26",
+        "thyICMR22"
       ],
       "verifiedOn": "2026-12-28",
       "reviewStatus": "draft"

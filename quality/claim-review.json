@@ -1107,6 +1107,435 @@
       "reviewStatus": "limited source check",
       "independentClinicianReview": false,
       "rowDigest": "cc1213ae00bdcb53fe6304c2e51553eb19aadf04046ec7771e0daa3426ff9b6f"
+    },
+    {
+      "topic": 218,
+      "heading": "TSH and FT4 diagnostic reasoning",
+      "scope": "ICMR July 2022 hypothyroidism workflow; diagnostic distinction only",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_hypothyroidism.pdf#page=1",
+          "locator": "How does one confirm clinical suspicion of hypothyroidism?",
+          "access": "Official ICMR workflow PDF retrieved; diagnostic panel checked"
+        }
+      ],
+      "finding": "ICMR differentiates elevated TSH with low versus normal FT4 in overt versus subclinical primary disease, and low FT4 with inappropriately low or normal TSH in central disease; supports pituitary evaluation. Other details, dosing and follow-up require separate review.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "c8692d43dcf8970d8ea3b410250bfd9cba72dcb34ae77fda8d524382cc4ad3ff"
+    },
+    {
+      "topic": 127,
+      "heading": "Emergency investigations and neuroimaging",
+      "scope": "Immediate glucose and CT/MRI; advanced imaging selection; no unnecessary advanced-imaging delay for selected standard-window eligible disabling AIS",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=35",
+          "locator": "October 2019 Stroke STW: preliminary management, investigations and discharge planning",
+          "access": "Official ICMR manual retrieved; relevant panels checked"
+        },
+        {
+          "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-%20ischemic-stroke/top-things-to-know",
+          "locator": "January 26, 2026 AHA/ASA AIS guideline summary, items 3, 6 and 7",
+          "access": "Official professional society guideline summary retrieved; selected claims checked; full exclusion criteria not reviewed"
+        }
+      ],
+      "finding": "Checked immediate glucose and brain imaging in ICMR; AHA endorses rapid eligible standard-window thrombolysis without advanced-imaging selection and selected extended-window treatment using advanced imaging. Other workup details require separate review.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "86eb08e07e2d4f56c6bd0f534ac3dd168f476df1d7a29431a3824f6bd48608d0"
+    },
+    {
+      "topic": 127,
+      "heading": "Treatment algorithm: ischaemic reperfusion",
+      "scope": "Eligible adult AIS treatment choice and selected time/imaging windows; limited overview, not a dose or exclusion review",
+      "sources": [
+        {
+          "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-%20ischemic-stroke/top-things-to-know",
+          "locator": "January 26, 2026 AHA/ASA AIS guideline summary, items 3, 6 and 7",
+          "access": "Official professional society guideline summary retrieved; selected claims checked; full exclusion criteria not reviewed"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=35",
+          "locator": "October 2019 Stroke STW: preliminary management, investigations and discharge planning",
+          "access": "Official ICMR manual retrieved; relevant panels checked"
+        }
+      ],
+      "finding": "AHA 2026 supports either alteplase or tenecteplase in the 4.5-hour window, imaging-based extended treatment in selected cases and EVT in selected LVO including eligible basilar occlusion. ICMR supports rapid transfer and eligible thrombolysis/EVT. Full eligibility, drug labels and local capability remain pending.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "27f43dc04f8f3845672a86f71c7b9054492413f2dbcc35693fd315cb82255924"
+    },
+    {
+      "topic": 127,
+      "heading": "Prognosis and discharge follow-up",
+      "scope": "ICMR suggested discharge timetable and rehabilitation disciplines only",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=35",
+          "locator": "October 2019 Stroke STW: preliminary management, investigations and discharge planning",
+          "access": "Official ICMR manual retrieved; relevant panels checked"
+        }
+      ],
+      "finding": "ICMR workflow lists follow-up at two weeks, one, three and six months, with physiotherapy, occupational and speech rehabilitation. This is a local workflow schedule, not individual clinical clearance.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "29ceb17b5c52673355827a7cee6881134ffdbb981cb76404729557be2749619f"
+    },
+    {
+      "topic": 127,
+      "heading": "Epidemiology: global burden and Indian registries",
+      "scope": "WHO 2021 global estimates and historical regional registry figures only",
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/stroke",
+          "locator": "19 December 2025 fact sheet, Key facts (GBD 2021)",
+          "access": "WHO fact sheet retrieved; numerical estimates checked"
+        },
+        {
+          "url": "https://ncdirindia.org/All_Reports/Monograph_2022/ICMR_NCDIR_Monograph.pdf#page=19",
+          "locator": "ICMR-NCDIR monograph p.11, National Stroke Registry Programme",
+          "access": "Official ICMR-NCDIR monograph retrieved; regional first-ever incidence checked"
+        }
+      ],
+      "finding": "Verified 11.9 million new strokes, 160 million DALYs, and ICMR regional first-ever stroke figures (Cuttack 187, Cachar 96 per lakh annually). Not national contemporary incidence.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "7c5c4993261958ad5314d4fa5ea8d664c1f56759eedaa3e3912515edd8399761"
+    },
+    {
+      "topic": 127,
+      "heading": "Disease progression: acute injury, reassessment and recovery",
+      "scope": "Post-IVT worsening findings requiring urgent reassessment, not entire natural history",
+      "sources": [
+        {
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+          "locator": "2026 AIS guideline section 4.6.2 and Table 7",
+          "access": "Official full guideline section and treatment table retrieved; selected dose/monitoring claims checked"
+        },
+        {
+          "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage/top-things-to-know",
+          "locator": "AHA/ASA December 17, 2026 ICH guideline summary, items 2, 4 and 5",
+          "access": "Official guideline summary retrieved; specific BP/reversal statements checked"
+        }
+      ],
+      "finding": "Table 7 supports emergency CT for severe headache, nausea/vomiting, acute hypertension or worsening neurological examination and stopping ongoing alteplase. The whole progression and rehabilitation narrative requires broader review.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "921486032c773a89fba228d60084d952c818cdf2c3ce70953da5e361c2c77caf"
+    },
+    {
+      "topic": 127,
+      "heading": "Severity assessment: NIHSS and functional disability",
+      "scope": "Scale purpose and mRS endpoints; disability and acute treatment decision limitation",
+      "sources": [
+        {
+          "url": "https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale",
+          "locator": "How to use the NIH Stroke Scale",
+          "access": "Official NINDS instrument overview retrieved"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK580624/table/Ch6-t0001/",
+          "locator": "Table 1, Modified Rankin Scale",
+          "access": "NCBI Bookshelf table retrieved; endpoints checked"
+        },
+        {
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+          "locator": "2026 AIS guideline section 4.6.2 and Table 7",
+          "access": "Official full guideline section and treatment table retrieved; selected dose/monitoring claims checked"
+        }
+      ],
+      "finding": "NIHSS measures neurological deficits; mRS is functional disability (0 to 6). AHA guidance supports eligible disabling symptoms rather than low NIHSS alone, with clinical judgment.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "bc89ad89e715496c74d7085043a0df5a8eb2c7af7eb2da6700ddc53537ae45c9"
+    },
+    {
+      "topic": 127,
+      "heading": "Alteplase adult AIS regimen",
+      "scope": "Dose, cap, bolus, infusion and US label vs guideline treatment window only",
+      "sources": [
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c669f77c-fa48-478b-a14b-80b20a0139c2",
+          "locator": "Activase US prescribing information, section 2.1",
+          "access": "DailyMed product label retrieved; AIS dosing and label window checked"
+        },
+        {
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+          "locator": "2026 AIS guideline section 4.6.2 and Table 7",
+          "access": "Official full guideline section and treatment table retrieved; selected dose/monitoring claims checked"
+        }
+      ],
+      "finding": "Confirmed 0.9 mg/kg max 90 mg, 10% first over one minute and remainder over 60 minutes; US label 3 hours vs eligible guideline treatment within 4.5 hours. Not an eligibility or local licensing review.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "8f4beaf3f1ac4b1ca566c060fa925355c55a017322e8797c2b142b00595a2916"
+    },
+    {
+      "topic": 127,
+      "heading": "Tenecteplase adult stroke regimen",
+      "scope": "AIS dose/cap, weight bands, US label administration and window",
+      "sources": [
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84",
+          "locator": "TNKase US prescribing information, section 2.1, table 1",
+          "access": "DailyMed product label retrieved; AIS weight-band doses and bolus duration checked"
+        },
+        {
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+          "locator": "2026 AIS guideline section 4.6.2 and Table 7",
+          "access": "Official full guideline section and treatment table retrieved; selected dose/monitoring claims checked"
+        }
+      ],
+      "finding": "Confirmed AHA AIS 0.25 mg/kg cap 25 mg, label bands 15/17.5/20/22.5/25 mg, five-second bolus and US 3-hour interval; not STEMI dose. No Indian product approval inferred.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "b6143fd0eb83a4b6dfae337f6126b3c3593f7eb714ba4e0769e1d1ae9eec5430"
+    },
+    {
+      "topic": 127,
+      "heading": "Fibrinolysis safety and monitoring",
+      "scope": "Table 7 BP and neurologic monitoring schedule, post-treatment thresholds and follow-up imaging only",
+      "sources": [
+        {
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+          "locator": "2026 AIS guideline section 4.6.2 and Table 7",
+          "access": "Official full guideline section and treatment table retrieved; selected dose/monitoring claims checked"
+        }
+      ],
+      "finding": "Confirmed frequent assessments at 15-minute intervals for two hours, 30-minute intervals for six hours and hourly through 24 hours; BP at or below 180/105 and 24-hour imaging before routine antithrombotics. Full contraindication and anticoagulant exclusion lists not checked.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "5dba5104b8094f2a1d96252bf74c2b4185011f25f8f079323c9e0b6791c082d1"
+    },
+    {
+      "topic": 127,
+      "heading": "Management of ICH and prevention of recurrence",
+      "scope": "2026 ICH bundled care and selected acute SBP target; not AIS or full reversal algorithm",
+      "sources": [
+        {
+          "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage/top-things-to-know",
+          "locator": "AHA/ASA December 17, 2026 ICH guideline summary, items 2, 4 and 5",
+          "access": "Official guideline summary retrieved; specific BP/reversal statements checked"
+        }
+      ],
+      "finding": "Confirmed selected mild/moderate ICH within six hours with presenting SBP 140-220 has target 130-140; acute reversal and neurosurgical input part of bundled care. Other antithrombotic timing claims not reviewed.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "6db09dbc706320b381bc64bfcb1a1b25c01ef6c5a415cac4b1b8746c1d31572b"
+    },
+    {
+      "topic": 645,
+      "heading": "Epidemiology and clinical implications in India",
+      "scope": "WAO 2026 international prevalence and pooled incidence; not Indian incidence",
+      "sources": [
+        {
+          "url": "https://www.worldallergyorganizationjournal.org/article/S1939-4551%2826%2900171-7/fulltext",
+          "locator": "WAO 2026 White Book anaphylaxis, Epidemiology",
+          "access": "Official WAO review retrieved; population estimates and confidence interval checked"
+        },
+        {
+          "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2024/PSURFiles/National-AEFI-Surveillance-and-Response-Operational-Guidelines-2024.pdf#page=54",
+          "locator": "India AEFI 2024 p.30, Managing anaphylaxis reactions",
+          "access": "Official MoHFW operational guideline retrieved; vaccination-specific instructions checked"
+        }
+      ],
+      "finding": "Confirmed lifetime prevalence range 0.3-5.1% and approximate incidence 46 per 100,000 annually (95% CI 21-103). Indian vaccine surveillance has different scope.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "1e24c638ec3df8d89c9aaca0162ab83ae2dac743ba967358254b7a9e7235a04a"
+    },
+    {
+      "topic": 645,
+      "heading": "WAO 2020 clinical recognition criteria",
+      "scope": "Clinical criteria and lack of mandatory skin signs",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/33204386/",
+          "locator": "WAO 2020 definition and clinical diagnostic criteria",
+          "access": "Published WAO guideline section retrieved; selected clinical criteria checked"
+        }
+      ],
+      "finding": "Checked skin findings with serious additional organ involvement or likely allergen with acute respiratory/circulatory compromise; skin signs may be absent. Criteria support recognition without delaying emergency treatment.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "4f8fce367812896b49e7c06d19d993b7fed8a2a83a3a4ac82627fee513eaace9"
+    },
+    {
+      "topic": 645,
+      "heading": "Tryptase sampling and interpretation",
+      "scope": "NICE age-specific indications and timing only",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng258/resources/anaphylaxis-assessment-and-referral-after-emergency-treatment-pdf-66144023784133#page=7",
+          "locator": "NICE NG258 recommendations 1.1.4-1.1.6",
+          "access": "Official guideline retrieved; tryptase indications and timing checked"
+        }
+      ],
+      "finding": "Verified sample after emergency treatment begins; second ideally 1-2 hours and no later than 4 hours from onset. Under 16 consider with venom/drug/idiopathic reactions; follow-up baseline. Other test interpretation requires separate review.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "e94ab0a4e754a25ed28c1ed2a56727e97677f80eafdf107cfc32d22db8081625"
+    },
+    {
+      "topic": 645,
+      "heading": "Adrenaline for adults in the RCUK emergency pathway",
+      "scope": "Adult IM concentration, dose, site, repeat interval and current update",
+      "sources": [
+        {
+          "url": "https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf#page=10",
+          "locator": "RCUK 2021 emergency algorithm p.10",
+          "access": "Official emergency algorithm retrieved; dose, fluid and refractory escalation checked"
+        },
+        {
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines",
+          "locator": "RCUK 27 October 2025, management/prevention of cardiac arrest due to anaphylaxis",
+          "access": "Official society guidance retrieved; adult immediate IM treatment and repeat interval checked"
+        }
+      ],
+      "finding": "Confirmed adult 500 micrograms (0.5 mL of 1 mg/mL) IM lateral thigh, repeating after 5 minutes if inadequate improvement. Not IV or cardiac-arrest dosing.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "3a6c08625dd67d6484a27d5bcaca611ac55bd485aad1e5cab95d48306b3e40ee"
+    },
+    {
+      "topic": 645,
+      "heading": "Weight-based adrenaline and protocol differences",
+      "scope": "WAO Figure 4 and age-based protocol caveat",
+      "sources": [
+        {
+          "url": "https://www.worldallergyorganizationjournal.org/article/S1939455120303756/pdf#page=11",
+          "locator": "WAO 2020 Figure 4",
+          "access": "Published guideline figure retrieved; adult/child maximum and repeat interval checked"
+        },
+        {
+          "url": "https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf#page=10",
+          "locator": "RCUK 2021 emergency algorithm p.10",
+          "access": "Official emergency algorithm retrieved; dose, fluid and refractory escalation checked"
+        }
+      ],
+      "finding": "Verified 0.01 mg/kg IM, Figure 4 maxima adult 0.5 mg and child 0.3 mg, repeat 5-15 minutes; RCUK uses age bands and 5-minute repeat. Do not conflate adult and paediatric protocols.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "fde2bf97ae4a8306cee148bb0e41aa8dc0d3c873c7d501e6975d56108a90c7e1"
+    },
+    {
+      "topic": 645,
+      "heading": "Oxygen, fluid and escalation",
+      "scope": "RCUK 2021 crystalloid bolus examples and refractory escalation",
+      "sources": [
+        {
+          "url": "https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf#page=10",
+          "locator": "RCUK 2021 emergency algorithm p.10",
+          "access": "Official emergency algorithm retrieved; dose, fluid and refractory escalation checked"
+        }
+      ],
+      "finding": "Verified adult 500-1000 mL and paediatric 10 mL/kg example boluses and refractory escalation when two appropriate IM doses fail to improve ABC symptoms; individual reassessment required.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "5237f2ddd06386bf907803720324f3214a8ae618fc8b01358f2a9baa1959fb1b"
+    },
+    {
+      "topic": 645,
+      "heading": "Clinical severity and escalation",
+      "scope": "Refractory definition and escalation trigger only",
+      "sources": [
+        {
+          "url": "https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf#page=10",
+          "locator": "RCUK 2021 emergency algorithm p.10",
+          "access": "Official emergency algorithm retrieved; dose, fluid and refractory escalation checked"
+        }
+      ],
+      "finding": "RCUK refractory pathway is prompted by persisting respiratory or cardiovascular problems after two appropriate IM doses. Severity not determined by skin findings alone.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "a70593785973781e49b6c4868032b2e4ac679126fd8b06541cc3da2540850223"
+    },
+    {
+      "topic": 645,
+      "heading": "Adjuncts do not replace adrenaline",
+      "scope": "Antihistamines for skin symptoms and non-routine corticosteroids only",
+      "sources": [
+        {
+          "url": "https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf#page=32",
+          "locator": "RCUK 2021 sections 5.4-5.5",
+          "access": "Official detailed guideline retrieved; antihistamine and corticosteroid role checked"
+        }
+      ],
+      "finding": "Confirmed antihistamines do not treat critical ABC compromise or replace adrenaline; steroids are not routine and selected refractory/asthma situations may be considered after resuscitation. Other adjunct and beta-blocker details not checked.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "ad79359fc4738b30e22bc3c08dc9c1a8f5b8c8fe60b5fe5c6399405b6afc9fbe"
+    },
+    {
+      "topic": 645,
+      "heading": "Indian vaccination safety and community practice",
+      "scope": "MoHFW 2024 frontline vaccination procedures only",
+      "sources": [
+        {
+          "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2024/PSURFiles/National-AEFI-Surveillance-and-Response-Operational-Guidelines-2024.pdf#page=54",
+          "locator": "India AEFI 2024 p.30, Managing anaphylaxis reactions",
+          "access": "Official MoHFW operational guideline retrieved; vaccination-specific instructions checked"
+        }
+      ],
+      "finding": "Confirmed at least 30 minutes observation, trained vaccinators, valid kit, immediate age-appropriate IM adrenaline for suspected anaphylaxis and referral to a medical facility. Not general inpatient observation or dosing guidance.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "681fefb43da5dba15dd2fd9999002b43f0e25b7692012d288cbce4ac9b40d279"
+    },
+    {
+      "topic": 100,
+      "heading": "Indian registry outcomes and their limits",
+      "scope": "CREATE 30-day STEMI outcomes",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18440425/",
+          "locator": "Abstract, Findings, STEMI outcomes",
+          "access": "Published source excerpt checked"
+        }
+      ],
+      "finding": "Historical 8.6% death and 2.3% reinfarction at 30 days in enrolled STEMI cases.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "43766018276a608acd2ae5c719df7d5bb674932d4df5be7598004a52fe5c89ae"
+    },
+    {
+      "topic": 100,
+      "heading": "When to activate rescue PCI",
+      "scope": "ESC post-lysis failure and angiography timing",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/ehjacc/article/13/1/55/7280662?login=false",
+          "locator": "2023 ESC ACS guideline, reperfusion after fibrinolysis and strategy definitions",
+          "access": "Published source excerpt checked"
+        }
+      ],
+      "finding": "Checked under 50% ST resolution at 60–90 minutes, urgent rescue indications and 2–24 hour angiography after successful lysis.",
+      "checkedOn": "2026-12-28",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false,
+      "rowDigest": "e29ba8ec074c2704cfa05d261c2816eebd2e4f2d9fd6ae35bc95867298ef2b21"
     }
   ]
 }

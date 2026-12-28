@@ -53,6 +53,10 @@
     "stClop": [
       "DailyMed • clopidogrel label, interaction and bleeding warnings",
       "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=669f0bc6-f173-484d-8efe-c006683b25d1"
+    ],
+    "stCreate08": [
+      "Xavier et al. CREATE registry, Lancet 2008, Findings. PMID 18440425",
+      "https://pubmed.ncbi.nlm.nih.gov/18440425/"
     ]
   },
   "rows": [
@@ -71,10 +75,28 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 1
+    },
+    {
+      "heading": "Indian registry outcomes and their limits",
+      "text": "In the Indian CREATE acute coronary syndrome registry published in 2008, 8.6% of participants with STEMI died within 30 days and 2.3% experienced reinfarction. The study also documented differences in access to treatment across socioeconomic groups. These historical outcomes describe people enrolled with acute coronary syndromes. They cannot estimate current national incidence or predict an individual outcome. When comparing hospitals, examine referral delays, baseline shock, access to reperfusion and whether follow-up extends beyond discharge.",
+      "sources": [
+        "stCreate08"
+      ],
+      "fields": [
+        "1.Indian epidemiology",
+        "1.Epidemiology",
+        "14.Mortality"
+      ],
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
     },
     {
-      "group": 1,
+      "group": 3,
       "section": "definition",
       "heading": "Predisposition and Indian clinical context",
       "text": "Tobacco exposure, diabetes, hypertension, dyslipidaemia, family history and established coronary disease increase coronary risk. The ICMR/DHR 2026 pathway distinguishes PCI-capable hospitals from those needing referral or fibrinolysis. Delayed presentation and transfer capability are important decision variables in local care. This chapter does not attribute an unverified incidence, demographic distribution or case-fatality rate to India.",
@@ -88,10 +110,11 @@
         "1.Etiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
-      "group": 2,
+      "group": 4,
       "section": "pathophysiology",
       "heading": "Coronary anatomy and territory",
       "text": "The LAD supplies much of the anterior and septal LV; the circumflex commonly supplies the lateral wall; the RCA commonly supplies the inferior LV and RV in right-dominant circulations. The posterior descending artery's origin depends on coronary dominance. This explains why ECG localisation helps anticipate mechanical and electrical complications, though angiography identifies the culprit anatomy.",
@@ -104,461 +127,11 @@
         "2.Mechanism of complications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 2,
-      "section": "pathophysiology",
-      "heading": "Atherothrombosis and injury progression",
-      "text": "Plaque rupture or erosion can expose thrombogenic material, activate platelets and coagulation and obstruct coronary flow. Decreased oxygen delivery disrupts ATP-dependent ion homeostasis and contractile function, promoting arrhythmias. Irreversible injury spreads with ischaemic duration; territory size, collateral flow and timing of reperfusion matter. Reopening the culprit vessel aims to rescue threatened myocardium before irreversible loss.",
-      "sources": [
-        "stESC",
-        "stAHA"
-      ],
-      "fields": [
-        "2.Pathogenesis",
-        "2.Pathophysiology",
-        "2.Mechanism of treatment"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 3,
-      "section": "presentation",
-      "heading": "Typical and less typical manifestations",
-      "text": "Suspect acute coronary ischaemia with pressure or heaviness in the chest, sometimes extending to arm, jaw or back, especially with sweating, dyspnoea or nausea. Breathlessness, syncope, fatigue or epigastric discomfort may predominate. Do not exclude ACS because pain is absent or nonclassical. Hypotension, poor perfusion, altered mentation, pulmonary oedema or a malignant rhythm indicates a potentially immediately life-threatening presentation.",
-      "sources": [
-        "stICMR",
-        "stAHA"
-      ],
-      "fields": [
-        "3.Classical presentation",
-        "3.Atypical presentation",
-        "3.Red flags"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 4,
-      "section": "presentation",
-      "heading": "Immediate history and examination",
-      "text": "Record time of first symptom and persistent pain, first medical contact, prior ECG and known cardiac disease. Reconcile antiplatelet/anticoagulant therapy, bleeding and stroke history, recent trauma or surgery, allergy and PDE5 inhibitor exposure. Examine pulse/BP, respiration, oxygenation, perfusion and lungs. Pulse inequality or abrupt unusual pain warrants assessment for dissection before administering antithrombotic or lytic agents. Activate referral while assessing risk.",
-      "sources": [
-        "stICMR",
-        "stAHA",
-        "stNitro"
-      ],
-      "fields": [
-        "4.History of presenting illness",
-        "4.Drug history",
-        "4.Vital signs",
-        "4.Systemic examination"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 5,
-      "section": "investigations",
-      "heading": "ECG thresholds and serial assessment",
-      "text": "Obtain and interpret a 12-lead ECG within ten minutes of first medical contact in suspected ACS per ACC/AHA 2025. In the appropriate clinical context, ESC 2023 uses J-point ST elevation in at least two neighbouring leads: ≥1 mm in leads other than V2–V3 (without LVH or LBBB confounding); in V2–V3, ≥2.5 mm for men younger than 40, ≥2 mm for men 40 or older, ≥1.5 mm for women. If the first ECG is inconclusive but suspicion remains, obtain serial tracings and expert interpretation.",
-      "sources": [
-        "stAHA",
-        "stESC"
-      ],
-      "fields": [
-        "5.Initial investigation",
-        "5.ECG findings",
-        "5.Diagnostic criteria"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 5,
-      "section": "investigations",
-      "heading": "ECG territory and hidden occlusion",
-      "text": "Inferior ST elevation (II, III, aVF) with hypotension prompts consideration of right-sided leads and RV involvement. Lateral changes may involve I, aVL, V5–V6; V1–V4 changes may indicate anterior/septal injury. Posterior occlusion may appear as anterior ST depression and tall R waves; record posterior leads where appropriate. Bundle branch block or paced rhythm can obscure occlusion; clinical suspicion and expert ECG assessment guide emergency management.",
-      "sources": [
-        "stESC",
-        "stAHA"
-      ],
-      "fields": [
-        "5.ECG findings",
-        "6.Diagnostic pitfalls"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 5,
-      "section": "investigations",
-      "heading": "Troponin, echo and ancillary studies",
-      "text": "Acute myocardial injury requires a rise or fall of cardiac troponin with at least one value above the assay's 99th percentile; MI additionally requires evidence of ischaemia. Early troponin can be nondiagnostic. Do not delay reperfusion for troponin in convincing STEMI. Assess CBC, renal function, electrolytes, glucose, bleeding risk and other tests as clinically indicated. Echocardiography assesses ventricular function or mechanical complications and should not unnecessarily delay reperfusion.",
-      "sources": [
-        "stMI",
-        "stICMR",
-        "stAHA"
-      ],
-      "fields": [
-        "5.Biomarkers",
-        "5.Laboratory interpretation",
-        "5.Imaging",
-        "5.False-negative results"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 5,
-      "section": "differential",
-      "heading": "Dangerous mimics and clinical distinctions",
-      "text": "Acute aortic dissection may cause coronary malperfusion and ECG abnormalities; it is a contraindication to fibrinolysis. Evaluate pericarditis, early repolarisation, LVH, pulmonary embolism, myocarditis and stress cardiomyopathy according to context. Diffuse ST changes, focal reciprocal findings, previous ECGs, history and imaging guide discrimination; no single clue rules out all competing emergencies. ST depression alone does not justify lysis except a genuine suspected posterior STEMI pathway.",
-      "sources": [
-        "stICMR",
-        "stESC",
-        "stAHA"
-      ],
-      "fields": [
-        "6.Common differential diagnoses",
-        "6.Dangerous differential diagnoses",
-        "6.Clinical differentiation"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 5,
-      "section": "investigations",
-      "heading": "Risk and time-critical decision variables",
-      "text": "Urgency is determined by evidence of ongoing ischaemia, onset time, haemodynamic stability, arrhythmias, heart-failure features, bleeding contraindications and timely PCI availability. Shock or severe instability overrides routine elective pathways. A single troponin or general-purpose ACS score is not a reason to delay emergency reperfusion in a clear STEMI. Document the actual starting event for each system time target.",
-      "sources": [
-        "stAHA",
-        "stICMR"
-      ],
-      "fields": [
-        "7.Risk stratification",
-        "7.Management implications",
-        "7.Limitations"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 6,
-      "section": "management",
-      "heading": "Primary PCI and transfer within the early window",
-      "text": "For STEMI within 12 hours, ACC/AHA 2025 seeks primary PCI with first-medical-contact to device activation ≤90 minutes when directly presenting to a PCI centre and ≤120 minutes with interhospital transfer. If timely PCI is not possible, assess lytic eligibility urgently when within 12 hours and arrange transfer. NICE's 120-minute benchmark is measured from when fibrinolysis could have been delivered, so clocks must not be mixed. Activate the local STEMI network.",
-      "sources": [
-        "stAHA",
-        "stNICE",
-        "stICMR"
-      ],
-      "fields": [
-        "8.Management algorithm",
-        "8.Initial stabilization",
-        "8.Emergency management"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 6,
-      "section": "management",
-      "heading": "Fibrinolysis followed by planned invasive care",
-      "text": "When guideline criteria for lysis are met, initiate under the local STEMI protocol after completing a contraindication assessment and arrange PCI-centre transfer immediately. Recheck clinical state and ECG at 60–90 minutes; persistent pain, instability or inadequate ST resolution raises concern for failure. ESC 2023 and ACC/AHA 2025 support immediate rescue PCI for failed reperfusion and angiography within 2–24 hours following apparently successful lysis. Do not wait at the original facility for recurrent deterioration.",
-      "sources": [
-        "stESC",
-        "stAHA",
-        "stICMR"
-      ],
-      "fields": [
-        "8.Second-line treatment",
-        "8.Treatment escalation",
-        "8.Treatment failure",
-        "8.Interventional management"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 6,
-      "section": "management",
-      "heading": "Late presentation and cardiogenic shock",
-      "text": "Ongoing ischaemia, life-threatening ventricular arrhythmia or shock requires urgent specialist reperfusion assessment irrespective of elapsed time. AHA 2025 supports emergency culprit-vessel revascularization in ACS with shock; avoid routine simultaneous PCI of uninvolved arteries in shock. Stable multivessel coronary disease requires a separate plan for complete revascularisation, timing and anatomy. Fibrinolysis beyond 12 hours is not a routine default and needs case-specific specialist judgement.",
-      "sources": [
-        "stAHA",
-        "stAHA2",
-        "stESC"
-      ],
-      "fields": [
-        "8.Definitive management",
-        "8.Refractory disease",
-        "13.Indications"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 7,
-      "section": "pharmacology",
-      "heading": "Aspirin loading and P2Y12 selection",
-      "text": "ICMR 2026 uses aspirin 325 mg as loading; NICE NG185 uses 300 mg; ACC/AHA 2025 recommends an initial 162–325 mg loading range for ACS without absolute contraindication. Select one local regimen after checking prior administration, allergy and major bleeding. Aspirin inhibits platelet cyclooxygenase. Add a P2Y12 inhibitor and appropriate anticoagulation using the PCI or fibrinolysis-specific pathway. In PCI-treated ACS, ACC/AHA generally favours ticagrelor or prasugrel over clopidogrel, subject to contraindications. Detailed P2Y12 and anticoagulant dosing requires agent, indication and age/renal-specific verification.",
-      "sources": [
-        "stICMR",
-        "stNICE",
-        "stAHA",
-        "stAHA2"
-      ],
-      "fields": [
-        "9.Drug class",
-        "9.Mechanism of action",
-        "9.Loading dose",
-        "9.Contraindications"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 7,
-      "section": "contraindications",
-      "heading": "Antithrombotic and fibrinolysis safety",
-      "text": "Before lysis assess prior intracranial bleeding or stroke, intracranial lesions, suspected dissection, major recent trauma/surgery, active bleeding, bleeding disorders and severe uncontrolled hypertension using the full current contraindication checklist and specific drug label. Time windows differ across pathways; this learning summary is not a permission-to-lyse checklist. Antiplatelet and anticoagulant combinations increase bleeding risk. Review prior doses, renal function and age to avoid duplicating or miscalculating therapy.",
-      "sources": [
-        "stICMR",
-        "stAHA",
-        "stTNK"
-      ],
-      "fields": [
-        "9.Contraindications",
-        "9.Drug interactions",
-        "9.Monitoring parameters"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 7,
-      "section": "pharmacology",
-      "heading": "Tenecteplase: label-based STEMI dose reference",
-      "text": "The current US TNKase full-dose STEMI table is weight-banded: less than 60 kg → 30 mg; 60 to <70 kg → 35 mg; 70 to <80 kg → 40 mg; 80 to <90 kg → 45 mg; 90 kg or greater → 50 mg maximum. The US formulation is administered as a single IV bolus over five seconds. This is the full-dose label reference, not an elderly or acute-ischaemic-stroke regimen. ESC elderly protocols may use reduced tenecteplase doses, and the licensed local product and STEMI network regimen must be checked before any administration. Do not use the incomplete ICMR weight list for calculating a dose.",
-      "sources": [
-        "stTNK",
-        "stESC",
-        "stICMR"
-      ],
-      "fields": [
-        "9.Adult dosage",
-        "9.Route of administration",
-        "9.Maximum dose",
-        "9.Geriatric considerations",
-        "9.IV preparation"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 7,
-      "section": "pharmacology",
-      "heading": "Reteplase and alteplase: avoid wrong units or indication",
-      "text": "The reviewed US RETAVASE label specifies 10 units IV over two minutes followed by another 10 units 30 minutes later for eligible STEMI. It does not dose in mg; never convert an ambiguous printed mg value into units. Alteplase has acute-MI dosing that differs from stroke dosing and depends on the product regimen and weight; verify the approved infusion table independently. Fibrinolytics require supervised bleeding surveillance and planned invasive management.",
-      "sources": [
-        "stRete",
-        "stAlte",
-        "stICMR",
-        "stESC"
-      ],
-      "fields": [
-        "9.Adult dosage",
-        "9.Route of administration",
-        "9.Frequency",
-        "9.Monitoring parameters"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 7,
-      "section": "contraindications",
-      "heading": "Nitrates, oxygen and symptomatic treatment",
-      "text": "Do not let symptom relief delay reperfusion. Oxygen is indicated with hypoxaemia; ICMR 2026 and ACC/AHA guidance use saturation below 90% as the threshold for supplemental oxygen in ACS. Nitrates can precipitate hypotension in preload-dependent RV infarction or significant circulatory compromise, and should not be coadministered with PDE5 inhibitors. Opioids require individual clinical review, and avoid knee-jerk treatment that masks progressive symptoms.",
-      "sources": [
-        "stICMR",
-        "stAHA",
-        "stNitro"
-      ],
-      "fields": [
-        "9.Contraindications",
-        "9.Drug interactions",
-        "11.Oxygen therapy"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 7,
-      "section": "interactions",
-      "heading": "Clopidogrel metabolism and interaction review",
-      "text": "Clopidogrel is a prodrug requiring metabolic activation including CYP2C19. The reviewed label warns against concurrent omeprazole or esomeprazole because of reduced platelet inhibition. Opioids may delay oral P2Y12 absorption; coordinate the antiplatelet strategy with the treating team. Concomitant anticoagulation increases bleeding. Reconcile medicines and any gastroprotection before discharge, and do not interrupt indicated antiplatelet therapy without prescriber guidance.",
-      "sources": [
-        "stClop",
-        "stAHA2"
-      ],
-      "fields": [
-        "9.Drug interactions",
-        "9.Pharmacokinetics",
-        "9.Monitoring parameters"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 8,
-      "section": "dose_adjustments",
-      "heading": "Older adults, renal impairment and special causes",
-      "text": "Bleeding risk and renal function are central to age-specific reperfusion and antithrombotic selection. Do not extrapolate full-dose adult thrombolysis or routine anticoagulation in older, frail or renally impaired patients; use the full applicable regimen. In pregnancy or suspected spontaneous coronary dissection, engage the appropriate multidisciplinary team rather than assuming an atherothrombotic mechanism. No pregnancy or paediatric drug regimen is asserted here.",
-      "sources": [
-        "stESC",
-        "stAHA",
-        "stTNK"
-      ],
-      "fields": [
-        "10.Elderly patients",
-        "10.Renal impairment",
-        "10.Pregnancy"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 9,
-      "section": "management",
-      "heading": "Monitored hospital care",
-      "text": "Use an appropriately monitored facility with defibrillation and urgent escalation capacity. Track ECG/rhythm, symptoms, oxygenation, haemodynamics, perfusion, access-site bleeding and renal function. Document symptom and treatment clocks, transfer plan, antithrombotic and lytic administration, and any complications. Reassess pain or ECG recurrence, haemodynamic deterioration and new murmurs immediately. If the patient loses a pulse, activate the corresponding arrest pathway.",
-      "sources": [
-        "stICMR",
-        "stAHA"
-      ],
-      "fields": [
-        "11.Admission criteria",
-        "11.Monitoring frequency",
-        "11.Deterioration criteria",
-        "11.Clinical documentation"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 10,
-      "section": "complications",
-      "heading": "Electrical and mechanical complications",
-      "text": "Early VT/VF may cause cardiac arrest. Inferior infarction may be complicated by sinus slowing or AV block. Acute ventricular failure and cardiogenic shock arise with severe pump dysfunction. Sudden hypotension, new murmur or abrupt pulmonary oedema warrants assessment for mechanical complications such as ventricular septal rupture, acute mitral regurgitation or free-wall rupture/tamponade. Rapid echocardiography and specialist intervention are critical.",
-      "sources": [
-        "stESC",
-        "stICMR",
-        "stAHA"
-      ],
-      "fields": [
-        "12.Acute complications",
-        "12.Life-threatening complications",
-        "12.Early recognition"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 11,
-      "section": "prognosis",
-      "heading": "In-hospital and outpatient prognosis",
-      "text": "Infarct size, delay to reperfusion, LV function, shock, rhythm disturbance, comorbidity and complications influence outcomes. Assess ventricular function and tailor ongoing care. ACC/AHA recommends checking fasting lipids 4–8 weeks after initiating or adjusting lipid treatment and referring for cardiac rehabilitation. Provide follow-up and urgent return precautions for recurrent chest pain, breathlessness, syncope and major bleeding.",
-      "sources": [
-        "stAHA2",
-        "stICMR"
-      ],
-      "fields": [
-        "14.Prognosis",
-        "14.Poor prognostic factors",
-        "14.Follow-up schedule",
-        "14.Return precautions"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 12,
-      "section": "follow_up",
-      "heading": "Secondary prevention and antiplatelet duration",
-      "text": "Use evidence-based secondary prevention: tobacco cessation, cardiac rehabilitation, management of diabetes/BP and high-intensity lipid lowering when tolerated. ACC/AHA 2025 uses at least 12 months of dual antiplatelet treatment as the default in ACS patients without high bleeding risk, with individual modifications for bleeding risk and concomitant anticoagulation. Explain never to stop prescribed post-PCI antiplatelets independently; reconcile medication at discharge.",
-      "sources": [
-        "stAHA2",
-        "stICMR"
-      ],
-      "fields": [
-        "14.Secondary prevention",
-        "14.Rehabilitation",
-        "14.Lifestyle modifications",
-        "14.Patient education"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 13,
-      "section": "investigations",
-      "heading": "Original MCQ: inferior STEMI and low BP",
-      "text": "Inferior ST elevation plus hypotension and relatively clear lungs suggests which complication? A. RV infarction; B. Isolated left pulmonary oedema; C. Routine stable angina; D. Benign repolarisation. Answer A. RV pump failure limits LV preload. Obtain right-sided ECG leads and assess volume/perfusion while proceeding with specialist reperfusion. Preload-reducing nitrates can worsen instability.",
-      "sources": [
-        "stESC",
-        "stAHA"
-      ],
-      "fields": [
-        "15.Practice MCQs",
-        "15.Clinical case scenarios"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 13,
-      "section": "management",
-      "heading": "Original MCQ: post-fibrinolysis ECG",
-      "text": "An eligible STEMI patient receives a lytic at a non-PCI facility. At 60–90 minutes, persistent ischaemic discomfort and little ST improvement remain. What is the priority? A. Routine discharge; B. Repeat lysis independently; C. Immediate rescue PCI pathway; D. Wait a day for troponin. Answer C. Suspected failed reperfusion needs urgent invasive treatment.",
-      "sources": [
-        "stESC",
-        "stAHA"
-      ],
-      "fields": [
-        "15.Practice MCQs",
-        "15.Treatment of choice"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 14,
-      "section": "references",
-      "heading": "Safety reconciliation: January 2026 Indian workflow",
-      "text": "The printed ICMR STEMI reference is useful for referral and time-sensitive care, but the tenecteplase weight table omits recognised label bands; the reteplase box uses a mass unit inconsistent with the reviewed product label, and the alteplase text contains ambiguous units. Do not calculate a lytic regimen from those printed fields. The workflow's PCI wording around shock is also ambiguous; ACC/AHA 2025 explicitly recommends urgent culprit revascularisation without routine simultaneous nonculprit PCI in shock. Confirm local approved drug labels and cardiology protocol. These observations require independent clinical review.",
-      "sources": [
-        "stICMR",
-        "stTNK",
-        "stRete",
-        "stAlte",
-        "stAHA2"
-      ],
-      "fields": [
-        "18.Indian guidelines",
-        "18.International guidelines",
-        "18.Guideline comparison",
-        "18.Clinical limitations"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 15,
       "section": "references",
       "heading": "Integrated clinical links",
       "text": "Link NSTEMI/ACS for different ECG and invasive strategies, heart failure for ventricular dysfunction, bradyarrhythmia for conduction injury, ventricular tachycardia and fibrillation for emergency rhythm pathways, and acute pericarditis as an ECG differential. Connect coronary anatomy, thrombosis, platelet pharmacology and myocardial physiology to time-sensitive referral and rehabilitation.",
@@ -576,7 +149,544 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 4
+    },
+    {
+      "group": 5,
+      "section": "pathophysiology",
+      "heading": "Atherothrombosis and injury progression",
+      "text": "Plaque rupture or erosion can expose thrombogenic material, activate platelets and coagulation and obstruct coronary flow. Decreased oxygen delivery disrupts ATP-dependent ion homeostasis and contractile function, promoting arrhythmias. Irreversible injury spreads with ischaemic duration; territory size, collateral flow and timing of reperfusion matter. Reopening the culprit vessel aims to rescue threatened myocardium before irreversible loss.",
+      "sources": [
+        "stESC",
+        "stAHA"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of treatment"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 5
+    },
+    {
+      "group": 6,
+      "section": "presentation",
+      "heading": "Typical and less typical manifestations",
+      "text": "Suspect acute coronary ischaemia with pressure or heaviness in the chest, sometimes extending to arm, jaw or back, especially with sweating, dyspnoea or nausea. Breathlessness, syncope, fatigue or epigastric discomfort may predominate. Do not exclude ACS because pain is absent or nonclassical. Hypotension, poor perfusion, altered mentation, pulmonary oedema or a malignant rhythm indicates a potentially immediately life-threatening presentation.",
+      "sources": [
+        "stICMR",
+        "stAHA"
+      ],
+      "fields": [
+        "3.Classical presentation",
+        "3.Atypical presentation",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 6
+    },
+    {
+      "group": 6,
+      "section": "presentation",
+      "heading": "Immediate history and examination",
+      "text": "Record time of first symptom and persistent pain, first medical contact, prior ECG and known cardiac disease. Reconcile antiplatelet/anticoagulant therapy, bleeding and stroke history, recent trauma or surgery, allergy and PDE5 inhibitor exposure. Examine pulse/BP, respiration, oxygenation, perfusion and lungs. Pulse inequality or abrupt unusual pain warrants assessment for dissection before administering antithrombotic or lytic agents. Activate referral while assessing risk.",
+      "sources": [
+        "stICMR",
+        "stAHA",
+        "stNitro"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Vital signs",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 6
+    },
+    {
+      "group": 7,
+      "section": "investigations",
+      "heading": "ECG thresholds and serial assessment",
+      "text": "Obtain and interpret a 12-lead ECG within ten minutes of first medical contact in suspected ACS per ACC/AHA 2025. In the appropriate clinical context, ESC 2023 uses J-point ST elevation in at least two neighbouring leads: ≥1 mm in leads other than V2–V3 (without LVH or LBBB confounding); in V2–V3, ≥2.5 mm for men younger than 40, ≥2 mm for men 40 or older, ≥1.5 mm for women. If the first ECG is inconclusive but suspicion remains, obtain serial tracings and expert interpretation.",
+      "sources": [
+        "stAHA",
+        "stESC"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.ECG findings",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 7
+    },
+    {
+      "group": 7,
+      "section": "investigations",
+      "heading": "ECG territory and hidden occlusion",
+      "text": "Inferior ST elevation (II, III, aVF) with hypotension prompts consideration of right-sided leads and RV involvement. Lateral changes may involve I, aVL, V5–V6; V1–V4 changes may indicate anterior/septal injury. Posterior occlusion may appear as anterior ST depression and tall R waves; record posterior leads where appropriate. Bundle branch block or paced rhythm can obscure occlusion; clinical suspicion and expert ECG assessment guide emergency management.",
+      "sources": [
+        "stESC",
+        "stAHA"
+      ],
+      "fields": [
+        "5.ECG findings",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 7
+    },
+    {
+      "group": 7,
+      "section": "investigations",
+      "heading": "Troponin, echo and ancillary studies",
+      "text": "Acute myocardial injury requires a rise or fall of cardiac troponin with at least one value above the assay's 99th percentile; MI additionally requires evidence of ischaemia. Early troponin can be nondiagnostic. Do not delay reperfusion for troponin in convincing STEMI. Assess CBC, renal function, electrolytes, glucose, bleeding risk and other tests as clinically indicated. Echocardiography assesses ventricular function or mechanical complications and should not unnecessarily delay reperfusion.",
+      "sources": [
+        "stMI",
+        "stICMR",
+        "stAHA"
+      ],
+      "fields": [
+        "5.Biomarkers",
+        "5.Laboratory interpretation",
+        "5.Imaging",
+        "5.False-negative results"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 7
+    },
+    {
+      "group": 8,
+      "section": "differential",
+      "heading": "Dangerous mimics and clinical distinctions",
+      "text": "Acute aortic dissection may cause coronary malperfusion and ECG abnormalities; it is a contraindication to fibrinolysis. Evaluate pericarditis, early repolarisation, LVH, pulmonary embolism, myocarditis and stress cardiomyopathy according to context. Diffuse ST changes, focal reciprocal findings, previous ECGs, history and imaging guide discrimination; no single clue rules out all competing emergencies. ST depression alone does not justify lysis except a genuine suspected posterior STEMI pathway.",
+      "sources": [
+        "stICMR",
+        "stESC",
+        "stAHA"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 8
+    },
+    {
+      "group": 9,
+      "section": "investigations",
+      "heading": "Risk and time-critical decision variables",
+      "text": "Urgency is determined by evidence of ongoing ischaemia, onset time, haemodynamic stability, arrhythmias, heart-failure features, bleeding contraindications and timely PCI availability. Shock or severe instability overrides routine elective pathways. A single troponin or general-purpose ACS score is not a reason to delay emergency reperfusion in a clear STEMI. Document the actual starting event for each system time target.",
+      "sources": [
+        "stAHA",
+        "stICMR"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 9
+    },
+    {
+      "group": 10,
+      "section": "management",
+      "heading": "Primary PCI and transfer within the early window",
+      "text": "For STEMI within 12 hours, ACC/AHA 2025 seeks primary PCI with first-medical-contact to device activation ≤90 minutes when directly presenting to a PCI centre and ≤120 minutes with interhospital transfer. If timely PCI is not possible, assess lytic eligibility urgently when within 12 hours and arrange transfer. NICE's 120-minute benchmark is measured from when fibrinolysis could have been delivered, so clocks must not be mixed. Activate the local STEMI network.",
+      "sources": [
+        "stAHA",
+        "stNICE",
+        "stICMR"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Initial stabilization",
+        "8.Emergency management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 10,
+      "section": "management",
+      "heading": "Fibrinolysis followed by planned invasive care",
+      "text": "When guideline criteria for lysis are met, initiate under the local STEMI protocol after completing a contraindication assessment and arrange PCI-centre transfer immediately. Recheck clinical state and ECG at 60–90 minutes; persistent pain, instability or inadequate ST resolution raises concern for failure. ESC 2023 and ACC/AHA 2025 support immediate rescue PCI for failed reperfusion and angiography within 2–24 hours following apparently successful lysis. Do not wait at the original facility for recurrent deterioration.",
+      "sources": [
+        "stESC",
+        "stAHA",
+        "stICMR"
+      ],
+      "fields": [
+        "8.Second-line treatment",
+        "8.Treatment escalation",
+        "8.Treatment failure",
+        "8.Interventional management"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 10,
+      "section": "pharmacology",
+      "heading": "Aspirin loading and P2Y12 selection",
+      "text": "ICMR 2026 uses aspirin 325 mg as loading; NICE NG185 uses 300 mg; ACC/AHA 2025 recommends an initial 162–325 mg loading range for ACS without absolute contraindication. Select one local regimen after checking prior administration, allergy and major bleeding. Aspirin inhibits platelet cyclooxygenase. Add a P2Y12 inhibitor and appropriate anticoagulation using the PCI or fibrinolysis-specific pathway. In PCI-treated ACS, ACC/AHA generally favours ticagrelor or prasugrel over clopidogrel, subject to contraindications. Detailed P2Y12 and anticoagulant dosing requires agent, indication and age/renal-specific verification.",
+      "sources": [
+        "stICMR",
+        "stNICE",
+        "stAHA",
+        "stAHA2"
+      ],
+      "fields": [
+        "9.Drug class",
+        "9.Mechanism of action",
+        "9.Loading dose",
+        "9.Contraindications"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 10,
+      "section": "contraindications",
+      "heading": "Antithrombotic and fibrinolysis safety",
+      "text": "Before lysis assess prior intracranial bleeding or stroke, intracranial lesions, suspected dissection, major recent trauma/surgery, active bleeding, bleeding disorders and severe uncontrolled hypertension using the full current contraindication checklist and specific drug label. Time windows differ across pathways; this learning summary is not a permission-to-lyse checklist. Antiplatelet and anticoagulant combinations increase bleeding risk. Review prior doses, renal function and age to avoid duplicating or miscalculating therapy.",
+      "sources": [
+        "stICMR",
+        "stAHA",
+        "stTNK"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Drug interactions",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 10,
+      "section": "pharmacology",
+      "heading": "Tenecteplase: label-based STEMI dose reference",
+      "text": "The current US TNKase full-dose STEMI table is weight-banded: less than 60 kg → 30 mg; 60 to <70 kg → 35 mg; 70 to <80 kg → 40 mg; 80 to <90 kg → 45 mg; 90 kg or greater → 50 mg maximum. The US formulation is administered as a single IV bolus over five seconds. This is the full-dose label reference, not an elderly or acute-ischaemic-stroke regimen. ESC elderly protocols may use reduced tenecteplase doses, and the licensed local product and STEMI network regimen must be checked before any administration. Do not use the incomplete ICMR weight list for calculating a dose.",
+      "sources": [
+        "stTNK",
+        "stESC",
+        "stICMR"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Maximum dose",
+        "9.Geriatric considerations",
+        "9.IV preparation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 10,
+      "section": "pharmacology",
+      "heading": "Reteplase and alteplase: avoid wrong units or indication",
+      "text": "The reviewed US RETAVASE label specifies 10 units IV over two minutes followed by another 10 units 30 minutes later for eligible STEMI. It does not dose in mg; never convert an ambiguous printed mg value into units. Alteplase has acute-MI dosing that differs from stroke dosing and depends on the product regimen and weight; verify the approved infusion table independently. Fibrinolytics require supervised bleeding surveillance and planned invasive management.",
+      "sources": [
+        "stRete",
+        "stAlte",
+        "stICMR",
+        "stESC"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 10,
+      "section": "contraindications",
+      "heading": "Nitrates, oxygen and symptomatic treatment",
+      "text": "Do not let symptom relief delay reperfusion. Oxygen is indicated with hypoxaemia; ICMR 2026 and ACC/AHA guidance use saturation below 90% as the threshold for supplemental oxygen in ACS. Nitrates can precipitate hypotension in preload-dependent RV infarction or significant circulatory compromise, and should not be coadministered with PDE5 inhibitors. Opioids require individual clinical review, and avoid knee-jerk treatment that masks progressive symptoms.",
+      "sources": [
+        "stICMR",
+        "stAHA",
+        "stNitro"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Drug interactions",
+        "11.Oxygen therapy"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 10,
+      "section": "interactions",
+      "heading": "Clopidogrel metabolism and interaction review",
+      "text": "Clopidogrel is a prodrug requiring metabolic activation including CYP2C19. The reviewed label warns against concurrent omeprazole or esomeprazole because of reduced platelet inhibition. Opioids may delay oral P2Y12 absorption; coordinate the antiplatelet strategy with the treating team. Concomitant anticoagulation increases bleeding. Reconcile medicines and any gastroprotection before discharge, and do not interrupt indicated antiplatelet therapy without prescriber guidance.",
+      "sources": [
+        "stClop",
+        "stAHA2"
+      ],
+      "fields": [
+        "9.Drug interactions",
+        "9.Pharmacokinetics",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 10,
+      "section": "dose_adjustments",
+      "heading": "Older adults, renal impairment and special causes",
+      "text": "Bleeding risk and renal function are central to age-specific reperfusion and antithrombotic selection. Do not extrapolate full-dose adult thrombolysis or routine anticoagulation in older, frail or renally impaired patients; use the full applicable regimen. In pregnancy or suspected spontaneous coronary dissection, engage the appropriate multidisciplinary team rather than assuming an atherothrombotic mechanism. No pregnancy or paediatric drug regimen is asserted here.",
+      "sources": [
+        "stESC",
+        "stAHA",
+        "stTNK"
+      ],
+      "fields": [
+        "10.Elderly patients",
+        "10.Renal impairment",
+        "10.Pregnancy"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Late presentation and cardiogenic shock",
+      "text": "Ongoing ischaemia, life-threatening ventricular arrhythmia or shock requires urgent specialist reperfusion assessment irrespective of elapsed time. AHA 2025 supports emergency culprit-vessel revascularization in ACS with shock; avoid routine simultaneous PCI of uninvolved arteries in shock. Stable multivessel coronary disease requires a separate plan for complete revascularisation, timing and anatomy. Fibrinolysis beyond 12 hours is not a routine default and needs case-specific specialist judgement.",
+      "sources": [
+        "stAHA",
+        "stAHA2",
+        "stESC"
+      ],
+      "fields": [
+        "8.Definitive management",
+        "8.Refractory disease",
+        "13.Indications"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 11
+    },
+    {
+      "group": 11,
+      "section": "management",
+      "heading": "Monitored hospital care",
+      "text": "Use an appropriately monitored facility with defibrillation and urgent escalation capacity. Track ECG/rhythm, symptoms, oxygenation, haemodynamics, perfusion, access-site bleeding and renal function. Document symptom and treatment clocks, transfer plan, antithrombotic and lytic administration, and any complications. Reassess pain or ECG recurrence, haemodynamic deterioration and new murmurs immediately. If the patient loses a pulse, activate the corresponding arrest pathway.",
+      "sources": [
+        "stICMR",
+        "stAHA"
+      ],
+      "fields": [
+        "11.Admission criteria",
+        "11.Monitoring frequency",
+        "11.Deterioration criteria",
+        "11.Clinical documentation"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 11
+    },
+    {
+      "heading": "When to activate rescue PCI",
+      "text": "Arrange transfer to a PCI centre immediately after fibrinolysis. Compare the ECG with the pre-treatment tracing. Under ESC 2023, less than 50% ST resolution at 60–90 minutes suggests failed reperfusion and warrants immediate rescue PCI. Persistent pain, worsening ischaemia, electrical instability or haemodynamic deterioration also warrant emergency invasive assessment without waiting for the scheduled tracing. If reperfusion appears successful and the patient remains stable, plan angiography within 2–24 hours of the lytic dose. Document the administration time and send both ECGs with the referral.",
+      "sources": [
+        "stESC"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "8.Interventional management",
+        "11.Referral criteria"
+      ],
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "verifiedOn": "2026-12-28",
       "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "section": "complications",
+      "heading": "Electrical and mechanical complications",
+      "text": "Early VT/VF may cause cardiac arrest. Inferior infarction may be complicated by sinus slowing or AV block. Acute ventricular failure and cardiogenic shock arise with severe pump dysfunction. Sudden hypotension, new murmur or abrupt pulmonary oedema warrants assessment for mechanical complications such as ventricular septal rupture, acute mitral regurgitation or free-wall rupture/tamponade. Rapid echocardiography and specialist intervention are critical.",
+      "sources": [
+        "stESC",
+        "stICMR",
+        "stAHA"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Life-threatening complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 12
+    },
+    {
+      "group": 13,
+      "section": "prognosis",
+      "heading": "In-hospital and outpatient prognosis",
+      "text": "Infarct size, delay to reperfusion, LV function, shock, rhythm disturbance, comorbidity and complications influence outcomes. Assess ventricular function and tailor ongoing care. ACC/AHA recommends checking fasting lipids 4–8 weeks after initiating or adjusting lipid treatment and referring for cardiac rehabilitation. Provide follow-up and urgent return precautions for recurrent chest pain, breathlessness, syncope and major bleeding.",
+      "sources": [
+        "stAHA2",
+        "stICMR"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Poor prognostic factors",
+        "14.Follow-up schedule",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 13
+    },
+    {
+      "group": 14,
+      "section": "follow_up",
+      "heading": "Secondary prevention and antiplatelet duration",
+      "text": "Use evidence-based secondary prevention: tobacco cessation, cardiac rehabilitation, management of diabetes/BP and high-intensity lipid lowering when tolerated. ACC/AHA 2025 uses at least 12 months of dual antiplatelet treatment as the default in ACS patients without high bleeding risk, with individual modifications for bleeding risk and concomitant anticoagulation. Explain never to stop prescribed post-PCI antiplatelets independently; reconcile medication at discharge.",
+      "sources": [
+        "stAHA2",
+        "stICMR"
+      ],
+      "fields": [
+        "14.Secondary prevention",
+        "14.Rehabilitation",
+        "14.Lifestyle modifications",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 14
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Safety reconciliation: January 2026 Indian workflow",
+      "text": "The printed ICMR STEMI reference is useful for referral and time-sensitive care, but the tenecteplase weight table omits recognised label bands; the reteplase box uses a mass unit inconsistent with the reviewed product label, and the alteplase text contains ambiguous units. Do not calculate a lytic regimen from those printed fields. The workflow's PCI wording around shock is also ambiguous; ACC/AHA 2025 explicitly recommends urgent culprit revascularisation without routine simultaneous nonculprit PCI in shock. Confirm local approved drug labels and cardiology protocol. These observations require independent clinical review.",
+      "sources": [
+        "stICMR",
+        "stTNK",
+        "stRete",
+        "stAlte",
+        "stAHA2"
+      ],
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 15,
+      "section": "investigations",
+      "heading": "Original MCQ: inferior STEMI and low BP",
+      "text": "Inferior ST elevation plus hypotension and relatively clear lungs suggests which complication? A. RV infarction; B. Isolated left pulmonary oedema; C. Routine stable angina; D. Benign repolarisation. Answer A. RV pump failure limits LV preload. Obtain right-sided ECG leads and assess volume/perfusion while proceeding with specialist reperfusion. Preload-reducing nitrates can worsen instability.",
+      "sources": [
+        "stESC",
+        "stAHA"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original MCQ: post-fibrinolysis ECG",
+      "text": "An eligible STEMI patient receives a lytic at a non-PCI facility. At 60–90 minutes, persistent ischaemic discomfort and little ST improvement remain. What is the priority? A. Routine discharge; B. Repeat lysis independently; C. Immediate rescue PCI pathway; D. Wait a day for troponin. Answer C. Suspected failed reperfusion needs urgent invasive treatment.",
+      "sources": [
+        "stESC",
+        "stAHA"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Treatment of choice"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "heading": "Original MCQ — Persistent ST elevation",
+      "text": "At 75 minutes after lysis, ST elevation has fallen from 4 mm to 3 mm. What is the appropriate pathway? A. Discharge B. Rescue PCI C. Routine outpatient stress testing D. Wait until tomorrow. Answer B. The fall is only 25%, below the ESC threshold for adequate resolution.",
+      "sources": [
+        "stESC"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "section": "management",
+      "group": 15,
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "heading": "Original MCQ — Apparent reperfusion",
+      "text": "Pain resolves after lysis and ST elevation falls by 80% in a stable patient. Which plan fits ESC guidance? A. Cancel transfer B. Angiography within 2–24 hours after lysis C. Repeat fibrinolysis D. Review in one month. Answer B. Successful initial reperfusion still requires early invasive assessment.",
+      "sources": [
+        "stESC"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "section": "management",
+      "group": 15,
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "heading": "Original MCQ — Registry interpretation",
+      "text": "Which quantity can the historical CREATE STEMI cohort directly describe? A. Present national incidence B. Lifetime risk in India C. Thirty-day mortality among enrolled STEMI patients D. Individual survival certainty. Answer C. The denominator includes enrolled cases and the follow-up period is defined.",
+      "sources": [
+        "stCreate08"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "section": "management",
+      "group": 15,
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
     }
   ]
 }

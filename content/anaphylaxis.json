@@ -37,6 +37,14 @@
     "anaAAAAI": [
       "AAAAI/ACAAI • Guide to the 2023 anaphylaxis practice parameter update",
       "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Anaphylaxis-in-Practice-2023.pdf"
+    ],
+    "anaRCUK25": [
+      "Resuscitation Council UK 2025 special circumstances guidelines: cardiac arrest prevention in anaphylaxis",
+      "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines"
+    ],
+    "anaWAO26": [
+      "WAO White Book on Allergy 2026, section 2.11: anaphylaxis epidemiology",
+      "https://www.worldallergyorganizationjournal.org/article/S1939-4551%2826%2900171-7/fulltext"
     ]
   },
   "rows": [
@@ -55,10 +63,30 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
-      "group": 1,
+      "group": 2,
+      "heading": "Epidemiology and clinical implications in India",
+      "text": "Reported frequencies depend strongly on case definitions and ascertainment. The WAO 2026 White Book reviews lifetime prevalence estimates of 0.3-5.1% and a recent global meta-analysis estimating about 46 cases per 100,000 people annually (95% confidence interval 21-103). These are heterogeneous international data, not current India-specific figures or an individual risk prediction. Food, venom and medication exposures differ by age, geography and clinical setting. Fatal events are uncommon at population level but individual progression is unpredictable. India has defined vaccine adverse-event surveillance and frontline response procedures; vaccination-site data cannot be treated as the incidence of all-cause anaphylaxis. Verified national all-cause incidence and trigger distributions remain gaps.",
+      "section": "definition",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "1.Demographics"
+      ],
+      "sources": [
+        "anaWAO26",
+        "anaWAO",
+        "anaIndia"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "outline": 2
+    },
+    {
+      "group": 3,
       "section": "definition",
       "heading": "Triggers, cofactors and epidemiology",
       "text": "Foods, venom and medicines are important trigger categories. Ask about recent antibiotics, analgesics, contrast exposure, stings, meals and exercise. The distribution of triggers varies with age and setting; associated asthma, mast-cell disorders and medication exposure can influence severity. Indian vaccine surveillance has a defined anaphylaxis response pathway. This chapter does not provide an unverified national incidence or case-fatality estimate.",
@@ -73,10 +101,11 @@
         "1.Indian epidemiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
-      "group": 2,
+      "group": 4,
       "section": "pathophysiology",
       "heading": "Immune and non-immune activation",
       "text": "In IgE-mediated disease, allergen exposure cross-links IgE associated with high-affinity receptors on mast cells and basophils, releasing inflammatory mediators. Histamine and lipid mediators contribute to vasodilation, leakage of plasma into tissues, smooth-muscle changes and pruritus. Certain drugs or biological triggers can activate effector cells through pathways that do not require antigen-specific IgE; prior sensitisation may be absent. The emergency phenotype cannot reliably separate these mechanisms.",
@@ -91,10 +120,11 @@
         "2.Pathophysiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
-      "group": 2,
+      "group": 4,
       "section": "pathophysiology",
       "heading": "From mediator release to shock",
       "text": "Systemic vasodilation and fluid movement out of the vascular space can decrease preload and effective perfusion. Laryngeal oedema threatens the upper airway; bronchial smooth-muscle contraction and mucus impair lower-airway ventilation. Adrenaline opposes these mechanisms through alpha-mediated vasoconstriction, beta-2-mediated bronchodilation and beta-1 cardiac support. Oxygen and fluids support organ perfusion but do not reproduce this combined action.",
@@ -109,10 +139,31 @@
         "2.Mechanism of treatment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
-      "group": 3,
+      "group": 5,
+      "heading": "Disease progression: onset, ongoing symptoms and recurrence",
+      "text": "Severe systemic reactions often develop rapidly after exposure, but certain triggers can have later onset. The initial extent of skin symptoms cannot predict whether airway, breathing or circulation will deteriorate. Distinguish a reaction that persists despite treatment from a second phase that develops after complete resolution without new exposure. Neither absence of rash nor apparent early recovery excludes serious disease. Repeat assessment of breathing, circulation and responsiveness, maintain an appropriate posture and escalate if severe features persist or recur. Observation decisions start from recovery in the NICE pathway and depend on response, severity, prior biphasic reactions and practical emergency access, rather than a single universal duration.",
+      "section": "pathophysiology",
+      "fields": [
+        "1.Natural history",
+        "12.Early recognition",
+        "12.Acute complications",
+        "11.Monitoring frequency"
+      ],
+      "sources": [
+        "anaWAO",
+        "anaRCUK",
+        "anaNICE"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "outline": 5
+    },
+    {
+      "group": 6,
       "section": "presentation",
       "heading": "Recognise the organ pattern",
       "text": "Look for new voice change, noisy inspiration, tongue swelling, breathlessness, wheeze, collapse or reduced level of consciousness. Skin findings may include itch, widespread wheals and flushing. Gastrointestinal involvement can include repeated vomiting, crampy pain and diarrhoea. Sudden airway or circulatory deterioration can precede any visible rash; severe symptoms need emergency management without waiting for a stereotyped sequence.",
@@ -128,10 +179,11 @@
         "3.Atypical presentation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
-      "group": 4,
+      "group": 6,
       "section": "presentation",
       "heading": "Focused history and rapid examination",
       "text": "During ABCDE assessment record onset, possible trigger and time from exposure, previous reactions, known allergies, asthma and regular medicines. Examine voice and mucosa, respiratory effort and saturation, pulse, blood pressure, mental state and evidence of perfusion. Inspect skin but do not delay treatment while looking for hives. Record prehospital adrenaline, injection route, time and response.",
@@ -147,10 +199,11 @@
         "4.Relevant negative findings"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "investigations",
       "heading": "WAO 2020 clinical recognition criteria",
       "text": "Two pathways support recognition. First, new skin or mucosal findings developing over minutes to hours together with respiratory impairment, circulatory compromise or significant gastrointestinal distress (particularly with non-food triggers). Second, acute hypotension, bronchospasm or laryngeal symptoms following a confirmed or very likely allergen for that patient, even without skin findings. Bronchospasm associated only with common inhalants requires careful differentiation. Treatment of suspected dangerous anaphylaxis must not wait for every criterion.",
@@ -163,10 +216,11 @@
         "5.Diagnostic approach"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "investigations",
       "heading": "Tryptase sampling and interpretation",
       "text": "Tryptase can support later assessment and does not determine whether to give initial adrenaline. In adults and those aged 16 or older, NICE NG258 advises a sample after emergency therapy begins and another at 1–2 hours from onset if possible, within 4 hours. In younger children consider the same sampling approach with venom, drug or unexplained reactions. Arrange a baseline value after recovery through the allergy team. A normal result does not exclude anaphylaxis, particularly food-associated episodes.",
@@ -181,10 +235,11 @@
         "5.False-negative results"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "investigations",
       "heading": "Investigating the trigger after recovery",
       "text": "Choose allergy testing with a specialist according to the suspected exposure and timing. A positive sensitisation test is interpreted alongside the clinical reaction; it need not identify the actual cause. In recurrent, unexplained or severe episodes, obtain baseline tryptase and consider evidence for mast-cell disorders or relevant alternative triggers. Avoid unsupervised re-exposure and do not order broad unselected allergy panels as a substitute for history.",
@@ -197,10 +252,11 @@
         "5.Confirmatory test"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 5,
+      "group": 8,
       "section": "differential",
       "heading": "Distinguish common mimics",
       "text": "Vasovagal fainting may show pallor, slowing of heart rate and prompt improvement during recumbency; anaphylaxis may still cause collapse without skin findings. Acute asthma can produce wheeze without other organ findings; consider anaphylaxis if the context suggests allergen exposure. Isolated angioedema may be bradykinin-mediated, often without wheals; airway swelling always requires urgent assessment. Also consider aspiration, other shock states and panic, but do not postpone adrenaline for convincing anaphylaxis.",
@@ -215,10 +271,11 @@
         "6.Clinical differentiation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
-      "group": 5,
+      "group": 9,
       "section": "investigations",
       "heading": "Clinical severity and escalation",
       "text": "Severity depends on airway patency, respiratory effort, oxygenation, circulation and evolution rather than the extent of a rash. Refractory anaphylaxis in the RCUK 2021 framework means respiratory or circulatory problems requiring continuing therapy after two correct IM adrenaline doses. Recognise deterioration early and request specialist resuscitation support before further collapse.",
@@ -230,27 +287,11 @@
         "7.Management implications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
-      "group": 6,
-      "section": "management",
-      "heading": "First five minutes: action sequence",
-      "text": "Activate emergency help and remove an ongoing trigger if readily possible, such as stopping a suspected infusion. Keep the patient recumbent and avoid standing or walking; adapt posture when breathing is severely difficult or the patient is pregnant. Give IM adrenaline promptly at the lateral thigh. Support airway, ventilation, oxygenation and circulation, and attach monitoring without delaying adrenaline. Repeat assessment and IM treatment as indicated by the selected emergency protocol.",
-      "sources": [
-        "anaRCUK",
-        "anaWAO"
-      ],
-      "fields": [
-        "8.Initial stabilization",
-        "8.Emergency management",
-        "8.Management algorithm"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 6,
+      "group": 10,
       "section": "management",
       "heading": "Oxygen, fluid and escalation",
       "text": "Provide oxygen when respiratory or circulatory compromise warrants it, and obtain vascular access. RCUK 2021 uses glucose-free isotonic crystalloid boluses of 500–1,000 mL in adults and 10 mL/kg in children with cardiovascular instability, followed by reassessment. Adjust to response and comorbidities. Persistent airway/breathing/circulation problems despite two correct IM doses require an experienced critical-care team, optimised adrenaline delivery and continued support. Follow cardiac-arrest treatment if circulation is lost.",
@@ -264,16 +305,18 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 7,
+      "group": 10,
       "section": "pharmacology",
       "heading": "Adrenaline for adults in the RCUK emergency pathway",
-      "text": "First-line epinephrine (adrenaline), a mixed alpha/beta adrenergic agonist: adult 500 micrograms IM, equal to 0.5 mL of the 1 mg/mL preparation, into the middle outer thigh. If life-threatening airway, breathing or circulatory features persist, repeat at five minutes per RCUK. Use the checked concentration, record dose and time, and continue resuscitation. There is no routine cumulative IM maximum substituted for reassessment and escalation.",
+      "text": "First-line epinephrine (adrenaline), a mixed alpha/beta adrenergic agonist: adult 500 micrograms IM, equal to 0.5 mL of the 1 mg/mL preparation, into the middle outer thigh. If life-threatening airway, breathing or circulatory features persist, repeat at five minutes per RCUK. Use the checked concentration, record dose and time, and continue resuscitation. There is no routine cumulative IM maximum substituted for reassessment and escalation. The RCUK 2025 special circumstances guideline reiterates prompt adult 500 microgram IM treatment and repetition if there is no improvement at five minutes.",
       "sources": [
         "anaRCUK",
-        "anaLabel"
+        "anaLabel",
+        "anaRCUK25"
       ],
       "fields": [
         "9.Generic name",
@@ -283,14 +326,15 @@
         "9.Frequency",
         "9.Indications"
       ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 7,
+      "group": 10,
       "section": "pharmacology",
       "heading": "Weight-based adrenaline and protocol differences",
-      "text": "WAO uses IM 0.01 mg/kg from the 1 mg/mL solution, with 0.5 mg as the overall ceiling and age-specific examples (younger children receive smaller amounts). Its repeat interval is 5–15 minutes. RCUK uses age bands and a five-minute reassessment. Actual paediatric dosing must use the chosen local guideline and product-specific limits; do not combine the age bands, weight formula, auto-injector strength and interval from different protocols. This chapter does not supply a neonatal or infant bedside calculator.",
+      "text": "WAO uses IM 0.01 mg/kg from the 1 mg/mL solution, with a 0.5 mg overall ceiling in its dosing table and smaller age-specific doses; its emergency figure identifies a 0.3 mg child maximum versus 0.5 mg for adults. Do not apply the adult ceiling to all children. Its repeat interval is 5–15 minutes. RCUK uses age bands and a five-minute reassessment. Actual paediatric dosing must use the chosen local guideline and product-specific limits; do not combine the age bands, weight formula, auto-injector strength and interval from different protocols. This chapter does not supply a neonatal or infant bedside calculator.",
       "sources": [
         "anaWAO",
         "anaRCUK",
@@ -301,11 +345,12 @@
         "9.Maximum dose",
         "9.Frequency"
       ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 7,
+      "group": 10,
       "section": "contraindications",
       "heading": "Adrenaline safety: route, site and adverse effects",
       "text": "There is no absolute contraindication to IM adrenaline in life-threatening anaphylaxis. Tremor, palpitation and transient anxiety may follow adrenergic stimulation. Monitor for excessive tachycardia, hypertension or arrhythmias. Do not inject the concentrated IM preparation as a routine IV bolus. IV therapy is a specialist intervention in a monitored refractory setting. The reviewed Adrenalin product advises against small-muscle injection and repeated use of the same site.",
@@ -321,10 +366,11 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 7,
+      "group": 10,
       "section": "interactions",
       "heading": "Adjuncts do not replace adrenaline",
       "text": "Antihistamines may help residual skin symptoms once circulation and ventilation have stabilised; they cannot treat the critical physiology. Routine corticosteroids to prevent biphasic reactions are discouraged in RCUK 2021; selected refractory or concurrent asthma indications may justify them after urgent resuscitation. Inhaled bronchodilators can assist persistent bronchospasm alongside appropriate adrenaline. Beta blockade may attenuate response; refractory shock requires expert management, sometimes including glucagon under a specialist protocol.",
@@ -339,10 +385,11 @@
         "8.Supportive management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 8,
+      "group": 10,
       "section": "dose_adjustments",
       "heading": "Children, pregnancy and comorbidities",
       "text": "Children may present with behavioural change or reduced responsiveness and need age-appropriate vital assessment and weight/age-appropriate IM dosing. Maternal oxygenation and perfusion are priorities during pregnancy; use the left side when possible to minimise aortocaval compression and involve obstetric and neonatal teams. Cardiac disease and older age require careful monitoring, but should not postpone indicated IM adrenaline. Specialist protocols are necessary for critically ill patients and organ impairment; do not invent adjusted doses.",
@@ -358,42 +405,29 @@
         "10.Critically ill patients"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 9,
+      "group": 11,
       "section": "management",
-      "heading": "Monitored observation after apparent recovery",
-      "text": "NICE NG258 (2026) permits consideration of discharge after two hours of observation from clinical recovery only if a single timely IM dose produced rapid improvement, symptoms are fully resolved, the patient already has two usable in-date auto-injectors and knows their use, and suitable supervision is available if needed. Timely means within 30 minutes of onset and rapid improvement within 5–10 minutes. The local Indian facility's protocol and available emergency access govern actual discharge.",
+      "heading": "First five minutes: action sequence",
+      "text": "Activate emergency help and remove an ongoing trigger if readily possible, such as stopping a suspected infusion. Keep the patient recumbent and avoid standing or walking; adapt posture when breathing is severely difficult or the patient is pregnant. Give IM adrenaline promptly at the lateral thigh. Support airway, ventilation, oxygenation and circulation, and attach monitoring without delaying adrenaline. Repeat assessment and IM treatment as indicated by the selected emergency protocol.",
       "sources": [
-        "anaNICE"
+        "anaRCUK",
+        "anaWAO"
       ],
       "fields": [
-        "11.Discharge criteria",
-        "11.Monitoring frequency"
+        "8.Initial stabilization",
+        "8.Emergency management",
+        "8.Management algorithm"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
-      "group": 9,
-      "section": "management",
-      "heading": "Longer observation and admission",
-      "text": "Under NICE NG258, observe at least six hours after full recovery when two IM doses were required or there is previous biphasic anaphylaxis. Use at least 12 hours for severe reactions needing more than two doses, marked respiratory involvement/severe asthma, possible continued allergen absorption, presentation out of hours, inability to respond to deterioration or limited emergency access. Supervised allergy challenges are a special pathway. Under-16s not meeting the early-discharge criteria require inpatient paediatric care under NG258. Persistent instability requires critical care.",
-      "sources": [
-        "anaNICE",
-        "anaRCUK"
-      ],
-      "fields": [
-        "11.Admission criteria",
-        "11.ICU admission criteria",
-        "11.Discharge criteria"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 10,
+      "group": 12,
       "section": "complications",
       "heading": "Biphasic and persistent anaphylaxis",
       "text": "Biphasic disease is symptom recurrence after initial resolution without another exposure; ongoing symptoms are a separate persistent pattern. Shock, hypoxaemia, respiratory arrest and associated organ injury can develop. Reassess ABCs immediately if symptoms recur and restart appropriate acute treatment. Delayed response to adrenaline and severe initial reactions influence the need for extended observation; steroids have no reliable routine preventive role.",
@@ -408,10 +442,45 @@
         "12.Management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
-      "group": 11,
+      "group": 13,
+      "section": "management",
+      "heading": "Monitored observation after apparent recovery",
+      "text": "NICE NG258 (2026) permits consideration of discharge after two hours of observation from clinical recovery only if a single timely IM dose produced rapid improvement, symptoms are fully resolved, the patient already has two usable in-date auto-injectors and knows their use, and suitable supervision is available if needed. Timely means within 30 minutes of onset and rapid improvement within 5–10 minutes. The local Indian facility's protocol and available emergency access govern actual discharge.",
+      "sources": [
+        "anaNICE"
+      ],
+      "fields": [
+        "11.Discharge criteria",
+        "11.Monitoring frequency"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 13
+    },
+    {
+      "group": 13,
+      "section": "management",
+      "heading": "Longer observation and admission",
+      "text": "Under NICE NG258, observe at least six hours after full recovery when two IM doses were required or there is previous biphasic anaphylaxis. Use at least 12 hours for severe reactions needing more than two doses, marked respiratory involvement/severe asthma, possible continued allergen absorption, presentation out of hours, inability to respond to deterioration or limited emergency access. Supervised allergy challenges are a special pathway. Under-16s not meeting the early-discharge criteria require inpatient paediatric care under NG258. Persistent instability requires critical care.",
+      "sources": [
+        "anaNICE",
+        "anaRCUK"
+      ],
+      "fields": [
+        "11.Admission criteria",
+        "11.ICU admission criteria",
+        "11.Discharge criteria"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 13
+    },
+    {
+      "group": 13,
       "section": "prognosis",
       "heading": "Discharge counselling and specialist follow-up",
       "text": "Recovery does not establish the cause or guarantee that symptoms will not return. Provide the written reaction record, emergency action plan, allergy referral and auto-injector prescription/training as indicated; check availability and affordability locally. Explain that new life-threatening symptoms require prompt emergency action. Review medication and food/venom avoidance only against the established or suspected trigger, and avoid unnecessarily broad prohibitions.",
@@ -427,10 +496,11 @@
         "14.Return precautions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
-      "group": 12,
+      "group": 14,
       "section": "follow_up",
       "heading": "Indian vaccination safety and community practice",
       "text": "India MoHFW AEFI operational guidance 2024 requires post-vaccination observation for at least 30 minutes. Vaccination sites should stock valid anaphylaxis kits and train staff to give an age-appropriate IM adrenaline dose immediately in suspected cases and arrange transfer to medical care. Record and report through the applicable AEFI pathway. This frontline immunisation workflow is distinct from comprehensive emergency-department management; check the local kit and current dosing chart.",
@@ -443,61 +513,11 @@
         "16.PSM"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
-      "group": 13,
-      "section": "management",
-      "heading": "Original MCQ: wheeze and collapse without rash",
-      "text": "Soon after receiving a suspected allergenic medicine, a patient develops stridor and hypotension, but the skin is clear. Which immediate therapy is indicated? A. Wait for tryptase; B. IM adrenaline and emergency support; C. Oral antihistamine alone; D. Observe for hives. Answer B. The severe respiratory and circulatory pattern after exposure supports treating suspected anaphylaxis. The absence of rash is not reassuring.",
-      "sources": [
-        "anaWAO",
-        "anaRCUK"
-      ],
-      "fields": [
-        "15.Practice MCQs",
-        "15.Clinical case scenarios",
-        "15.Common examination traps"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 13,
-      "section": "pharmacology",
-      "heading": "Original MCQ: verify units",
-      "text": "Using the RCUK adult regimen and a vial labelled 1 mg/mL, which IM volume gives 500 micrograms? A. 0.05 mL; B. 0.5 mL; C. 5 mL; D. 50 mL. Answer B. 500 micrograms equals 0.5 mg, and dividing by 1 mg/mL gives 0.5 mL. Always verify the formulation and route before injection; this learning exercise does not apply to different preparations.",
-      "sources": [
-        "anaRCUK",
-        "anaLabel"
-      ],
-      "fields": [
-        "15.Practice MCQs",
-        "15.Drug of choice",
-        "15.Important exceptions"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 13,
-      "section": "investigations",
-      "heading": "Quick recall",
-      "text": "Clinical recognition and prompt IM adrenaline come first. Tryptase supports investigation after treatment begins, and its normality does not rule out disease. Two correct doses with ongoing severe ABC compromise should trigger refractory escalation. Distinguish anaphylaxis from isolated hives, vasovagal syncope and bradykinin-mediated swelling. Observation begins after recovery in the NICE 2026 risk-stratified pathway.",
-      "sources": [
-        "anaRCUK",
-        "anaWAO",
-        "anaNICE"
-      ],
-      "fields": [
-        "15.High-yield facts",
-        "15.Rapid revision notes"
-      ],
-      "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "group": 14,
+      "group": 15,
       "section": "references",
       "heading": "Evidence and jurisdiction notes",
       "text": "WAO 2020 provides diagnostic and management guidance; RCUK 2021 supplies the emergency adult regimen used here; NICE NG258 (2026) updates UK post-treatment monitoring, referral and discharge; MoHFW 2024 addresses India's post-immunisation response; MSD reviewed September 2026 is the catalog clinical reference. The chosen US product label informs formulation and adverse-effect cautions. Local hospital policy governs clinical use. Product-specific paediatric dosing and IV infusion preparation require additional review; no independent clinician sign-off.",
@@ -517,7 +537,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -538,7 +559,141 @@
         "16.PSM"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original MCQ: wheeze and collapse without rash",
+      "text": "Soon after receiving a suspected allergenic medicine, a patient develops stridor and hypotension, but the skin is clear. Which immediate therapy is indicated? A. Wait for tryptase; B. IM adrenaline and emergency support; C. Oral antihistamine alone; D. Observe for hives. Answer B. The severe respiratory and circulatory pattern after exposure supports treating suspected anaphylaxis. The absence of rash is not reassuring.",
+      "sources": [
+        "anaWAO",
+        "anaRCUK"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-27",
       "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "pharmacology",
+      "heading": "Original MCQ: verify units",
+      "text": "Using the RCUK adult regimen and a vial labelled 1 mg/mL, which IM volume gives 500 micrograms? A. 0.05 mL; B. 0.5 mL; C. 5 mL; D. 50 mL. Answer B. 500 micrograms equals 0.5 mg, and dividing by 1 mg/mL gives 0.5 mL. Always verify the formulation and route before injection; this learning exercise does not apply to different preparations.",
+      "sources": [
+        "anaRCUK",
+        "anaLabel"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Drug of choice",
+        "15.Important exceptions"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "investigations",
+      "heading": "Quick recall",
+      "text": "Clinical recognition and prompt IM adrenaline come first. Tryptase supports investigation after treatment begins, and its normality does not rule out disease. Two correct doses with ongoing severe ABC compromise should trigger refractory escalation. Distinguish anaphylaxis from isolated hives, vasovagal syncope and bradykinin-mediated swelling. Observation begins after recovery in the NICE 2026 risk-stratified pathway.",
+      "sources": [
+        "anaRCUK",
+        "anaWAO",
+        "anaNICE"
+      ],
+      "fields": [
+        "15.High-yield facts",
+        "15.Rapid revision notes"
+      ],
+      "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "heading": "Original MCQ - triage after an allergen",
+      "text": "After a suspected medication exposure, a patient develops new hoarseness, increased work of breathing and normal skin. Which principle is correct? A. Skin findings are required. B. Suspect anaphylaxis and provide prompt emergency treatment based on ABC compromise. C. Wait for laboratory confirmation. D. Use oral antihistamine alone. Answer B. Life-threatening respiratory or circulatory features can occur without skin manifestations.",
+      "section": "management",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "anaWAO",
+        "anaRCUK25"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "heading": "Original MCQ - persistent breathing compromise",
+      "text": "Despite two appropriate IM adrenaline doses by an emergency team, a patient remains severely breathless with circulatory compromise. What is the appropriate next step? A. Wait for a rash. B. Switch to antihistamine alone. C. Activate the refractory anaphylaxis pathway with expert critical-care assistance and ongoing resuscitation. D. Discharge after symptom improvement is anticipated. Answer C. The persistence of respiratory or cardiovascular compromise after two appropriate IM doses is a major escalation trigger.",
+      "section": "management",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "anaRCUK"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "heading": "Original MCQ - tryptase timing",
+      "text": "An adult is treated immediately for suspected anaphylaxis. What is the purpose of tryptase measurement? A. Decide whether emergency adrenaline can be given. B. Support subsequent evaluation, using timed samples after treatment starts and a later baseline as indicated. C. Rule out anaphylaxis from one normal result. D. Identify the specific allergen without further evaluation. Answer B. Sampling never delays emergency therapy; a normal value does not exclude the diagnosis.",
+      "section": "management",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "anaNICE",
+        "anaWAO"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "heading": "Original MCQ - observation risk",
+      "text": "A patient has completely recovered after two IM doses of adrenaline for anaphylaxis in an ordinary emergency setting. Under the NICE NG258 risk-stratified pathway, what is the minimum observation category when no higher-risk factor applies? A. No observation. B. Two hours for everyone. C. At least six hours from complete resolution. D. Observation always starts before treatment. Answer C. Two-dose reactions generally meet the six-hour criterion; higher-risk features or paediatric admission rules may require longer, and supervised challenges have a distinct pathway.",
+      "section": "management",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "anaNICE"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "heading": "Original MCQ - vaccine session preparedness",
+      "text": "A vaccination centre in India wants to improve readiness for suspected anaphylaxis. Which policy follows MoHFW AEFI 2024? A. Observe only people who report allergies. B. Have a valid adrenaline kit, trained vaccinators and at least 30 minutes post-vaccination observation. C. Replace emergency referral with local remedies. D. Rely on the absence of hives. Answer B. The frontline protocol includes observation, immediate age-appropriate IM adrenaline for suspected cases and onward transfer. It does not replace hospital-level management.",
+      "section": "management",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "sources": [
+        "anaIndia"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
     }
   ]
 }
