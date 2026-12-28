@@ -22,9 +22,9 @@ Topic 631; 2026-12-28; selected claims only, not clinician approval.
 
 ## Next action
 
-135 - Post partum haemorrhage(PPH)
+UX-01 - Audit existing interface and product journeys
 
-Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs prepare` for a single-topic review packet. Independently verify primary sources before integration. No parallel chats/subagents, no paid APIs.
+Bulk clinical expansion is paused. Read PRODUCT_ROADMAP.md and PRODUCT_PLAN.json; run `node tools/workflow.cjs next` and execute the next product task. Do not run disease packet or local screening commands until the usability release gate is approved. Preserve existing chapters and the clinical backlog. No parallel chats/subagents, no paid APIs.
 
 ## Blockers and limits
 

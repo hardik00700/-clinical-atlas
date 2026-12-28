@@ -4,6 +4,7 @@
 const path=require('node:path'),cp=require('node:child_process')
 const {root}=require('./catalog.cjs')
 const {read,digest}=require('./audit-queue.cjs')
+const {assertClinicalEnabled}=require('./product-queue.cjs')
 function localEnv(source){
  const env={...source}
  for(const k of Object.keys(env))if(/^(?:ATLAS_FREE_ONLY|ATLAS_CLAUDE_FREE|ATLAS_ASK_CLAUDE|GEMINI_API_KEY|GROQ_API_KEY|ANTHROPIC_API_KEY)$/i.test(k))delete env[k]
@@ -13,6 +14,7 @@ function progressKey(jobs){
  return digest(Object.entries(jobs).sort(([a],[b])=>a.localeCompare(b)).map(([k,j])=>[k,!!j.done,j.attempts||0,j.status,j.selection?.provider,j.selection?.index]))
 }
 function run(args){
+ assertClinicalEnabled()
  const loop=args.includes('--loop'),env=localEnv(process.env)
  const size=args.includes('--batch')?Number(args[args.indexOf('--batch')+1]):12
  if(!Number.isInteger(size)||size<1||size>12)throw Error('Invalid batch size')
@@ -24,6 +26,7 @@ function run(args){
  }
  const limit=loop?60:1
  for(let batch=1;batch<=limit;batch++){
+  assertClinicalEnabled()
   const before=progressKey(read('screening.json',{}))
   const screen=call('screen.cjs',batchArgs)
   const rerank=screen&&call('screen.cjs',['--rerank-local',...batchArgs])
@@ -37,4 +40,4 @@ function run(args){
  return 0
 }
 module.exports={localEnv,progressKey}
-if(require.main===module)process.exitCode=run(process.argv.slice(2))
+if(require.main===module){try{process.exitCode=run(process.argv.slice(2))}catch(e){console.error(e.message);process.exitCode=1}}

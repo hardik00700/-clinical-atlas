@@ -2,16 +2,17 @@
 
 From the repository root (Node 22+):
 
-- `node tools/workflow.cjs next` — compact live state and next priority chapter.
-- `node tools/workflow.cjs prepare` — one cached, versioned review packet; optional topic ID.
-- `node tools/workflow.cjs local 3` — bounded keyless research preparation (no medical authorship).
+- `node tools/workflow.cjs next` — compact live state and next eligible product task (or clinical task after release).
+- `node tools/workflow.cjs queue` — active task list; the clinical backlog is preserved but paused during usability work.
+- `node tools/workflow.cjs prepare` — one cached, versioned review packet; optional topic ID (blocked during the usability phase).
+- `node tools/workflow.cjs local 3` — bounded keyless research preparation (blocked during the usability phase; no medical authorship).
 - `node tools/workflow.cjs verify` — deterministic regression suite.
 - `node tools/workflow.cjs refresh-state` — update STATE.md after reviewed changes.
 - `node tools/workflow.cjs checkpoint "message" FILE...` — explicitly checkpoint verified selected files locally. Review changes and run applicable UI tests before release; push only with authorization.
 
-Run local mode on the Windows PC with Ollama running; optional `ATLAS_ENABLE_8B=YES` enables the existing memory-gated 8B fallback. For unattended bounded screening use `node tools/local-pipeline.cjs --loop --batch 3` (up to 60 cycles, stops at idle or failure). No model downloads, API keys or paid providers are required. If Ollama is unavailable, keep working offline with the packet command; literature discovery requires Europe PMC access. The local cache survives restart in research-import/inbox/audit and stays out of Git. It never certifies clinical accuracy or auto-imports medical content.
+When the clinical gate has been released, run local mode on the Windows PC with Ollama running; optional `ATLAS_ENABLE_8B=YES` enables the existing memory-gated 8B fallback. Unattended bounded screening uses `node tools/local-pipeline.cjs --loop --batch 3` (up to 60 cycles, stops at idle, hold or failure). No model downloads, API keys or paid providers are required. If Ollama is unavailable after release, keep working offline with the packet command; literature discovery requires Europe PMC access. The local cache survives restart in research-import/inbox/audit and stays out of Git. It never certifies clinical accuracy or auto-imports medical content.
 
-Read AGENTS.md and STATE.md, not the historical handover on every session.
+Read STATE.md, AGENTS.md, PRODUCT_ROADMAP.md and PRODUCT_PLAN.json, not the historical handover on every session. The user-approved usability-first gate pauses bulk clinical expansion and automated screening until the milestone is completed and release is approved. No additional setup or model downloads are required to work on UI and tests.
 
 # Clinical Atlas India — Study edition 7.2
 18 December 2026
@@ -23,7 +24,7 @@ Read AGENTS.md and STATE.md, not the historical handover on every session.
 4. The launcher opens an Edge app window with an ephemeral loopback port and per-launch secret. No public site is created. Keep the launch URL private. Close the console when finished. Do not expose the port or use this on a shared Windows account.
 
 ## Expanded chapters
-Select Expanded chapters for 20 topics with section references. Underlined clinical terms navigate locally. Related links are automated reading suggestions and may not match the exact context. A mention does not imply causation. Use Back to return. The 545 other entries remain short reviews. The formulary now has 32 selected adult cards. Product examples include US labels. No hospital approval, live guideline updates or patient-specific calculations. Cross-check current Indian prescribing information.
+Select Expanded chapters for topics with section references; STATE.md and PROGRESS.json give current generated counts and review limits. Underlined clinical terms navigate locally. Related links are automated reading suggestions and may not match the exact context. A mention does not imply causation. Use Back to return. Brief entries remain available as educational summaries. The formulary includes selected adult cards. Product examples include US labels. No hospital approval, live guideline updates or patient-specific calculations. Cross-check current Indian prescribing information.
 
 ## Study workflow
 Search a condition, test or medicine. Multiple terms narrow results. Use Ward essentials for a curated teaching set, not a ranking of prevalence. Select Save for favourites and Save notes before moving between entries. The notes file and its exports are unencrypted. NEVER include patient information. The standalone standalone.html uses independent browser storage. It has no vault or Ollama interface.
