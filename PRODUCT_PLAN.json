@@ -27,13 +27,14 @@
     {
       "id": "UX-04",
       "name": "Polish disease reader using existing content",
-      "status": "in_progress",
-      "deliverable": "Pilot existing explicit outlines and brief entries; evidence/completion labels and 15-section parity"
+      "status": "done",
+      "deliverable": "Pilot existing explicit outlines and brief entries; evidence/completion labels and 15-section parity",
+      "evidence": "Reader preview 8252f11cc150eda40a80bebc6b500b1b2bd20f47, Actions 52287070139: ledger-derived current/stale count tests, 16 representative explicit/legacy/brief topics at three widths, both builds browser smoke, direct source jump and keyboard focus, independent-review warnings retained, six screenshots inspected, full regression and canonical medical content parity."
     },
     {
       "id": "UX-05",
       "name": "Improve contextual links, emergency reference and learning",
-      "status": "pending",
+      "status": "in_progress",
       "deliverable": "Source-linked journeys, back navigation, exam and emergency coverage tests"
     },
     {
