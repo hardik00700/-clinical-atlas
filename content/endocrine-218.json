@@ -1,0 +1,401 @@
+{
+  "id": 218,
+  "title": "Adult hypothyroidism",
+  "related": [
+    214,
+    215,
+    101,
+    501
+  ],
+  "refs": {
+    "thyNICE": [
+      "NICE NG145: Thyroid disease assessment and management, recommendations",
+      "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+    ],
+    "thyETA25": [
+      "European Thyroid Association 2025 guidance on levothyroxine therapy, DOI 10.1530/ETJ-25-0123",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/"
+    ],
+    "thyATA14": [
+      "ATA 2014 guidelines for treatment of hypothyroidism, DOI 10.1089/thy.2014.0028",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267409/"
+    ],
+    "thyATA26": [
+      "ATA 2026 Guidelines for thyroid disease in preconception, pregnancy and postpartum",
+      "https://www.thyroid.org/new-ata-guidelines-for-thyroid-disease-in-preconception-pregnancy-and-postpartum/"
+    ],
+    "thyPreg26": [
+      "ATA November 2026 summary on hypothyroidism in pregnancy",
+      "https://www.thyroid.org/patient-thyroid-information/ct-for-patients/november-2026/vol-19-issue-11-p-3-4/"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "heading": "Disease definition and types",
+      "text": "Overt primary hypothyroidism has elevated serum TSH with low FT4; subclinical primary disease has elevated TSH with FT4 in range. Central hypothyroidism is low FT4 with an inappropriately low, normal or mildly elevated TSH from pituitary or hypothalamic dysfunction. Congenital, postoperative, postpartum and pregnancy-related disease require additional categorization; the term hypothyroidism must not be inferred from symptoms alone.",
+      "section": "definition",
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "heading": "Population patterns and Indian applicability",
+      "text": "Autoimmune thyroiditis is a major cause in iodine-sufficient populations; iodine deficiency remains relevant globally. Hypothyroidism is more often recognized in women and with older age. Indian rates vary by population, region, assay and case definition; a single national prevalence is not stated without verifying representative surveillance. Screening approaches should follow clinical risk and local recommendations.",
+      "section": "definition",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "sources": [
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "heading": "Autoimmunity and iatrogenic etiologies",
+      "text": "Hashimoto thyroiditis, prior surgery/radioiodine, thyroid inflammation, inadequate or excess iodine and lithium or amiodarone exposure are common etiologic considerations. Pituitary tumors, hypophysitis, surgery or irradiation can cause central disease. History should address pregnancy, neck interventions, prior tests, family autoimmune disease, medication and supplements.",
+      "section": "definition",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Drug history"
+      ],
+      "sources": [
+        "thyATA14",
+        "thyNICE"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "heading": "Feedback-axis physiology and clinical mechanisms",
+      "text": "TRH drives pituitary TSH which stimulates thyroid T4/T3 synthesis; T4 is converted to active T3 in peripheral tissue. Negative feedback raises TSH in primary thyroid failure before FT4 falls. Central disease breaks this response, so TSH is not a reliable single marker. Hormone deficiency slows metabolism, bowel motility, cardiovascular performance and neuromuscular function.",
+      "section": "pathophysiology",
+      "fields": [
+        "2.Normal physiology",
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms"
+      ],
+      "sources": [
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "heading": "Natural history and potential reversibility",
+      "text": "Autoimmune destruction may progress from elevated TSH with preserved FT4 to overt deficiency, but mild TSH abnormalities can normalize, especially after intercurrent illness. Some thyroiditis forms are transient. Severe untreated disease can progress to dyslipidemia, effusions, infertility or decompensated myxoedema crisis; do not assume these occur in every patient.",
+      "section": "prognosis",
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression"
+      ],
+      "sources": [
+        "thyATA14",
+        "thyNICE"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "heading": "History and relevant examination",
+      "text": "Typical complaints include fatigue, cold intolerance, constipation, dry skin, cognitive slowing, weight change and menstrual disturbance, each individually nonspecific. Examine pulse, temperature, skin texture, reflex relaxation, thyroid/neck, periorbital edema and signs of systemic or pituitary disease. Marked hypothermia, bradycardia, hypoventilation, hypotension or altered consciousness signal critical illness requiring emergency evaluation.",
+      "section": "presentation",
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "4.History of presenting illness",
+        "4.Systemic examination",
+        "3.Red flags"
+      ],
+      "sources": [
+        "thyATA14",
+        "thyNICE"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "heading": "TSH and FT4 diagnostic reasoning",
+      "text": "For primary disease obtain TSH; when high, use FT4 to distinguish overt from subclinical hypothyroidism. Confirm mild isolated TSH elevation on a separate sample before committing to prolonged treatment. TPOAb can support autoimmune etiology but repeated titers are generally unnecessary. Assess biotin/assay interference, medications, nonthyroidal illness and recent changes. When pituitary disease is suspected measure FT4 and assess other pituitary axes even if TSH is not elevated; imaging only when indicated.",
+      "section": "investigations",
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria",
+        "5.Laboratory investigations",
+        "5.Investigations to avoid"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "heading": "Clinical mimics and diagnostic traps",
+      "text": "Anemia, depression, sleep disorders, renal disease, medication effects and menopause can mimic fatigue, cold intolerance or cognitive symptoms. Transient nonthyroidal illness can distort thyroid assays. In central hypothyroidism a normal TSH is not reassurance when FT4 is low. Ultrasound is not indicated solely for an abnormal TSH without gland findings. Persistent symptoms with normalized TSH warrant an alternative diagnosis rather than reflexively increasing thyroid dose.",
+      "section": "differential",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and treatment-risk stratification",
+      "text": "Classify primary overt, primary subclinical and central disease by appropriate hormone pattern. There is no universal bedside severity score that replaces clinical and biochemical evaluation. Pregnancy, frailty, coronary disease, coexistent adrenal insufficiency, pituitary failure and hypothermic encephalopathy change the treatment and monitoring pathway. Persistent symptom burden does not necessarily indicate biochemical treatment failure.",
+      "section": "management",
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "heading": "Levothyroxine selection, initiation and titration",
+      "text": "Levothyroxine is first-line for overt primary disease. NICE suggests 1.6 micrograms/kg/day for adults under 65 without cardiovascular disease (rounded to nearest 25 micrograms) and a cautious starting 25–50 micrograms/day for adults 65 or older or with cardiovascular disease, followed by titration. Individualize for frailty, comorbidities and replacement requirement. TSH within the reference range is the usual primary-disease target; avoid iatrogenic TSH suppression. Routine liothyronine combinations and desiccated thyroid preparations are not recommended.",
+      "section": "management",
+      "fields": [
+        "8.First-line treatment",
+        "8.Management algorithm",
+        "9.Adult dosage",
+        "9.Geriatric considerations"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyETA25",
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "heading": "Subclinical disease, absorption and special populations",
+      "text": "In nonpregnant adults, NICE suggests considering treatment for TSH at least 10 mIU/L on two occasions 3 months apart; for symptomatic adults under 65 with persistent milder elevation, a six-month treatment trial may be considered, with discontinuation if there is no clinical improvement despite normalized TSH. Separate levothyroxine from iron, calcium and binding medicines; food, coffee, acid suppression and GI disease may impair consistency. For central disease assess and treat cortisol deficiency before thyroid replacement, and monitor FT4 rather than TSH. Apply distinct 2026 ATA guidance in pregnancy.",
+      "section": "pharmacology",
+      "fields": [
+        "8.First-line treatment",
+        "9.Food interactions",
+        "9.Drug interactions",
+        "9.Pregnancy considerations"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyETA25",
+        "thyATA14",
+        "thyATA26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "heading": "Myxoedema coma and adrenal-risk escalation",
+      "text": "Severe hypothyroidism with hypothermia, mental-status change, bradycardia, hypoventilation, hypotension or hypoglycemia warrants immediate airway, breathing and circulatory assessment and ICU/endocrinology involvement. Consider infection, cold exposure, sedatives and treatment interruption. Obtain relevant blood tests without delaying support; give empiric stress-dose glucocorticoids if adrenal insufficiency is possible before thyroid hormone. Intravenous thyroid hormone doses require a verified critical-care protocol and cardiac-risk assessment, not a routine outpatient formula.",
+      "section": "management",
+      "fields": [
+        "11.Emergency recognition",
+        "11.ABCDE assessment",
+        "11.Immediate interventions",
+        "11.ICU admission criteria"
+      ],
+      "sources": [
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "heading": "Consequences of untreated or excessive replacement",
+      "text": "Persistent severe hypothyroidism can be associated with dyslipidemia, serous effusions, cognitive dysfunction, neuropathy and reproductive problems. Iatrogenic excess levothyroxine increases risk of atrial fibrillation and skeletal harm, particularly in older people. Rapid titration may provoke angina in established coronary disease. Periodic clinical and biochemical reassessment prevents both under-replacement and excessive dosing.",
+      "section": "complications",
+      "fields": [
+        "12.Chronic complications",
+        "12.Treatment-related complications"
+      ],
+      "sources": [
+        "thyATA14",
+        "thyETA25"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "heading": "Review intervals and long-term biochemical control",
+      "text": "For stable primary hypothyroidism aim for TSH within the assay reference range. NICE recommends TSH monitoring every three months until stabilized and then once yearly; add FT4 when persistent symptoms warrant assessment. Long-standing severe disease may take longer to normalize. Central hypothyroidism requires FT4-based follow-up, and pregnancy has its own surveillance intervals. Review adherence, interacting medications, formulation changes and weight change before dose escalation.",
+      "section": "follow_up",
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "14.Patient education"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyETA25"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention, case finding and counseling",
+      "text": "Use adequate dietary iodine through established public-health approaches and avoid unnecessary high-dose iodine supplements. Follow risk-based testing in patients after thyroidectomy, radioiodine, neck irradiation or exposure to lithium and amiodarone. Neonatal screening and pregnancy screening/management are separate jurisdiction-dependent pathways. Counsel on consistent daily replacement, interactions, pregnancy planning and symptoms of overtreatment requiring review.",
+      "section": "follow_up",
+      "fields": [
+        "14.Primary prevention",
+        "14.Screening recommendations",
+        "14.Patient education"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyATA26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "heading": "Primary sources and limitations",
+      "text": "Core references: NICE NG145, 2025 European Thyroid Association levothyroxine guideline, 2014 ATA replacement guideline and updated 2026 ATA pregnancy guidance. Primary nonpregnancy and pregnancy protocols must not be conflated. This educational chapter was prepared on 2026-12-28. No recent authoritative India-specific prevalence estimate, IV myxoedema regimen or pregnancy dosing algorithm was independently verified for this record; these remain review gaps, not implied permissions to prescribe. Independent clinical review remains pending.",
+      "section": "references",
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.International guidelines",
+        "18.References",
+        "18.Last reviewed date"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyETA25",
+        "thyATA14",
+        "thyATA26"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original examination vignette — Marked TSH elevation with low FT4",
+      "text": "In compatible symptoms and high TSH with reduced FT4, diagnose overt primary hypothyroidism and assess for levothyroxine replacement.",
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original examination vignette — Pituitary surgery plus low FT4",
+      "text": "A low FT4 with normal TSH after pituitary surgery suggests central hypothyroidism; evaluate adrenal status and monitor FT4, not TSH.",
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original examination vignette — Older adult with stable angina",
+      "text": "Do not automatically give full weight-based levothyroxine; cautious low starting dose and review are indicated.",
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original examination vignette — New mild isolated TSH elevation",
+      "text": "Repeat the assay and review context before labeling permanent thyroid failure or offering lifelong treatment.",
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 15,
+      "section": "management",
+      "heading": "Original examination vignette — New pregnancy on replacement",
+      "text": "Seek prompt pregnancy-specific thyroid testing and use updated ATA 2026 guidance rather than ordinary nonpregnant thresholds.",
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "sources": [
+        "thyNICE",
+        "thyATA14"
+      ],
+      "verifiedOn": "2026-12-28",
+      "reviewStatus": "draft"
+    }
+  ]
+}
