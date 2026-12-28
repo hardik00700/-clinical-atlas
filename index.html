@@ -447,7 +447,7 @@ function askView(){
   const matches=atlasAiRank(globalThis.atlasAiCorpus,parsed.terms,+scopeInput.value,aliases)
   if(!matches.length){out.textContent='No matching stored passage. Try another term or change topic scope.';return}
   render(matches.slice(0,4),'Keyword matches from the stored library. Check relevance and cited sources; not a medical recommendation.')
-  if(innerWidth<=720){out.tabIndex=-1;out.focus({preventScroll:true});out.scrollIntoView({block:'start'})}
+  if(innerWidth<=720){out.tabIndex=-1;out.focus({preventScroll:true});window.scrollTo({top:Math.max(0,out.getBoundingClientRect().top+scrollY-12),behavior:'instant'})}
   if(!useModel)return
   const terms=atlasAiPublicTerms(matches,parsed.terms)
   if(!terms.length){render(matches.slice(0,4),'No safe matching public terms for a model request; displaying offline results.');return}
