@@ -35,6 +35,7 @@
     143,
     144,
     158,
+    159,
     172,
     173,
     174,
@@ -79,23 +80,23 @@
     1309
   ],
   "summary": {
-    "explicitFullOutlines": 14,
-    "allReadingSections": 50,
+    "explicitFullOutlines": 18,
+    "allReadingSections": 51,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 4932,
+    "linkedItems": 4991,
     "topics": 565,
-    "expanded": 88,
-    "short": 477,
+    "expanded": 89,
+    "short": 476,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1412,
+    "referenceSyntaxChecks": 1435,
     "errors": 0,
     "warnings": 344,
-    "missingSections": 4450
+    "missingSections": 4441
   },
   "errors": [],
   "warnings": [
@@ -16661,90 +16662,313 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
-      "outlineGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "outlineGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "reviewStages": {
         "draft": 0,
-        "recordedSourceReview": 0,
+        "recordedSourceReview": 32,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0,
+            12
+          ],
+          "1.Epidemiology": [
+            1
+          ],
+          "1.Indian epidemiology": [
+            1
+          ],
+          "1.Etiology": [
+            2
+          ],
+          "1.Risk factors": [
+            2
+          ],
+          "4.Travel and exposure history": [
+            2
+          ],
+          "2.Pathophysiology": [
+            3,
+            4
+          ],
+          "3.Systemic manifestations": [
+            4
+          ],
+          "1.Natural history": [
+            5
+          ],
+          "3.Disease progression": [
+            5
+          ],
+          "3.Symptoms": [
+            6
+          ],
+          "3.Signs": [
+            6
+          ],
+          "4.History of presenting illness": [
+            6
+          ],
+          "4.Systemic examination": [
+            6
+          ],
+          "3.Red flags": [
+            7,
+            19
+          ],
+          "4.Clinical assessment": [
+            7,
+            9
+          ],
+          "4.Special clinical tests": [
+            8
+          ],
+          "1.Associated conditions": [
+            10,
+            23
+          ],
+          "1.Disease staging": [
+            11,
+            12
+          ],
+          "12.Prevention": [
+            13,
+            25
+          ],
+          "11.Follow-up instructions": [
+            13,
+            24,
+            25
+          ],
+          "8.First-line treatment": [
+            14
+          ],
+          "9.Mechanism of action": [
+            15
+          ],
+          "9.Adverse effects": [
+            16,
+            17
+          ],
+          "8.Targeted treatment": [
+            16
+          ],
+          "8.Treatment escalation": [
+            17
+          ],
+          "9.Renal dose adjustment": [
+            18
+          ],
+          "9.Hepatic dose adjustment": [
+            18
+          ],
+          "11.Deterioration criteria": [
+            19,
+            20
+          ],
+          "9.Duration of treatment": [
+            21
+          ],
+          "9.Maintenance dose": [
+            21
+          ],
+          "8.Empirical treatment": [
+            22
+          ],
+          "14.Follow-up schedule": [
+            24
+          ],
+          "18.Guideline comparison": [
+            26
+          ],
+          "18.Current clinical guidelines": [
+            26
+          ],
+          "18.Indian guidelines": [
+            26
+          ],
+          "18.International guidelines": [
+            26
+          ],
+          "15.Practice MCQs": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "15.Clinical case scenarios": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "15.Common examination traps": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        "unmapped": 269
       },
       "id": 159,
       "name": "Chronic Obstructive Pulmonary Disease(COPD)",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and disease spectrum",
+            "Worldwide burden, Indian context and ascertainment",
+            "Etiology and lifelong exposure history"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Etiology and lifelong exposure history",
+            "Symptoms, history and examination",
+            "History features that should change the work-up"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Mechanisms and practical inhaler selection",
+            "Small airway obstruction and loss of recoil",
+            "Gas exchange and ventilatory failure"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Confirm persistent obstruction with spirometry",
+            "Additional investigations and interpretation",
+            "Identify an exacerbation and assess immediate danger",
+            "Follow-up after exacerbation and long-term oxygen assessment",
+            "Physiologic impairment and patient burden are distinct",
+            "Current 2027 ABE grouping: do not reuse older criteria",
+            "Original MCQ: COPD case 1",
+            "Original MCQ: COPD case 2"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Distinguish asthma and other chronic respiratory causes",
+            "Original MCQ: COPD case 5"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Shared treatment goals and non-drug care",
+            "Initial adult maintenance therapy: GOLD 2027",
+            "Treatment review and avoiding escalation errors",
+            "Controlled oxygen and ventilatory support",
+            "Identify an exacerbation and assess immediate danger",
+            "Original MCQ: COPD case 3",
+            "Original MCQ: COPD case 4"
+          ]
         },
         "pharmacology": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Initial adult maintenance therapy: GOLD 2027",
+            "Mechanisms and practical inhaler selection",
+            "Acute bronchodilators and systemic corticosteroids",
+            "Antibiotics: not every exacerbation is bacterial"
+          ]
         },
         "contraindications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "ICS: benefit must be balanced against harm"
+          ]
         },
         "dose_adjustments": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Special populations and dosing limits"
+          ]
         },
         "interactions": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Treatment review and avoiding escalation errors"
+          ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Respiratory and systemic complications"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Disease progression and exacerbation trajectory",
+            "Follow-up after exacerbation and long-term oxygen assessment"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Follow-up after exacerbation and long-term oxygen assessment",
+            "Exposure prevention, vaccination and case finding"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Guideline selection and limitations",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "pharmacology",
-        "contraindications",
-        "dose_adjustments",
-        "interactions",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
@@ -44331,10 +44555,26 @@
         14,
         15
       ],
-      "outlineGroups": [],
+      "outlineGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "reviewStages": {
         "draft": 0,
-        "recordedSourceReview": 28,
+        "recordedSourceReview": 35,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
@@ -44353,13 +44593,15 @@
             1
           ],
           "1.Indian epidemiology": [
-            1
+            1,
+            28
           ],
           "2.Pathogenesis": [
             2
           ],
           "2.Pathophysiology": [
-            2
+            2,
+            29
           ],
           "2.Mechanism of complications": [
             2
@@ -44543,7 +44785,8 @@
             22
           ],
           "14.Follow-up schedule": [
-            22
+            22,
+            31
           ],
           "14.Rehabilitation": [
             22
@@ -44559,13 +44802,19 @@
           ],
           "15.Practice MCQs": [
             24,
-            25
+            25,
+            32,
+            33,
+            34
           ],
           "15.Treatment of choice": [
             24
           ],
           "15.Common examination traps": [
-            25
+            25,
+            32,
+            33,
+            34
           ],
           "18.Current clinical guidelines": [
             26
@@ -44593,9 +44842,29 @@
           ],
           "16.Physiology": [
             27
+          ],
+          "1.Epidemiology": [
+            28
+          ],
+          "1.Natural history": [
+            29
+          ],
+          "3.Disease progression": [
+            29
+          ],
+          "11.Deterioration criteria": [
+            30
+          ],
+          "11.Follow-up instructions": [
+            31
+          ],
+          "15.Clinical case scenarios": [
+            32,
+            33,
+            34
           ]
         },
-        "unmapped": 227
+        "unmapped": 221
       },
       "id": 1044,
       "name": "Ventricular fibrillation",
@@ -44605,7 +44874,8 @@
           "status": "candidate",
           "candidates": [
             "Definition and relationship to cardiac arrest",
-            "Causes and clinical context"
+            "Causes and clinical context",
+            "Epidemiology: arrest location and denominator"
           ]
         },
         "presentation": {
@@ -44621,7 +44891,8 @@
           "status": "candidate",
           "candidates": [
             "Why fibrillation abolishes circulation",
-            "What a defibrillation shock achieves"
+            "What a defibrillation shock achieves",
+            "Time-dependent progression and return of circulation"
           ]
         },
         "investigations": {
@@ -44632,13 +44903,15 @@
             "Investigate the cause in parallel",
             "Antiarrhythmic preparation and toxicity",
             "Original MCQ: arrest versus perfusing rhythm",
+            "Separate arrest actions from a perfusing tachyarrhythmia",
             "Risk and resuscitation markers"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
-            "VF, pVT, asystole and PEA"
+            "VF, pVT, asystole and PEA",
+            "Original MCQ: case 4"
           ]
         },
         "management": {
@@ -44648,11 +44921,14 @@
             "Search for reversible causes during resuscitation",
             "Post-ROSC initial stabilisation",
             "Resuscitation and post-arrest injury",
+            "Post-arrest care after initial stabilisation: 2025 guidance",
             "High-quality adult CPR",
             "Defibrillation energy and safe delivery",
             "AHA 2025 shockable sequence",
             "Persisting shockable arrest",
-            "Original MCQ: first action in observed VF"
+            "Original MCQ: first action in observed VF",
+            "Separate arrest actions from a perfusing tachyarrhythmia",
+            "Original MCQ: case 3"
           ]
         },
         "pharmacology": {
@@ -44693,7 +44969,10 @@
         "prognosis": {
           "status": "candidate",
           "candidates": [
-            "Survival and secondary prevention"
+            "Time-dependent progression and return of circulation",
+            "Survival and secondary prevention",
+            "Post-arrest care after initial stabilisation: 2025 guidance",
+            "Original MCQ: case 5"
           ]
         },
         "follow_up": {
@@ -51717,10 +51996,26 @@
         14,
         15
       ],
-      "outlineGroups": [],
+      "outlineGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "reviewStages": {
         "draft": 0,
-        "recordedSourceReview": 29,
+        "recordedSourceReview": 37,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
@@ -51736,16 +52031,19 @@
             1
           ],
           "1.Risk factors": [
-            1
+            1,
+            29
           ],
           "1.Indian epidemiology": [
-            1
+            1,
+            29
           ],
           "2.Normal physiology": [
             2
           ],
           "2.Pathophysiology": [
-            2
+            2,
+            30
           ],
           "2.Mechanism of symptoms": [
             2
@@ -51964,14 +52262,23 @@
           ],
           "15.Practice MCQs": [
             24,
-            25
+            25,
+            34,
+            35,
+            36
           ],
           "15.Clinical case scenarios": [
-            24
+            24,
+            34,
+            35,
+            36
           ],
           "15.Common examination traps": [
             24,
-            25
+            25,
+            34,
+            35,
+            36
           ],
           "15.High-yield facts": [
             25,
@@ -52003,9 +52310,31 @@
           ],
           "16.Pharmacology": [
             28
+          ],
+          "1.Epidemiology": [
+            29
+          ],
+          "1.Natural history": [
+            30
+          ],
+          "3.Disease progression": [
+            30
+          ],
+          "11.Follow-up instructions": [
+            31,
+            32
+          ],
+          "12.Prevention": [
+            32
+          ],
+          "18.Current clinical guidelines": [
+            33
+          ],
+          "18.Guideline publication date": [
+            33
           ]
         },
-        "unmapped": 222
+        "unmapped": 215
       },
       "id": 1116,
       "name": "Hypoglycaemia",
@@ -52015,7 +52344,8 @@
           "status": "candidate",
           "candidates": [
             "Definition and clinically important severity",
-            "Causes, risks and Indian context"
+            "Causes, risks and Indian context",
+            "Occurrence and who is at highest risk"
           ]
         },
         "presentation": {
@@ -52030,7 +52360,8 @@
           "status": "candidate",
           "candidates": [
             "Physiological counterregulation",
-            "Why glucagon can fail and recurrent lows occur"
+            "Why glucagon can fail and recurrent lows occur",
+            "Progression from warning symptoms to neuroglycopenia"
           ]
         },
         "investigations": {
@@ -52041,7 +52372,9 @@
             "Original MCQ: insulin and C-peptide",
             "Whipple triad and critical sample",
             "Interpret the biochemical pattern",
-            "Severity, recurrence and care setting"
+            "Severity, recurrence and care setting",
+            "Original MCQ: case 3",
+            "Original MCQ: case 5"
           ]
         },
         "differential": {
@@ -52060,7 +52393,8 @@
             "Hospital monitoring and prevention of iatrogenic events",
             "Observation, recurrence and discharge decision",
             "Original MCQ: swallowing safety",
-            "Rapid recall: level and route are separate"
+            "Rapid recall: level and route are separate",
+            "ADA 2027: oral rescue and automated insulin delivery"
           ]
         },
         "pharmacology": {
@@ -52100,7 +52434,8 @@
         "prognosis": {
           "status": "candidate",
           "candidates": [
-            "Prognosis and reassessment of long-term therapy"
+            "Prognosis and reassessment of long-term therapy",
+            "Progression from warning symptoms to neuroglycopenia"
           ]
         },
         "follow_up": {
@@ -52109,7 +52444,9 @@
             "Hospital monitoring and prevention of iatrogenic events",
             "Observation, recurrence and discharge decision",
             "Prognosis and reassessment of long-term therapy",
-            "Prevention and rescue education"
+            "Prevention and rescue education",
+            "ADA 2027: prevent recurrence rather than merely correct glucose",
+            "Original MCQ: case 4"
           ]
         },
         "references": {
@@ -52117,6 +52454,7 @@
           "candidates": [
             "Indian and international protocol reconciliation",
             "Integrated clinical links",
+            "Current standards update: December 2026 publication",
             "Chapter row citation keys"
           ]
         }
@@ -68538,10 +68876,26 @@
         14,
         15
       ],
-      "outlineGroups": [],
+      "outlineGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "reviewStages": {
         "draft": 0,
-        "recordedSourceReview": 27,
+        "recordedSourceReview": 35,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
@@ -68554,13 +68908,16 @@
             0
           ],
           "1.Indian epidemiology": [
-            1
+            1,
+            27
           ],
           "1.Etiology": [
-            1
+            1,
+            28
           ],
           "1.Risk factors": [
-            1
+            1,
+            28
           ],
           "2.Pathogenesis": [
             2
@@ -68735,7 +69092,9 @@
             18
           ],
           "11.Deterioration criteria": [
-            18
+            18,
+            29,
+            31
           ],
           "8.Treatment escalation": [
             19
@@ -68778,14 +69137,23 @@
           ],
           "15.Practice MCQs": [
             23,
-            24
+            24,
+            32,
+            33,
+            34
           ],
           "15.Clinical case scenarios": [
-            23
+            23,
+            32,
+            33,
+            34
           ],
           "15.Common examination traps": [
             23,
-            24
+            24,
+            32,
+            33,
+            34
           ],
           "15.High-yield facts": [
             24
@@ -68813,9 +69181,24 @@
           ],
           "16.Pharmacology": [
             26
+          ],
+          "1.Epidemiology": [
+            27
+          ],
+          "4.Travel and exposure history": [
+            28
+          ],
+          "1.Natural history": [
+            29
+          ],
+          "3.Disease progression": [
+            29
+          ],
+          "4.Special clinical tests": [
+            30
           ]
         },
-        "unmapped": 225
+        "unmapped": 220
       },
       "id": 1305,
       "name": "Snakebite envenomation",
@@ -68825,21 +69208,28 @@
           "status": "candidate",
           "candidates": [
             "Definition, dry bite and syndromic classification",
-            "Indian burden, risk and medically important species"
+            "Indian burden, risk and medically important species",
+            "Global burden and why community estimates matter",
+            "Exposure history and risk modifiers"
           ]
         },
         "presentation": {
           "status": "candidate",
           "candidates": [
             "Immediate history and focused examination",
-            "Recognise the dangerous clinical syndromes"
+            "Exposure history and risk modifiers",
+            "Progression despite an initially reassuring examination",
+            "Recognise the dangerous clinical syndromes",
+            "Original MCQ: case 3"
           ]
         },
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
+            "Global burden and why community estimates matter",
             "Neurotoxic venom",
-            "Haemotoxic, renal and local injury"
+            "Haemotoxic, renal and local injury",
+            "Progression despite an initially reassuring examination"
           ]
         },
         "investigations": {
@@ -68848,8 +69238,10 @@
             "20-minute whole blood clotting test (20WBCT)",
             "Severity and indication assessment",
             "Infusion reactions and test-dose error",
+            "Interpret serial clotting tests in context",
             "Serial clinical and laboratory surveillance",
-            "Original MCQ: correct 20WBCT approach"
+            "Original MCQ: correct 20WBCT approach",
+            "Original MCQ: case 5"
           ]
         },
         "differential": {
@@ -68867,7 +69259,9 @@
             "Safe first aid and transfer",
             "Indications and coverage for antivenom",
             "Ongoing observation, referral and organ support",
-            "Original MCQ: neuroparalytic bite"
+            "Original MCQ: neuroparalytic bite",
+            "Transfer handover and escalation pitfalls",
+            "Original MCQ: case 4"
           ]
         },
         "pharmacology": {
@@ -68904,7 +69298,8 @@
         "prognosis": {
           "status": "candidate",
           "candidates": [
-            "Discharge, recovery and follow-up"
+            "Discharge, recovery and follow-up",
+            "Progression despite an initially reassuring examination"
           ]
         },
         "follow_up": {

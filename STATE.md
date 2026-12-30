@@ -2,27 +2,29 @@
 
 Generated from canonical app data using `node tools/workflow.cjs refresh-state`. Git history is the checkpoint authority; use `git log -1 --oneline` and `git status --short`.
 
-## Current counts (structure only)
+## Current counts (structure and heuristic depth; not clinical approval)
 
 - topics: 565
-- explicit15: 14
-- legacyExpanded: 74
-- brief: 477
-- expanded: 88
+- explicit15: 18
+- legacyExpanded: 71
+- brief: 476
+- depthReview: 3
+- substantiveCandidates: 15
+- expanded: 89
 - structuralErrors: 0
 - legacyWarnings: 344
-- mappedCurriculumLinks: 4932
-- missingSectionTags: 4450
-- limitedCurrentClaimChecks: 95
+- mappedCurriculumLinks: 4991
+- missingSectionTags: 4441
+- limitedCurrentClaimChecks: 112
 - independentClinicianApprovals: 0
 
 ## Latest checked topic
 
-Topic 135; 2026-12-28; selected claims only, not clinician approval.
+Topic 159; 2026-12-30; selected claims only, not clinician approval.
 
 ## Next action
 
-1305 - Snakebite envenomation
+96 - Bradyarrhythmias
 
 Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs prepare` for a single-topic review packet. Independently verify primary sources before integration. No parallel chats/subagents, no paid APIs.
 

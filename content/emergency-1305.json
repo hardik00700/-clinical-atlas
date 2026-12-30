@@ -36,6 +36,10 @@
     "sbNAPFull": [
       "India NCDC NAPSE full document",
       "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf"
+    ],
+    "sbWHO26": [
+      "WHO snakebite envenoming fact sheet, September 2026",
+      "https://www.who.int/en/news-room/fact-sheets/detail/snakebite-envenoming"
     ]
   },
   "rows": [
@@ -55,7 +59,8 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
       "group": 1,
@@ -73,7 +78,8 @@
         "1.Risk factors"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 2
     },
     {
       "group": 2,
@@ -91,7 +97,8 @@
         "2.Mechanism of symptoms"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 2,
@@ -109,7 +116,8 @@
         "2.Biochemistry"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 3,
@@ -128,7 +136,8 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -146,7 +155,8 @@
         "4.Clinical assessment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 5,
@@ -165,7 +175,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -183,7 +194,8 @@
         "11.Monitoring frequency"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 6,
@@ -201,7 +213,8 @@
         "6.Clinical differentiation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 7,
@@ -218,7 +231,8 @@
         "7.Limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 8,
@@ -235,7 +249,8 @@
         "14.Patient education"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 8,
@@ -254,7 +269,8 @@
         "11.Immediate interventions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 8,
@@ -272,7 +288,8 @@
         "8.Treatment endpoints"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -293,7 +310,8 @@
         "9.IV preparation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -311,7 +329,8 @@
         "9.Withholding criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -330,7 +349,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -349,7 +369,8 @@
         "9.Withholding criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 10,
@@ -368,7 +389,8 @@
         "10.Critically ill patients"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 11,
@@ -386,7 +408,8 @@
         "11.Deterioration criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 11,
@@ -405,7 +428,8 @@
         "11.Fluid management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 12,
@@ -424,7 +448,8 @@
         "12.Management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 13,
@@ -443,7 +468,8 @@
         "14.Rehabilitation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 13,
@@ -460,7 +486,8 @@
         "14.Patient education"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
       "group": 14,
@@ -477,7 +504,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 14,
@@ -494,7 +522,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 15,
@@ -514,7 +543,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -534,6 +564,149 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Global burden and why community estimates matter",
+      "text": "WHO estimates about 5.4 million snakebites worldwide each year, with 1.8–2.7 million resulting in envenoming and approximately 81,410–137,880 deaths. These are estimates, not counts of confirmed hospital cases; many victims in rural areas never reach a reporting facility. Survivors may experience long-term disability. India-specific burden is substantial, but do not substitute the worldwide denominator for local incidence or use a hospital case series to estimate community risk.",
+      "sources": [
+        "sbWHO26",
+        "sbEpi"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Exposure history and risk modifiers",
+      "text": "Ask where the encounter occurred, whether the patient was asleep on the floor, working in fields or walking in poor light, and what first aid was attempted. Rural agricultural work and limited access to transport increase the consequences of exposure. A nocturnal bite with abdominal symptoms or early weakness and minimal local swelling should not be dismissed. The clinically observed syndrome guides assessment; antivenom suitability depends on species coverage and local protocol, not an uncertain visual description.",
+      "sources": [
+        "sbNAP",
+        "sbWHO",
+        "sbSTG"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Travel and exposure history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Progression despite an initially reassuring examination",
+      "text": "Venom effects can evolve after presentation. Neuromuscular toxicity may progress from ocular signs such as ptosis and diplopia to bulbar dysfunction and ventilatory failure, whereas vascular or haemostatic injury may become apparent through abnormal clotting, bleeding or shock. Kidney dysfunction may appear later in the course. Thus an early normal clotting result, apparently small wound or absence of swelling is not a discharge criterion. Arrange serial neurological, respiratory and haemostatic reassessment and escalate as soon as deterioration occurs.",
+      "sources": [
+        "sbNAP",
+        "sbSTG",
+        "sbWHO"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression",
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Interpret serial clotting tests in context",
+      "text": "The 20WBCT is useful only when performed with an appropriate clean, dry glass tube and correctly timed handling; a technically invalid result must not be interpreted as a biological result. NAPSE describes repeated assessment during admission, including at 6, 12 and 24 hours; the older STG describes more frequent early testing. Follow the current facility pathway rather than waiting for the next scheduled test if bleeding, shock or neurological signs develop. Formal coagulation tests and kidney function assessment add information when available.",
+      "sources": [
+        "sbNAP",
+        "sbSTG"
+      ],
+      "fields": [
+        "4.Special clinical tests"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Transfer handover and escalation pitfalls",
+      "text": "Communicate suspected time of bite, progression of weakness or bleeding, respiratory status, observations, test timing and validity, antivenom exposure including reactions, fluid and urine output, and referral capability. If bulbar or respiratory weakness develops, airway and ventilation are time-critical; antivenom cannot be relied on to immediately reverse established respiratory paralysis. Restrict oral intake if swallowing is unsafe. Do not delay transfer to identify a snake or to repeat an unreliable test.",
+      "sources": [
+        "sbNAP",
+        "sbWHO",
+        "sbSTG"
+      ],
+      "fields": [
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "presentation",
+      "heading": "Original MCQ: case 3",
+      "text": "A patient bitten overnight has mild local discomfort and initially normal clotting but later reports diplopia. What is the most important interpretation?\nA. The bite was dry\nB. Neurotoxicity can evolve despite normal clotting\nC. The result excludes venom toxicity\nD. Local swelling is mandatory\nAnswer: B. Clotting tests assess haemostasis, not neuromuscular transmission. Reassess ventilation and bulbar function urgently.",
+      "sources": [
+        "sbNAP",
+        "sbSTG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: case 4",
+      "text": "A patient has progressive neurological weakness after a suspected venomous bite. Which factor should guide antivenom selection?\nA. Skin colour\nB. Patient-estimated snake length\nC. Clinical syndrome and locally appropriate product coverage\nD. A photograph of an unrelated snake\nAnswer: C. Product coverage and clinical evidence of envenoming determine appropriate antivenom; identification is frequently uncertain.",
+      "sources": [
+        "sbNAP",
+        "sbWHO"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: case 5",
+      "text": "A 20WBCT is performed in a wet plastic specimen cup. The result appears normal. What should you conclude?\nA. Exclude envenoming\nB. Treat the test as technically invalid and reassess clinically\nC. Discharge immediately\nD. Use the result to identify species\nAnswer: B. The bedside test requires a suitable clean dry glass vessel; use a valid technique and serial assessment.",
+      "sources": [
+        "sbSTG",
+        "sbNAP"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"
     }
   ]

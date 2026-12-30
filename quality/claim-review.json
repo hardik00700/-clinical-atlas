@@ -1826,6 +1826,295 @@
       "checkedOn": "2026-12-28",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 1305,
+      "heading": "Global burden and why community estimates matter",
+      "scope": "WHO 2026 global estimated burden; not India incidence",
+      "sources": [
+        {
+          "url": "https://www.who.int/en/news-room/fact-sheets/detail/snakebite-envenoming",
+          "locator": "Key facts",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Global estimates match; denominator and estimate limitations explicit.",
+      "rowDigest": "b36322b91c8ca49b3b13fae092a4b56b745ea378fd1d9a25e6302ad5b180db36",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1305,
+      "heading": "Interpret serial clotting tests in context",
+      "scope": "NAPSE serial monitoring and STG testing caveat",
+      "sources": [
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf#page=113",
+          "locator": "PDF page 113",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Serial timing checked; no normal result used to exclude toxicity.",
+      "rowDigest": "f2f3c238b1be4926f1ba329dbd2937aafaa017e1e2031f67e88db4303851a848",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1044,
+      "heading": "Epidemiology: arrest location and denominator",
+      "scope": "US 2023 location statistic, not VF-specific",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/en/-/media/PHD-Files-2/Science-News/2/2025-Heart-and-Stroke-Stat-Update/2025-Statistics-At-A-Glance.pdf?sc_lang=en#page=3",
+          "locator": "PDF page 3",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "US OHCA location appropriately qualified.",
+      "rowDigest": "84fe89c98e3bfe97735728360feeec6e559e992400dab1df3c31acf655f78561",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1044,
+      "heading": "Post-arrest care after initial stabilisation: 2025 guidance",
+      "scope": "Oxygenation, ventilation, pressure, temperature and assessment",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/PCAC-Algorithm-ACLS-PCAC-250527.pdf#page=1",
+          "locator": "Adult post-cardiac arrest algorithm",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Targets and delayed multimodal assessment checked against guideline algorithm.",
+      "rowDigest": "f54111e80d438b4ee40743cb152c011607a727ca5c32e184648c906aa49ae623",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1044,
+      "heading": "Original MCQ: case 3",
+      "scope": "Immediate CPR after first shock",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-250527.pdf?sc_lang=en#page=1",
+          "locator": "Adult cardiac arrest algorithm",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Correct next action matches shockable sequence.",
+      "rowDigest": "3e9ca884ac72a7e175152d714486565c29b5c64c686cfa9c892e2d5f24abecfc",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "Occurrence and who is at highest risk",
+      "scope": "Risk groups and underascertainment",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=14",
+          "locator": "PDF page 14, section 6",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Risk groups and limitations checked; no unverified rate.",
+      "rowDigest": "ecadcb0369c213bd11494ea1f08dd6e1863ccd5a28ff84a24d778714cc3c7845",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "ADA 2027: oral rescue and automated insulin delivery",
+      "scope": "Oral rescue and AID exception",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=15",
+          "locator": "PDF page 15, section 6",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Treatment context and smaller AID amount checked.",
+      "rowDigest": "b4213b554ca8938f729c5ca7e0b69f583515139ad1a6839da52fcccafd58cf1e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "ADA 2027: prevent recurrence rather than merely correct glucose",
+      "scope": "Prior hypoglycaemia and recurrence risk",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic",
+          "locator": "Section 6, hypoglycaemia recommendations",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Recurrence intervention and caregiver rescue plan checked.",
+      "rowDigest": "4b47ab14dcc9b8d3f9e2013faa7462f25deae29771e25691435560ffa0e184f3",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "Current standards update: December 2026 publication",
+      "scope": "Hospital glucose below 70 triggers plan review",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S383/173028/16-Diabetes-Care-in-the-Hospital-Standards-of-Care",
+          "locator": "Section 16, hypoglycaemia prevention",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Review of regimen after low glucose checked.",
+      "rowDigest": "aed066137a813d3998d69518935b36633ec3249c33dab7c4505fd6e2cbed661b",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Confirm persistent obstruction with spirometry",
+      "scope": "Post-bronchodilator ratio",
+      "sources": [
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=34",
+          "locator": "PDF page 34",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Diagnostic ratio in clinical context checked.",
+      "rowDigest": "2ebe7f9c9368a57d561bda0222e5d3e2cb09f99a541aa0746e7b1742598f85a2",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Current 2027 ABE grouping: do not reuse older criteria",
+      "scope": "Treatment-naive ABE symptom and exacerbation thresholds",
+      "sources": [
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=77",
+          "locator": "Figure 3.8, PDF page 77",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "At least one moderate or severe exacerbation is group E.",
+      "rowDigest": "1317afba91ab7f3edfeeb5540185e9b622dae4a5dec7fac5b0b602363cd9a9f1",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Initial adult maintenance therapy: GOLD 2027",
+      "scope": "Group A LAMA, B/E LABA/LAMA, selected triple therapy",
+      "sources": [
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=77",
+          "locator": "Figure 3.8, PDF page 77",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Initial recommendations and eosinophil threshold checked.",
+      "rowDigest": "78c6bc922788d7ea4ae6607233e02b0d6c9c8f51ffcc055f81b9de829444a9a3",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "ICS: benefit must be balanced against harm",
+      "scope": "ICS benefit factors and concurrent asthma",
+      "sources": [
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=82",
+          "locator": "PDF page 82",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Eosinophils and exacerbations weighed with pneumonia history.",
+      "rowDigest": "fdab73fa17b36517b48425d35261ee089c19d3cd8d9a14bfa2bf100fef438b3f",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Controlled oxygen and ventilatory support",
+      "scope": "Acute oxygen and persistent hypercapnic acidosis",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/qs10/resources/chronic-obstructive-pulmonary-disease-in-adultspdf-2098478592709#page=5",
+          "locator": "QS10 statements 6–7, PDF page 5",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "88–92% target and NIV escalation context checked.",
+      "rowDigest": "553ddfea98c88e5ed4943753415500d1d1df5554377a5d9b6ca4d139838c9d88",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Acute bronchodilators and systemic corticosteroids",
+      "scope": "NICE example prednisolone course",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary%20disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=68",
+          "locator": "NG115 recommendation 1.3.16, PDF page 68",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "30 mg daily five days attributed to NICE, local protocol qualification.",
+      "rowDigest": "afcdd2cd40baf25209094919e47135de9f6cfb1d301e05bef14d97ee5472de6f",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Antibiotics: not every exacerbation is bacterial",
+      "scope": "Antibiotic decision and sputum change",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng114/resources/chronic-obstructive-pulmonary-disease-acuteexacerbation-antimicrobial-prescribing-pdf-66141598418629#page=7",
+          "locator": "NG114 page 7",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Decision based on clinical features and stewardship rather than routine antibiotics.",
+      "rowDigest": "b0c0412a3fe4c2177b9afcdc8366ca0e5ce798f7679a069dc3e306665f6e81d0",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Worldwide burden, Indian context and ascertainment",
+      "scope": "WHO 2023 global COPD mortality",
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29",
+          "locator": "Key facts",
+          "access": "Indexed primary guideline/fact sheet excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "3.4 million mortality and approximate share verified, not prevalence.",
+      "rowDigest": "4ceb8228140eeebac3faa0d66a4084afe55fa6433a5e07a913a1ff662376ad92",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }

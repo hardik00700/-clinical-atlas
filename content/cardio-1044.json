@@ -46,6 +46,14 @@
     "vfESC": [
       "ESC 2022 ventricular arrhythmia and sudden cardiac death guideline, essential messages",
       "https://dam-assets.escardio.org/download/3f3e4c36d04c11f0bb09b652c04c9087#page=4"
+    ],
+    "vfEpi25": [
+      "AHA 2025 Heart and Stroke Statistics, selected US 2023 OHCA data",
+      "https://cpr.heart.org/en/-/media/PHD-Files-2/Science-News/2/2025-Heart-and-Stroke-Stat-Update/2025-Statistics-At-A-Glance.pdf?sc_lang=en#page=3"
+    ],
+    "vfPost25": [
+      "AHA 2025 adult post-cardiac arrest care full recommendations",
+      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care"
     ]
   },
   "rows": [
@@ -63,7 +71,8 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
       "group": 1,
@@ -81,7 +90,8 @@
         "1.Indian epidemiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
       "group": 2,
@@ -98,7 +108,8 @@
         "2.Mechanism of complications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 2,
@@ -114,7 +125,8 @@
         "2.Mechanism of treatment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 3,
@@ -131,7 +143,8 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -149,7 +162,8 @@
         "4.Clinical assessment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 5,
@@ -167,7 +181,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -184,7 +199,8 @@
         "6.Dangerous differential diagnoses"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 5,
@@ -202,7 +218,8 @@
         "5.Initial investigation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -220,7 +237,8 @@
         "7.Limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 6,
@@ -237,7 +255,8 @@
         "11.Resuscitation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 6,
@@ -254,7 +273,8 @@
         "13.Procedural principles"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 6,
@@ -271,7 +291,8 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 6,
@@ -286,7 +307,8 @@
         "8.Treatment failure"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 7,
@@ -305,7 +327,8 @@
         "9.Frequency"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -326,7 +349,8 @@
         "9.Alternative drugs"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -345,7 +369,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -363,7 +388,8 @@
         "9.Withholding criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -380,7 +406,8 @@
         "10.Critically ill patients"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -397,7 +424,8 @@
         "11.Clinical documentation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 9,
@@ -413,7 +441,8 @@
         "11.Monitoring frequency"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 10,
@@ -430,7 +459,8 @@
         "12.Early recognition"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 11,
@@ -448,7 +478,8 @@
         "14.Rehabilitation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 12,
@@ -466,7 +497,8 @@
         "14.Patient education"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
       "group": 13,
@@ -481,7 +513,8 @@
         "15.Treatment of choice"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 13,
@@ -497,7 +530,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 14,
@@ -518,7 +552,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -538,6 +573,130 @@
         "16.Physiology"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Epidemiology: arrest location and denominator",
+      "text": "VF epidemiology is best interpreted in the context of cardiac arrest cohorts rather than as a prevalence of an ongoing rhythm in the general population. AHA 2025 statistical summary reports that in 2023, 71% of adult out-of-hospital arrests in US data occurred in a private residence; these include all initial rhythms, not just VF. This supports teaching family members recognition and CPR. The initial rhythm and survival depend on ascertainment, time to monitoring and emergency system; these US data are not Indian estimates. Reliable national Indian VF-specific incidence has not been verified for this chapter.",
+      "sources": [
+        "vfEpi25",
+        "vfIndia"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Time-dependent progression and return of circulation",
+      "text": "Because coordinated ventricular contraction is absent, cerebral and coronary perfusion fall abruptly. Early chest compressions provide partial flow while defibrillation attempts to terminate disorganised electrical activity. Untreated or unsuccessfully treated VF can deteriorate to lower-amplitude VF or a nonshockable rhythm as myocardial energy reserves decline. Electrical termination is not equivalent to recovery of effective circulation; reassess according to the arrest algorithm, continue CPR when indicated and recognise return of spontaneous circulation through clinical and monitored evidence.",
+      "sources": [
+        "vfAHA",
+        "vfALS",
+        "vfMSD"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression",
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Separate arrest actions from a perfusing tachyarrhythmia",
+      "text": "Apply the pulseless arrest pathway for unresponsiveness, abnormal or absent breathing and absence of definite pulse on rapid professional assessment. Do not delay compressions for prolonged ECG interpretation. A patient with a pulse and haemodynamically unstable organised tachycardia instead needs an appropriate tachycardia pathway; the rhythm and synchronisation requirements differ. During VF arrest, personnel safety at shock delivery, immediate resumption of compressions and minimising pauses matter more than repeated prolonged pulse checks.",
+      "sources": [
+        "vfAHA",
+        "vfBLS",
+        "vfALS"
+      ],
+      "fields": [
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Post-arrest care after initial stabilisation: 2025 guidance",
+      "text": "AHA 2025 post-arrest care includes titrating oxygen after reliable measurement toward SpO2 90–98%, targeting PaCO2 35–45 mmHg and maintaining MAP at least 65 mmHg. Treat the cause and consider emergency coronary angiography for persistent ST elevation or selected unstable patients; the decision is not based solely on coma. Patients who do not follow commands after ROSC need a deliberate temperature-control strategy, seizure evaluation and multidisciplinary care. Neurological prognostication is multimodal and delayed until confounders such as sedation and temperature are addressed, rather than using an early single examination to decide futility.",
+      "sources": [
+        "vfROSC",
+        "vfPost25"
+      ],
+      "fields": [
+        "11.Follow-up instructions",
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: case 3",
+      "text": "An adult with pulseless VF receives the first shock. What follows immediately in the usual algorithm?\nA. Wait for an ECG printout\nB. Resume CPR\nC. Give an oral antiarrhythmic\nD. Observe for two minutes without compressions\nAnswer: B. Resume compressions promptly for the next CPR cycle. Rhythm and pulse checks occur at appropriate reassessment points, not as prolonged postshock pauses.",
+      "sources": [
+        "vfAHA"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: case 4",
+      "text": "A monitor shows an organised broad-complex tachycardia in an awake hypotensive patient with a definite pulse. Which is the key distinction?\nA. Treat as pulseless VF regardless\nB. The presence of circulation means a perfusing tachyarrhythmia pathway is needed\nC. Give chest compressions to every broad-complex rhythm\nD. No urgent treatment is possible\nAnswer: B. Haemodynamic compromise is urgent but determines the relevant tachycardia approach rather than an automatic pulseless VF algorithm.",
+      "sources": [
+        "vfALS",
+        "vfAHA"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Original MCQ: case 5",
+      "text": "After ROSC, a sedated patient does not follow commands in the first examination. What is the appropriate interpretation?\nA. This alone proves irreversible injury\nB. No additional monitoring is necessary\nC. Provide post-arrest care and use delayed multimodal assessment after confounders are considered\nD. Stop oxygen immediately\nAnswer: C. Early examination may be confounded. Post-arrest guidelines recommend a structured, multimodal approach to prognostication.",
+      "sources": [
+        "vfPost25",
+        "vfROSC"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"
     }
   ]

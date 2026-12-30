@@ -1,0 +1,639 @@
+{
+  "id": 159,
+  "title": "Chronic obstructive pulmonary disease (adult COPD)",
+  "related": [
+    158,
+    160,
+    613,
+    614,
+    615,
+    608,
+    97,
+    6
+  ],
+  "refs": {
+    "coGold27": [
+      "GOLD 2027 full report and pocket guide (November 2026)",
+      "https://goldcopd.org/2027-gold-report-and-pocket-guide/"
+    ],
+    "coDx27": [
+      "GOLD 2027 report, spirometric diagnosis",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=34"
+    ],
+    "coAssess27": [
+      "GOLD 2027 assessment, Figure 3.1",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=68"
+    ],
+    "coABE27": [
+      "GOLD 2027 initial treatment, Figure 3.8",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=77"
+    ],
+    "coTriple27": [
+      "GOLD 2027 initial treatment: group E, asthma and ICS",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=79"
+    ],
+    "coFollow27": [
+      "GOLD 2027 pharmacological follow-up, Figure 3.9",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf#page=30"
+    ],
+    "coICS27": [
+      "GOLD 2027 factors for ICS selection",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=82"
+    ],
+    "coNon27": [
+      "GOLD 2027 pocket guide: nonpharmacological follow-up",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf#page=36"
+    ],
+    "coAcute27": [
+      "GOLD 2027 report, exacerbation management",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=113"
+    ],
+    "coWho26": [
+      "WHO COPD fact sheet, 2026",
+      "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29"
+    ],
+    "coIndia": [
+      "ICMR/DHR COPD standard treatment workflow, October 2019",
+      "https://www.icmr.gov.in/icmrobject/uploads/Documents/1725444938_stw_manual_v1_stw_i.pdf#page=63"
+    ],
+    "coNICE": [
+      "NICE NG115 COPD diagnosis and management",
+      "https://www.nice.org.uk/guidance/ng115/recommendations"
+    ],
+    "coSteroid": [
+      "NICE NG115, systemic corticosteroid recommendation 1.3.16",
+      "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary%20disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=68"
+    ],
+    "coAbx": [
+      "NICE NG114 acute exacerbation antimicrobial prescribing",
+      "https://www.nice.org.uk/guidance/ng114/resources/chronic-obstructive-pulmonary-disease-acuteexacerbation-antimicrobial-prescribing-pdf-66141598418629#page=7"
+    ],
+    "coO2": [
+      "NICE QS10 oxygen, NIV and discharge care quality statements",
+      "https://www.nice.org.uk/guidance/qs10/resources/chronic-obstructive-pulmonary-disease-in-adultspdf-2098478592709#page=5"
+    ],
+    "coIndiaCatalog": [
+      "ICMR COPD workflow: original catalog source",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Definition and disease spectrum",
+      "text": "COPD is a heterogeneous chronic respiratory condition characterised by persistent airflow obstruction with symptoms such as breathlessness, cough or sputum arising from airway and/or alveolar abnormalities. Small airway disease and emphysema contribute in varying proportions. Chronic bronchitis is a clinical phenotype with chronic productive cough; emphysema describes structural loss of alveolar walls. Neither is interchangeable with the spirometry-confirmed diagnosis of COPD. Symptoms and exposure history trigger investigation, rather than defining the disease alone.",
+      "sources": [
+        "coGold27",
+        "coDx27",
+        "coWho26"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Worldwide burden, Indian context and ascertainment",
+      "text": "WHO attributes about 3.4 million deaths in 2023 to COPD, approximately 6% of global deaths. This is mortality, not prevalence. In India, tobacco exposure, biomass cooking fuel, occupational dust and prior lung disease are important considerations; COPD is not limited to cigarette smokers. Underdiagnosis may reflect limited access to quality-assured spirometry and symptoms attributed to ageing or asthma. A current representative Indian prevalence estimate has not been independently verified for this chapter.",
+      "sources": [
+        "coWho26",
+        "coIndia"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Etiology and lifelong exposure history",
+      "text": "Risk is shaped by cumulative inhalational exposures and lung development. Ask about cigarettes, bidis, passive smoke, household cooking fuel and ventilation, dusty or fume-exposed occupation, air pollution, early respiratory illness and family history. Not all smokers develop COPD and never-smokers may develop it. Consider alpha-1 antitrypsin deficiency especially with unusually early or disproportionate emphysema; a normal smoking history is not a reason to dismiss persistent obstruction.",
+      "sources": [
+        "coGold27",
+        "coWho26",
+        "coIndia"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Travel and exposure history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Small airway obstruction and loss of recoil",
+      "text": "Inflammation, mucus hypersecretion and narrowing of small airways increase expiratory resistance. Emphysematous destruction reduces elastic recoil and radial support of small airways, promoting collapse during expiration. Both mechanisms prolong emptying and trap gas. During exercise the available expiratory time shortens, increasing dynamic hyperinflation and limiting inspiratory capacity; this explains disabling breathlessness even when routine resting saturation seems reassuring.",
+      "sources": [
+        "coGold27",
+        "coWho26"
+      ],
+      "fields": [
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Gas exchange and ventilatory failure",
+      "text": "Obstruction and emphysema produce heterogeneous ventilation-perfusion matching, contributing to hypoxaemia. Increased respiratory work and ineffective ventilation may eventually produce carbon dioxide retention; not every hypoxaemic patient is hypercapnic. During an exacerbation, worse obstruction and fatigue can precipitate ventilatory failure. Pulse oximetry cannot assess carbon dioxide or pH; arterial blood gas evaluation is essential when ventilatory failure is suspected.",
+      "sources": [
+        "coGold27",
+        "coO2"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "3.Systemic manifestations"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Disease progression and exacerbation trajectory",
+      "text": "The natural history varies: some people experience gradual functional decline and others remain relatively stable for years. Repeated acute deteriorations can cause temporary or incomplete recovery, reduce activity and worsen health status. A feedback cycle of breathlessness, inactivity and muscle deconditioning can magnify disability beyond the spirometric impairment. Reducing harmful exposure, maintaining physical activity and preventing exacerbations are therefore complementary rather than interchangeable goals.",
+      "sources": [
+        "coGold27",
+        "coNon27",
+        "coWho26"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Symptoms, history and examination",
+      "text": "Elicit exertional dyspnoea, cough, sputum, wheeze, exercise limitation, exacerbations and admissions, exposures, medication response and ability to perform usual activities. Examination may be normal in early disease. Prolonged expiration, diminished breath sounds, hyperresonance or accessory muscle use support advanced obstruction but do not confirm it. Look for cyanosis, oedema, elevated jugular venous pressure, muscle wasting and other signs that suggest complications or alternative disease.",
+      "sources": [
+        "coIndia",
+        "coGold27"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "4.History of presenting illness",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "History features that should change the work-up",
+      "text": "Haemoptysis, fever, significant unintended weight loss, focal chest signs or new orthopnoea are not adequately explained by a routine COPD label. In India, investigate tuberculosis when the symptom pattern and exposure warrant it. Sudden major dyspnoea or chest pain should prompt urgent assessment for pulmonary embolism, pneumothorax or heart disease. Record baseline and current breathlessness separately because acute change may indicate an exacerbation or a different illness.",
+      "sources": [
+        "coIndia",
+        "coAcute27"
+      ],
+      "fields": [
+        "3.Red flags",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Confirm persistent obstruction with spirometry",
+      "text": "In a compatible clinical context GOLD 2027 requires a post-bronchodilator FEV1/FVC below 0.70 to establish persistent airflow obstruction. Ensure acceptable test performance and interpret the ratio with symptoms and exposure; repeat borderline or unreliable measurements rather than assigning a lifelong diagnosis on one poor manoeuvre. A low FEV1 alone does not diagnose COPD. Spirometry should be obtained when clinically appropriate, and urgent acute treatment must not wait for it.",
+      "sources": [
+        "coDx27",
+        "coIndia"
+      ],
+      "fields": [
+        "4.Special clinical tests"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Additional investigations and interpretation",
+      "text": "Chest radiography can identify pneumonia, mass, pneumothorax, heart failure or post-tuberculosis structural change but cannot confirm COPD by itself. Oximetry evaluates oxygenation; blood gases are indicated when hypercapnia, acidosis or significant hypoxaemia is suspected. Blood counts may identify anaemia or erythrocytosis; eosinophils assist selected inhaled corticosteroid decisions, not diagnostic confirmation. CT and diffusion testing are reserved for appropriate diagnostic or specialist questions, such as disproportionate symptoms or emphysema evaluation.",
+      "sources": [
+        "coAssess27",
+        "coIndia",
+        "coNICE"
+      ],
+      "fields": [
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Distinguish asthma and other chronic respiratory causes",
+      "text": "Variable wheeze, nocturnal or episodic symptoms and allergic history suggest asthma, although asthma and COPD may coexist and reversibility alone does not reliably separate them. Copious sputum and recurrent infections suggest bronchiectasis; persistent fever, haemoptysis or weight loss require evaluation for tuberculosis or malignancy. Orthopnoea, oedema and cardiac findings suggest heart failure. Do not simply escalate inhalers when another cause better explains symptoms.",
+      "sources": [
+        "coIndia",
+        "coTriple27",
+        "coGold27"
+      ],
+      "fields": [
+        "1.Associated conditions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Physiologic impairment and patient burden are distinct",
+      "text": "After confirmation, estimate post-bronchodilator FEV1 as a percentage of predicted: GOLD grade 1 at least 80%, grade 2 50 to below 80%, grade 3 30 to below 50%, and grade 4 below 30%. Separately assess symptom burden using mMRC and CAAT (formerly CAT), exacerbations, exercise tolerance, oxygenation and comorbidities. Two people with the same FEV1 may need very different clinical management.",
+      "sources": [
+        "coAssess27",
+        "coGold27"
+      ],
+      "fields": [
+        "1.Disease staging"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Current 2027 ABE grouping: do not reuse older criteria",
+      "text": "For treatment-naive adults, GOLD 2027 uses the preceding year of exacerbations: one or more moderate or severe events places the patient in group E irrespective of symptoms. With none, lower symptoms (mMRC 0–1 or CAAT below 10) generally correspond to group A and higher symptoms (mMRC at least 2 or CAAT at least 10) to group B. This updated exacerbation threshold differs from older editions. If assessments conflict, interpret the total clinical picture rather than a raw label.",
+      "sources": [
+        "coABE27",
+        "coAssess27"
+      ],
+      "fields": [
+        "1.Classification",
+        "1.Disease staging"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Shared treatment goals and non-drug care",
+      "text": "The goals are better function and fewer exacerbations. Discuss tobacco cessation support, cleaner household air and workplace exposure reduction, appropriate vaccination, activity and pulmonary rehabilitation. Demonstrate the inhaler and have the patient demonstrate use back; assess dexterity, inspiratory ability, costs and supply. A written action plan should explain safe maintenance and rescue use, worsening symptoms and how to access care. Address comorbidities and nutritional or functional impairment.",
+      "sources": [
+        "coNon27",
+        "coWho26",
+        "coIndia"
+      ],
+      "fields": [
+        "12.Prevention",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Initial adult maintenance therapy: GOLD 2027",
+      "text": "For previously maintenance-naive patients, GOLD 2027 identifies LAMA as initial group A treatment and dual long-acting bronchodilation (LABA plus LAMA) as preferred initial group B and E treatment, subject to availability, tolerability and affordability. Group E with blood eosinophils at least 300 cells/microlitre may be considered for initial triple therapy (LABA, LAMA and ICS). A short-acting bronchodilator provides symptom rescue as prescribed. A combination product is not equivalent to arbitrary duplication of inhaler ingredients.",
+      "sources": [
+        "coABE27",
+        "coTriple27"
+      ],
+      "fields": [
+        "8.First-line treatment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Mechanisms and practical inhaler selection",
+      "text": "A beta-2 agonist relaxes airway smooth muscle through adrenergic signalling; a muscarinic antagonist reduces cholinergic bronchoconstriction. Long-acting classes support maintenance, whereas short-acting agents provide rapid symptom relief. Inhaled corticosteroids aim to reduce selected exacerbations through anti-inflammatory activity rather than provide immediate bronchodilation. Different devices and salts have different delivered doses and schedules; verify the specific authorised Indian product and device instructions.",
+      "sources": [
+        "coGold27",
+        "coIndia"
+      ],
+      "fields": [
+        "9.Mechanism of action"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "contraindications",
+      "heading": "ICS: benefit must be balanced against harm",
+      "text": "ICS is not routinely indicated for every COPD patient or just for low FEV1. Exacerbation history and blood eosinophils inform likely benefit; higher counts generally favour benefit, while previous pneumonia or recurrent infections weigh against indiscriminate use. When asthma is a concurrent diagnosis, follow asthma-directed management including appropriate ICS. Counsel about mouth rinsing, thrush and pneumonia risk and review adverse effects; withdrawal or addition should be clinician-directed.",
+      "sources": [
+        "coICS27",
+        "coTriple27"
+      ],
+      "fields": [
+        "9.Adverse effects",
+        "8.Targeted treatment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "interactions",
+      "heading": "Treatment review and avoiding escalation errors",
+      "text": "Persistent dyspnoea on monotherapy supports considering dual long-acting bronchodilation; first assess use, adherence, device suitability and other causes. Exacerbations despite current treatment need a different review pathway that includes eosinophils and the existing inhaled regimen. Beta agonists can cause tremor or palpitations; antimuscarinics can cause dry mouth and may aggravate urinary retention in susceptible patients. Review concurrent medications and avoid inadvertent multiple products from the same pharmacologic class.",
+      "sources": [
+        "coFollow27",
+        "coGold27",
+        "coIndia"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "9.Adverse effects"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "dose_adjustments",
+      "heading": "Special populations and dosing limits",
+      "text": "Older patients, those with frailty, cardiac arrhythmia, renal disease, glaucoma or urinary retention may require particular attention to device use and adverse effects. Individual systemic steroid and antibiotic choices depend on clinical severity, allergies, organ function, concurrent medicines and local resistance patterns. This chapter does not provide a universal maintenance-inhaler dose because formulation and delivery differ; consult the exact product label and prescribing protocol before ordering.",
+      "sources": [
+        "coGold27",
+        "coNICE",
+        "coIndia"
+      ],
+      "fields": [
+        "9.Renal dose adjustment",
+        "9.Hepatic dose adjustment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Identify an exacerbation and assess immediate danger",
+      "text": "An exacerbation is an acute worsening of respiratory symptoms over days. Measure vital signs, oxygen saturation, work of breathing, mental state and ability to speak; compare with baseline. Consider infection and pollution but also pneumonia, pneumothorax, pulmonary embolism and acute heart failure. Severe breathlessness at rest, new confusion, exhaustion, cyanosis, haemodynamic instability or inability to maintain oxygenation warrants emergency assessment. Do not label acute respiratory distress as a routine COPD flare without considering alternatives.",
+      "sources": [
+        "coAcute27",
+        "coIndia"
+      ],
+      "fields": [
+        "3.Red flags",
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Controlled oxygen and ventilatory support",
+      "text": "For an acute COPD exacerbation needing emergency oxygen, NICE QS10 specifies a target saturation of 88–92%. Titrate with monitored delivery and obtain blood gases promptly when respiratory failure is suspected; avoid uncontrolled oxygen while never withholding necessary oxygen from a critically hypoxaemic patient. Persistent acidotic hypercapnic ventilatory failure despite initial optimal treatment requires evaluation for non-invasive ventilation in an appropriate monitored environment; deterioration or inability to protect the airway requires urgent expert escalation.",
+      "sources": [
+        "coO2",
+        "coIndia",
+        "coAcute27"
+      ],
+      "fields": [
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "pharmacology",
+      "heading": "Acute bronchodilators and systemic corticosteroids",
+      "text": "Short-acting inhaled bronchodilators are used for exacerbation relief, selected and delivered according to severity and facility protocol. For significant exacerbations, a short course of systemic corticosteroid is commonly used. NICE NG115 gives an adult example of oral prednisolone 30 mg daily for five days, not a universal dose across guidelines or special populations. In diabetes monitor glucose; consider infection and adverse effects, and avoid unnecessarily prolonged courses. Confirm the local current prescription pathway.",
+      "sources": [
+        "coSteroid",
+        "coNICE",
+        "coIndia"
+      ],
+      "fields": [
+        "9.Duration of treatment",
+        "9.Maintenance dose"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "pharmacology",
+      "heading": "Antibiotics: not every exacerbation is bacterial",
+      "text": "Consider antibiotic treatment when sputum change (especially purulence with increased quantity or thickness), severity, complication risk and clinical context support bacterial involvement. Review prior culture and antibiotic exposure, local antimicrobial resistance and allergy; many exacerbations do not need antibiotics. NICE NG114 favours oral therapy when feasible and not severe enough to need intravenous treatment, with short courses for specified agents. In India use the institutional antibiogram and stewardship pathway; investigate pneumonia or sepsis separately.",
+      "sources": [
+        "coAbx",
+        "coAcute27",
+        "coIndia"
+      ],
+      "fields": [
+        "8.Empirical treatment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Respiratory and systemic complications",
+      "text": "Complications include recurrent exacerbations, acute or chronic respiratory failure, pulmonary hypertension and cor pulmonale in advanced disease, secondary erythrocytosis from chronic hypoxia, and functional decline. Pneumonia may occur with or without COPD treatment; distinguish it from uncomplicated exacerbation. Cardiovascular disease, anxiety, depression and osteoporosis can substantially affect quality of life and management. Address modifiable risks instead of assuming dyspnoea is solely airflow obstruction.",
+      "sources": [
+        "coIndia",
+        "coGold27",
+        "coWho26"
+      ],
+      "fields": [
+        "1.Associated conditions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Follow-up after exacerbation and long-term oxygen assessment",
+      "text": "Before discharge review symptom stability, medication changes, device technique, ability to manage at home, need for continuing oxygen and red-flag advice; arrange early follow-up and rehabilitation consideration. Review symptoms, exacerbation history, adherence and comorbidities at subsequent visits. Persistent resting oxygen saturation of 92% or less in stable COPD is a reason to assess arterial blood gases for long-term oxygen eligibility in NICE guidance, not an automatic home oxygen prescription. Reassess oxygen need after recovery.",
+      "sources": [
+        "coO2",
+        "coNICE",
+        "coNon27"
+      ],
+      "fields": [
+        "11.Follow-up instructions",
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Exposure prevention, vaccination and case finding",
+      "text": "Support tobacco cessation, reduce biomass and occupational exposure, encourage vaccinations according to applicable age/risk schedules, and promote safe physical activity and pulmonary rehabilitation. Case finding should target persistent respiratory symptoms with relevant exposures and lead to diagnostic spirometry. Avoid equating screening questionnaires with confirmed diagnosis. Provide practical follow-up arrangements and teach when to seek care for breathlessness, change in sputum, fever, chest pain or functional deterioration.",
+      "sources": [
+        "coWho26",
+        "coNon27",
+        "coIndia"
+      ],
+      "fields": [
+        "12.Prevention",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Guideline selection and limitations",
+      "text": "Use GOLD 2027 (published November 2026) for current spirometry and ABE classification, initial and follow-up pharmacotherapy. ICMR 2019 provides Indian primary-care context, including biomass exposure and tuberculosis differential, but its drug step sequence predates current GOLD changes. NICE NG115/NG114 and QS10 support specific acute treatment and oxygen quality statements; recommendations may differ by setting. Do not merge doses or thresholds across guidelines into an unlabelled order set. Independent clinician approval and local formulary verification remain pending.",
+      "sources": [
+        "coGold27",
+        "coIndia",
+        "coNICE",
+        "coAbx",
+        "coO2",
+        "coIndiaCatalog"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: COPD case 1",
+      "text": "A 57-year-old bidi smoker has chronic exertional dyspnoea. Which result confirms persistent airflow obstruction in the appropriate clinical context?\nA. FEV1 below 80% predicted alone\nB. Post-bronchodilator FEV1/FVC 0.62\nC. Hyperinflation on chest radiograph alone\nD. Normal resting oxygen saturation\nAnswer: B. GOLD requires persistent obstruction on post-bronchodilator spirometry. The other findings may support assessment but do not establish the diagnostic criterion.",
+      "sources": [
+        "coDx27"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Original MCQ: COPD case 2",
+      "text": "A treatment-naive patient with COPD has had one moderate exacerbation in the preceding year and mMRC 1. Under GOLD 2027 which group applies?\nA. A\nB. B\nC. E\nD. FEV1 grade 4\nAnswer: C. The updated grouping uses at least one moderate or severe exacerbation for group E, regardless of symptom score.",
+      "sources": [
+        "coABE27"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: COPD case 3",
+      "text": "A patient with group E COPD has no concurrent asthma, and blood eosinophils 330 cells/microlitre. What may be considered when selecting initial therapy?\nA. ICS alone\nB. LABA/LAMA/ICS\nC. No bronchodilator\nD. Chronic oral prednisolone for all\nAnswer: B. GOLD 2027 allows consideration of initial triple inhaled therapy in group E with eosinophils at least 300; review risk and preferences.",
+      "sources": [
+        "coTriple27"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: COPD case 4",
+      "text": "A monitored adult has an acute COPD exacerbation and needs oxygen. Which initial oxygen target is supported by NICE QS10?\nA. 100% at all times\nB. 75–80%\nC. 88–92%\nD. No oxygen even with severe hypoxaemia\nAnswer: C. Controlled oxygen reduces the risk of exacerbating hypercapnia while treating hypoxaemia; clinical assessment and blood gases guide escalation.",
+      "sources": [
+        "coO2"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: COPD case 5",
+      "text": "A person labelled COPD has chronic cough, new haemoptysis and significant weight loss. What is the next priority?\nA. Increase inhaler dose without assessment\nB. Investigate alternative pathology including TB or malignancy\nC. Assume eosinophilia\nD. Diagnose an exacerbation from cough alone\nAnswer: B. Red-flag symptoms require investigation beyond the routine COPD pathway, particularly for TB in the Indian context.",
+      "sources": [
+        "coIndia"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

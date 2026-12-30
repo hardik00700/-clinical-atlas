@@ -46,6 +46,22 @@
     "hyTox": [
       "Klein-Schwartz et al., 2016 • treatment of sulfonylurea and insulin overdose",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC4767194/"
+    ],
+    "hyADA27": [
+      "ADA Standards of Care 2027, section 6, pp. S144 onward; published December 2026",
+      "https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic"
+    ],
+    "hyADA27Risk": [
+      "ADA 2027 section 6: hypoglycemia incidence and Table 6.6 risk factors",
+      "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=14"
+    ],
+    "hyADA27Rescue": [
+      "ADA 2027 section 6: clinical history and treatment, page 15 of PDF",
+      "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=15"
+    ],
+    "hyHospital27": [
+      "ADA Standards of Care 2027, section 16: diabetes care in hospital",
+      "https://diabetesjournals.org/care/article/50/Supplement_1/S383/173028/16-Diabetes-Care-in-the-Hospital-Standards-of-Care"
     ]
   },
   "rows": [
@@ -64,7 +80,8 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
       "group": 1,
@@ -82,7 +99,8 @@
         "1.Indian epidemiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
       "group": 2,
@@ -100,7 +118,8 @@
         "2.Mechanism of symptoms"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 2,
@@ -118,7 +137,8 @@
         "2.Biochemistry"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 3,
@@ -137,7 +157,8 @@
         "3.Atypical presentation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -156,7 +177,8 @@
         "4.Clinical assessment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 5,
@@ -175,7 +197,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -192,7 +215,8 @@
         "5.Initial investigation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -209,7 +233,8 @@
         "6.Laboratory differentiation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 6,
@@ -227,7 +252,8 @@
         "6.Clinical differentiation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 7,
@@ -246,7 +272,8 @@
         "7.Limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 8,
@@ -264,7 +291,8 @@
         "14.Patient education"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -283,7 +311,8 @@
         "11.Immediate interventions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 8,
@@ -301,7 +330,8 @@
         "8.Treatment endpoints"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 9,
@@ -320,7 +350,8 @@
         "9.IV preparation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -341,7 +372,8 @@
         "9.Mechanism of action"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -360,7 +392,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -378,7 +411,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 10,
@@ -398,7 +432,8 @@
         "10.Renal impairment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 11,
@@ -416,7 +451,8 @@
         "11.Clinical documentation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
       "group": 11,
@@ -434,7 +470,8 @@
         "11.Monitoring frequency"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 12,
@@ -453,7 +490,8 @@
         "12.Management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 13,
@@ -470,7 +508,8 @@
         "14.Follow-up schedule"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 13,
@@ -488,7 +527,8 @@
         "14.Return precautions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
       "group": 14,
@@ -505,7 +545,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 14,
@@ -522,7 +563,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 14,
@@ -540,7 +582,8 @@
         "15.High-yield facts"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 15,
@@ -561,7 +604,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -581,6 +625,147 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Occurrence and who is at highest risk",
+      "text": "The frequency of hypoglycaemia depends on treatment, awareness, duration of observation and how an episode is captured. Hospital or claims records miss many self-treated events and underestimate episodes that never reach medical care. Insulin, sulfonylureas and meglitinides carry particular risk; a recent clinically important episode, impaired awareness, kidney failure, cognitive impairment and food insecurity increase vulnerability. Do not extrapolate a single event rate to all people with diabetes or to non-diabetic hypoglycaemic disorders. A representative current Indian event rate has not been independently established in this chapter.",
+      "sources": [
+        "hyADA27Risk",
+        "hyADA27"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Progression from warning symptoms to neuroglycopenia",
+      "text": "Counterregulatory responses ordinarily increase hepatic glucose availability and produce warning symptoms that prompt self-treatment. When these responses are impaired or medication action exceeds glucose supply, brain dysfunction may emerge even without the expected autonomic warning. Repeated episodes can reduce awareness, making an unexpected severe episode more likely. Persistent drug effect or ongoing nutritional mismatch can cause a second decline after temporary correction; therefore a normal repeat measurement does not by itself establish durable recovery.",
+      "sources": [
+        "hyADA27",
+        "hyADA27Risk",
+        "hyEndo"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression",
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "ADA 2027: oral rescue and automated insulin delivery",
+      "text": "For most people who can safely swallow, ADA 2027 continues to recommend approximately 15 g of rapid-acting glucose, then a repeat measurement after 15 minutes and further treatment if needed. Automated insulin delivery may require a smaller amount, typically 5–10 g, unless exercise or substantial excess meal insulin contributed. This is a device-aware nuance, not a rule for children, an unconscious person or a patient with unsafe swallowing. The rescue plan must specify when emergency assistance is needed, and distinguish ongoing treatment from recurrence prevention.",
+      "sources": [
+        "hyADA27",
+        "hyADA27Rescue"
+      ],
+      "fields": [
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "ADA 2027: prevent recurrence rather than merely correct glucose",
+      "text": "Ask at every clinical encounter about recent episodes, warning symptoms, frequency, precipitating circumstances and assistance required. Any level 2 or level 3 episode warrants review of the treatment plan; recurrent clinically important events need urgent intervention. Assess renal function, missed meals, food access, changes in activity, medication dose and timing, and capacity for self-management. Ensure at-risk insulin-treated people and appropriate caregivers have a practical rescue plan, including access to glucagon where indicated. When CGM lows do not match symptoms, consider measurement artifact, while responding promptly to credible clinically important hypoglycaemia.",
+      "sources": [
+        "hyADA27Risk",
+        "hyADA27",
+        "hyADA27Rescue"
+      ],
+      "fields": [
+        "12.Prevention",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Current standards update: December 2026 publication",
+      "text": "ADA Standards of Care 2027 section 6 and section 16 were published in December 2026. They supersede the previous annual ADA edition for the selected classification, treatment, recurrence-risk and hospital prevention claims reviewed here. Older citations remain to preserve historical source context; consult current standards and local institutional protocols for specific formulations, medication orders, special populations and monitoring. In hospital, any glucose below 70 mg/dL prompts review of the treatment plan to reduce recurrent events. Independent clinical approval remains pending.",
+      "sources": [
+        "hyADA27",
+        "hyHospital27"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Guideline publication date"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Original MCQ: case 3",
+      "text": "A patient requires a colleague to administer rescue treatment because confusion prevents self-treatment. Glucose was not recorded until after rescue. Which classification can still apply?\nA. Level 1 only\nB. Level 2 only\nC. Level 3 because assistance was required\nD. No classification is possible\nAnswer: C. The defining feature of level 3 hypoglycaemia is severe functional impairment requiring assistance; a particular measured glucose threshold is not mandatory.",
+      "sources": [
+        "hyADA27"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Original MCQ: case 4",
+      "text": "A person using insulin has a second glucose reading of 49 mg/dL this week, despite a satisfactory HbA1c. What is the next long-term priority?\nA. Ignore because the HbA1c is good\nB. Increase insulin without review\nC. Reassess regimen and recurrent hypoglycaemia risk\nD. Treat every future CGM reading as artifact\nAnswer: C. Clinically significant lows demand treatment-plan reassessment, irrespective of the average glucose marker.",
+      "sources": [
+        "hyADA27Risk",
+        "hyADA27"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: case 5",
+      "text": "A low overnight CGM value occurs in a low-risk individual without symptoms while lying directly on the sensor. What is the best interpretation?\nA. All CGM lows prove an endocrine disorder\nB. Consider compression artifact and corroborate the reading in context\nC. Never measure glucose again\nD. Diagnose insulinoma immediately\nAnswer: B. Unexpected discordance may reflect sensor compression. Correlate readings with symptoms and appropriate confirmation; do not dismiss symptomatic or credible hypoglycaemia.",
+      "sources": [
+        "hyADA27Rescue"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"
     }
   ]
