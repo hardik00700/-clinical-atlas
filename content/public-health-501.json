@@ -1,0 +1,529 @@
+{
+  "id": 501,
+  "title": "Anaemia: clinical approach and public health",
+  "related": [
+    600,
+    601,
+    602,
+    1160,
+    1161,
+    115,
+    130,
+    143
+  ],
+  "refs": {
+    "anWHO24": [
+      "WHO 2024 haemoglobin cutoffs, Tables 2 and 3",
+      "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf"
+    ],
+    "anWHO25": [
+      "WHO anaemia fact sheet, 2025",
+      "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+    ],
+    "anNFHS": [
+      "National Health Profile 2023, NFHS-5 anaemia indicators, page 163",
+      "https://cbhidghs.mohfw.gov.in/sites/default/files/2024-09/Final-Central-Bureau-of-Health-Intelligene-July-2024.pdf#page=185"
+    ],
+    "anAMB": [
+      "National Health Mission: Anaemia Mukt Bharat",
+      "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=797&sublinkid=1448"
+    ],
+    "anMSD": [
+      "MSD Professional: Evaluation of anaemia, 2024",
+      "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia"
+    ],
+    "anProd": [
+      "MSD Professional: Overview of decreased erythropoiesis",
+      "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/overview-of-decreased-erythropoiesis?media=print"
+    ],
+    "anFerr": [
+      "WHO 2020 ferritin guideline, recommendations and thresholds",
+      "https://www.who.int/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-brochure.pdf"
+    ],
+    "anBSG": [
+      "BSG adult iron deficiency anaemia guideline, 2021",
+      "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf"
+    ],
+    "anAABB": [
+      "AABB 2023 RBC transfusion recommendations in stable adults",
+      "https://www.aabb.org/docs/default-source/default-document-library/resources/updates-in-red-blood-cell-transfusion-thresholds.pdf#page=2"
+    ],
+    "anChronic": [
+      "MSD Professional: anaemia of chronic disease",
+      "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/anemia-of-chronic-disease?media=print"
+    ],
+    "anIDA": [
+      "MSD Professional: iron deficiency anaemia",
+      "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+    ],
+    "anPicIron": [
+      "Severe iron deficiency peripheral smear, attributed teaching image",
+      "https://commons.wikimedia.org/wiki/File:Severe_iron_deficiency_anemia.jpg"
+    ],
+    "anPicMega": [
+      "Hyperlobated neutrophil, attributed teaching image",
+      "https://commons.wikimedia.org/wiki/File:Hyperlobated_Neutrophil_(8612790151).jpg"
+    ],
+    "anFolate": [
+      "MSD Professional: folate deficiency, distinction from B12 neurologic disease",
+      "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/folate-deficiency?ruleredirectid=749"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Define anaemia by haemoglobin and classify by cell size and mechanism",
+      "text": "Anaemia is a reduction in circulating haemoglobin relative to the expected value for the reference population; it signals an underlying problem rather than naming its cause. Haemoglobin concentration is not identical to total red cell mass, because plasma volume changes can affect measured concentration. The WHO 2024 population and individual guidance uses below 12 g/dL for nonpregnant women and below 13 g/dL for men aged 15–65 years. Pregnancy thresholds are trimester-specific: below 11 g/dL in the first and third trimesters and below 10.5 g/dL in the second. Children need age-specific ranges, and local laboratory reference ranges and altitude require context. Do not use an adult definition in a neonate.\n\nFor clinical reasoning classify by mean corpuscular volume (MCV): microcytic below 80 fL, normocytic approximately 80–100 fL and macrocytic above 100 fL in adults. This describes appearance, not a confirmed cause. A second axis assesses marrow response through the absolute or appropriately corrected reticulocyte count; production failure, blood loss and haemolysis are major mechanisms. They can overlap. Combined microcytic and macrocytic processes may yield a deceptively normal average MCV. Distinguish severity of low haemoglobin from haemodynamic stability and the need for urgent treatment. Even a mild unexpected abnormality merits explanation.",
+      "sources": [
+        "anWHO24",
+        "anMSD",
+        "anProd"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Global burden, NFHS-5 and the PSM interpretation",
+      "text": "Anaemia affects multiple age groups; children, pregnant people and menstruating adolescents or adults are especially vulnerable because of growth, physiological demands and potential blood loss. WHO identifies nutritional deficiencies, infection, chronic inflammation and inherited red cell disorders among the important contributors. Population surveys estimate the frequency of low haemoglobin, not the fraction proven to have iron deficiency. The distinction matters when allocating interventions and interpreting exam statistics.\n\nNational Health Profile reporting of NFHS-5 shows anaemia in about 67% of Indian children aged 6–59 months and 57% of women aged 15–49 years under the survey methodology. These are historical survey estimates and not present-day individual probabilities. The report notes capillary sampling and population adjustments, so comparisons with venous laboratory surveys or altered diagnostic cutoffs require caution. A high prevalence supports active detection and prevention, but does not justify treating every case as nutritional anaemia without assessment. Underlying causes can vary by age, sex, socioeconomic circumstances, menstrual or gastrointestinal loss, infections, and regional distribution of haemoglobinopathies. India’s Anaemia Mukt Bharat uses a life-course strategy with supplementation, deworming, behavioural measures and testing/treatment. Remember for PSM: prevalence measures people meeting criteria in a defined population; clinic-based proportions and incidence measure different things. Programme indicators require a denominator, survey date and measurement method.",
+      "sources": [
+        "anWHO25",
+        "anNFHS",
+        "anAMB"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Three mechanisms: insufficient production, loss or destruction",
+      "text": "Production disorders include insufficient nutrients for haemoglobin or DNA synthesis, inflammatory restriction of available iron, reduced erythropoietic drive in CKD, and marrow pathology. Ask about dietary patterns and gastrointestinal surgery or malabsorption; iron and vitamin B12 deficiency are not interchangeable. Review chronic illness, medications, alcohol use and prior cytopenias. Pancytopenia raises a different concern from isolated mild microcytosis. A reticulocyte response that is inadequate for the degree of anaemia points toward limited production, although interpretation depends on timing.\n\nBlood loss can be obvious or occult. Consider menstrual loss, obstetric bleeding, gastrointestinal blood loss, haematuria, trauma and repeated phlebotomy. Long-term loss can exhaust iron stores; acute haemorrhage may initially occur without a proportionate laboratory fall in measured haemoglobin. Haemolysis can be inherited, immune-mediated or due to acquired injury and infections. A family history, jaundice, splenomegaly, dark urine or episodic symptoms after exposures can help distinguish it from uncomplicated iron depletion. Chronic inflammatory and infectious disease can coexist with iron deficiency or bleeding.\n\nIn India, assess diet, access to healthcare, parasitic or other infectious exposures when appropriate, and family or regional haemoglobinopathy risk. Avoid treating all microcytosis as iron deficiency or assuming all anaemia in a menstruating adult comes from menstruation. Use the mechanisms and patient history to select a targeted investigation.",
+      "sources": [
+        "anWHO25",
+        "anMSD",
+        "anProd",
+        "anBSG"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Basic sciences: haemoglobin, erythropoiesis, hepcidin and hypoxia",
+      "text": "Red cells deliver oxygen through haemoglobin. Oxygen saturation reflects the fraction of available haemoglobin binding sites occupied, whereas total oxygen content also depends on how much haemoglobin is present. Therefore a normal saturation reading can coexist with low oxygen-carrying capacity. Compensatory tachycardia, greater cardiac work and symptoms on exertion reflect attempts to maintain oxygen delivery. Symptoms depend on the speed of the fall and cardiopulmonary reserve as well as the level.\n\nRenal erythropoietic signalling supports marrow red cell production. Iron is required for haem synthesis; inadequate available iron limits haemoglobinisation and commonly produces smaller, paler erythrocytes. During inflammation, iron sequestration and reduced availability may occur despite a normal or raised storage marker. Hepcidin regulates iron traffic, and inflammatory signalling can restrict release and absorption of iron. In B12 or folate deficiency, impaired DNA synthesis produces ineffective erythropoiesis and macrocytic/megaloblastic patterns; not every macrocytosis is megaloblastic. Haemolysis shortens red cell survival; a capable marrow responds with young cells, which tend to be larger than mature cells. This can shift average MCV upward and confuse morphology-based classification. Blood loss similarly stimulates production if substrates and marrow reserve permit it.\n\nReticulocytes are therefore a functional measure of marrow response, complementing CBC indices and blood film morphology. Connect the mechanism to the test result, rather than remembering an isolated list of causes.",
+      "sources": [
+        "anMSD",
+        "anProd",
+        "anChronic",
+        "anIDA"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Clinical trajectory and compensation depend on the rate of haemoglobin decline",
+      "text": "Slow development gives time for physiological compensation, so a patient with substantial chronic anaemia may initially describe only reduced exercise tolerance or fatigue. In contrast, abrupt haemorrhage produces a rapid fall in circulating volume, and symptoms of hypoperfusion may appear before a repeat CBC fully reflects the blood lost. The clinical trajectory and haemodynamic assessment are more important than an isolated early haemoglobin. Repeated small losses can deplete iron stores before overt microcytic anaemia appears. As substrate deficiency persists, marrow production becomes limited and morphological changes develop. A mixed picture may occur in a person with both inflammatory illness and absolute depletion.\n\nHaemolytic presentations may have intermittent crises superimposed on a chronic compensated state. The clinical course worsens if the marrow cannot mount an adequate response during infection or another physiological stressor. Chronic marrow disorders can progress with additional cell-line abnormalities, not merely declining haemoglobin. In B12 deficiency, neurologic manifestations are an important separate domain; a change in blood count alone is not adequate evidence that every consequence has resolved.\n\nAfter treatment, improvements in symptoms and blood counts may occur at different times. Follow response and investigate an inadequate or transient improvement rather than automatically repeating supplements. Long-term management depends on whether the cause can be corrected, whether there is ongoing loss or malabsorption, and whether specialist monitoring is needed.",
+      "sources": [
+        "anMSD",
+        "anProd",
+        "anBSG",
+        "anWHO25"
+      ],
+      "fields": [
+        "1.Natural history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "History and examination: identify the cause as well as physiological impact",
+      "text": "Common symptoms include fatigue, reduced exercise tolerance, weakness and exertional dyspnoea. With acute or severe disease, palpitations, presyncope, syncope or chest discomfort may occur. These symptoms are nonspecific and severity depends on baseline haemoglobin, speed of decline and cardiovascular reserve. Ask specifically about the onset and recent progression, bleeding in stools or vomit, heavy or irregular menses, pregnancy, medicines that increase bleeding risk, nutritional restrictions and prior GI surgery. Pica may suggest iron deficiency but is not diagnostic. Ask about chronic inflammatory or renal disease, recurrent infection, alcohol and family history of haemoglobin disorders.\n\nExamine general appearance and pallor, pulse, respiration, blood pressure and signs of poor perfusion. Look for jaundice, splenomegaly, lymphadenopathy, mucosal changes and evidence of bleeding; neurological findings with a compatible history may indicate B12 deficiency. Bruising or recurrent infection alongside anaemia suggests possible abnormalities in other blood cell lineages. A flow murmur can reflect increased circulatory work and is not automatically structural valvular disease. An absence of visible pallor is not a substitute for a haemoglobin measurement. Treat unstable bleeding, chest pain or marked dyspnoea as urgent problems, not elective nutritional complaints. Record what features direct a particular differential and the tests needed to clarify it.",
+      "sources": [
+        "anMSD",
+        "anIDA",
+        "anWHO25"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "CBC, marrow response, peripheral film and targeted biochemical tests",
+      "text": "Start with haemoglobin and CBC, including red cell indices, white cell and platelet counts, and compare with previous results. MCV assigns a morphological direction; RDW gives information about variability in cell size, and a normal average can mask two different populations. Inspect a peripheral film and check reticulocytes. An elevated reticulocyte response in an anaemic patient suggests compensation for loss or destruction or recovery after therapy; an inadequate response suggests production failure. Use absolute or corrected values with clinical timing and laboratory interpretation.\n\nIf microcytosis or iron deficiency is suspected, measure ferritin and additional iron studies, especially transferrin saturation and iron-binding capacity where inflammation is relevant. WHO 2020 uses ferritin below 15 micrograms/L for apparently healthy adults and conditionally below 70 in infection/inflammation as an indicator of deficiency. These are context-specific guidance values, not a universal cutoff for every disease; a higher ferritin alone cannot rule out combined deficiency and inflammation. Evaluate source of loss if deficiency is established. If macrocytic or neurologically suggestive, investigate B12 and folate and other relevant causes. For possible haemolysis use bilirubin, LDH, haptoglobin, reticulocytes and direct antiglobulin testing when immune destruction is suspected. Consider haemoglobin analysis for appropriate inherited disorders. Multiple cytopenias, abnormal cells or unexplained anaemia need hematology assessment and possible marrow investigation. Order tests to answer the differential rather than panels without a rationale.",
+      "sources": [
+        "anMSD",
+        "anFerr",
+        "anBSG",
+        "anProd"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Morphological differential: distinguish likely patterns and mixed disease",
+      "text": "In microcytosis, compare absolute iron deficiency, thalassaemia and inflammation-related restriction; less common mechanisms merit investigation if these do not fit. Low ferritin supports depleted stores, whereas inflammation can produce a raised or normal ferritin with reduced circulating iron. Iron-binding capacity is often raised in absolute deficiency but may be low in inflammatory disease. Thalassaemia may cause marked microcytosis without equivalent iron depletion. CBC discriminant indices are screening clues only; confirm haemoglobin disorders with appropriate testing and history. Do not repeatedly give iron solely because MCV is low.\n\nNormocytic anaemia requires the reticulocyte axis: low production can reflect kidney disease, inflammation, endocrine or marrow disorders. Blood loss and haemolysis can produce a normal MCV initially. Mixed nutritional deficiencies may average to normal size, making film appearance and history useful. Macrocytosis with macro-ovalocytes and hypersegmented neutrophils raises concern for megaloblastic erythropoiesis, but alcohol, liver disease, medications, reticulocytosis and myelodysplasia can also increase MCV. Assess B12 when neurological findings or megaloblastic disease are plausible, rather than relying on folate alone.\n\nThe linked licensed blood films show contrasting morphological examples; they are not diagnostic tests in isolation. Use the clinical setting, indices, film, reticulocytes and specific confirmatory tests together. A cell shape or isolated pattern must not establish the etiology without correlation.",
+      "sources": [
+        "anMSD",
+        "anProd",
+        "anChronic",
+        "anIDA",
+        "anFerr",
+        "anPicIron",
+        "anPicMega"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "management",
+      "heading": "Severity categories versus bedside risk and transfusion decisions",
+      "text": "WHO 2024 adult population severity categories for nonpregnant women aged 15–65 are mild 11.0–11.9, moderate 8.0–10.9 and severe below 8.0 g/dL. For men in the same range the mild category extends to 12.9, with the same moderate and severe bands. Pregnancy and childhood use their own cutoffs. These categories are relevant to clinical and public health classification, not automatic transfusion rules. A person with very rapid ongoing haemorrhage and a measured haemoglobin above the severe band can still be in shock.\n\nAssess circulation, active blood loss, cardiorespiratory disease, symptoms of impaired oxygen delivery and trend. The AABB 2023 guideline recommends considering a restrictive transfusion threshold below 7 g/dL in haemodynamically stable hospitalized adults, with particular subgroup thresholds and individualized decisions. This is not a mandate to transfuse every person below a number, nor to wait for that number during shock, active haemorrhage or acute myocardial ischaemia. Those conditions require separate protocols and specialist judgment. In chronic anaemia a stable patient may need primarily cause-directed treatment; transfusion has risks and does not replace diagnosis. Document the reference group, severity, symptoms and mechanism to guide action. There is no single general anaemia clinical score that replaces these distinctions across all causes.",
+      "sources": [
+        "anWHO24",
+        "anAABB",
+        "anMSD"
+      ],
+      "fields": [
+        "7.Management implications",
+        "7.Severity scores"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Treat the cause: replacement, source control or specialist-directed therapy",
+      "text": "Replenish only what is deficient and address why deficiency occurred. Stable confirmed iron deficiency often responds to oral iron, alongside evaluation of menstrual, gastrointestinal or other losses and absorption. The BSG adult guidance uses a single daily ferrous salt tablet initially; lower frequency or alternative formulation may be considered for intolerance, and parenteral iron has roles when oral therapy is not suitable. Elemental iron per tablet varies. A specific dose must follow the product and patient population rather than assuming that a salt's milligram weight equals elemental iron. Intravenous replacement requires a verified preparation-specific dose and monitored service. Hb response and stores are both relevant; a rise must not conceal continuing bleeding.\n\nB12 or folate deficiency requires appropriate replacement and investigation of diet, absorption and medication history. Neurological concern warrants prompt B12 assessment and appropriate management; do not treat suspected combined deficiency with folate alone as if it established B12 recovery. CKD-associated and inflammatory anaemia need attention to the primary disease and specialist thresholds for iron or erythropoiesis-stimulating therapy. The latter is not routine treatment of every low Hb. Haemoglobinopathies, immune haemolysis and marrow diseases have distinct specialist regimens; empiric steroids, iron or transfusion are not interchangeable. For severe symptoms or ongoing bleeding urgent management takes precedence. No universal anaemia prescription or dosing table is safe across these causes; use linked disease-specific chapters and local protocols.",
+      "sources": [
+        "anBSG",
+        "anMSD",
+        "anProd",
+        "anChronic",
+        "anAABB",
+        "anFolate"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Urgent red flags: active bleeding, unstable circulation or critical symptoms",
+      "text": "When severe breathlessness, syncope, chest pain, confusion, sustained hypotension or active major bleeding is present, use an emergency assessment rather than a routine anaemia pathway. Evaluate airway, breathing, circulation and evidence of shock, establish monitored access and involve the appropriate emergency team. A haemoglobin result may lag early acute haemorrhage; do not let an apparently reassuring initial count postpone urgent care. Identify site and magnitude of visible or suspected bleeding, seek haemorrhage control, arrange blood typing/crossmatch and use institutional resuscitation/transfusion protocols. Transfusion threshold evidence for stable hospitalized people does not directly prescribe management of active haemorrhage.\n\nRapidly falling haemoglobin with jaundice, dark urine or systemic illness suggests possible haemolysis and warrants urgent targeted laboratory evaluation. Anaemia with thrombocytopenia and organ injury may signal a serious microangiopathy rather than uncomplicated nutritional deficiency; additional abnormal cell lines or suspicious cells require prompt hematology input. Severe infection or fever with multiple cytopenias likewise requires urgency. In pregnant or postpartum patients consider obstetric causes and separate maternal escalation pathways. Investigate and stabilize in parallel, tailoring interventions to symptoms, comorbidities, bleeding and cause. Avoid treating a critically ill anaemic patient with dietary advice alone. When considering transfusion, use actual clinical need, compatibility checks, monitoring and the relevant local blood-bank policy.",
+      "sources": [
+        "anMSD",
+        "anAABB",
+        "anWHO25"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "8.Emergency management",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Complications depend on the mechanism and patient reserve",
+      "text": "Anaemia reduces oxygen delivery and functional reserve. Sustained symptomatic deficiency can impair activity, concentration and exercise tolerance; the effect can be especially consequential during development and pregnancy. WHO highlights childhood developmental and maternal risks, which are reasons to identify and address underlying causes early. Rapid severe decline can produce tissue hypoxia, angina, shock or cardiac decompensation in vulnerable individuals; oxygen saturation alone does not express the loss in carrying capacity. In chronic disease, anaemia and its precipitant may together impair daily functioning.\n\nAdditional complications belong to the cause rather than the haemoglobin number: a B12 disorder may involve the nervous system; haemolytic disorders may cause systemic manifestations of red cell destruction; persistent occult bleeding may reflect an undiagnosed important gastrointestinal lesion. Recurrent anaemia with leukopenia or thrombocytopenia can indicate a broader marrow process. Do not attribute all changes to iron deficiency. Follow both symptoms and the cause-specific markers.\n\nTreatment itself has limitations. Oral iron can be poorly tolerated; continued empirical treatment may delay investigation. Intravenous preparations require safe administration and monitoring. Red cell transfusion involves compatibility and adverse-reaction risks and must be justified by clinical need. Document the response and adverse effects, and reassess the cause if the clinical course does not match the initial diagnosis. The disease-specific chapters provide further investigation and management detail.",
+      "sources": [
+        "anWHO25",
+        "anMSD",
+        "anBSG",
+        "anAABB"
+      ],
+      "fields": [
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Follow-up: expected response, recurrence and unresolved diagnostic questions",
+      "text": "Plan follow-up at the time treatment is chosen. Record starting haemoglobin, indices, relevant iron studies or other mechanism-specific tests, clinical symptoms and the suspected cause. In stable iron deficiency anaemia the BSG guideline advises checking Hb response during the first four weeks and continuing iron for roughly three months after Hb normalisation to replenish stores, individualized for tolerance and ongoing loss. A rise of at least 1 g/dL within two weeks is strongly suggestive of absolute iron deficiency in an anaemic patient in the cited guidance, but it does not establish why deficiency occurred. Absorption, adherence, inflammation and continued blood loss can affect response.\n\nWith inadequate response, revisit whether the original mechanism was correct and whether the treatment was taken or absorbed; assess hidden bleeding, chronic disease and combined deficiencies. Persistent anaemia after repletion or recurrent low Hb needs a reassessment rather than indefinite unsupervised supplements. Abnormal white cell or platelet counts, suspicious smear findings or unexplained progressive anaemia require specialist evaluation. For B12, follow symptoms including neurologic findings; other causes need mechanism-specific monitoring. Reassess functional ability as well as the blood result. Follow-up intervals differ by severity, cause, comorbidities and treatment, and a uniform calendar is not applicable to all anaemia. Provide a clear plan for repeat tests, referrals and urgent symptoms requiring earlier review.",
+      "sources": [
+        "anBSG",
+        "anMSD",
+        "anAABB"
+      ],
+      "fields": [
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention, screening and the Anaemia Mukt Bharat approach",
+      "text": "Prevention focuses on both nutrient adequacy and non-nutritional causes. Adequate diverse food with sufficient iron and other micronutrients, addressing infectious contributors where relevant, appropriate maternal and childhood care, and early recognition of blood loss support prevention. Adequate haem iron or non-haem iron strategies depend on dietary context; a vegetarian diet can provide non-haem iron, but bioavailability and B12 sources require attention. Clinical evaluation and measured replacement are important when deficiency is established. Dietary improvement alone should not postpone treatment of significant deficiency, active bleeding or systemic illness.\n\nIndia's Anaemia Mukt Bharat life-course strategy uses six sets of interventions, including preventive iron-folic acid supplementation, deworming, behavioural communication, testing and treatment, fortified food provision in government programmes and attention to non-nutritional causes in relevant areas. Beneficiary groups include young children, school-age children, adolescents, pregnant and lactating women and women of reproductive age. Use current programme tables for population-specific doses and schedules; they should not be copied into adult medical prescriptions because prophylaxis, treatment and age-specific dosing differ.\n\nPSM exam distinction: screening population groups with standardized Hb measurement identifies people who may need evaluation; it does not determine the cause or measure iron stores. Programmes should track coverage and appropriate follow-up, while clinical pathways investigate unexplained cases and severe or symptomatic presentations. Use the appropriate age, sex and pregnancy-specific criteria and record measurement methodology.",
+      "sources": [
+        "anAMB",
+        "anWHO25",
+        "anWHO24",
+        "anNFHS"
+      ],
+      "fields": [
+        "12.Prevention",
+        "12.Management"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Read the references by question type and avoid mixing thresholds",
+      "text": "WHO's 2024 guideline is the primary reference here for haemoglobin definitions and population severity categories; the 2020 WHO ferritin guidance deals with iron status and the confounding effects of inflammation, not haemoglobin severity. WHO's 2025 fact sheet describes burden and causes. For India, the National Health Profile reports NFHS-5 estimates using the survey's sampling and reference definitions, while the National Health Mission provides the Anaemia Mukt Bharat life-course programme. The survey numbers are not current point estimates, and a preventive IFA programme schedule does not establish an individualized therapy dose.\n\nMSD Professional provides a practical secondary framework for clinical evaluation, CBC morphology, reticulocyte response, smear and targeted tests. The BSG guideline concerns adults with iron deficiency and gastrointestinal evaluation, so it does not replace a pregnancy, pediatric or haemolysis guideline. The AABB 2023 guideline is a transfusion reference for specified patient groups; distinguish its stable hospital threshold from severity classification and separate emergencies. Link to the dedicated iron deficiency, B12, thalassaemia, haemolytic and aplastic anaemia chapters as they are expanded. The two linked blood-film examples have verified creator and licence metadata; interpretations require actual clinical correlation. This original educational synthesis has selected source checks, not independent clinician review or approved clinical deployment. Check updates, local formularies and institutional protocols before treatment decisions.",
+      "sources": [
+        "anWHO24",
+        "anFerr",
+        "anWHO25",
+        "anNFHS",
+        "anAMB",
+        "anMSD",
+        "anBSG",
+        "anAABB",
+        "anPicIron",
+        "anPicMega"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Current clinical guidelines",
+        "18.Indian guidelines"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Original MCQ: 501 case 1",
+      "text": "A 35-year-old nonpregnant woman has Hb 11.4 g/dL. What does WHO 2024 classify?\nA. Mild anaemia\nB. Moderate anaemia\nC. Severe anaemia\nD. No anaemia\nAnswer: A. It falls within the adult nonpregnant female mild band of 11.0–11.9 g/dL. Determine the cause.",
+      "sources": [
+        "anWHO24"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 501 case 2",
+      "text": "An anaemic patient has an inappropriately low reticulocyte response. Which broad mechanism is suggested?\nA. Compensated destruction proven\nB. Insufficient marrow production\nC. Active blood loss proven\nD. Normal erythropoiesis proven\nAnswer: B. A low response suggests inadequate production; timing, substrates and coexisting disease matter.",
+      "sources": [
+        "anMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: 501 case 3",
+      "text": "An adult with chronic inflammation has low iron and a normal ferritin. Which interpretation is sound?\nA. Iron deficiency excluded\nB. Automatically diagnose thalassaemia\nC. Ferritin may be misleading in inflammation; evaluate further iron indices and context\nD. Only repeat MCV\nAnswer: C. Inflammation can elevate ferritin and restrict iron availability; combined deficiency is possible.",
+      "sources": [
+        "anFerr",
+        "anChronic"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: 501 case 4",
+      "text": "The peripheral film shows macro-ovalocytes and a hypersegmented neutrophil. Which category is suggested?\nA. Pure acute haemorrhage proven\nB. Sickle cell disease proven\nC. Isolated iron deficiency proven\nD. Megaloblastic erythropoiesis; assess B12/folate and clinical context\nAnswer: D. Morphology supports megaloblastic change but requires diagnostic correlation.",
+      "sources": [
+        "anMSD",
+        "anProd",
+        "anPicMega"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: 501 case 5",
+      "text": "A patient has sudden major haematemesis with shock but an initially near-baseline Hb. Which approach is best?\nA. Urgent bleeding and haemodynamic assessment irrespective of initial Hb\nB. Wait until Hb reaches the stable transfusion threshold\nC. Outpatient iron advice\nD. Normal Hb excludes major bleeding\nAnswer: A. Acute bleeding may not immediately be reflected in Hb concentration. Stable-patient transfusion guidance is not an emergency shock rule.",
+      "sources": [
+        "anMSD",
+        "anAABB"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Original MCQ: 501 case 6",
+      "text": "A patient with markedly reduced Hb has oxygen saturation of 99%. What does this mean?\nA. Oxygen content must be normal\nB. The percentage saturation can be normal despite reduced carrying capacity\nC. Anaemia has been excluded\nD. All symptoms are non-organic\nAnswer: B. Saturation refers to available Hb binding sites, not Hb concentration.",
+      "sources": [
+        "anMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 501 case 7",
+      "text": "An adult man has confirmed IDA without clear explanation. What is a key management principle?\nA. Give supplements indefinitely without investigation\nB. Assume a vegetarian diet is the only cause\nC. Investigate possible occult loss, including GI pathology, alongside treatment\nD. Ignore iron studies\nAnswer: C. Unexplained confirmed IDA requires cause-directed evaluation; GI causes may be important.",
+      "sources": [
+        "anBSG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "management",
+      "heading": "Original MCQ: 501 case 8",
+      "text": "Why is severe anaemia by WHO category not equivalent to a mandatory transfusion threshold?\nA. WHO categories apply only to blood groups\nB. Transfusion has no clinical thresholds\nC. They are always identical\nD. Classification and transfusion decisions address different questions and stability matters\nAnswer: D. Severity categories define low Hb; transfusion decisions require clinical and population context.",
+      "sources": [
+        "anWHO24",
+        "anAABB"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Original MCQ: 501 case 9",
+      "text": "Hb normalises after oral treatment of confirmed iron deficiency anaemia. Which principle remains important?\nA. Immediately discontinue all follow-up\nB. Replenish stores and check ongoing cause/recurrence, individualized to patient\nC. Begin lifelong transfusion\nD. Assume persistent occult bleeding impossible\nAnswer: B. Normal Hb may precede complete store repletion; treatment duration and source evaluation matter.",
+      "sources": [
+        "anBSG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Original MCQ: 501 case 10",
+      "text": "A survey reports high prevalence of low haemoglobin among children. Which conclusion is justified?\nA. All cases are proven iron deficiency\nB. All children need adult medication doses\nC. The survey estimates anaemia using its criteria, not each underlying cause\nD. Population prevalence equals incidence\nAnswer: C. Anaemia and aetiology are distinct; programme schedules are age-specific.",
+      "sources": [
+        "anWHO24",
+        "anNFHS",
+        "anAMB"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

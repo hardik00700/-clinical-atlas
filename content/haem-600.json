@@ -1,0 +1,518 @@
+{
+  "id": 600,
+  "title": "Iron deficiency anaemia in adults",
+  "related": [
+    501,
+    601,
+    602,
+    115,
+    130,
+    143
+  ],
+  "refs": {
+    "anWHO24": [
+      "WHO 2024 haemoglobin cutoffs, Tables 2 and 3",
+      "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf"
+    ],
+    "anWHO25": [
+      "WHO anaemia fact sheet, 2025",
+      "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+    ],
+    "anNFHS": [
+      "National Health Profile 2023, NFHS-5 anaemia indicators, page 163",
+      "https://cbhidghs.mohfw.gov.in/sites/default/files/2024-09/Final-Central-Bureau-of-Health-Intelligene-July-2024.pdf#page=185"
+    ],
+    "anAMB": [
+      "National Health Mission: Anaemia Mukt Bharat",
+      "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=797&sublinkid=1448"
+    ],
+    "anMSD": [
+      "MSD Professional: Evaluation of anaemia, 2024",
+      "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia"
+    ],
+    "anProd": [
+      "MSD Professional: Overview of decreased erythropoiesis",
+      "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/overview-of-decreased-erythropoiesis?media=print"
+    ],
+    "anFerr": [
+      "WHO 2020 ferritin guideline, recommendations and thresholds",
+      "https://www.who.int/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-brochure.pdf"
+    ],
+    "anBSG": [
+      "BSG adult iron deficiency anaemia guideline, 2021",
+      "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf"
+    ],
+    "anAABB": [
+      "AABB 2023 RBC transfusion recommendations in stable adults",
+      "https://www.aabb.org/docs/default-source/default-document-library/resources/updates-in-red-blood-cell-transfusion-thresholds.pdf#page=2"
+    ],
+    "anChronic": [
+      "MSD Professional: anaemia of chronic disease",
+      "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/anemia-of-chronic-disease?media=print"
+    ],
+    "anIDA": [
+      "MSD Professional: iron deficiency anaemia",
+      "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+    ],
+    "anPicIron": [
+      "Severe iron deficiency peripheral smear, attributed teaching image",
+      "https://commons.wikimedia.org/wiki/File:Severe_iron_deficiency_anemia.jpg"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Separate iron depletion from iron deficiency anaemia",
+      "text": "Iron deficiency means the body lacks adequate available iron for normal function, usually because stores are depleted, delivery is restricted, or both. Iron deficiency anaemia (IDA) is the stage at which insufficient iron for haemoglobin synthesis results in anaemia. Reduced stores can exist before Hb becomes abnormal, so deficiency without anaemia and IDA are not identical. Conversely anaemia from another cause may coexist with iron depletion. Use age, physiological context and reference limits to identify anaemia: WHO 2024 defines it below 12 g/dL in nonpregnant women and below 13 g/dL in men aged 15–65 years. Pregnancy and children require other thresholds.\n\nClassically IDA is microcytic and hypochromic because haemoglobinisation is limited, with variable red cell sizes as deficiency progresses. Early disease or combined deficiencies may have a normal MCV. A low ferritin in a compatible setting strongly supports depleted stores; interpretation changes during infection and inflammation. Functional restriction of iron delivery, often mediated by inflammatory mechanisms, can produce low circulating iron without depleted total stores. Both mechanisms can coexist. The diagnosis should answer three questions: is Hb reduced, is iron truly insufficient for erythropoiesis, and why did it become insufficient? IDA is a manifestation, not the end of the diagnostic process.",
+      "sources": [
+        "anWHO24",
+        "anIDA",
+        "anFerr",
+        "anChronic"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Population burden and the distinction between anaemia prevalence and biochemical iron deficiency",
+      "text": "Iron deficiency contributes substantially to anaemia worldwide, especially where dietary iron availability, menstrual losses, pregnancy, childhood growth or infection create an imbalance. WHO reports that anaemia is common among reproductive-age women and young children; the fact sheet identifies several causes besides iron deficiency. An Hb survey alone cannot assign the cause. The Indian NFHS-5 figures reported in National Health Profile describe approximately 57% anaemia among women aged 15–49 and 67% among children 6–59 months under that survey's methodology. These are historical anaemia estimates, not demonstrated IDA prevalence. Direct comparison with studies measuring venous Hb, ferritin or alternative age-specific definitions may mislead.\n\nIn Indian practice consider dietary adequacy, menstrual and obstetric losses, gastrointestinal disease, socioeconomic barriers and infection where relevant. Even in an area with high nutritional risk, unexplained adult IDA can be the first indication of a bleeding gastrointestinal lesion. In particular, adult men and postmenopausal women with new unexplained deficiency require appropriate cause-focused evaluation rather than continuing empirical supplements indefinitely. Anaemia Mukt Bharat addresses public health prevention and treatment for defined beneficiary groups. Its programme coverage is not a substitute for clinical diagnosis and specialist investigation. A representative contemporary national ferritin-confirmed adult IDA prevalence estimate has not been verified for this chapter.",
+      "sources": [
+        "anWHO25",
+        "anNFHS",
+        "anBSG",
+        "anAMB"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Identify negative iron balance: loss, intake, absorption and increased requirements",
+      "text": "Chronic blood loss is a major adult mechanism. Ask about menstrual volume and duration, recent pregnancy or obstetric events, GI bleeding, bowel changes, abdominal symptoms, haematuria and blood donation. Occult GI bleeding can occur without visible blood; medications associated with gastrointestinal injury or bleeding are relevant. In adult men and postmenopausal women, unexplained IDA warrants assessment for gastrointestinal pathology, including malignancy where appropriate. A young menstruating person may have a plausible source, but disproportionate severity, persistent or recurrent deficiency and other warning features still require investigation.\n\nInsufficient dietary iron or reduced availability may contribute, but history must address both iron intake and absorption. Coeliac disease and relevant gastrointestinal surgery can impair absorption; inflammatory disease may restrict usable iron. The balance can also be stressed by increased physiological requirements during pregnancy and growth. Infection or parasites may contribute through blood loss or inflammatory restriction depending on setting. Several drivers may coexist, such as restricted intake, heavy menstruation and inflammation. Ask about ongoing medicines, previous documented response to iron, and whether unexplained recurrence followed treatment. Distinguish absolute deficiency from inflammatory iron restriction and disorders such as thalassaemia, where microcytosis does not automatically imply that iron is depleted. The dominant mechanism determines whether oral replacement, alternate administration, correction of loss or other targeted care is necessary.",
+      "sources": [
+        "anIDA",
+        "anBSG",
+        "anChronic",
+        "anWHO25"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Integrated physiology: absorption, transport, storage and haemoglobinisation",
+      "text": "Iron is needed for haem production in developing erythrocytes. Dietary iron is absorbed in the gastrointestinal tract, carried in the circulation on transferrin and stored in ferritin-containing compartments. Recycling of iron from aged red cells also supports new erythropoiesis. When sustained loss or insufficient absorption exceeds supply, stores decline. In inflammatory states, hepcidin-mediated restriction of iron release and absorption can limit substrate delivery despite preserved or increased storage markers. The distinction explains why low serum iron occurs in both absolute deficiency and inflammation.\n\nAs usable iron decreases, erythroid precursors cannot achieve normal haemoglobin content, producing red cells with reduced size and pallor. Changes in average cell size may lag store depletion. Variation across red cell populations contributes to increased size variability on the CBC and anisocytosis on the film. As haemoglobin falls, oxygen delivery becomes limited, producing fatigue and breathlessness particularly on exertion. The size and appearance of the cells reflect impaired haemoglobin production rather than a primary defect of DNA replication. In thalassaemia, globin synthesis rather than iron availability is abnormal; both can generate microcytosis, so a smear alone cannot establish the mechanism. The blood-film image illustrates characteristic morphology, and iron studies plus history establish clinical relevance. Replacing iron enables haem synthesis when deficiency is the limiting mechanism; it does not repair ongoing bleeding or correct an inherited globin defect.",
+      "sources": [
+        "anIDA",
+        "anChronic",
+        "anFerr",
+        "anPicIron",
+        "anProd"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "From declining stores to anaemia and functional limitation",
+      "text": "In a gradually developing deficiency, iron stores may fall while Hb and MCV remain near their previous values. As the supply of iron to the marrow becomes inadequate, formation of haemoglobin declines and anaemia emerges. The classic microcytic/hypochromic picture may become more evident later; early or mixed deficiency can show a less typical CBC. This is why checking ferritin in an appropriate symptomatic or at-risk patient can identify depletion before a markedly low Hb. Ferritin rises with inflammation, so apparent preservation of the marker must be interpreted cautiously.\n\nWith chronic losses, adaptation may make symptoms seem modest relative to the measured anaemia; with rapid bleeding, haemodynamic risk can be disproportionate to the first blood count. Fatigue, reduced activity, pica or other deficiency manifestations may become apparent during progression. If losses continue, laboratory improvement from replacement may be temporary. The underlying disease may itself progress, especially in unexplained GI blood loss; a rise in Hb does not prove that it has been diagnosed or treated.\n\nWith effective replacement, erythropoiesis improves and Hb can increase before stores are fully replenished. The BSG adult guideline uses early Hb response as useful supportive evidence, while recommending additional treatment after Hb normalizes. A failed or delayed response requires review of adherence, absorption, dose, continuing losses and diagnostic alternatives. Distinguish clinical improvement, Hb normalization and store repletion as separate milestones.",
+      "sources": [
+        "anIDA",
+        "anFerr",
+        "anBSG",
+        "anMSD"
+      ],
+      "fields": [
+        "1.Natural history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Clinical features and examination: general anaemia signs plus clues to iron depletion",
+      "text": "Fatigue, weakness, exercise intolerance, dizziness and breathlessness on exertion are common but nonspecific. Pica, including a craving for ice, can support suspicion of iron deficiency; glossitis, angular cheilosis and concave spoon-shaped nails may occur in more established disease. These findings are not required for diagnosis and are not entirely specific. Organize history around onset, functional limitation and the possibility of blood loss. Ask about menstrual pattern, pregnancy, stools, visible bleeding, abdominal symptoms, change in bowel habits, weight change, medications, dietary intake, prior gastrointestinal surgery and previous treatment. In recurrent disease ask whether the cause was ever established and whether replacement was completed.\n\nAssess pallor, pulse, blood pressure, respiratory status, perfusion and signs of cardiorespiratory stress. Look at the oral mucosa and nails, and examine for features pointing away from simple IDA, such as jaundice, splenomegaly, evidence of multiple cytopenias or neurologic deficits. Weight loss or GI symptoms with otherwise unexplained deficiency can raise concern for gastrointestinal pathology. Visible pallor is an insensitive screen, particularly when the Hb reduction is mild. An adult with chest pain, syncope, major bleeding or severe dyspnoea requires urgent evaluation, not routine nutritional counselling. Identify whether examination suggests stable chronic deficiency or an acute complication requiring immediate attention, and confirm using appropriate laboratory studies.",
+      "sources": [
+        "anIDA",
+        "anBSG",
+        "anMSD"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Confirm iron-restricted erythropoiesis and look for the reason",
+      "text": "Start with CBC, MCV, red cell distribution width and film; early IDA can be normocytic and established deficiency often shows small pale cells with unequal size. Reticulocytes help assess marrow response and recovery. Measure ferritin and where indicated serum iron, binding capacity and transferrin saturation. WHO 2020 uses ferritin below 15 micrograms/L as an indicator of depletion in apparently healthy adults; in the setting of inflammation, ferritin below 70 micrograms/L may indicate deficiency (conditional guidance). Thresholds from specific CKD, inflammatory and GI guidelines can differ; do not automatically exclude deficiency above a single cutoff. Serum iron alone is variable and may also fall with inflammation; interpret several markers and inflammatory status together.\n\nA low ferritin plus compatible history is strong evidence for absolute deficiency. Low transferrin saturation and raised binding capacity can support restriction from depleted stores; chronic inflammation often has a different binding-capacity pattern. If the diagnosis is uncertain, investigate alternative or combined causes and review therapy response under supervision. Confirm why stores were depleted. BSG recommends clinical history, urine assessment and coeliac screening for confirmed IDA, with appropriate GI tract evaluation, particularly in otherwise unexplained adult cases. Local resource availability and patient characteristics affect referral. Adult men or postmenopausal women without an obvious explanation should not simply receive repeat iron indefinitely. Tests should establish both deficiency and its cause.",
+      "sources": [
+        "anIDA",
+        "anFerr",
+        "anBSG",
+        "anChronic"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Differentials of microcytosis and mixed iron disorders",
+      "text": "The three common exam patterns are iron deficiency, inflammatory anaemia and thalassaemia. In absolute IDA ferritin is typically low, circulating iron availability falls and binding capacity is often raised. During inflammation, circulating iron can be low even when ferritin is increased and binding capacity is reduced. Both can coexist, especially in chronic infection, inflammatory disease or CKD; high ferritin is not sufficient evidence that iron delivery is adequate. Clinical history, inflammation markers and complementary iron indices help resolve the picture. A response to appropriately chosen replacement can support deficiency but must be considered alongside tests.\n\nThalassaemia may produce disproportionately small cells relative to the degree of anaemia and sometimes a relatively preserved red cell count. This is not a diagnostic rule: screening indices are imperfect and coexistence with IDA is possible. Assess family history and use appropriate haemoglobin testing rather than continuing unneeded iron. Other causes of microcytosis include less common defects of haem synthesis; investigate unusual presentations with specialist support. Mixed B12 or folate deficiency can raise average cell size and mask IDA. Neurological features or atypical CBC/film should prompt broader assessment. Distinguish IDA with ongoing blood loss from a pure nutritional diagnosis because the correct investigation and treatment differ. The linked smear provides a morphology example, not a stand-alone diagnostic classifier.",
+      "sources": [
+        "anIDA",
+        "anChronic",
+        "anMSD",
+        "anProd",
+        "anBSG",
+        "anPicIron",
+        "anFerr"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "management",
+      "heading": "Severity and treatment urgency are not determined by ferritin alone",
+      "text": "Grade Hb with the appropriate reference population and assess oxygen delivery, rate of decline, active bleeding and comorbidity. WHO 2024 classifies adult nonpregnant women aged 15–65 as mild at 11.0–11.9 g/dL, moderate at 8.0–10.9 and severe below 8.0; men in the same age group have the mild range up to 12.9. These categories do not quantify total iron deficit or determine a replacement dose. A person with low ferritin may have no anaemia yet; conversely a critically ill patient with combined inflammation and IDA may have a less clearly reduced ferritin but clinically severe anaemia.\n\nConsider the cause and bleeding risk. New unexplained IDA in an adult man or postmenopausal woman may indicate GI pathology even if symptoms are mild. Age, sex, Hb and MCV inform the risk assessment described by BSG; referral is not based solely on ferritin or an arbitrary symptom checklist. Severe or progressive symptoms and active bleeding require urgent review. The AABB restrictive threshold of considering red cell transfusion below 7 g/dL concerns haemodynamically stable hospitalized adults, not an automatic IDA rule or a reason to delay emergency resuscitation. Transfusion does not remove the need to investigate and replenish iron. Assess route of replacement and monitoring based on patient circumstances rather than relying on a universal IDA score.",
+      "sources": [
+        "anWHO24",
+        "anBSG",
+        "anAABB",
+        "anFerr"
+      ],
+      "fields": [
+        "7.Management implications",
+        "7.Severity scores"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Oral and intravenous replacement: elemental dose, response, safety and source control",
+      "text": "For many stable adults with confirmed IDA, start oral iron while arranging cause-directed evaluation. BSG 2021 suggests about 50–100 mg elemental iron once daily as an initial adult approach, using ferrous sulfate, fumarate or gluconate; the amount of elemental iron varies by local preparation. For intolerance the guideline suggests alternate-day administration, another oral preparation or parenteral iron where suitable. Gastrointestinal effects such as nausea, constipation or diarrhoea can limit adherence. Discuss timing and interactions with food and medicines using the specific product guidance; avoid confusing a salt's tablet mass with elemental content. Paediatric and pregnancy therapy use separate protocols.\n\nIntravenous iron may be appropriate for selected adults with malabsorption, intolerance, inadequate response, ongoing substantial loss or a need for faster replacement. The dose, maximum per infusion and intervals are formulation-specific and depend on deficit, weight and clinical context. Check current label and service protocol, infusion reactions, infection status and appropriate phosphate monitoring for relevant preparations; do not treat formulations as interchangeable. BSG advises withholding parenteral iron during ongoing bacteraemia. Evaluate treatment response and manage identified bleeding or malabsorption. A definitive cause may need GI, gynaecology or other specialist treatment. Red cell transfusion is not routine iron replacement; if urgent transfusion is clinically needed, iron deficiency still requires correction. Avoid unsupervised repeated iron in non-deficient microcytosis or suspected iron overload.",
+      "sources": [
+        "anBSG",
+        "anIDA",
+        "anAABB"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Recognise instability and avoid delayed evaluation of bleeding",
+      "text": "A presentation with severe breathlessness at rest, syncope, chest discomfort, hypotension, active major bleeding or evidence of shock is not routine outpatient iron deficiency. Assess ABCs, circulation and the bleeding source while arranging urgent assistance and appropriate investigations. Acute haemorrhage with initially unchanged Hb can still be dangerous because the measured concentration may not reflect loss immediately. Use local blood-bank, major haemorrhage and resuscitation protocols; a fixed threshold from a stable hospitalized patient study must not delay emergency care during ongoing loss or shock.\n\nFor otherwise stable IDA, a new unexplained finding can be the first indication of important underlying disease. Risk-based GI evaluation is particularly relevant for adult men and postmenopausal women; consider other red flags and appropriate referral even in younger people. Don't obscure the bleeding source by repeatedly prescribing supplements without evaluation. If another mechanism is suggested by jaundice, other cytopenias, abnormal smear or neurological deficits, broaden the differential and expedite referral as needed. Intravenous iron is not emergency blood replacement; serious infusion reactions require immediate assessment and emergency facility readiness. Management of major bleeding, acute cardiac ischaemia and pregnancy emergencies follows separate clinician-directed pathways. Document the urgency, cause under investigation and responsible team rather than simply recording that haemoglobin or iron is low.",
+      "sources": [
+        "anBSG",
+        "anAABB",
+        "anMSD"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "8.Emergency management",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Consequences of iron depletion and of missing the underlying disease",
+      "text": "Low haemoglobin compromises oxygen-carrying capacity, contributing to fatigue and impaired activity; pronounced or rapidly developing anaemia can increase cardiopulmonary stress, especially when reserve is limited. WHO highlights maternal and childhood consequences of anaemia, including developmental and adverse pregnancy outcomes; paediatric and obstetric iron deficiency require their own clinical guidance. Adults may experience impaired work capacity and quality of life. Pica and mucocutaneous changes can be manifestations of established deficiency, but they are not present in every patient.\n\nThe most consequential complication may be failure to detect the cause. Chronic GI bleeding, an important lesion or malabsorption can continue when Hb temporarily improves with supplements. Recurrent deficiency should prompt reassessment for ongoing loss, incomplete repletion or incorrect initial diagnosis. Combined inflammatory and iron-deficient anaemia may respond less predictably. Likewise iron exposure in a person with a non-deficient inherited microcytosis can create avoidable treatment risks. Oral gastrointestinal adverse effects may lead to discontinuation; troubleshoot intolerance instead of assuming nonadherence without discussion. Intravenous iron requires formulation-appropriate monitoring; BSG describes infusion reactions and hypophosphataemia as recognized considerations. Transfusion carries its own risks and does not correct the cause or ensure store replacement. Document symptoms, laboratory trajectory, adverse effects and cause-directed follow-up to identify these distinct problems.",
+      "sources": [
+        "anWHO25",
+        "anBSG",
+        "anIDA",
+        "anMSD"
+      ],
+      "fields": [
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Evaluate biological response and continue until the clinical objective is achieved",
+      "text": "At treatment initiation document the starting Hb, iron indices where appropriate, estimated cause, preparation and elemental iron dose, and arrange follow-up. BSG considers an Hb increase of at least 10 g/L (1 g/dL) within two weeks in an anaemic patient strongly supportive of absolute iron depletion, even when studies are equivocal. This is a useful clinical clue rather than proof that all alternative causes are excluded. Monitor Hb during the first four weeks and adjust the plan to response. Assess symptoms, how the medicine is taken and gastrointestinal tolerance. A patient's ability to obtain and take the treatment may differ from what appears in the prescription.\n\nThe cited BSG recommendation is to continue oral therapy for roughly three months after Hb normalises to restore stores; actual duration depends on continuing losses, absorption and response. Investigate poor response: missed doses, inadequate elemental content, inflammation, ongoing blood loss, a malabsorption disorder, mixed deficiency or misdiagnosis. Consider alternative route only after appropriate assessment. After correction, a periodic blood count can help identify recurrence, with timing individualized. If IDA persists or returns despite adequate treatment and appropriate initial evaluation, further investigation may be necessary. Inform the patient of the plan for cause evaluation, repeat results and symptoms that require earlier review. Avoid describing the patient as cured solely because Hb has risen once.",
+      "sources": [
+        "anBSG",
+        "anIDA",
+        "anFerr"
+      ],
+      "fields": [
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention differs from treatment and requires attention to ongoing losses",
+      "text": "Prevention addresses the reason iron balance becomes negative. Encourage a diverse diet with adequate iron sources appropriate to culture and preferences, and identify restrictive intake or absorption problems. A dietary intervention alone may not correct significant established anaemia, particularly when ongoing blood loss or GI disease is present. Counsel patients with recurrent menstrual loss to obtain appropriate gynaecological evaluation; consider GI and other bleeding sources where clinically indicated. In people with chronic disease or previous surgery, follow individualized surveillance rather than recommending indefinite supplements without measurement. Patients should understand why iron was prescribed, how response will be checked and why confirmed deficiency may still need cause investigation.\n\nFor India's Anaemia Mukt Bharat, prophylactic iron-folic acid, deworming and other life-course interventions aim to reduce anaemia in specified beneficiary groups. Use applicable current national programme schedules for supplementation; preventive regimens must not be confused with adult deficiency treatment or product-specific IV therapy. Screening low Hb identifies anaemia but not absolute iron depletion. In relevant populations, compatible ferritin and inflammatory context support better assessment. Detect anaemia at appropriate antenatal and child-health contacts using specific guidance rather than adult nonpregnancy thresholds. Appropriate health education includes not sharing iron prescriptions or using them without considering age, pregnancy and comorbidities. Keep attention on structural causes, access to follow-up, and safe detection of new symptoms.",
+      "sources": [
+        "anAMB",
+        "anWHO25",
+        "anBSG",
+        "anFerr",
+        "anWHO24"
+      ],
+      "fields": [
+        "12.Prevention"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Reference guide: what each source establishes and what remains individualized",
+      "text": "WHO's 2020 ferritin guideline addresses assessment of iron stores in apparently healthy people and in inflammation; it provides context-dependent thresholds and warns that inflammatory status changes interpretation. WHO 2024 defines Hb cutoffs by age and physiological group. These are not the same measurement and cannot alone identify the bleeding source. WHO's anaemia fact sheet and the India National Health Profile give public health context; NFHS-5 estimates describe Hb-defined anaemia, not confirmed IDA. Anaemia Mukt Bharat details India's programme approach, including prevention schedules by beneficiary group. Use current national tables rather than extrapolating from this general chapter.\n\nBSG's 2021 adult IDA guideline provides useful evidence on confirmation, GI investigation, oral iron, alternative routes, early response and follow-up. It is UK guidance, so referral systems, preparation availability, dose labels and relevant local practice must be checked. AABB 2023 addresses specific transfusion circumstances for stable hospitalized adults and other defined groups, not initial replacement dosing. MSD Professional supports clinical and laboratory distinctions between iron deficiency, chronic disease and other anaemias. The linked severe-IDA blood smear is a licensed example with attribution and does not establish diagnostic specificity. Independent clinical review, India-specific specialist formularies and preparation-specific IV protocols remain pending. Study the general anaemia chapter for integrated morphology and marrow response; use distinct obstetric and pediatric pathways where appropriate.",
+      "sources": [
+        "anWHO24",
+        "anFerr",
+        "anWHO25",
+        "anNFHS",
+        "anAMB",
+        "anBSG",
+        "anAABB",
+        "anIDA",
+        "anPicIron"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Current clinical guidelines",
+        "18.Indian guidelines"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 600 case 1",
+      "text": "Which finding most directly supports depleted iron stores in an otherwise healthy adult?\nA. Low ferritin\nB. Normal MCV alone\nC. Isolated low serum iron without context\nD. Normal pulse oximetry\nAnswer: A. Low ferritin supports absolute iron deficiency; MCV may still be normal.",
+      "sources": [
+        "anFerr",
+        "anIDA"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: 600 case 2",
+      "text": "A patient with chronic inflammation has reduced circulating iron and raised ferritin. What is the best interpretation?\nA. Absolute deficiency is certain\nB. Iron restriction from inflammation or combined deficiency is possible\nC. Thalassaemia confirmed\nD. Iron overload confirmed solely by ferritin\nAnswer: B. Ferritin can rise as an acute-phase marker and low serum iron is nonspecific.",
+      "sources": [
+        "anFerr",
+        "anChronic"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Original MCQ: 600 case 3",
+      "text": "A 60-year-old man has newly confirmed IDA with no reported overt bleeding. What is the important next principle?\nA. Repeated iron without investigation\nB. Exclude occult bleeding by absence of melena\nC. Evaluate for an underlying cause including GI pathology\nD. Attribute it to age alone\nAnswer: C. Important GI disease can present with unexplained IDA and no visible bleeding.",
+      "sources": [
+        "anBSG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Original MCQ: 600 case 4",
+      "text": "Why do cells often become microcytic and hypochromic in established IDA?\nA. Increased DNA synthesis\nB. Excess globin production\nC. Increased red cell survival proven\nD. Insufficient iron limits haemoglobin formation\nAnswer: D. Reduced haemoglobinisation produces a characteristic but not pathognomonic morphological pattern.",
+      "sources": [
+        "anIDA",
+        "anProd"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: 600 case 5",
+      "text": "A tablet label lists ferrous sulfate by salt weight. What quantity matters when comparing replacement regimens?\nA. Elemental iron amount\nB. Tablet colour\nC. Total tablet mass regardless of formulation\nD. Package size\nAnswer: A. Different salts contain different proportions of elemental iron. Check the actual label.",
+      "sources": [
+        "anBSG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: 600 case 6",
+      "text": "A stable adult has confirmed IDA and significant oral iron intolerance. Which approach is appropriate?\nA. No alternatives exist\nB. Reassess frequency, formulation or clinician-directed alternative route\nC. Give repeated transfusion routinely\nD. Inject oral tablets\nAnswer: B. BSG describes alternate dosing, other preparations, or parenteral iron in selected cases.",
+      "sources": [
+        "anBSG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Original MCQ: 600 case 7",
+      "text": "Which manifestation is a recognized clue to established iron deficiency?\nA. Hypersegmented neutrophils are pathognomonic\nB. Cyanosis proves IDA\nC. Pica or koilonychia\nD. Splenic enlargement proves nutritional IDA\nAnswer: C. These may occur with iron deficiency but are not required to make the diagnosis.",
+      "sources": [
+        "anIDA"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Original MCQ: 600 case 8",
+      "text": "Hb rises by 1.2 g/dL in two weeks after appropriately administered iron. What does BSG say this supports?\nA. A malignant cause is excluded\nB. Treatment must immediately end\nC. Thalassaemia confirmed\nD. An absolute iron deficiency component\nAnswer: D. An early Hb response supports deficiency; cause and store replacement still need attention.",
+      "sources": [
+        "anBSG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "management",
+      "heading": "Original MCQ: 600 case 9",
+      "text": "Does Hb severity by WHO automatically specify transfusion in a stable adult?\nA. No; assess clinical stability, cause and relevant transfusion guidance\nB. Yes, every mild case\nC. Yes, all low ferritin values\nD. Yes, every microcytic CBC\nAnswer: A. Severity classification and transfusion criteria are different decisions.",
+      "sources": [
+        "anWHO24",
+        "anAABB"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Original MCQ: 600 case 10",
+      "text": "Why must NFHS anaemia prevalence not be called IDA prevalence?\nA. Hb measures ferritin directly\nB. Hb screening does not distinguish causes\nC. All cases are haemolytic\nD. Ferritin equals Hb\nAnswer: B. Anaemia can have many mechanisms, and iron status requires additional evaluation.",
+      "sources": [
+        "anNFHS",
+        "anWHO25",
+        "anFerr"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

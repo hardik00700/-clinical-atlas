@@ -29,6 +29,16 @@ function appendClinicalVisuals8(section,topic,outline){
     // Non-calibrated irregular illustrative electrical activity, not a digitised patient tracing.
     let seed=57;const rng=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};let x=0;let polarity=1;
     while(x<=600){const amp=9+47*rng();points.push([x,75+polarity*amp]);x+=3+13*rng();polarity*=-1}
+   }else if(v.trace==='hyperk-peaked'){
+    // Original uncalibrated teaching shape: narrow QRS with pointed, symmetric tall T wave.
+    // The synthetic amplitudes, timing and grid have no diagnostic or concentration meaning.
+    points=[[0,90]];
+    for(let base=10;base<590;base+=190){
+     for(const [x,y] of [[0,90],[15,90],[25,81],[35,90],[49,90],[53,96],[58,35],[63,110],[69,90],[84,90],[99,81],[113,18],[127,81],[142,90],[178,90]]){
+      if(base+x<=600)points.push([base+x,y])
+     }
+    }
+    points.push([600,90])
    }else{
     // Stable independent schematic atrial and ventricular rhythms (not a calibrated strip).
     for(let x=0;x<=600;x+=2){let y=83;for(let p=31;p<615;p+=77){const d=x-p;if(Math.abs(d)<12)y-=9*Math.cos(d/12*Math.PI/2)}for(let q=86;q<620;q+=218){const d=x-q;if(d>-12&&d<-5)y+=7;else if(d>=-5&&d<0)y-=44*(d+5)/5;else if(d>=0&&d<6)y-=44-(64*d/6);else if(d>=6&&d<15)y+=20*(15-d)/9;const t=d-42;if(Math.abs(t)<19)y-=12*Math.cos(t/19*Math.PI/2)}points.push([x,y])}

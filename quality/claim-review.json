@@ -4072,6 +4072,878 @@
       "checkedOn": "2026-12-30",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 114,
+      "heading": "A syndrome of acute loss of kidney function, not one histological diagnosis",
+      "scope": "Functional criteria; causal classification",
+      "sources": [
+        {
+          "url": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=11",
+          "locator": "Published 2012 recommendations 2.1–2.3, Table 2, 3.1, 3.4–3.5",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=6",
+          "locator": "July 2026 STW AKI definition, risk factors, assessment and service-level actions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "9b5152605730565bc510a1348625a1bbe8e9de4798cfcce580dd62ac24fbb6db",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 114,
+      "heading": "Burden and Indian patterns: avoid confusing hospital case mix with prevalence",
+      "scope": "Indian cohort denominator, dates and cause distribution",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38317681/",
+          "locator": "2024 registry abstract, methods and results",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=6",
+          "locator": "July 2026 STW AKI definition, risk factors, assessment and service-level actions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "976148b5e7e28d72c612316d05116e14c268f31ef79b4418a37efff61184a3ac",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 114,
+      "heading": "Susceptibility plus insult: build an etiological history",
+      "scope": "Indian risk factors and injury mechanisms",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=6",
+          "locator": "July 2026 STW AKI definition, risk factors, assessment and service-level actions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki",
+          "locator": "Determination of cause, urinary diagnostic indices and sediment",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "c6647efb6e24be9fa99c767d5d5952d4089ca3a6f536e00ada29c62c08487b8a",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 114,
+      "heading": "Why glomerular filtration falls: perfusion, tubular injury and back pressure",
+      "scope": "Cause and morphology, linked biopsy case provenance",
+      "sources": [
+        {
+          "url": "https://www.msdmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki",
+          "locator": "Determination of cause, urinary diagnostic indices and sediment",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Histopathological_features_of_acute_tubular_injury_and_tubulointerstitial_nephritis.webp",
+          "locator": "Commons description, case report authors and CC BY 4.0",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "1ca9bc513af6345f3b25109a6d0248726503421408fb60ac5a4103ff1468d539",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 114,
+      "heading": "Investigate the time course, urgent chemistry, sediment and obstruction",
+      "scope": "Laboratory and sediment selection, ECG limits",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=6",
+          "locator": "July 2026 STW AKI definition, risk factors, assessment and service-level actions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki",
+          "locator": "Determination of cause, urinary diagnostic indices and sediment",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://guidelines.ukkidney.org/hyperkalaemia/11-1-ii-hyperkalaemia-in-hospital/11-1-2-ii-hyperkalaemia-in-hospital-14-1-14-2/",
+          "locator": "2023 guideline 14.1–14.2 ECG and monitoring",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "830b91cd1f05d2cfdb51c74164e7ab0c3c449d67abbaa77c4b3fc9fb917fcf2f",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 114,
+      "heading": "Differentiate haemodynamic injury, tubular disease, nephritis and obstructive causes",
+      "scope": "Sediment distinctions and urinary diagnostic limitations",
+      "sources": [
+        {
+          "url": "https://www.msdmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki",
+          "locator": "Determination of cause, urinary diagnostic indices and sediment",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=6",
+          "locator": "July 2026 STW AKI definition, risk factors, assessment and service-level actions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "e17be5dfe88594e00a209ab94dfde0e6aa8afc554b41ea7eb4757087101c6afd",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 114,
+      "heading": "Published KDIGO staging: choose the worse qualifying criterion",
+      "scope": "Creatinine and timed-output stages",
+      "sources": [
+        {
+          "url": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=11",
+          "locator": "Published 2012 recommendations 2.1–2.3, Table 2, 3.1, 3.4–3.5",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "76e1f0150da2391278ab10d24908ceaa1cbc59638e20c1dd4a7df71ff382f01b",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 114,
+      "heading": "Cause-directed management and practical medication stewardship",
+      "scope": "Crystalloid, dopamine avoidance and diuretic scope",
+      "sources": [
+        {
+          "url": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=11",
+          "locator": "Published 2012 recommendations 2.1–2.3, Table 2, 3.1, 3.4–3.5",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=6",
+          "locator": "July 2026 STW AKI definition, risk factors, assessment and service-level actions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-preventiondetection-and-management-pdf-66141786535621#page=16",
+          "locator": "NG148 recommendations 1.5.5–1.5.8",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "c4fc1dc51bb7f7c2c0fe762e409909dbbea1b3266dfa544d26393214f1962061",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 114,
+      "heading": "Red flags and emergency escalation: remember physiology rather than an isolated urea level",
+      "scope": "ECG limits, urgent renal replacement discussion",
+      "sources": [
+        {
+          "url": "https://guidelines.ukkidney.org/hyperkalaemia/11-1-ii-hyperkalaemia-in-hospital/11-1-2-ii-hyperkalaemia-in-hospital-14-1-14-2/",
+          "locator": "2023 guideline 14.1–14.2 ECG and monitoring",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf#page=167",
+          "locator": "2023 guideline Appendix 7",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-preventiondetection-and-management-pdf-66141786535621#page=16",
+          "locator": "NG148 recommendations 1.5.5–1.5.8",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "20eccd1dbfe4535360dc97862d39c6be4659d3ed24c6fea7778cbd71ade9ca6d",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 114,
+      "heading": "Recovery assessment and the transition to chronic kidney disease surveillance",
+      "scope": "Three-month follow-up and cohort setting",
+      "sources": [
+        {
+          "url": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=11",
+          "locator": "Published 2012 recommendations 2.1–2.3, Table 2, 3.1, 3.4–3.5",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38317681/",
+          "locator": "2024 registry abstract, methods and results",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "9a551360071e9c83e96dbb08e7d16646892648880da05c172b6603363131b4af",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 114,
+      "heading": "How to read the guideline set for exams and practice",
+      "scope": "Published vs draft guideline status; Indian STW",
+      "sources": [
+        {
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "locator": "Official guideline suite and draft status",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=6",
+          "locator": "July 2026 STW AKI definition, risk factors, assessment and service-level actions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=11",
+          "locator": "Published 2012 recommendations 2.1–2.3, Table 2, 3.1, 3.4–3.5",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "e394a29b3daf339bb5ed59b04ee36af06cbcef1bfd9faac487e0502d4c16ac47",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "Define anaemia by haemoglobin and classify by cell size and mechanism",
+      "scope": "WHO adult and trimester cutoffs, morphology",
+      "sources": [
+        {
+          "url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf",
+          "locator": "WHO 2024 tables for adult and pregnancy Hb; severity",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia",
+          "locator": "Evaluation of anemia, history, CBC, film, reticulocytes and bone marrow",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/overview-of-decreased-erythropoiesis?media=print",
+          "locator": "Decreased erythropoiesis, morphology and causes",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "d2e17fa01cb463263feb7638656b3cb913d624b4d6506cc81962336dd9781734",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "Global burden, NFHS-5 and the PSM interpretation",
+      "scope": "Survey proportions and sampling scope",
+      "sources": [
+        {
+          "url": "https://cbhidghs.mohfw.gov.in/sites/default/files/2024-09/Final-Central-Bureau-of-Health-Intelligene-July-2024.pdf#page=185",
+          "locator": "National Health Profile printed page 163, NFHS-5 table and methods",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia",
+          "locator": "2025 fact sheet burden and causes",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=797&sublinkid=1448",
+          "locator": "NHM Anaemia Mukt Bharat beneficiaries and interventions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "1bd6ce59d8ed115c24eb0f27b8f669179fee105eaf48ebfd6feb452203f98ac0",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "Three mechanisms: insufficient production, loss or destruction",
+      "scope": "Mechanistic differential of anaemia",
+      "sources": [
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia",
+          "locator": "Evaluation of anemia, history, CBC, film, reticulocytes and bone marrow",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/overview-of-decreased-erythropoiesis?media=print",
+          "locator": "Decreased erythropoiesis, morphology and causes",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "668ec9644087abb81a391a82b01e74e2be9493a69983c48292bb9ebc9ea6b027",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "History and examination: identify the cause as well as physiological impact",
+      "scope": "History and signs",
+      "sources": [
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia",
+          "locator": "Evaluation of anemia, history, CBC, film, reticulocytes and bone marrow",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia",
+          "locator": "MSD IDA presentation and investigations",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "658d8c019146a573ae7c92cd941ebab1fe515325b773860c1ef7d4ff0d129d39",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "CBC, marrow response, peripheral film and targeted biochemical tests",
+      "scope": "Reticulocyte interpretation and ferritin cutoffs",
+      "sources": [
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia",
+          "locator": "Evaluation of anemia, history, CBC, film, reticulocytes and bone marrow",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.who.int/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-brochure.pdf",
+          "locator": "WHO 2020 ferritin brochure, adult and inflammation thresholds",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "d8f8c2b56cfeab196ab33d269bb2e498eca896d888901f1bb95970a9521c38aa",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "Morphological differential: distinguish likely patterns and mixed disease",
+      "scope": "Morphology differential, licensed blood film identity",
+      "sources": [
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/overview-of-decreased-erythropoiesis?media=print",
+          "locator": "Decreased erythropoiesis, morphology and causes",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/anemia-of-chronic-disease?media=print",
+          "locator": "MSD chronic disease anaemia, ferritin and iron-restricted patterns",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Severe_iron_deficiency_anemia.jpg",
+          "locator": "Commons description, creator and CC BY-SA 4.0",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Hyperlobated_Neutrophil_(8612790151).jpg",
+          "locator": "Commons description, Ed Uthman attribution and CC BY 2.0",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "087b5c101f5f027097908f72392f55e61d402df757a5be512cfa1e38c156f15e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "Severity categories versus bedside risk and transfusion decisions",
+      "scope": "WHO severity versus AABB stable-adult threshold",
+      "sources": [
+        {
+          "url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf",
+          "locator": "WHO 2024 tables for adult and pregnancy Hb; severity",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/updates-in-red-blood-cell-transfusion-thresholds.pdf#page=2",
+          "locator": "2023 transfusion recommendations 1–2, stable hospitalized adult scope",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "f66c841430d30856d439bb118a421ac02f00b80b4b46ba1a4c91aa9e775f1a5a",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "Treat the cause: replacement, source control or specialist-directed therapy",
+      "scope": "Oral iron and B12 distinction from folate",
+      "sources": [
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/folate-deficiency?ruleredirectid=749",
+          "locator": "MSD folate deficiency, B12 neurologic deficits",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "ea600d10dae2d131afdeeaf478da11f085576f80f8f34e437b1245470b747161",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "Urgent red flags: active bleeding, unstable circulation or critical symptoms",
+      "scope": "Symptoms and limits of stable adult transfusion guidance",
+      "sources": [
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia",
+          "locator": "Evaluation of anemia, history, CBC, film, reticulocytes and bone marrow",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/updates-in-red-blood-cell-transfusion-thresholds.pdf#page=2",
+          "locator": "2023 transfusion recommendations 1–2, stable hospitalized adult scope",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "de5da8e364d1eed4cce9aa5a05626271044b1aa8e8f6b555c66fc2d4c883559e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "Follow-up: expected response, recurrence and unresolved diagnostic questions",
+      "scope": "Early response and store repletion duration",
+      "sources": [
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "05cf653d5e461794db7fe3a709558545305ef0e5817cd9d9a8cb23c4ef41fc53",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "Prevention, screening and the Anaemia Mukt Bharat approach",
+      "scope": "NHM programme interventions and population criteria",
+      "sources": [
+        {
+          "url": "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=797&sublinkid=1448",
+          "locator": "NHM Anaemia Mukt Bharat beneficiaries and interventions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf",
+          "locator": "WHO 2024 tables for adult and pregnancy Hb; severity",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "0dbabc1111389a81d6c7c10365587aef8dff1c54508e0e87d5fd70fc2f5aba49",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 501,
+      "heading": "Read the references by question type and avoid mixing thresholds",
+      "scope": "Reference scope and provenance",
+      "sources": [
+        {
+          "url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf",
+          "locator": "WHO 2024 tables for adult and pregnancy Hb; severity",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.who.int/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-brochure.pdf",
+          "locator": "WHO 2020 ferritin brochure, adult and inflammation thresholds",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=797&sublinkid=1448",
+          "locator": "NHM Anaemia Mukt Bharat beneficiaries and interventions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/updates-in-red-blood-cell-transfusion-thresholds.pdf#page=2",
+          "locator": "2023 transfusion recommendations 1–2, stable hospitalized adult scope",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Severe_iron_deficiency_anemia.jpg",
+          "locator": "Commons description, creator and CC BY-SA 4.0",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Hyperlobated_Neutrophil_(8612790151).jpg",
+          "locator": "Commons description, Ed Uthman attribution and CC BY 2.0",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "691cc6beaa195dd036426e1ee426e54354368a5c51cc3ee20037522f853a3b6d",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Separate iron depletion from iron deficiency anaemia",
+      "scope": "Definition and WHO Hb versus ferritin",
+      "sources": [
+        {
+          "url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf",
+          "locator": "WHO 2024 tables for adult and pregnancy Hb; severity",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia",
+          "locator": "MSD IDA presentation and investigations",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.who.int/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-brochure.pdf",
+          "locator": "WHO 2020 ferritin brochure, adult and inflammation thresholds",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "09f156b514529b41f698b79cb40aa7b0b3d4d279335b9e2ebd318325b91720ad",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Population burden and the distinction between anaemia prevalence and biochemical iron deficiency",
+      "scope": "Historical survey anaemia estimates versus IDA",
+      "sources": [
+        {
+          "url": "https://cbhidghs.mohfw.gov.in/sites/default/files/2024-09/Final-Central-Bureau-of-Health-Intelligene-July-2024.pdf#page=185",
+          "locator": "National Health Profile printed page 163, NFHS-5 table and methods",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia",
+          "locator": "2025 fact sheet burden and causes",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "10c89305010de632d6f0ce1d8ee5284839968cbae07533be5b136b6aebcc694b",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Identify negative iron balance: loss, intake, absorption and increased requirements",
+      "scope": "Unexplained adult IDA and GI loss",
+      "sources": [
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia",
+          "locator": "MSD IDA presentation and investigations",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/anemia-of-chronic-disease?media=print",
+          "locator": "MSD chronic disease anaemia, ferritin and iron-restricted patterns",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "42280953cd17904cece9f4d160d220de1b972544129b1dc9bce9b769f024939f",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Clinical features and examination: general anaemia signs plus clues to iron depletion",
+      "scope": "Pica, glossitis, nail changes and history",
+      "sources": [
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia",
+          "locator": "MSD IDA presentation and investigations",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "e99bcc8c27e520334c882ce6e963f61458be7fe6966377d2702a2b6e0c00aa86",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Confirm iron-restricted erythropoiesis and look for the reason",
+      "scope": "Ferritin context, investigations and GI/coeliac evaluation",
+      "sources": [
+        {
+          "url": "https://www.who.int/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-brochure.pdf",
+          "locator": "WHO 2020 ferritin brochure, adult and inflammation thresholds",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia",
+          "locator": "MSD IDA presentation and investigations",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "e10a8b582a40c339266d1e460958f273e8e32400301dac8b08b6691ef374e80a",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Differentials of microcytosis and mixed iron disorders",
+      "scope": "Iron study pattern and inflammatory limitations",
+      "sources": [
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia",
+          "locator": "MSD IDA presentation and investigations",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/anemia-of-chronic-disease?media=print",
+          "locator": "MSD chronic disease anaemia, ferritin and iron-restricted patterns",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.who.int/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-brochure.pdf",
+          "locator": "WHO 2020 ferritin brochure, adult and inflammation thresholds",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "029e2f43042b27e7b740e255d33a0651367b8433d7404a03913336f8d013bda8",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Severity and treatment urgency are not determined by ferritin alone",
+      "scope": "Severity bands and stable transfusion guidance",
+      "sources": [
+        {
+          "url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf",
+          "locator": "WHO 2024 tables for adult and pregnancy Hb; severity",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/updates-in-red-blood-cell-transfusion-thresholds.pdf#page=2",
+          "locator": "2023 transfusion recommendations 1–2, stable hospitalized adult scope",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "f63ca4d573a8616a4ab5f304b1868b213a5e215ba2aa2072c3a5c09442708a69",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Oral and intravenous replacement: elemental dose, response, safety and source control",
+      "scope": "Adult 50–100 mg elemental starting approach, alternatives, IV precautions",
+      "sources": [
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "2f0696e678ef5739aba7e1316b17fa99e8e463ccfb56c09f1f788ba3dbd2ec46",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Recognise instability and avoid delayed evaluation of bleeding",
+      "scope": "GI loss and urgent/stable distinction",
+      "sources": [
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/updates-in-red-blood-cell-transfusion-thresholds.pdf#page=2",
+          "locator": "2023 transfusion recommendations 1–2, stable hospitalized adult scope",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "93ec5fd57a6bebf00ba6f43c8d1b470ebad1f76af8fa8463bd8a0b98f3cdd253",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Consequences of iron depletion and of missing the underlying disease",
+      "scope": "Oral adverse effects and IV reactions/phosphate considerations",
+      "sources": [
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "3a57b2d0ffa27a2ed90dfa1274e1fbba4ae6bb8f592dab478c4197a66b5f971e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Evaluate biological response and continue until the clinical objective is achieved",
+      "scope": "Hb response and duration after normalization",
+      "sources": [
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "b33f083601ab6f39062c83533b59b7e712043effdfe06f6eb50e95a3014b06cb",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Prevention differs from treatment and requires attention to ongoing losses",
+      "scope": "Programme prevention and population distinctions",
+      "sources": [
+        {
+          "url": "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=797&sublinkid=1448",
+          "locator": "NHM Anaemia Mukt Bharat beneficiaries and interventions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf",
+          "locator": "WHO 2024 tables for adult and pregnancy Hb; severity",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "c35f7733e8900a7a83ba78a4c228204e1648f9c934dba9d581b7676bd6eede0a",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 600,
+      "heading": "Reference guide: what each source establishes and what remains individualized",
+      "scope": "Sources and linked licensed morphology",
+      "sources": [
+        {
+          "url": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf",
+          "locator": "WHO 2024 tables for adult and pregnancy Hb; severity",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.who.int/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-brochure.pdf",
+          "locator": "WHO 2020 ferritin brochure, adult and inflammation thresholds",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://www.bsg.org.uk/getmedia/3e13dd5c-8e7b-4110-87c5-dcc1feee495d/Iron-Deficiency-Anaemia-in-Adults.pdf",
+          "locator": "BSG 2021 recommendations 1–9, 18–20; oral elemental dose, alternatives and IV precautions",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Severe_iron_deficiency_anemia.jpg",
+          "locator": "Commons description, creator and CC BY-SA 4.0",
+          "access": "Relevant primary or indexed guideline excerpt, secondary teaching excerpt, study abstract or image source page inspected; full-text and every-claim verification not claimed"
+        }
+      ],
+      "finding": "Selected statements checked against indicated source passages. Other statements, interpretation, dose applicability and full chapter completeness require further clinical review.",
+      "rowDigest": "0fed869aa40271c1adbe7e634fdc19b5c2e6702a8eee7077127cbcd0a56aef57",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }

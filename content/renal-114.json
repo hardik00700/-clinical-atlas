@@ -1,0 +1,633 @@
+{
+  "id": 114,
+  "title": "Acute kidney injury in adults",
+  "related": [
+    115,
+    1113,
+    215,
+    1310,
+    97,
+    1309,
+    1305
+  ],
+  "refs": {
+    "akiIndia26": [
+      "ICMR/DHR acute kidney injury STW, July 2026",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=6"
+    ],
+    "akiK12": [
+      "KDIGO 2012 AKI guideline, definition, staging and recommendations",
+      "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=11"
+    ],
+    "akiKStatus": [
+      "KDIGO AKI/AKD guideline suite and update status",
+      "https://kdigo.org/guidelines/acute-kidney-injury/"
+    ],
+    "akiISN24": [
+      "Prasad et al., ISN Indian community-acquired AKI registry, 2024",
+      "https://pubmed.ncbi.nlm.nih.gov/38317681/"
+    ],
+    "akiMSD": [
+      "MSD Manual Professional: AKI, mechanisms and diagnostic approach",
+      "https://www.msdmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki"
+    ],
+    "akiUKK": [
+      "UK Kidney Association hyperkalaemia guideline 2023, ECG and monitoring",
+      "https://guidelines.ukkidney.org/hyperkalaemia/11-1-ii-hyperkalaemia-in-hospital/11-1-2-ii-hyperkalaemia-in-hospital-14-1-14-2/"
+    ],
+    "akiNICE25": [
+      "NICE NG148, amended recommendations including adult escalation",
+      "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-preventiondetection-and-management-pdf-66141786535621#page=16"
+    ],
+    "akiUKKAlg": [
+      "UKKA 2023 adult hyperkalaemia guideline, appendix 7",
+      "https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf#page=167"
+    ],
+    "akiPathFig": [
+      "Chávez-Iñiguez et al., renal biopsy in acyclovir-associated injury, CC BY 4.0 example",
+      "https://commons.wikimedia.org/wiki/File:Histopathological_features_of_acute_tubular_injury_and_tubulointerstitial_nephritis.webp"
+    ],
+    "catalog114": [
+      "Acute Kidney Injury(AKI) catalog reference",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807239_acutekidneyinjury-updated.pdf"
+    ],
+    "aki": [
+      "NICE NG148",
+      "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+    ],
+    "kd": [
+      "KDIGO CKD 2024",
+      "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Recognize a change from baseline",
+      "text": "A creatinine increase ≥0.3 mg/dL (about 26.5 micromol/L) in 48 hours, ≥1.5 times baseline within seven days, or urine output below 0.5 mL/kg/hour for over six hours meets adult AKI detection criteria. Retrieve previous results, quantify timed output and verify catheter patency. Creatinine lags injury. A calculated eGFR can mislead during rapid change.",
+      "sources": [
+        "aki"
+      ],
+      "fields": [
+        "1.Definition"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Separate the mechanisms",
+      "text": "Reduced perfusion from loss, sepsis or low cardiac output can progress to tubular injury. Intrinsic disease includes glomerulonephritis, interstitial nephritis and tubular injury. Obstruction raises upstream pressure. A patient with heart failure may have venous congestion despite poor filtration. Do not assume every creatinine rise needs a fluid bolus.",
+      "sources": [
+        "aki"
+      ],
+      "fields": [
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Immediate assessment",
+      "text": "Assess breathing, perfusion, blood pressure, weight, oedema and bladder distension. Obtain potassium, bicarbonate, creatinine, urea and urine testing for blood, protein, glucose, nitrite and leucocytes. Obtain ECG urgently with suspected significant hyperkalaemia. Consider gas analysis in illness, CK after muscle injury and nephrology assessment for blood plus protein without infection or catheter trauma.",
+      "sources": [
+        "aki"
+      ],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Identify obstruction early",
+      "text": "Suspected infected obstruction needs emergency urology and ultrasound within six hours in the NICE pathway. If the cause is unclear or obstruction is possible, arrange urgent ultrasound within 24 hours. Bilateral upper tract obstruction or a blocked solitary kidney requires immediate urological input. Treat suspected sepsis alongside source control.",
+      "sources": [
+        "aki"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Medicines and reassessment",
+      "text": "Correct true hypovolaemia with monitored isotonic crystalloid and reassess perfusion and lungs. Review NSAIDs, aminoglycosides, metformin and renally cleared medicines with pharmacy. Consider temporarily withholding ACE inhibitors or ARBs during vomiting, diarrhoea or sepsis until stable. Record restart criteria. Loop diuretics can manage selected fluid overload but do not repair filtration. Avoid low-dose dopamine.",
+      "sources": [
+        "aki"
+      ],
+      "fields": [
+        "8.Management algorithm"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Escalation and recovery",
+      "text": "Involve critical care or nephrology immediately for refractory hyperkalaemia, acidosis, pulmonary oedema, fluid overload or uraemic complications. Base dialysis decisions on the whole picture. Discuss unclear cause, inadequate response, transplant or stage 3 AKI promptly. Trend urine and chemistry, typically daily creatinine in hospital and more often if unstable. Arrange post-discharge renal tests and medication reconciliation.",
+      "sources": [
+        "aki"
+      ],
+      "fields": [
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Complications and related conditions",
+      "text": "Hyperkalaemia — Reduced potassium clearance can destabilize cardiac conduction. Check the trend, ECG and contributing medicines urgently.\nChronic Kidney Disease(CKD) — Incomplete recovery may progress to chronic impairment. Compare the new baseline with pre-illness values and arrange reassessment.",
+      "sources": [
+        "aki",
+        "kd"
+      ],
+      "fields": [
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Does a normal urine output exclude AKI?",
+      "text": "No. A rising creatinine can meet criteria without oliguria. Conversely a transient low urine flow may precede any measured rise. Track both independently.",
+      "sources": [
+        "aki"
+      ],
+      "fields": [
+        "15.High-yield facts"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "A syndrome of acute loss of kidney function, not one histological diagnosis",
+      "text": "AKI describes a measurable acute deterioration in renal function. Creatinine is a marker of filtration rather than the toxin responsible for the syndrome, and urine output provides a second, partly independent functional signal. Using the published KDIGO framework, an absolute creatinine rise of 0.3 mg/dL within 48 hours, a rise to at least 1.5 times the baseline during the preceding seven days, or urine flow below 0.5 mL/kg/hour for six hours is sufficient to identify AKI. Compare with actual prior results whenever possible. A value still inside the laboratory reference range can satisfy the definition in a person with low baseline creatinine.\n\nClassify by likely cause (haemodynamic, intrinsic or obstructive), setting (community acquired or hospital acquired) and severity (KDIGO stages 1–3). These classifications answer different questions: a haemodynamic cause may be reversible, whereas the stage determines monitoring intensity and risk. AKI can occur on existing CKD. It may be oliguric, anuric or non-oliguric. The term acute tubular injury describes one structural mechanism within AKI, not every acute rise in creatinine. The exam distinction is between the syndrome, the cause and the complications requiring immediate treatment. Always assess for obstruction; obstructive kidney injury still belongs in the clinical AKI differential.",
+      "sources": [
+        "akiK12",
+        "akiIndia26",
+        "akiMSD"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Burden and Indian patterns: avoid confusing hospital case mix with prevalence",
+      "text": "AKI is encountered in emergency wards, surgical patients, critical care and patients with infections or volume depletion. The number of detected cases depends strongly on how often creatinine and urine output are measured. A ward series therefore cannot be used to estimate community incidence. People without earlier kidney tests may be missed or diagnosed only after a dangerous complication develops.\n\nA prospective Indian Society of Nephrology registry studied 3,711 community-acquired AKI presentations at nine tertiary centres during 2016–2019. Its 2024 report described a mean age of about 45 years; sepsis was associated with roughly one-third of cases and tropical febrile illness with roughly one-tenth. These figures describe enrolled patients, not the percentage of Indians who develop AKI, and the referral setting selects for more severe disease. They illustrate why a history of fever, gastrointestinal fluid loss, heat exposure, medicines, envenomation and occupational or chemical exposure matters in India. The Indian 2026 STW explicitly includes tropical/contextual exposures and obstetric causes. Access to baseline laboratory data, timely transport, ultrasound, dialysis and follow-up can influence detection and outcomes. In exam questions, identify the clinical setting before choosing the likely mechanism. A national population incidence estimate has not been independently verified here.",
+      "sources": [
+        "akiISN24",
+        "akiIndia26"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Susceptibility plus insult: build an etiological history",
+      "text": "A patient with chronic kidney disease, diabetes, cardiac dysfunction, liver disease or older age may have limited renal reserve. An acute insult such as diarrhoeal losses, bleeding, sepsis, surgery, heat illness or a nephrotoxic exposure can then overwhelm adaptation. Ask about the onset relative to hypotension, fever, a procedure, a new medicine or reduced intake. Reduced effective arterial circulation can coexist with peripheral oedema, especially in heart failure or cirrhosis.\n\nIntrinsic injury can involve tubules (ischaemia, toxins, pigment injury from rhabdomyolysis), glomeruli (inflammatory disease), interstitium (including medication-associated inflammation) or vessels (including thrombotic microangiopathy). Red urine with proteinuria or systemic inflammatory signs suggests a different investigation pathway from simple gastrointestinal dehydration. Oliguria after trauma raises concern for bleeding and muscle injury as well as obstruction. Postrenal disease includes bladder outlet obstruction and upper tract blockage, especially bilateral obstruction or obstruction affecting a solitary functioning kidney. Ask about poor urinary stream, stones, pelvic disease or recent instrumentation.\n\nMedication reconciliation should capture prescribed, over-the-counter and traditional preparations. NSAIDs can impair compensatory renal haemodynamics, particularly during volume depletion; combinations with agents affecting blood pressure and volume warrant particular caution. In febrile Indian presentations consider sepsis, malaria or leptospirosis when epidemiology supports them rather than defaulting to a single aetiology. Pregnancy, neonates and transplant recipients require separate specialist pathways.",
+      "sources": [
+        "akiIndia26",
+        "akiMSD",
+        "aki"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Why glomerular filtration falls: perfusion, tubular injury and back pressure",
+      "text": "Glomerular filtration is influenced by the balance of hydrostatic and oncotic forces across the filtration barrier. A drop in effective renal perfusion reduces the pressure available for filtration. Autoregulatory arteriolar responses and sodium retention can initially maintain circulation; severe or persistent insults overcome these mechanisms. Ischaemic or toxin-associated tubular injury disrupts epithelial transport and produces cellular debris. Tubular obstruction and impaired solute reabsorption contribute to altered urine composition. In a damaged nephron, restoring systemic blood pressure does not guarantee instantaneous recovery of filtration.\n\nGlomerular inflammation reduces filtration through injury to the capillary tuft and often allows erythrocytes and protein to enter urine; dysmorphic erythrocytes or red cell casts can point toward glomerulonephritis. Interstitial inflammation can impair tubular function with a different sediment pattern. A urinary outflow block increases hydrostatic pressure upstream, reducing the filtration gradient. Bilateral obstruction can therefore cause a marked acute fall in function even in otherwise structurally normal kidneys.\n\nPoor filtration and distal delivery impair elimination of potassium, acid and water. The resulting disturbances explain why a renal presentation may become a cardiac or respiratory emergency. Creatinine concentration changes as production and clearance become imbalanced; its delayed rise means current filtration cannot reliably be inferred from steady-state eGFR. The mechanisms may coexist: sepsis, hypovolaemia, medications and tubular injury are not mutually exclusive. A linked licensed renal biopsy from a published medication-associated injury case illustrates tubular injury with interstitial inflammation, not an appearance that characterizes every form of AKI.",
+      "sources": [
+        "akiMSD",
+        "akiK12",
+        "akiIndia26",
+        "akiPathFig"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "From functional change to injury, recovery or persistent dysfunction",
+      "text": "The clinical course depends on the mechanism, magnitude and duration of the insult and pre-existing renal reserve. A short episode of decreased perfusion may improve when circulation is restored, but prolonged insufficiency or severe systemic illness can cause tubular injury. Relief of obstruction can restore filtration yet may be followed by brisk urine losses; recovery must be observed, not assumed. AKI can develop without a distinct oliguric phase. Classical initiation, maintenance and recovery phases of tubular injury are useful teaching concepts, not mandatory phases in every patient.\n\nDuring persistent injury, urine output, potassium, acid-base state and fluid balance may become abnormal even before creatinine reaches its peak. The apparent creatinine rise can continue after an initial intervention because its level reflects accumulated imbalance. Later an increase in urine volume may precede normalisation of solute clearance. Check both trends and replace genuine losses cautiously, avoiding automatic fluid administration. Distinguish resolution of the acute illness from recovery of the kidney itself. Patients may recover to their original baseline, retain residual dysfunction or require kidney replacement therapy. Persistent abnormalities require reassessment for underlying or new chronic disease; the published KDIGO follow-up recommendation uses a three-month assessment. The evolving AKD terminology is reviewed separately on the guideline suite and should not be confused with a released new staging standard.",
+      "sources": [
+        "akiMSD",
+        "akiK12",
+        "akiKStatus"
+      ],
+      "fields": [
+        "1.Natural history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Bedside approach: quantify output and examine circulation, lungs and bladder",
+      "text": "Look for a precipitating illness and the physiological consequence of renal failure. Reduced urine, thirst, dizziness, vomiting, swelling, dyspnoea or confusion may be present, but AKI can be found only on laboratory testing. Establish the previous pattern of micturition and the timing of the last void. A patient saying they have passed little urine may have retention rather than low renal production; inspect catheter drainage and assess for a distended bladder where appropriate. Obtain timed urine output and recent weight or fluid balance if available.\n\nUse vital signs, perfusion, mental state and respiratory status to identify acute instability. Dry mucosa and gastrointestinal losses may suggest depletion; elevated venous pressure, oedema and lung crackles can suggest congestion. Signs overlap and should be interpreted together with history and response to monitored treatment. Look for fever and a source of infection, rash or arthralgia, purpura, jaundice or muscle injury. Haematuria with hypertension or oedema should trigger consideration of glomerular disease. In kidney injury after trauma, check for muscle pain and pigmenturia. Note recent antimicrobial, contrast and over-the-counter use.\n\nThe examination cannot assign a stage without laboratory and output measurements. Never let a reassuring bedside appearance delay testing in a high-risk person. Document both positive and negative findings that change the differential rather than relying solely on the creatinine value.",
+      "sources": [
+        "akiIndia26",
+        "akiMSD",
+        "aki"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Investigate the time course, urgent chemistry, sediment and obstruction",
+      "text": "Retrieve the most reliable previous creatinine; repeat current creatinine and measure urine output over defined intervals. Initial blood testing should include electrolytes and acid-base assessment, with a blood gas when clinically necessary, urea, blood count and additional chemistry according to context. Obtain ECG when significant hyperkalaemia is suspected. A normal ECG does not exclude dangerous hyperkalaemia. Urine dipstick and microscopy help localise the lesion. Significant protein and blood together, not attributable to infection or instrumentation, should prompt evaluation for glomerular disease. Granular pigmented casts and tubular epithelial cells support tubular injury; a bland sediment does not prove a prerenal cause. Check CK with suspected muscle breakdown, haemolysis and platelets when microangiopathy is possible, and cultures or disease-specific infection tests guided by presentation.\n\nUltrasound assesses obstruction and kidney morphology; early obstruction can occasionally exist without obvious dilatation. NICE NG148 directs prompt ultrasound when the cause is unclear or obstruction is plausible, particularly urgent imaging for suspected infected obstruction. Do not defer emergency urology input to await routine imaging in an unstable patient. Avoid interpreting steady-state eGFR as a true measured GFR during rapidly changing creatinine. More specialised serology (complement, ANCA, anti-GBM, other tests) and biopsy should be selected with nephrology for suspected intrinsic disease. Collect a useful baseline before interventions where this is safe; never delay stabilisation for nonessential tests.",
+      "sources": [
+        "akiIndia26",
+        "akiMSD",
+        "aki",
+        "akiUKK"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Differentiate haemodynamic injury, tubular disease, nephritis and obstructive causes",
+      "text": "The differential is a clinical synthesis rather than a single laboratory ratio. Volume losses with a compatible time course, relatively bland sediment and improvement after measured restoration of perfusion support haemodynamic AKI. Congestive disease is different: peripheral overload can coexist with low effective perfusion, and indiscriminate fluid can worsen respiratory status. In tubular injury, a history of sustained hypotension, sepsis or toxins and granular casts raises suspicion. Urinary sodium and fractional excretion of sodium may be educational adjuncts, particularly in oliguric presentations, but are distorted by medication exposure, CKD, sepsis and other clinical factors. A low value cannot establish dehydration or exclude intrinsic injury.\n\nDysmorphic red cells, casts or substantial protein may indicate glomerular inflammation; arrange appropriate nephrology review rather than assuming all haematuria is infection. A drug exposure with interstitial signs or a compatible sediment may suggest acute interstitial nephritis; absence of rash does not eliminate it. Thrombocytopenia with haemolysis and kidney injury raises concern for microangiopathy and requires urgent targeted investigation. In obstructive disease assess bladder and upper tracts; anuria is particularly concerning. Distinguish AKI from known CKD using prior results and structural evidence, remembering both can coexist. If creatinine changes are discordant with the clinical picture, repeat testing and examine timing, medications and laboratory factors. Never use a urine chemistry shortcut to postpone urgent treatment.",
+      "sources": [
+        "akiMSD",
+        "akiIndia26",
+        "aki"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "management",
+      "heading": "Published KDIGO staging: choose the worse qualifying criterion",
+      "text": "Stage 1: serum creatinine reaches 1.5–1.9 times its baseline, or increases by at least 0.3 mg/dL; the output criterion is less than 0.5 mL/kg/hour for 6–12 hours. Stage 2: creatinine reaches 2.0–2.9 times baseline or output remains below 0.5 mL/kg/hour for at least 12 hours. Stage 3: creatinine reaches at least three times baseline, increases to at least 4.0 mg/dL in AKI, or kidney replacement therapy is initiated; the output criteria are below 0.3 mL/kg/hour for at least 24 hours or anuria for at least 12 hours. Paediatric additional criteria are outside this adult chapter.\n\nUse the higher qualifying stage when creatinine and output indicate different severity, provided the measurements are reliable. Example: a rise from 0.8 to 1.7 mg/dL meets stage 2 by ratio, even if urine volume is normal. Conversely, a severe sustained drop in measured urine output may identify stage 3 before creatinine has risen threefold. A patient with an acute episode superimposed on elevated chronic creatinine still needs a valid baseline and timing, not classification by the absolute number alone. A stage is useful for monitoring, escalation and research consistency; it does not specify the cause or automatically determine dialysis. Severe electrolyte or pulmonary complications may require urgent action regardless of formal stage.",
+      "sources": [
+        "akiK12",
+        "akiIndia26"
+      ],
+      "fields": [
+        "7.Management implications",
+        "7.Severity scores"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Cause-directed management and practical medication stewardship",
+      "text": "Treat the physiological problem and its precipitant, while monitoring the response. A patient with true hypovolaemia may need monitored isotonic crystalloid; reassess haemodynamics, output and lung findings before giving more. Haemorrhage, sepsis and vasomotor shock require their own timely resuscitation, antimicrobial/source control and critical care pathways. Congestion calls for a different strategy and potential diuresis rather than reflex fluid expansion. Assess for and relieve obstruction with an appropriate urology team; kidney-specific inflammatory processes may require urgent specialist diagnostics and immunotherapy rather than empirical routine steroids.\n\nReview the complete drug list with a clinician or pharmacist. Stop avoidable nephrotoxins, consider temporary interruption of agents during acute hypovolaemia or septic instability, and review renally cleared medicines. Document why an important chronic medicine was held and who will reassess it for restart. Creatinine-based clearance estimates can lag the changing true function, so dose adjustment requires close clinical/pharmacy review rather than an automated single eGFR calculation. Antibiotics should be timely and adapted to infection, renal function, susceptibility and local guidance. Published KDIGO guidance does not recommend low-dose dopamine to treat or prevent AKI, or diuretics to reverse AKI itself; diuretics remain an option for volume overload. There is no universal AKI drug regimen. Exact drug doses and replacement therapy modality depend on the indication, electrolytes, haemodynamics, dialysis and local protocols; this chapter does not supply an unverified universal dose table.",
+      "sources": [
+        "akiK12",
+        "akiIndia26",
+        "aki",
+        "akiNICE25"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Red flags and emergency escalation: remember physiology rather than an isolated urea level",
+      "text": "Recognise respiratory distress, haemodynamic instability, anuria, severe or rapidly rising potassium, metabolic acidosis, pulmonary oedema and symptoms of uraemia as reasons for urgent assessment. Start with airway, breathing and circulation and seek senior, nephrology and critical care help early. Arrange repeat chemistry and ECG when potassium is a concern, with cardiac monitoring appropriate to severity. Hyperkalaemia can impair conduction; pointed T waves, diminishing P waves and wider QRS complexes are important patterns, but the ECG can still appear normal. The UKKA 2023 adult pathway treats severe potassium elevation as urgent even when cardiac appearance is deceptively reassuring.\n\nFor dangerous hyperkalaemia, clinicians may need membrane stabilisation, intracellular potassium shift and actual potassium removal. These are different objectives: calcium does not remove potassium, temporary shifting measures cannot prevent recurrence without subsequent monitoring, and insulin treatment requires glucose monitoring. Use the relevant verified emergency protocol and specialist support; this AKI overview is not an injection chart. NICE and KDIGO emphasise timely kidney replacement therapy discussion for medically refractory hyperkalaemia, acidosis, fluid overload/pulmonary oedema or uraemic complications such as pericarditis and encephalopathy. Decisions reflect the whole patient and trends, not a single creatinine or urea threshold. Suspected infected obstruction requires urgent source control and urology as well as antimicrobial management.",
+      "sources": [
+        "akiNICE25",
+        "akiK12",
+        "akiIndia26",
+        "akiUKK",
+        "akiUKKAlg"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "8.Emergency management",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Complications are linked to disrupted clearance and treatment",
+      "text": "Reduced potassium excretion combined with medicines, tissue breakdown or acid-base disturbance may lead to life-threatening rhythm and conduction abnormalities. Impaired acid handling contributes to metabolic acidosis, sometimes compounded by lactic acidosis in shock. Fluid and sodium retention can produce volume overload, pulmonary oedema and worsening cardiac or respiratory function. Uraemia is a clinical syndrome, not just a laboratory urea elevation; encephalopathy and pericarditis are serious possible manifestations. Nausea, nutritional impairment and medication accumulation can complicate recovery. Patients with infection or systemic inflammation may also have other organ failure that influences renal management.\n\nThe care process can introduce additional problems: too much crystalloid may worsen congestion, lack of reassessment after relief of obstruction may miss ongoing urine losses, and unadjusted medications may accumulate. When kidney replacement therapy is needed, access, haemodynamic tolerance and electrolyte shifts require experienced monitoring. No improvement in one laboratory variable establishes complete recovery. Document the observed complication and its trajectory, including resolution or need for continuing treatment.\n\nLonger term, an episode of AKI can be followed by persistent kidney dysfunction and higher future CKD risk; this is why follow-up remains appropriate even after a clinically apparent recovery. In exam questions, identify the specific current indication for escalation rather than memorising an arbitrary creatinine value.",
+      "sources": [
+        "akiMSD",
+        "akiK12",
+        "akiNICE25",
+        "akiIndia26"
+      ],
+      "fields": [
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Recovery assessment and the transition to chronic kidney disease surveillance",
+      "text": "At discharge compare current and previous renal function rather than reporting only that creatinine has improved. Record the likely cause, peak severity, potassium/acid-base and fluid course, whether replacement therapy was required and the medicines changed during the acute episode. Patients with incomplete recovery, ongoing electrolyte disturbance, uncertain diagnosis, transplant, or complex medication needs may need earlier specialist follow-up. Coordinate repeat chemistry, blood pressure and assessment of urine abnormalities with the receiving clinician. Explain which ongoing symptoms or reduced urine output should trigger earlier assessment and identify who will review withheld drugs.\n\nKDIGO's published AKI recommendation calls for assessment at approximately three months to determine whether the injury has resolved or chronic disease has newly developed or worsened. This is not a recommendation to wait three months after severe or unresolved disease; earlier tests are individualized. A person with apparent recovery may still be at increased future kidney risk. Indian ISN registry data document both recovery and persistent dysfunction after tertiary-care AKI; the observed outcome distribution is influenced by disease severity, patient selection and follow-up. Avoid promising full recovery based solely on the first fall in creatinine. Review practical access to testing, hydration advice appropriate to the individual's comorbidities and safe medication use. Link to the CKD chapter if abnormality persists.",
+      "sources": [
+        "akiK12",
+        "akiISN24",
+        "akiIndia26",
+        "aki"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Identify high-risk patients and prevent avoidable renal insults",
+      "text": "AKI prevention is based on a patient's susceptibility and anticipated exposures. Before high-risk illness or interventions, use available baseline renal results, medication review, comorbidities, examination and planned monitoring. Recognize fluid losses and infection promptly; ensure safe access to hydration when medically appropriate rather than recommending indiscriminate fluid loading. Avoid avoidable nephrotoxic combinations and consider appropriate alternatives to nephrotoxic drugs. For contrast imaging, assess indication, renal risk and the applicable contemporary contrast policy; don't delay an urgently necessary diagnostic study simply because AKI risk exists. Ensure timely treatment of infection and obstruction.\n\nDuring admissions and after procedures, serial creatinine and reliable urine measurement in at-risk patients can detect injury earlier. A high-risk patient may not have obvious symptoms, so do not wait until oedema or severe oliguria appears. Appropriate fluid balance is dynamic; reassess changes in weight, blood pressure, perfusion and respiration. In community practice, education about unnecessary NSAID use, potentially toxic remedies, fever or diarrhoea with reduced urine, and timely evaluation may reduce missed opportunities for intervention. Individual medicine-hold advice needs to account for the actual illness, chronic indication and restart plan. In pregnancy and children use specific guidelines, not this adult threshold set in isolation. A universal mass-screening interval or India-wide prevention effect estimate is not established by the cited workflow.",
+      "sources": [
+        "akiK12",
+        "akiIndia26",
+        "aki"
+      ],
+      "fields": [
+        "12.Prevention"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "How to read the guideline set for exams and practice",
+      "text": "The 2026 Indian ICMR/DHR STW for AKI is a useful entry point for resource-conscious Indian practice. Its July 2026 document organises recognition, reversible causes, assessment and escalation across health-care service levels; it includes the practical importance of infections, animal bites, heat exposure and pregnancy. Read the original linked workflow when applying it in a local service. The published international KDIGO 2012 guideline is the reference used here for functional definition, stages, cause-directed care and three-month assessment. The KDIGO official suite identifies its newer update as a public-review draft, not a published replacement. Do not combine draft biomarker staging with fixed exam criteria without explicit context.\n\nNICE NG148 is a UK guidance source for investigation, medication review, ultrasound and escalation, with later amendments. Its specific service timelines must be adapted to local clinical urgency and availability rather than represented as an India-wide mandate. UKKA 2023 is a specialist adult hyperkalaemia reference for ECG and urgent management decisions. MSD Professional is a secondary teaching reference for mechanisms and urine sediment, not a local prescribing order set. The ISN 2024 registry is a descriptive study, not a treatment guideline. This chapter is original educational synthesis; selected source checks are recorded, without independent clinician approval. Check local renal protocols, dosing, pregnancy/pediatric standards and current guidance before use in patient care.",
+      "sources": [
+        "akiIndia26",
+        "akiK12",
+        "akiKStatus",
+        "aki",
+        "akiNICE25",
+        "akiUKK",
+        "akiMSD",
+        "akiISN24",
+        "catalog114"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Current clinical guidelines",
+        "18.Indian guidelines"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "management",
+      "heading": "Original MCQ: 114 case 1",
+      "text": "Creatinine rises from 0.9 to 2.1 mg/dL within five days with preserved output. Which published adult KDIGO stage?\nA. No AKI\nB. Stage 1\nC. Stage 2\nD. Stage 3\nAnswer: C. The ratio is approximately 2.33, satisfying stage 2 despite preserved output. Check the cause and monitor trends.",
+      "sources": [
+        "akiK12"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: 114 case 2",
+      "text": "After septic shock, microscopy shows granular pigmented casts and renal tubular epithelial cells. Which mechanism is most supported?\nA. Tubular injury\nB. Isolated bladder retention\nC. Stable uncomplicated CKD\nD. Physiological dilute urine\nAnswer: A. Prolonged haemodynamic injury and this sediment pattern support tubular injury; other causes may coexist.",
+      "sources": [
+        "akiMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: 114 case 3",
+      "text": "A patient with AKI has severe hyperkalaemia and a normal-looking ECG. Which interpretation is most appropriate?\nA. Hyperkalaemia excluded\nB. No need to reassess\nC. ECG excludes every arrhythmic complication\nD. Normal ECG does not exclude dangerous hyperkalaemia\nAnswer: D. Use potassium severity, rate of rise, patient status and urgent specialist protocol; ECG sensitivity is limited.",
+      "sources": [
+        "akiUKK"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: 114 case 4",
+      "text": "A congested patient with heart failure and AKI has worsening lung crackles. What is the most appropriate reasoning?\nA. All AKI requires routine repeated boluses\nB. Assess congestion and perfusion before further fluid; consider cause-directed management\nC. Low-dose dopamine reverses all AKI\nD. Ignore respiratory status until creatinine peaks\nAnswer: B. Congested or low-effective-volume states require individualized assessment; indiscriminate fluid and dopamine are unsuitable.",
+      "sources": [
+        "akiK12",
+        "akiIndia26",
+        "akiMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Original MCQ: 114 case 5",
+      "text": "Renal function returns near baseline after AKI. What is a key published KDIGO follow-up milestone?\nA. No follow-up after improvement\nB. Automatic long-term dialysis\nC. Evaluate renal recovery and CKD at about three months, earlier as needed\nD. Repeat only urine colour assessment\nAnswer: C. Recovery should be confirmed and ongoing CKD risk assessed.",
+      "sources": [
+        "akiK12"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: 114 case 6",
+      "text": "A patient with AKI has pulmonary oedema refractory to appropriate medical management. What next?\nA. Wait for a fixed creatinine threshold\nB. Prompt specialist discussion of kidney replacement therapy\nC. Avoid nephrology because fluid is extrarenal\nD. Use low-dose dopamine instead\nAnswer: B. Refractory pulmonary oedema is a recognised indication for urgent replacement therapy evaluation.",
+      "sources": [
+        "akiNICE25",
+        "akiK12"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 114 case 7",
+      "text": "AKI with substantial haematuria, proteinuria and red cell casts particularly suggests which evaluation?\nA. Glomerular inflammatory disease\nB. Simple uncomplicated prerenal depletion proven\nC. Isolated dehydration without further testing\nD. No renal cause\nAnswer: A. The sediment suggests glomerular injury and warrants specialist evaluation; it is not the pattern of uncomplicated volume loss.",
+      "sources": [
+        "akiMSD",
+        "aki"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: 114 case 8",
+      "text": "Anuria develops with fever and suspected blocked solitary functioning kidney. Which action is most important?\nA. Routine outpatient review\nB. Dismiss obstruction without imaging\nC. Fluid challenge alone\nD. Urgent urological assessment and infection/source control\nAnswer: D. Suspected infected obstruction requires emergency assessment and treatment.",
+      "sources": [
+        "aki",
+        "akiIndia26"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Original MCQ: 114 case 9",
+      "text": "A dehydrated patient taking an NSAID develops AKI. What is the most useful interpretation?\nA. Medication exposure can worsen haemodynamic risk\nB. NSAIDs are protective during dehydration\nC. All drug-associated AKI is glomerulonephritis\nD. AKI is excluded if urine is present\nAnswer: A. Review combined susceptibility and exposures; multiple mechanisms can coexist.",
+      "sources": [
+        "aki",
+        "akiIndia26",
+        "akiMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "management",
+      "heading": "Original MCQ: 114 case 10",
+      "text": "Timed urine flow is below 0.3 mL/kg/h for 26 hours with a verified measurement. Which output-based stage applies?\nA. Stage 1\nB. Stage 2\nC. Stage 3\nD. No stage without creatinine doubling\nAnswer: C. At least 24 hours below the specified output threshold meets stage 3; use the worse qualifying criterion.",
+      "sources": [
+        "akiK12"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

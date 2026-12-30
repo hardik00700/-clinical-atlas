@@ -438,5 +438,353 @@
         "detail": "Look for relevant comorbid conditions and assess the need for further investigations or referral."
       }
     ]
+  },
+  {
+    "id": "aki-mechanisms",
+    "topic": 114,
+    "outline": 4,
+    "kind": "map",
+    "title": "Three pathways to reduced filtration",
+    "caption": "Original schematic learning aid, not an approved clinical protocol. Interpret in clinical context.",
+    "sources": [
+      "akiMSD",
+      "akiIndia26"
+    ],
+    "steps": [
+      {
+        "label": "Perfusion",
+        "detail": "Inadequate effective arterial circulation reduces the filtration driving pressure."
+      },
+      {
+        "label": "Intrinsic kidney injury",
+        "detail": "Tubules, glomeruli, interstitium or vessels can be the site of damage."
+      },
+      {
+        "label": "Obstruction",
+        "detail": "Increased pressure upstream of blocked urine flow opposes filtration."
+      }
+    ]
+  },
+  {
+    "id": "aki-diagnostic-flow",
+    "topic": 114,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Work through a new acute renal abnormality",
+    "caption": "Original schematic learning aid, not an approved clinical protocol. Interpret in clinical context.",
+    "sources": [
+      "akiK12",
+      "akiIndia26",
+      "aki",
+      "akiMSD"
+    ],
+    "steps": [
+      {
+        "label": "Recognise and compare",
+        "detail": "Retrieve earlier creatinine, quantify urine output and review timing."
+      },
+      {
+        "label": "Check immediately for threats",
+        "detail": "Assess chemistry, circulation, breathing and obstruction."
+      },
+      {
+        "label": "Localise the cause",
+        "detail": "History, medication review, sediment and indicated imaging distinguish mechanisms."
+      },
+      {
+        "label": "Stage and reassess",
+        "detail": "Trend both creatinine and output; plan specialist review where indicated."
+      }
+    ]
+  },
+  {
+    "id": "aki-staging-map",
+    "topic": 114,
+    "outline": 9,
+    "kind": "map",
+    "title": "KDIGO 2012 adult AKI stages — compare both axes",
+    "caption": "Original comparison of published functional staging, using the worse qualifying criterion. Applies after recognising AKI; not a decision rule for dialysis.",
+    "sources": [
+      "akiK12"
+    ],
+    "steps": [
+      {
+        "label": "Stage 1",
+        "detail": "Creatinine 1.5–1.9× baseline or rise ≥0.3 mg/dL; output <0.5 mL/kg/h for 6–12 h."
+      },
+      {
+        "label": "Stage 2",
+        "detail": "Creatinine 2.0–2.9× baseline; output <0.5 mL/kg/h for ≥12 h."
+      },
+      {
+        "label": "Stage 3",
+        "detail": "Creatinine ≥3× baseline, rise to ≥4 mg/dL or replacement therapy; output <0.3 mL/kg/h for ≥24 h or anuria ≥12 h."
+      }
+    ]
+  },
+  {
+    "id": "aki-hyperk-ecg",
+    "topic": 114,
+    "outline": 11,
+    "kind": "ecg",
+    "trace": "hyperk-peaked",
+    "title": "Hyperkalaemia: a tall, narrow-based peaked T-wave example",
+    "caption": "Original schematic, not a patient ECG or a calibrated strip. The pointed, relatively symmetric T wave follows each schematic QRS. Real hyperkalaemia can produce other conduction changes or a normal ECG; the shape does not establish a potassium value or exclude an emergency.",
+    "sources": [
+      "akiUKK",
+      "akiUKKAlg"
+    ]
+  },
+  {
+    "id": "aki-biopsy-example",
+    "topic": 114,
+    "outline": 4,
+    "kind": "media",
+    "title": "Renal histopathology: tubular injury with interstitial inflammation",
+    "caption": "Linked authentic published case example of drug-associated tubular/interstitial injury, not a general image of all AKI.",
+    "sources": [
+      "akiPathFig"
+    ],
+    "media": {
+      "creator": "Chávez-Iñiguez JS, Medina-Gonzalez R, Aguilar-Parra L et al. (BMC Nephrology, 2018)",
+      "title": "Histopathological_features_of_acute_tubular_injury_and_tubulointerstitial_nephritis.webp",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "checkedOn": "2026-12-30",
+      "access": "external link only; original unchanged",
+      "page": "https://commons.wikimedia.org/wiki/File:Histopathological_features_of_acute_tubular_injury_and_tubulointerstitial_nephritis.webp"
+    }
+  },
+  {
+    "id": "anemia-oxygen-map",
+    "topic": 501,
+    "outline": 4,
+    "kind": "flow",
+    "title": "Why oxygen saturation may stay normal in anaemia",
+    "caption": "Original schematic learning aid, not an approved clinical protocol. Interpret in clinical context.",
+    "sources": [
+      "anMSD",
+      "anProd"
+    ],
+    "steps": [
+      {
+        "label": "Hb concentration falls",
+        "detail": "Less haemoglobin is available to carry oxygen."
+      },
+      {
+        "label": "Saturation measures a fraction",
+        "detail": "The remaining haemoglobin can be well saturated."
+      },
+      {
+        "label": "Tissue delivery can fall",
+        "detail": "Compensation increases cardiac work; reserve and rate of decline matter."
+      }
+    ]
+  },
+  {
+    "id": "anemia-morphology-map",
+    "topic": 501,
+    "outline": 8,
+    "kind": "map",
+    "title": "MCV points to a differential, not a definitive diagnosis",
+    "caption": "Original schematic learning aid, not an approved clinical protocol. Interpret in clinical context.",
+    "sources": [
+      "anMSD",
+      "anProd",
+      "anChronic"
+    ],
+    "steps": [
+      {
+        "label": "Microcytic",
+        "detail": "Consider iron deficiency, thalassaemia and inflammatory restriction."
+      },
+      {
+        "label": "Normocytic",
+        "detail": "Use reticulocytes to distinguish production from loss/destruction; mixed disease can mask size change."
+      },
+      {
+        "label": "Macrocytic",
+        "detail": "Consider B12/folate, alcohol, liver disease, medication, reticulocytosis and marrow disorders."
+      }
+    ]
+  },
+  {
+    "id": "anemia-workup-flow",
+    "topic": 501,
+    "outline": 7,
+    "kind": "flow",
+    "title": "CBC and reticulocytes to mechanism-focused tests",
+    "caption": "Original schematic learning aid, not an approved clinical protocol. Interpret in clinical context.",
+    "sources": [
+      "anMSD",
+      "anFerr",
+      "anBSG"
+    ],
+    "steps": [
+      {
+        "label": "Establish Hb context",
+        "detail": "Consider age, sex, pregnancy, trend and urgency."
+      },
+      {
+        "label": "Read CBC and film",
+        "detail": "MCV, other lineages and morphology help narrow the differential."
+      },
+      {
+        "label": "Assess reticulocyte response",
+        "detail": "Inadequate production vs compensatory loss/destruction; interpret timing."
+      },
+      {
+        "label": "Choose targeted tests",
+        "detail": "Iron studies, B12/folate, haemolysis studies, haemoglobin analysis, or specialist marrow assessment as appropriate."
+      }
+    ]
+  },
+  {
+    "id": "anemia-ida-smear",
+    "topic": 501,
+    "outline": 8,
+    "kind": "media",
+    "title": "Microcytic and hypochromic film in severe IDA",
+    "caption": "Authentic linked teaching image: marked microcytosis, pallor and variation in size and shape. Confirm clinical iron deficiency with appropriate testing.",
+    "sources": [
+      "anPicIron"
+    ],
+    "media": {
+      "creator": "SpicyMilkBoy",
+      "title": "Severe_iron_deficiency_anemia.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checkedOn": "2026-12-30",
+      "access": "external link only; original unchanged",
+      "page": "https://commons.wikimedia.org/wiki/File:Severe_iron_deficiency_anemia.jpg"
+    }
+  },
+  {
+    "id": "anemia-mega-smear",
+    "topic": 501,
+    "outline": 8,
+    "kind": "media",
+    "title": "Hypersegmented neutrophil in megaloblastic anaemia",
+    "caption": "Authentic linked image of a hyperlobated neutrophil. Morphology supports a differential, not an isolated proof of B12 versus folate deficiency.",
+    "sources": [
+      "anPicMega"
+    ],
+    "media": {
+      "creator": "Ed Uthman",
+      "title": "Hyperlobated_Neutrophil_(8612790151).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "checkedOn": "2026-12-30",
+      "access": "external link only; original unchanged",
+      "page": "https://commons.wikimedia.org/wiki/File:Hyperlobated_Neutrophil_(8612790151).jpg"
+    }
+  },
+  {
+    "id": "ida-progression-flow",
+    "topic": 600,
+    "outline": 5,
+    "kind": "flow",
+    "title": "Negative iron balance to anaemia and recovery",
+    "caption": "Original schematic learning aid, not an approved clinical protocol. Interpret in clinical context.",
+    "sources": [
+      "anIDA",
+      "anFerr",
+      "anBSG"
+    ],
+    "steps": [
+      {
+        "label": "Intake or absorption fails to match losses",
+        "detail": "Iron stores fall."
+      },
+      {
+        "label": "Marrow iron availability falls",
+        "detail": "Haemoglobin synthesis becomes limited."
+      },
+      {
+        "label": "Hb falls",
+        "detail": "Microcytosis and hypochromia can emerge, but early disease may be normocytic."
+      },
+      {
+        "label": "Effective replacement",
+        "detail": "Hb can improve before stores recover; control loss and reassess."
+      }
+    ]
+  },
+  {
+    "id": "ida-lab-differentials",
+    "topic": 600,
+    "outline": 8,
+    "kind": "map",
+    "title": "Iron studies: distinguish common patterns",
+    "caption": "Original schematic learning aid, not an approved clinical protocol. Interpret in clinical context.",
+    "sources": [
+      "anIDA",
+      "anChronic",
+      "anFerr"
+    ],
+    "steps": [
+      {
+        "label": "Absolute depletion",
+        "detail": "Low ferritin, often increased binding capacity and low iron availability."
+      },
+      {
+        "label": "Inflammatory restriction",
+        "detail": "Ferritin can be normal/high; available iron and binding capacity can be reduced."
+      },
+      {
+        "label": "Mixed disease",
+        "detail": "Use complementary studies and clinical context; one value does not exclude deficiency."
+      }
+    ]
+  },
+  {
+    "id": "ida-treatment-followup",
+    "topic": 600,
+    "outline": 10,
+    "kind": "flow",
+    "title": "Replacement with cause-directed management",
+    "caption": "Original schematic learning aid, not an approved clinical protocol. Interpret in clinical context.",
+    "sources": [
+      "anBSG",
+      "anAABB"
+    ],
+    "steps": [
+      {
+        "label": "Confirm the deficiency",
+        "detail": "Use appropriate iron studies and identify suspected loss or malabsorption."
+      },
+      {
+        "label": "Choose an appropriate route",
+        "detail": "Oral therapy in many stable adults; consider clinician-directed alternative route if unsuitable."
+      },
+      {
+        "label": "Assess response",
+        "detail": "Review Hb, tolerance and adherence; investigate an inadequate response."
+      },
+      {
+        "label": "Replete and reassess",
+        "detail": "Restore stores, address ongoing loss and monitor recurrence."
+      }
+    ]
+  },
+  {
+    "id": "ida-film-example",
+    "topic": 600,
+    "outline": 4,
+    "kind": "media",
+    "title": "Peripheral blood film of established iron deficiency",
+    "caption": "Authentic linked teaching image illustrating microcytosis, hypochromia and variable cell shape/size, not a stand-alone diagnostic test.",
+    "sources": [
+      "anPicIron"
+    ],
+    "media": {
+      "creator": "SpicyMilkBoy",
+      "title": "Severe_iron_deficiency_anemia.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checkedOn": "2026-12-30",
+      "access": "external link only; original unchanged",
+      "page": "https://commons.wikimedia.org/wiki/File:Severe_iron_deficiency_anemia.jpg"
+    }
   }
 ]

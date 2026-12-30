@@ -43,6 +43,13 @@ async function smoke(browser,url,variant,width){
   await page.getByRole('button',{name:'Detailed study',exact:true}).click();const theme=await page.locator('.reader8').getAttribute('data-theme');if(theme!=='dark')await page.getByRole('button',{name:'Dark mode',exact:true}).click();assert.equal(await page.locator('.reader8').getAttribute('data-theme'),'dark');await noOverflow(page,variant+' dark '+width)
   if(width===820){await page.locator('.reader8').scrollIntoViewIfNeeded();await capture(page,`${variant}-${width}-reader-dark`)}
   await page.getByRole('button',{name:'Light mode',exact:true}).click();assert.notEqual(await page.locator('.reader8').getAttribute('data-theme'),'dark')
+  // Capture actual new clinical visuals in the same offline synthetic session.
+  if((variant==='standalone'&&width===390)||(variant==='desktop'&&width===820)||(variant==='standalone'&&width===1366)){
+   const [id,visual]=width===390?[114,'aki-hyperk-ecg']:width===820?[501,'anemia-morphology-map']:[600,'ida-treatment-followup'];
+   await page.evaluate(id=>go(id),id);await page.getByRole('button',{name:'Detailed study',exact:true}).click()
+   const figure=page.locator('[data-visual="'+visual+'"]');assert(await figure.isVisible());await figure.scrollIntoViewIfNeeded();await noOverflow(page,variant+' '+visual+' '+width);
+   await capture(page,variant+'-'+width+'-'+visual)
+  }
   await page.locator('#find').fill('anaphylaxis')
   await page.getByRole('button',{name:'Clinical reference',exact:true}).click()
   await page.locator('.find8').fill('adrenaline')
