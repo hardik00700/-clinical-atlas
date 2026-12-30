@@ -20,7 +20,7 @@
     ],
     "stAHA2": [
       "AHA • 2025 acute coronary syndromes guideline, key recommendations",
-      "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes%5Ctop-things-to-know"
+      "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know"
     ],
     "stESC": [
       "ESC • acute coronary syndromes guidelines, 2023",
@@ -57,6 +57,30 @@
     "stCreate08": [
       "Xavier et al. CREATE registry, Lancet 2008, Findings. PMID 18440425",
       "https://pubmed.ncbi.nlm.nih.gov/18440425/"
+    ],
+    "stUniversal": [
+      "Thygesen et al. Fourth Universal Definition of Myocardial Infarction (2018), Circulation",
+      "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000617"
+    ],
+    "stOpenText": [
+      "StatPearls: Acute ST-Segment Elevation Myocardial Infarction, NCBI Bookshelf",
+      "https://www.ncbi.nlm.nih.gov/books/NBK532281/?report=reader"
+    ],
+    "stICMRRegistry": [
+      "ICMR STEMI-ACT registry, national hospital outcome database",
+      "https://stemiact.icmr.org.in/"
+    ],
+    "stIndiaCSI": [
+      "Cardiological Society of India position statement on STEMI in India, historical consensus 2017",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5388060/"
+    ],
+    "stMechAHA": [
+      "AHA scientific statement: Mechanical complications of acute myocardial infarction (2021)",
+      "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000985"
+    ],
+    "stESCFollow": [
+      "ESC CardioPractice: follow-up management after acute coronary syndrome (2024)",
+      "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/follow-up-management-after-an-acute-coronary-syndrome/"
     ]
   },
   "rows": [
@@ -687,6 +711,210 @@
       "group": 15,
       "verifiedOn": "2026-12-28",
       "reviewStatus": "draft"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "ECG phenotype, myocardial injury and infarct mechanism",
+      "text": "The ECG category used for urgent treatment and the mechanistic classifications in the Universal Definition answer different questions. Type 1 infarction is attributable to acute atherothrombosis, whereas type 2 results from ischaemic oxygen supply-demand imbalance without acute coronary atherothrombosis. A raised troponin alone is myocardial injury; an infarction also requires evidence of ischaemia. Conversely a patient early in an acute occlusion may not yet have a measurable troponin rise. Do not wait for that rise when clinical and ECG findings justify an emergency reperfusion pathway.",
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "sources": [
+        "stUniversal",
+        "stAHA"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Indian clinical registry evidence versus national prevalence",
+      "text": "ICMR has established STEMI-ACT as a hospital-based database to follow outcomes across acute coronary syndromes, including STEMI and NSTEMI. Registry measures are valuable for improving transfer, access, care pathways and hospital outcomes. However, hospital data miss individuals who die before hospital admission or never reach a participating facility, so do not interpret proportions of enrolled ACS phenotypes as community incidence. Use dated estimates and describe which population a result actually represents.",
+      "fields": [
+        "1.Indian epidemiology",
+        "1.Epidemiology",
+        "14.Mortality"
+      ],
+      "sources": [
+        "stICMRRegistry",
+        "stCreate08"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Why some patients develop acute plaque events",
+      "text": "Chronic exposure to tobacco, hypertension, elevated atherogenic lipoproteins and diabetes fosters vascular injury and atherosclerosis. A lipid-rich plaque with structural disruption may suddenly acquire a superimposed thrombus even if the patient previously had little exertional angina. The acute coronary event and long-term risk factors should therefore both be addressed. Consider non-atherosclerotic mechanisms such as spontaneous coronary artery dissection when the clinical setting is suggestive, and avoid assuming every ST-elevation presentation is plaque rupture. The anatomy, underlying mechanism and bleeding risk influence definitive treatment decisions.",
+      "fields": [
+        "1.Risk factors",
+        "1.Indian epidemiology",
+        "1.Etiology"
+      ],
+      "sources": [
+        "stOpenText",
+        "stUniversal",
+        "stAHA"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Cellular injury, ECG and early ventricular dysfunction",
+      "text": "Acute coronary occlusion disrupts aerobic metabolism and ATP-dependent membrane transport. Abnormal electrical gradients across compromised myocardium contribute to ECG changes; injury and loss of viable myocytes reduce contractile reserve. Early reperfusion may restore perfusion in threatened but viable tissue; microvascular dysfunction may persist despite opening the epicardial vessel. The mechanical and electrical manifestations arise from overlapping but not identical processes.",
+      "fields": [
+        "2.Relevant anatomy",
+        "2.Normal physiology",
+        "2.Mechanism of complications"
+      ],
+      "sources": [
+        "stOpenText",
+        "stUniversal"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Time-dependent myocardial loss and subsequent remodelling",
+      "text": "Continuing arterial obstruction threatens progressively more myocardium, often from the inner ventricular layers outward. Duration and completeness of flow interruption, the affected territory, extracoronary haemodynamics and collateral flow influence the extent of damage. Relief of pain is not proof of durable restoration of perfusion. Even following a successful coronary intervention, surviving myocytes may initially contract poorly because of post-ischaemic dysfunction. Necrotic tissue subsequently heals with fibrosis; extensive injury may alter ventricular size and geometry, promoting chronic dysfunction. Assessment of ventricular function and complications therefore matters even after the initial artery has been reopened.",
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of treatment"
+      ],
+      "sources": [
+        "stOpenText",
+        "stMechAHA"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Bedside separation of non-occlusive ST-elevation patterns",
+      "text": "A focal ischaemic pattern matching a coronary territory and reciprocal ECG changes raises suspicion for acute occlusion; pericardial inflammation more often produces a widespread distribution. Neither pattern is infallible. Compare with prior tracings and repeat the ECG when symptoms or findings evolve. Acute aortic syndromes and pulmonary embolism may mimic coronary disease and require their own urgent imaging pathways when clinical suspicion is high. Bedside echo can inform the evaluation when instability or a complication is suspected; it must not routinely postpone reperfusion for a clear STEMI.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "sources": [
+        "stESC",
+        "stOpenText",
+        "stUniversal"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Killip class and dynamic haemodynamic risk",
+      "text": "Automated risk scores must not gate urgent reperfusion. At bedside, the Killip classification records heart failure severity following infarction: class I indicates no clinical failure, class II limited congestive findings such as basal rales or an S3, class III pulmonary oedema, and class IV cardiogenic shock. Record perfusion, mental state, pressure, oxygenation, rhythm and the change with treatment rather than relying on the label alone. New hypotension or pulmonary oedema after admission requires prompt reassessment for an evolving infarction or mechanical complication.",
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "sources": [
+        "stIndiaCSI",
+        "stMechAHA",
+        "stAHA2"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Recognise mechanical failure rather than attributing all shock to infarct size",
+      "text": "Acute severe mitral regurgitation from papillary muscle rupture can produce pulmonary oedema and haemodynamic collapse. Ventricular septal rupture creates a left-to-right shunt and may cause a new systolic murmur with deteriorating perfusion. Free-wall rupture can cause haemopericardium and tamponade, sometimes presenting as abrupt circulatory collapse. Echocardiography is a central investigation when these problems are suspected; alert the cardiac and surgical teams promptly. A quiet murmur does not reassure in profound shock, and management depends on the actual mechanism.",
+      "fields": [
+        "12.Acute complications",
+        "12.Life-threatening complications",
+        "12.Early recognition"
+      ],
+      "sources": [
+        "stMechAHA"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Recovery is a structured transition, not simply discharge alive",
+      "text": "Review ventricular function, residual ischaemic symptoms, rhythm, renal function and tolerance of prescribed medicines before discharge. The post-infarct plan must state the indication and expected duration of antithrombotic therapy, explain bleeding warning signs and provide a route to review if access or cost compromises adherence. Reassessment should also consider functional capacity, fear of activity, depression and whether the patient can engage with rehabilitation. The 2025 ACC/AHA guidance includes referral to cardiac rehabilitation and a repeat fasting lipid profile four to eight weeks after starting or changing lipid-lowering therapy.",
+      "fields": [
+        "14.Prognosis",
+        "14.Poor prognostic factors",
+        "14.Follow-up schedule",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "stAHA2",
+        "stESCFollow"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Compare lipid and antithrombotic prevention decisions",
+      "text": "Secondary prevention should be individualized to recurrent ischaemic risk, bleeding risk, comorbidity and treatment tolerance. The ACC/AHA 2025 guideline favours high-intensity statins and recommends adding a non-statin lipid-lowering agent when LDL-C remains at least 70 mg/dL on maximally tolerated statin therapy; intensification at lower LDL-C values is also reasonable in selected high-risk patients. This is a treatment-intensification threshold, not a universal screening definition. Reconcile post-PCI antithrombotics at each transition of care, particularly when another indication for anticoagulation exists. Lifestyle and rehabilitation remain complementary to medicines, not substitutes for them.",
+      "fields": [
+        "14.Secondary prevention",
+        "14.Rehabilitation",
+        "14.Lifestyle modifications",
+        "14.Patient education"
+      ],
+      "sources": [
+        "stAHA2",
+        "stESCFollow"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Use current guidance according to its purpose",
+      "text": "The Fourth Universal Definition clarifies classification and the distinction from isolated injury. The 2023 ESC and 2025 ACC/AHA ACS guidance support acute and secondary prevention decisions. Indian ICMR workflow and local hospital reperfusion capacity provide jurisdictional context; resolve discordant dosing by checking the actual approved formulation and institutional protocol. Historical registry or educational textbook material is useful for pathophysiology and context, not for overriding current treatment recommendations.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "stUniversal",
+        "stAHA2",
+        "stESC",
+        "stICMR"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
     }
   ]
 }

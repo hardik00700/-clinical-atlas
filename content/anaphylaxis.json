@@ -45,6 +45,14 @@
     "anaWAO26": [
       "WAO White Book on Allergy 2026, section 2.11: anaphylaxis epidemiology",
       "https://www.worldallergyorganizationjournal.org/article/S1939-4551%2826%2900171-7/fulltext"
+    ],
+    "anaWAOFull": [
+      "Cardona et al. World Allergy Organization anaphylaxis guidance 2020, full text",
+      "https://pmc.ncbi.nlm.nih.gov/articles/pmid/33204386/"
+    ],
+    "anaMoHFWManual": [
+      "MoHFW India, provider course manual for doctors: recognition and treatment of anaphylaxis, p. 63",
+      "https://mohfw.gov.in/sites/default/files/Provider%20course%20manual%20for%20Doctors.pdf#page=63"
     ]
   },
   "rows": [
@@ -694,6 +702,189 @@
       ],
       "verifiedOn": "2026-12-28",
       "reviewStatus": "draft"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Clinical syndrome versus allergic sensitisation",
+      "text": "Anaphylaxis denotes a dangerous systemic reaction, not simply a positive allergy test, a history of itching or an isolated local wheal. A patient can have anaphylaxis without shock, and severe hypotension may occur without a visible eruption. The route by which mast cells or other effector pathways have been activated is not determined by the bedside diagnosis. Thus IgE-mediated allergy, other immunologic mechanisms and non-immunologic activation share the emergency recognition pathway. The distinction matters after stabilisation because prevention requires identifying the causal exposure and relevant cofactors, rather than labelling every medicine taken that day as a permanent allergy. A provisional suspected diagnosis should be documented as such until post-recovery evaluation.",
+      "fields": [
+        "1.Definition",
+        "1.Synonyms",
+        "1.Classification"
+      ],
+      "sources": [
+        "anaWAOFull",
+        "anaAAAAI"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Interpret rates and clinical surveillance",
+      "text": "Reported emergency visits, admissions and population incidence have different denominators. An increase in admissions may reflect recognition, coding or access rather than a change in biologic susceptibility. Vaccine-event surveillance is likewise not a measure of the incidence of all food, drug or venom reactions. In Indian practice, record the probable exposure and outcome carefully; published international estimates cannot substitute for a representative Indian denominator.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "1.Demographics"
+      ],
+      "sources": [
+        "anaWAOFull",
+        "anaIndia"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Build an exposure timeline and identify cofactors",
+      "text": "A structured timeline starts with exposures before the event: meals and ingredients, new or intermittently used medicines, insect stings, procedures, injected medicines and possible occupational contacts. A previously tolerated exposure does not exclude a reaction on another occasion. Record exercise, acute infection, alcohol, analgesic use and baseline asthma control because the circumstances accompanying exposure may affect the threshold or severity. A reaction occurring during a complex procedure needs the full anaesthetic and medication record rather than an assumption that the last drug is responsible. Hereditary or clonal mast-cell conditions are considered by specialists when attacks are recurrent, unexplained or unusually severe. Assess sensitisation in the light of the history, not as broad screening for numerous possible allergens.",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Indian epidemiology"
+      ],
+      "sources": [
+        "anaWAOFull",
+        "anaAAAAI"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Why recovery requires reassessment",
+      "text": "Symptoms may evolve unevenly: skin findings can subside while circulation or airway compromise persists. Apparent recovery should mean sustained clinical stability, not merely disappearance of wheals. Distinguish continuing absorption of a trigger from a true biphasic recurrence without further exposure. Reassess the time course and treatment response because they inform the level and length of monitoring.",
+      "fields": [
+        "1.Natural history",
+        "12.Early recognition",
+        "12.Acute complications",
+        "11.Monitoring frequency"
+      ],
+      "sources": [
+        "anaNICE",
+        "anaWAOFull"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Findings in vulnerable patients",
+      "text": "Infants may display sudden floppiness, change in cry, repetitive vomiting or altered interaction rather than reporting throat tightness. In adults with respiratory disease, new wheeze during a plausible exposure may represent anaphylaxis rather than an ordinary asthma attack. Assess serial voice, work of breathing, perfusion, mental status and vital signs even when the rash is absent or fading.",
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags",
+        "3.Atypical presentation"
+      ],
+      "sources": [
+        "anaWAOFull",
+        "anaMoHFWManual"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Use competing diagnoses without delaying rescue",
+      "text": "An isolated asthma exacerbation usually has a respiratory history and lacks the sudden systemic features of a reaction; after exposure the two can overlap. Fainting during a vaccination may be vasovagal, but ongoing respiratory compromise, mucosal findings or poor perfusion after a plausible trigger must prompt concern for anaphylaxis. Consider choking with abrupt obstruction during eating, inducible laryngeal obstruction with upper-airway symptoms, and acute cardiovascular disease when chest pain or shock does not fit the exposure history. Bradykinin-mediated angioedema is an important cause of isolated swelling and requires its own specialist pathway. Do not use absence of rash, response to a bronchodilator or a single normal tryptase as definitive exclusion of anaphylaxis.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "sources": [
+        "anaWAOFull",
+        "anaAAAAI"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Severity is a bedside physiologic assessment",
+      "text": "Assess whether the airway can remain patent, ventilation is effective and tissues are perfused. A patient with modest skin involvement but hoarseness, exhaustion, confusion or persistent hypotension can be more unstable than one with widespread itchy wheals and normal cardiorespiratory findings. Grading systems differ in their intended use (for example, recording systemic reactions during immunotherapy versus emergency presentations), so the grade must not become a prerequisite for initial rescue. Repeated need for intramuscular adrenaline, an ongoing suspected allergen exposure, severe respiratory compromise and associated poorly controlled asthma inform escalation and the post-recovery observation plan. Record actual organ involvement, vital trends and treatment response for the receiving team rather than an unexplained score alone.",
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "sources": [
+        "anaWAOFull",
+        "anaNICE"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Escalate persistent airway or circulatory compromise",
+      "text": "Reassess promptly after initial IM adrenaline and supportive care; persistent breathing or circulatory compromise is not an indication to wait for an antihistamine to work. Call a resuscitation team early and repeat IM adrenaline according to the local emergency protocol. Prepare for definitive airway management if upper-airway swelling is progressing; oxygenation, monitoring and vascular access are parallel tasks, not reasons to postpone initial IM treatment. Profound or refractory shock needs trained critical-care staff and a monitored infusion pathway; routine IV adrenaline boluses in a patient who is not in cardiac arrest are hazardous. Arrest requires the institutional resuscitation algorithm, a different treatment context from the usual IM approach.",
+      "fields": [
+        "8.Initial stabilization",
+        "8.Emergency management",
+        "8.Management algorithm"
+      ],
+      "sources": [
+        "anaRCUK",
+        "anaMoHFWManual"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Organ dysfunction and recovery assessment",
+      "text": "Severe respiratory compromise and shock can culminate in hypoxic or ischaemic injury or arrest. During treatment, revisit airway oedema, bronchospasm, perfusion and mental status rather than assuming adrenaline has abolished the underlying event. Persistent or recurrent symptoms require reassessment, including the possibility of a different diagnosis or ongoing exposure. Cardiovascular disease complicates the interpretation of chest discomfort and haemodynamic instability; monitored emergency evaluation is appropriate. The acute reaction, the risks of repeated exposure and potential adverse effects of parenteral rescue drugs are distinct problems, and the discharge record should make that distinction.",
+      "fields": [
+        "12.Acute complications",
+        "12.Life-threatening complications",
+        "12.Early recognition",
+        "12.Management"
+      ],
+      "sources": [
+        "anaWAOFull",
+        "anaRCUK25"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Reduce recurrent exposure and prepare for an emergency",
+      "text": "After recovery, provide a practical written action plan with a clear indication to use prescribed rescue adrenaline and seek emergency care. Teach the patient and household how to use their prescribed device and check expiry, and confirm availability within local Indian resources; barriers to obtaining an auto-injector should trigger discussion of a realistic specialist-led safety plan. Document the suspected drug, procedure, food or venom and the actual reaction rather than indiscriminately extending avoidance to unrelated substances. Allergy evaluation may identify selected patients who benefit from interventions such as venom immunotherapy. Routine broad allergy testing in people without a relevant history is not a substitute for risk-based prevention.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "16.PSM"
+      ],
+      "sources": [
+        "anaWAOFull",
+        "anaNICE",
+        "anaAAAAI"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
     }
   ]
 }
