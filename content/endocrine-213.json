@@ -1,0 +1,707 @@
+{
+  "id": 213,
+  "title": "Type 1 diabetes mellitus — clinical approach and insulin physiology",
+  "related": [
+    214,
+    215,
+    1116,
+    1115,
+    1113,
+    1117,
+    369,
+    115
+  ],
+  "refs": {
+    "dm27Suite": [
+      "ADA Standards of Care 2027, official clinical guideline suite",
+      "https://professional.diabetes.org/standards-of-care"
+    ],
+    "dmHypo27": [
+      "ADA 2027 section 6, hypoglycaemia treatment and safety",
+      "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=15"
+    ],
+    "dmDxCrisis24": [
+      "2024 adult hyperglycaemic crises consensus, diagnostic criteria",
+      "https://diabetesjournals.org/care/article-pdf/doi/10.2337/dci24-0032/773312/dci240032.pdf#page=6"
+    ],
+    "dmRxT127": [
+      "ADA 2027 section 9, type 1 insulin treatment, pp S209–",
+      "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S209/903319/dc27s009.pdf#page=5"
+    ],
+    "dmFundusPic": [
+      "Hao et al., diabetic retinopathy fundus teaching image, CC BY 4.0",
+      "https://commons.wikimedia.org/wiki/File:Fundus_-_diabetic_retinopathy.png"
+    ],
+    "dmUlcerPic": [
+      "Dr. Lorimer, diabetic plantar ulcer example, CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:Diabetic_Planta_ulcer.jpg"
+    ],
+    "t1India": [
+      "ICMR/DHR January 2022 diabetes mellitus type 1 STW",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_diabetes_mellitus_type_1.pdf"
+    ],
+    "t1IndiaCombined": [
+      "ICMR endocrinology workflows, type 1 diabetes p9",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_endocrinology_all.pdf#page=9"
+    ],
+    "t1YR": [
+      "Government of India: ICMR Young Diabetes Registry report, 2022",
+      "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1809811&lang=2&reg=3"
+    ],
+    "t1": [
+      "ADA/EASD 2026",
+      "https://doi.org/10.2337/dci26-0122"
+    ],
+    "a2": [
+      "ADA 2027 §2",
+      "https://doi.org/10.2337/dc27-S002"
+    ],
+    "a9": [
+      "ADA 2027 §9",
+      "https://doi.org/10.2337/dc27-S009"
+    ],
+    "a16": [
+      "ADA 2027 §16",
+      "https://doi.org/10.2337/dc27-S016"
+    ],
+    "a6": [
+      "ADA 2027 §6",
+      "https://doi.org/10.2337/dc27-S006"
+    ],
+    "a11": [
+      "ADA 2027 §11",
+      "https://doi.org/10.2337/dc27-S011"
+    ],
+    "a12": [
+      "ADA 2027 §12",
+      "https://doi.org/10.2337/dc27-S012"
+    ],
+    "dmDiag": [
+      "ADA 2027 section 2 diagnosis and classification, Dec 2026",
+      "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes"
+    ],
+    "dmRx": [
+      "ADA 2027 section 9 pharmacologic therapy",
+      "https://diabetesjournals.org/care/article-split/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment"
+    ],
+    "dk2024": [
+      "ADA/EASD/JBDS/AACE/DTS • adult hyperglycemic crises consensus, 2024",
+      "https://diabetesjournals.org/care/article/47/8/1257/156808/"
+    ],
+    "dmGoal": [
+      "ADA 2027 section 6 glycemic goals and crises",
+      "https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic"
+    ],
+    "dmHosp": [
+      "ADA 2027 section 16 hospital care",
+      "https://diabetesjournals.org/care/article/50/Supplement_1/S383/173028/16-Diabetes-Care-in-the-Hospital-Standards-of-Care"
+    ],
+    "dmCKD": [
+      "ADA 2027 section 11 CKD",
+      "https://diabetesjournals.org/care/article/50/Supplement_1/S279/173021/11-Chronic-Kidney-Disease-and-Risk-Management"
+    ],
+    "dmFoot": [
+      "ADA 2027 section 12 retinopathy, neuropathy and foot",
+      "https://diabetesjournals.org/care/article/50/Supplement_1/S296/173024/12-Retinopathy-Neuropathy-and-Foot-Care-Standards"
+    ]
+  },
+  "rows": [
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Recognition and urgency",
+      "text": "Immune-mediated beta-cell destruction leads to severe insulin deficiency. Polyuria, thirst, weight loss, blurred vision or fatigue can evolve rapidly or emerge in adulthood. Vomiting, abdominal pain, deep breathing or dehydration warrant immediate ketone and acid-base assessment. Do not wait for antibodies before treating suspected insulin deficiency.",
+      "sources": [
+        "t1",
+        "a2"
+      ],
+      "fields": [
+        "3.Symptoms"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Distinguish the phenotype",
+      "text": "Check plasma glucose and HbA1c, interpreting the latter cautiously in abrupt onset or altered erythrocyte survival. Measure islet autoantibodies when classification is uncertain, usually GAD first then IA-2 or ZnT8 where available. Negative antibodies do not fully exclude type 1. Consider monogenic or pancreatic disease when family history or pancreatic injury suggests it.",
+      "sources": [
+        "a2",
+        "t1"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "C-peptide in context",
+      "text": "In established insulin-treated diabetes of uncertain type, interpret C-peptide with simultaneous glucose and recent food intake. Hypoglycaemia suppresses secretion and renal impairment affects clearance. Avoid testing within two weeks of a hyperglycaemic emergency. Establish residual secretion before contemplating insulin withdrawal under specialist care.",
+      "sources": [
+        "a2",
+        "t1"
+      ],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Physiological replacement",
+      "text": "Basal insulin restrains fasting hepatic glucose release and ketogenesis. Rapid mealtime insulin covers carbohydrate and correction needs. Individualize ratios for meals, exercise and insulin already active. Use multiple injections or pump delivery with continuous monitoring where feasible. Review access to strips, backup insulin, hypoglycaemia rescue and safe storage. A pump interruption can precipitate rapid ketosis.",
+      "sources": [
+        "a9",
+        "t1"
+      ],
+      "fields": [
+        "8.Management algorithm"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Hospital and sick-day safety",
+      "text": "People with type 1 require basal insulin even when fasting. Adjust it under protocol, hold meal coverage when no food is given and use prescribed correction plus monitoring. During illness monitor glucose and ketones more frequently. Repeated vomiting, rising ketones, inability to hydrate or reduced consciousness require urgent care. Never rely on correction doses alone.",
+      "sources": [
+        "a16",
+        "a6"
+      ],
+      "fields": [
+        "11.Emergency recognition"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Long-term surveillance",
+      "text": "Review sensor trends and hypoglycaemia before intensifying therapy. Assess injection sites and rotate away from lipohypertrophy. Arrange eye, kidney and peripheral nerve screening by five years after onset in adults, earlier where indicated. Consider autoimmune thyroid disease and investigate compatible symptoms of coeliac disease.",
+      "sources": [
+        "t1",
+        "a11",
+        "a12"
+      ],
+      "fields": [
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Complications and related conditions",
+      "text": "Diabetic Ketoacidosis — Interrupted basal insulin allows rapid ketogenesis. Vomiting or rising ketones need urgent evaluation.\nHypoglycaemia — Exercise, missed carbohydrate and excessive active insulin increase risk. Plan access to glucose and rescue therapy.\nDiabetic Retinopathy — Progressive retinal injury may be silent. Arrange scheduled surveillance even with normal acuity.",
+      "sources": [
+        "a6",
+        "a11",
+        "a12"
+      ],
+      "fields": [
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Why might normal fasting glucose coexist with a high HbA1c?",
+      "text": "Look for postmeal excursions and missed boluses. Raising basal insulin to cover those peaks can produce overnight lows. Compare meal timing with glucose traces before changing the regimen.",
+      "sources": [
+        "a9"
+      ],
+      "fields": [
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "draft"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Autoimmune beta-cell failure and classification across ages",
+      "text": "Type 1 diabetes is commonly an autoimmune condition in which progressive beta-cell destruction causes severe insulin deficiency. The illness is not defined by childhood onset, lean body habitus or the presence of ketoacidosis alone; it can present at any age. Autoimmune diabetes is the usual mechanism, although some patients with severe insulin deficiency have no detectable islet autoantibody on standard tests. Classification must therefore incorporate phenotype, metabolic status, history, antibody testing and sometimes C-peptide. Insulin replacement is essential for people with clinical type 1 disease; untreated marked deficiency can lead to ketoacidosis.\n\nADA 2027 describes presymptomatic staging of autoimmune disease as distinct from standard biochemical diagnosis of diabetes. In stage 1, multiple islet autoantibodies and normoglycaemia reflect established autoimmunity without clinical diabetes. Stage 2 involves autoimmunity with dysglycaemia not yet meeting clinical diagnostic criteria. Stage 3 is overt diabetes; symptoms may be present or it may be detected through surveillance. Individual progression varies, and specialist evaluation is required. The classification helps organize screening, education, diagnosis and timely insulin initiation. Do not confuse type 1 stages with the severity of an actual hyperglycaemic emergency. Adults with possible type 1 must not be labelled type 2 solely based on age or insulin resistance. Pregnancy, children, neonates and other special groups need their own treatment and surveillance guidance.",
+      "sources": [
+        "dmDiag",
+        "t1",
+        "t1India",
+        "dmRx"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Epidemiology and the Indian young diabetes registry",
+      "text": "Type 1 diabetes constitutes a minority of diagnosed diabetes worldwide but can be encountered in all age groups. ADA 2027 describes autoimmune type 1 as approximately 5–10% of diagnosed diabetes cases; the share varies by population, methods, age group and case classification. Adult-onset disease may be initially classified as type 2 because of age or metabolic features. Children may present with acute catabolism or DKA if recognition is delayed. The incidence of a newly diagnosed case and the prevalence of all people living with disease are different measures; survival and access to insulin and care affect prevalence.\n\nThe Government of India 2022 report on the ICMR Young Diabetes Registry noted that 13,368 of the 20,351 young patients recruited (65.6%) had type 1 diabetes. This is the proportion within a selected registry of young people with diabetes, not an estimate that 65.6% of Indian youth or all Indian people with diabetes have type 1. India has region-specific data and evolving registry efforts; a current representative type 1 incidence or prevalence for every age group is not independently verified here. Access to reliable insulin, glucose and ketone monitoring, refrigeration where needed, education and specialist care can profoundly affect real-world clinical outcomes. Recognize economic constraints without assuming that a lower-cost regimen is automatically adequate or safe.",
+      "sources": [
+        "dmDiag",
+        "t1YR",
+        "t1",
+        "t1IndiaCombined"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Genetic susceptibility, islet autoimmunity and environmental context",
+      "text": "Autoimmune beta-cell destruction is associated with genetic susceptibility, notably certain HLA class II haplotypes, but HLA association is not deterministic and does not establish clinical disease. Family history of type 1 diabetes and other autoimmune conditions may raise suspicion. Islet autoantibodies such as GAD, IA-2, insulin autoantibodies and ZnT8 can help identify an autoimmune process; assays vary and interpretation depends on timing and patient context. Insulin autoantibody results are particularly time-sensitive because exogenous insulin exposure affects interpretation. Autoimmune thyroid disease and coeliac disease can coexist, making compatible symptoms and family history meaningful.\n\nExternal factors have been investigated in type 1 pathogenesis, but a specific infection or food exposure cannot be asserted as the cause for a given patient solely because it preceded diagnosis. Type 1 diabetes is not caused simply by eating sugar, and the condition is not prevented by routine type 2 lifestyle advice alone. Family history does not need to be present for the diagnosis. Acute illness can increase counterregulatory hormones and insulin requirements and may precipitate DKA in someone with existing severe deficiency, including at first presentation. Review medications, pancreatic injury and a multigenerational atypical family history if another diabetic mechanism is plausible. Immediate management of ketosis or severe hyperglycaemia takes priority over perfect etiological classification.",
+      "sources": [
+        "dmDiag",
+        "t1",
+        "t1IndiaCombined"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Basic sciences: loss of insulin permits both glucose and ketone production",
+      "text": "In health, beta-cell insulin release provides background suppression of hepatic gluconeogenesis and lipolysis and increases after food intake. Insulin also promotes glucose utilization by peripheral tissues. Autoimmune beta-cell loss progressively reduces endogenous insulin; glucose output can continue despite hyperglycaemia and post-meal glucose disposal becomes less adequate. Relative glucagon excess and other counterregulatory responses magnify metabolic disturbance. The energy substrate imbalance promotes glycogen and fat mobilization; substantial insulin deficiency drives release of free fatty acids and hepatic ketone generation, principally beta-hydroxybutyrate and acetoacetate. Ketone accumulation contributes to metabolic acidosis. Osmotic diuresis causes water and electrolyte loss; dehydration further compromises circulation and renal clearance.\n\nSerum potassium may initially be normal or high in DKA despite depleted total body potassium, owing to extracellular shifts and prior losses. This explains why carefully monitored electrolyte management is critical during treatment and why a single potassium value does not represent total stores. Kussmaul respiration is a compensatory response to metabolic acidosis, not a primary pulmonary diagnosis. Insulin replacement suppresses ketogenesis and hepatic glucose output as well as facilitating glucose utilization. Background insulin is required between meals, including when fasting; meal-related insulin addresses absorbed carbohydrate and other nutritional effects, with corrections based on individualized plans. Do not confuse suppression of ketosis with simply lowering plasma glucose.",
+      "sources": [
+        "dmDiag",
+        "dmRx",
+        "dk2024",
+        "dmDxCrisis24",
+        "t1"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Presymptomatic stages, clinical onset and partial remission",
+      "text": "Type 1 diabetes evolves at different rates. Multiple persistent autoantibodies may precede abnormal glucose, followed by stage 2 dysglycaemia and eventually overt stage 3 disease. People with positive autoantibodies need appropriate metabolic assessment, not simply annual routine observation while symptomatic. Earlier detection can permit education, specialist follow-up and recognition before ketoacidosis. ADA 2027 notes that selected individuals with high-risk presymptomatic stages may be candidates for specialist-directed prevention trials or approved disease-modifying therapy; availability, age criteria and indication must be verified locally. These approaches do not replace insulin in established severe deficiency.\n\nFollowing presentation and treatment, remaining beta cells may temporarily contribute appreciable insulin secretion. The partial remission or 'honeymoon' period can reduce exogenous requirements, but is not proof of cure and does not justify independent insulin discontinuation. Requirements evolve with endogenous reserve, growth or puberty, activity, food, pregnancy and intercurrent illness. Increasing insulin needs may reflect physiological change, illness or delivery issues rather than personal failure. Recurrent ketosis or unexpected hyperglycaemia can indicate missed or ineffective delivery, including pump problems. Long-term glycaemic and vascular risk accumulates, but monitoring, education and treatment can alter outcomes. Distinguish lifelong clinical care from continuous symptom presence: a person with good glucose control may have no symptoms while still needing insulin replacement.",
+      "sources": [
+        "dmDiag",
+        "dmRx",
+        "dmRxT127",
+        "t1"
+      ],
+      "fields": [
+        "1.Natural history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Symptoms, examination and the first clinical assessment",
+      "text": "Suspect insulin deficiency with polyuria, nocturia, polydipsia, unintentional weight loss, fatigue or blurred vision, especially when symptoms develop quickly. Increased hunger may coexist with weight loss because cellular substrate use is impaired. Children may present with enuresis after previous continence, dehydration or altered behaviour; adults can have a more indolent onset. Ask about timeline, preceding fever, intake, vomiting, abdominal pain, medicines, family autoimmune history, previous glucose values and whether insulin use has started. Do not assume an older or overweight person has type 2 if rapid catabolism or ketosis is present.\n\nAt presentation assess breathing pattern, mental status, perfusion, hydration, vital signs and current blood glucose. Deep rapid breathing, vomiting, marked dehydration or confusion should trigger immediate evaluation for DKA and associated illness. A Glasgow or other clinical score does not diagnose DKA; biochemical testing is essential. Evaluate possible precipitating infection without delaying management of a metabolic emergency. In a stable patient document weight, BP, symptoms of autoimmune thyroid or coeliac disease and relevant complications according to age and duration. Ask about actual insulin access, administration technique and social supports rather than assuming noncompliance. If a person with established disease has recurrent low glucose, determine relationship to timing, meals, activity, kidney function and insulin delivery. The clinical examination determines urgency and informs tests; it does not replace objective confirmation.",
+      "sources": [
+        "dmDiag",
+        "t1IndiaCombined",
+        "t1",
+        "dmGoal"
+      ],
+      "fields": [
+        "3.Symptoms"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Diagnostic confirmation, autoimmune markers, C-peptide and urgent tests",
+      "text": "Diabetes recognition uses the standard laboratory thresholds: fasting plasma glucose at least 126 mg/dL, 2-hour glucose at least 200 mg/dL during a 75-g OGTT, laboratory HbA1c at least 6.5%, or random plasma glucose at least 200 mg/dL with classic symptoms or hyperglycaemic crisis. Confirm when hyperglycaemia is not unequivocal, but do not delay emergency care or needed insulin in a patient with suspected acute insulin deficiency. HbA1c may not reflect abrupt onset, and red cell disorders or assay factors can interfere. Objective metabolic assessment is central whenever ketosis is possible: glucose, preferably blood beta-hydroxybutyrate, acid-base assessment, electrolyte and renal measurements, and precipitant-directed tests.\n\nWhen aetiology is uncertain, use standardized autoantibodies including GAD, IA-2 and ZnT8 as applicable. The presence of relevant antibodies supports autoimmune diabetes; absence is not definitive exclusion. C-peptide reflects endogenous insulin secretion and should be interpreted with concurrent glucose, renal function and timing; immediately after acute hyperglycaemic crises results may be misleading. It is not a routine reason to postpone insulin. Assess clinical context when differentiating other insulin-deficient states. Baseline evaluations and continuing surveillance include indicated thyroid and coeliac assessment, age-specific labs, glucose trends and relevant organ screening. Insulin delivery and glucose monitoring education should begin at recognition, with the intensity adapted to patient needs and care setting.",
+      "sources": [
+        "dmDiag",
+        "t1",
+        "t1IndiaCombined",
+        "dmDxCrisis24",
+        "dmGoal"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Distinguish autoimmune diabetes from nonautoimmune insulin-deficient states",
+      "text": "Type 2 diabetes can occur in younger people and may present with ketosis. Type 1 can occur in adults with obesity or metabolic risk. Assess rapid onset, unintentional weight loss, insulin requirement, family and autoimmune history and biochemical markers; none of these alone is perfectly diagnostic. Slow adult-onset autoimmune disease may be labelled LADA, but clinical terminology should not delay replacement when endogenous secretion is insufficient. Some ketosis-prone patients may eventually have substantial beta-cell recovery, but this requires specialist reassessment after acute illness, not premature insulin withdrawal.\n\nYoung onset with a strong multigenerational atypical family history and preserved insulin secretion raises possible monogenic diabetes; appropriate genetic testing and phenotype assessment are needed. Pancreatic injury, pancreatitis, surgery and exocrine pancreatic disease can produce another form of diabetes. Pregnancy-related dysglycaemia uses its own clinical criteria. In transient stress hyperglycaemia, document acute illness, medications and laboratory follow-up. C-peptide depends on prevailing glucose and renal clearance, while autoantibodies differ in test sensitivity and timing; discordant results warrant specialist interpretation. The emergency decision turns on present insulin deficiency and metabolic disturbance, not the final label. Clinical ketosis or suspected DKA needs urgent evaluation irrespective of whether the eventual classification is autoimmune, ketosis-prone type 2 or another mechanism.",
+      "sources": [
+        "dmDiag",
+        "t1",
+        "dmRx",
+        "dmGoal"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Staging and goals: separate autoimmune progression from metabolic urgency",
+      "text": "Stage 1 type 1 diabetes is characterized by multiple islet autoantibodies and normal glycaemia. Stage 2 is islet autoimmunity with dysglycaemia not meeting overt diagnostic criteria; stage 3 meets clinical diabetes criteria. The distinction supports specialist monitoring and education but does not determine present DKA severity. In an acutely unwell person assess ketones, pH/bicarbonate, electrolytes, glucose, circulatory and mental status and use the dedicated adult or pediatric emergency pathway. A very high HbA1c alone does not diagnose current DKA.\n\nFor many nonpregnant adults ADA 2027 considers HbA1c below 7%, CGM time in range above 70%, and limited time below range suitable goals. Individualize for hypoglycaemia risk, health, daily activities, age and therapeutic burden. Level 1 hypoglycaemia is glucose below 70 but at least 54 mg/dL, level 2 below 54, and level 3 involves an event needing assistance because of altered mental or physical status regardless of a specific measured value. Severe or recurrent episodes require review of the regimen and circumstances. HbA1c may conceal hypoglycaemia and variability, so use glucose patterns and clinical history in deciding on adjustments. Children, pregnancy and older adults require distinct individualized guidance; there is no single score for all type 1 complications.",
+      "sources": [
+        "dmDiag",
+        "dmGoal",
+        "dmHypo27",
+        "dmDxCrisis24"
+      ],
+      "fields": [
+        "7.Management implications",
+        "7.Risk stratification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Basal and prandial insulin replacement: practical clinical principles",
+      "text": "For established type 1 diabetes insulin is essential. Basal insulin restrains glucose release and ketogenesis between meals, and meal-related insulin manages nutrient absorption; correction dosing follows an individual plan accounting for active insulin and trends. ADA 2027 discusses typical initiation in metabolically stable adults around 0.5 units/kg/day, often divided approximately equally between basal and meal needs, with newly diagnosed adult requirements often 0.2–0.6 units/kg/day, lower with residual secretion. These figures describe educational guideline examples, not a universal starting prescription. Acute DKA, pregnancy, children, kidney impairment, hypoglycaemia and variable food access require dedicated dosing plans. Never equate a stable outpatient total daily dose with an IV DKA infusion.\n\nUse appropriate injection technique, rotate sites to avoid lipohypertrophy, check insulin concentration, label, storage and expiry, and ensure glucose and ketone testing supplies. The ICMR 2022 workflow describes basal-bolus regimens with named basal and prandial insulins and emphasizes education and referral. ADA 2027 prefers automated insulin delivery where appropriate and available; multiple daily injections and glucose monitoring remain valuable approaches when technology is unavailable. A pump delivers rapid-acting insulin continuously; interruption may lead quickly to insulin deficiency. Provide a backup delivery and sick-day plan. Hypoglycaemia risk, meal timing, activity, kidney function, affordability and patient preferences guide individualized adjustments. No algorithm substitutes for clinician-directed education and monitoring.",
+      "sources": [
+        "dmRx",
+        "dmRxT127",
+        "t1",
+        "t1IndiaCombined",
+        "dmGoal"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "9.Adult dosage",
+        "9.Mechanism of action",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "DKA and hypoglycaemia: prevent dangerous delay; do not stop basal insulin",
+      "text": "During illness or interrupted insulin delivery, suspected insulin deficiency may manifest as rising ketones, nausea, vomiting, abdominal pain, deep rapid respiration, dehydration or reduced consciousness. Adult DKA criteria from the 2024 consensus combine known diabetes or glucose at least 200 mg/dL, significant ketosis and metabolic acidosis (pH below 7.3 and/or bicarbonate below 18 mmol/L). Blood beta-hydroxybutyrate at least 3 mmol/L or urine ketones at least 2+ supplies the ketosis criterion. Evaluate for infection, pump failure and other precipitants while obtaining urgent specialist care. Emergency treatment must follow fluid, electrolyte and insulin monitoring protocols; pediatric DKA differs, particularly in fluid and neurologic assessment. Never omit all basal insulin during fasting or illness in a person with type 1; adjust under the established plan and monitor glucose and ketones.\n\nHypoglycaemia may result from excess active insulin, delayed carbohydrate, exercise, renal impairment or other factors. Symptoms include sweating, tremor, hunger, palpitations and neuroglycopenia such as confusion. In a conscious person able to swallow, the ADA advises fast-acting carbohydrate (often 15 g for most adults) and recheck after 15 minutes; some automated systems use different amounts. Severe impairment or inability to swallow requires emergency help and appropriate trained rescue (e.g., prescribed glucagon); never give oral substances to a person unable to swallow. Review the precipitant and recurrent risk once stabilized.",
+      "sources": [
+        "dmDxCrisis24",
+        "dmGoal",
+        "dmHypo27",
+        "dmHosp",
+        "t1",
+        "a16"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "8.Emergency management",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Acute complications, chronic organ injury and associated autoimmunity",
+      "text": "DKA can occur when insulin delivery is insufficient because of acute illness, missed or ineffective injections, pump failure or reduced access. Hypoglycaemia is a major treatment-associated risk; recurrent events may impair awareness and require review of glycaemic goals, regimen and rescue support. A person with reduced awareness may not experience typical warning symptoms. Chronic exposure to dysglycaemia contributes to retinal, renal and nerve injury, and cardiovascular risk accumulates with duration and other factors. Retinopathy can be present despite normal acuity: the linked fundus photograph demonstrates characteristic changes shared by diabetes types, not a test for a specific type.\n\nUrine albumin-to-creatinine ratio and eGFR assess different dimensions of kidney injury. Loss of protective sensation and vascular compromise can lead to ulceration; foot findings require specific assessment. Autonomic neuropathy may affect glucose safety and organ function, while skin changes at injection sites can alter insulin absorption. Type 1 autoimmune association with thyroid disease and coeliac disease should prompt appropriate review based on clinical guidance and context. Consider adverse psychosocial effects, distress and treatment burden alongside biomedical complications. No single HbA1c rules out organ injury or repeated lows. Follow the age-, duration- and situation-specific screening recommendations and address acute symptoms without waiting for routine surveillance. Collaborate with relevant teams for abnormal findings.",
+      "sources": [
+        "dmGoal",
+        "dmCKD",
+        "dmFoot",
+        "t1",
+        "dmFundusPic"
+      ],
+      "fields": [
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Follow-up: glucose patterns, safe delivery and organ surveillance",
+      "text": "Review glucose trends including fasting, postprandial and overnight patterns, hypoglycaemia frequency and severity, ketone events and HbA1c. In a person with normal overnight/fasting glucose and postmeal elevations, blindly raising basal insulin can produce overnight hypoglycaemia; reconsider meal dosing and technique with the care team. Inspect injection sites and pump/CGM use where relevant, and verify access to backup capillary glucose and ketone testing. Adjust individualized targets and insulin plans based on daily activities, nutrition, concurrent illness, renal status and ability to carry out treatment. Monitor diabetes-related distress, access barriers and caregiver education.\n\nADA 2027 recommends annual eGFR and random UACR in type 1 duration of at least five years and initial dilated comprehensive adult eye examination five years after onset; established abnormalities or other clinical indications may require earlier or more frequent assessment. Children, pregnancy and atypical situations follow their own recommendations. Assess neuropathy and foot health according to appropriate timing and risk, and consider associated autoimmune conditions. Document follow-up responsibilities, safe storage, medicine access, rescue treatment and urgent warning symptoms. Recurrent unexplained lows, DKA, severe glycaemic symptoms or significant organ abnormalities require clinician-directed reassessment, not simply continuing the last outpatient dose. A patient can be clinically stable but still require scheduled surveillance.",
+      "sources": [
+        "dmCKD",
+        "dmFoot",
+        "dmGoal",
+        "dmRx",
+        "t1"
+      ],
+      "fields": [
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Screening, early detection and prevention of avoidable crises",
+      "text": "Type 1 autoimmune progression is not reliably prevented by diet or exercise. ADA 2027 recommends offering autoantibody screening to those with family history or otherwise known elevated genetic risk, with tests for established islet autoantibodies. A positive screening result needs assessment for overt diabetes and appropriate specialist follow-up; confirmed multiple antibodies warrant staging, counselling and consideration of specialist interventions where available. Monitoring must not delay evaluation of symptoms such as weight loss, polyuria, polydipsia or vomiting. Stage 2 disease may have specific disease-modifying options in some jurisdictions, but exact local approved indications, age limits and safety requirements must be verified. No mass screening mandate or local availability is assumed.\n\nAfter clinical diagnosis, practical prevention involves continuous access to basal insulin, correct administration, glucose and ketone monitoring, individualized sick-day plans and recognition of treatment-related lows. Patients on pumps need backup injection plans and supplies. Families and caregivers should know emergency signs and the prescribed rescue approach; severe inability to swallow requires urgent help, not oral carbohydrate. Coordinate school, work and travel planning, and vaccination and cardiovascular risk management according to individual guidelines. Prevention of chronic complications requires sustained safe glycaemic control and indicated kidney, retinal and foot assessment. Adapt education to affordability and language needs rather than assuming every person has access to an automated delivery system.",
+      "sources": [
+        "dmDiag",
+        "dmRx",
+        "dmGoal",
+        "t1",
+        "dmFoot",
+        "dmCKD"
+      ],
+      "fields": [
+        "12.Prevention"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Reference pathways for type 1 diabetes: updated international and Indian guidance",
+      "text": "The Indian ICMR/DHR January 2022 type 1 diabetes workflow emphasizes recognition, insulin replacement, education, monitoring and referral with practical service-level context. The ADA/EASD updated 2026 adult consensus and ADA Standards of Care 2027 support current classification, continuous glucose monitoring, individualized replacement and access to technology with safe alternatives. ADA section 2 addresses autoimmune stages and classification, section 6 addresses goals and hypoglycaemia/crisis education, and section 9 discusses insulin replacement and delivery. Sections 11 and 12 cover renal, retinal and nerve/foot surveillance; section 16 covers inpatient treatment. The 2024 international adult hyperglycaemic crisis consensus provides biochemical diagnosis of DKA and HHS, but children and pregnant patients require their own detailed management protocols.\n\nThe Indian Young Diabetes Registry report describes a selected young diabetes population, not national prevalence. Use the appropriate guideline and local insulin formulation, concentration, label and pharmacy advice when treating a person. Specific decisions about disease-modifying options, pediatric insulin initiation, pregnancy, emergency infusions and renal dose adjustment require specialist protocols. The licensed fundus photograph illustrates diabetic eye complications without demonstrating a type-specific diagnostic sign. This chapter is original clinical learning material; selected claims are linked and checked, not a clinician-approved treatment protocol or a substitute for clinical judgment. Consult linked disease-specific chapters for emergencies and organ complications.",
+      "sources": [
+        "t1India",
+        "t1IndiaCombined",
+        "t1",
+        "dm27Suite",
+        "dmDiag",
+        "dmGoal",
+        "dmRx",
+        "dmCKD",
+        "dmFoot",
+        "dmDxCrisis24",
+        "t1YR"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Current clinical guidelines",
+        "18.Indian guidelines"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Original MCQ: 213 case 1",
+      "text": "Multiple islet autoantibodies with normal glycaemia: which ADA stage?\nA. Stage 3\nB. Stage 1\nC. Stage 2\nD. DKA\nAnswer: B. Stage 1 is established autoimmunity with normoglycaemia.",
+      "sources": [
+        "dmDiag"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Original MCQ: 213 case 2",
+      "text": "A recently treated type 1 patient has decreasing insulin requirements. What is most plausible?\nA. Insulin can always be stopped\nB. The diagnosis is definitively type 2\nC. Partial remission may reduce requirement; reassess with the clinician\nD. All glucose data are invalid\nAnswer: C. Residual secretion may temporarily improve; this is not permanent cure.",
+      "sources": [
+        "dmRxT127",
+        "t1"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Original MCQ: 213 case 3",
+      "text": "Which mechanism explains ketone generation in marked insulin deficiency?\nA. Suppression of lipolysis\nB. Increased insulin-mediated glucose uptake\nC. Reduced hepatic fatty acid oxidation\nD. Unrestrained lipolysis and hepatic ketogenesis\nAnswer: D. Loss of insulin action permits free fatty acid mobilization and ketone formation.",
+      "sources": [
+        "dmDxCrisis24",
+        "dk2024",
+        "t1"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: 213 case 4",
+      "text": "A 45-year-old with obesity presents with weight loss and ketosis. Which principle applies?\nA. Age and body size cannot exclude type 1; assess insulin deficiency urgently\nB. Type 1 impossible\nC. Never measure ketones in adults\nD. Wait for autoantibodies before care\nAnswer: A. Phenotype is not definitive and acute deficiency takes priority.",
+      "sources": [
+        "dmDiag",
+        "dmGoal"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: 213 case 5",
+      "text": "Why does a person with type 1 require basal insulin between meals?\nA. It is used only for taste\nB. It restrains hepatic glucose output and ketogenesis\nC. It is identical to meal carbohydrate\nD. Its requirement ends with fasting\nAnswer: B. Continuous endogenous-like background insulin is essential even in fasting; dosing needs clinician adjustment.",
+      "sources": [
+        "dmRx",
+        "t1",
+        "dmHosp"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: 213 case 6",
+      "text": "A person with type 1 is vomiting, dehydrated and breathing deeply. Best next step?\nA. Skip all insulin and sleep\nB. Wait until routine HbA1c\nC. Urgent metabolic assessment including ketones and acid-base status\nD. Give a fixed home IV infusion\nAnswer: C. Possible DKA requires emergency assessment and monitored treatment.",
+      "sources": [
+        "dmGoal",
+        "dmDxCrisis24"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 213 case 7",
+      "text": "What can C-peptide results help estimate in a stable insulin-treated adult of uncertain type?\nA. Retinal severity\nB. Degree of acidosis directly\nC. Blood pressure\nD. Endogenous insulin secretion in context\nAnswer: D. Interpret with glucose, renal function and timing; not a reason to delay insulin.",
+      "sources": [
+        "dmDiag",
+        "t1"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: 213 case 8",
+      "text": "A person with severe hypoglycaemic impairment cannot swallow. Which action is appropriate?\nA. Urgent help and trained rescue; avoid oral food/liquid\nB. Pour juice into the mouth\nC. Ignore until breakfast\nD. Give meal insulin\nAnswer: A. Aspiration risk precludes oral carbohydrate when unable to swallow.",
+      "sources": [
+        "dmHypo27",
+        "dmGoal"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Original MCQ: 213 case 9",
+      "text": "An adult with type 1 has disease duration of five years. Which ADA screening is indicated in routine follow-up?\nA. None if asymptomatic\nB. UACR/eGFR and initial dilated eye exam, per context\nC. Only HbA1c\nD. Only ECG for every symptom\nAnswer: B. ADA begins routine adult T1 kidney and eye assessment at the five-year milestone.",
+      "sources": [
+        "dmCKD",
+        "dmFoot"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Original MCQ: 213 case 10",
+      "text": "A glucose episode required another person to administer rescue because of altered function. What distinguishes level 3 hypoglycaemia?\nA. Only HbA1c below 6%\nB. Only glucose exactly 70\nC. Need for assistance due to altered function, without fixed glucose requirement\nD. Presence of albuminuria\nAnswer: C. Clinical assistance requirement defines severe hypoglycaemia.",
+      "sources": [
+        "dmGoal"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

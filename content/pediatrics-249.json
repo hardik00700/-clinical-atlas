@@ -1,0 +1,513 @@
+{
+  "id": 249,
+  "title": "Neonatal sepsis — recognition, diagnosis and neonatal care",
+  "related": [
+    242,
+    243,
+    244,
+    245,
+    246,
+    248,
+    646,
+    1309
+  ],
+  "refs": {
+    "neoICMR": [
+      "ICMR/DHR neonatal sepsis standard treatment workflow, July 2020",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf"
+    ],
+    "neoICMRVol": [
+      "ICMR Standard Treatment Workflows Vol 3, neonatal sepsis July 2020, p55",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131850_stw_vol_3_20222.pdf#page=55"
+    ],
+    "neoWHO24": [
+      "WHO 2024 serious bacterial infections in infants aged 0–59 days",
+      "https://www.who.int/publications/i/item/9789240102903/"
+    ],
+    "neoWHORec": [
+      "WHO 2024 recommendations and evidence, hospital and non-hospital pathways",
+      "https://www.ncbi.nlm.nih.gov/books/NBK610598/"
+    ],
+    "neoWHOSepsis": [
+      "WHO 2024 hospitalized suspected sepsis recommendation B.2",
+      "https://www.ncbi.nlm.nih.gov/books/NBK610598/table/ch3.tab19/"
+    ],
+    "neoWHOComparison": [
+      "WHO comparison of AWaRe 2022 versus SBI recommendations 2024, p4",
+      "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/surveillance--prevention---control-%28spc%29/control---response-strategies-%28csr%29/infections-in-children.pdf#page=4"
+    ],
+    "neoDeNIS": [
+      "Delhi Neonatal Infection Study collaboration, 2016 tertiary centre cohort",
+      "https://pubmed.ncbi.nlm.nih.gov/27633433/"
+    ],
+    "neoMSD": [
+      "MSD Manual Professional: neonatal sepsis",
+      "https://www.msdmanuals.com/professional/pediatrics/infections-in-neonates/neonatal-sepsis"
+    ],
+    "neoCDC": [
+      "CDC neonatal intensive care central line-associated infection prevention guidance",
+      "https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Define neonatal sepsis and distinguish timing, clinical suspicion and microbiological confirmation",
+      "text": "Neonatal sepsis refers to systemic infection in the newborn period (first 28 days of life), with clinical illness and potential organ dysfunction. A sick neonate may have bacteraemia, meningitis, pneumonia, another localized infectious focus, or clinical sepsis without a positive culture. Microbiologically confirmed sepsis requires appropriate organism detection and interpretation; clinical suspicion can warrant prompt treatment before confirmation. A negative culture does not alone exclude illness, particularly if sampling was inadequate or antibiotics preceded collection. Conversely a positive culture may represent contamination or true infection depending on organism, sample quality, devices and clinical evidence.\n\nEarly- versus late-onset sepsis helps organize maternal/perinatal versus environmental and healthcare exposures. In the Indian DeNIS cohort early disease was defined by onset within the first 72 hours; later episodes followed that window. Other guidelines and surveillance definitions use different boundaries (for example the first week of life in some settings), so state the study definition when comparing outcomes. Timing aids differential reasoning but does not establish the pathogen; organisms and infection routes overlap. WHO 2024 serious bacterial infection recommendations include young infants aged 0–59 days, a broader group than neonates. They differentiate suspected sepsis, meningitis, pneumonia and other syndromes in hospital or if referral is not feasible. This chapter concerns neonatal care and does not apply an adult Sepsis-3 SOFA rule to a newborn. Clinical assessment depends on gestational and postnatal age and the care setting.",
+      "sources": [
+        "neoMSD",
+        "neoDeNIS",
+        "neoWHO24",
+        "neoICMR"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Indian neonatal infection burden and antimicrobial resistance: DeNIS study",
+      "text": "Sepsis is an important cause of neonatal illness, intensive care admission and death, particularly in lower-resource settings and in premature or low-birthweight infants. The measured burden varies with definitions, setting, access to care, blood culture quality and antibiotic exposure before sampling. The Delhi Neonatal Infection Study (DeNIS), published in 2016, prospectively followed newborns born in three tertiary-care Delhi centres who were subsequently admitted to intensive care. Between 2011 and 2014, 13,530 neonates were enrolled among 88,636 live births. The enrolled cohort's reported rates were 14.3% total sepsis and 6.2% culture-positive sepsis. These figures are not population incidence of sepsis among all Indian live births and cannot be assumed to be current in 2026.\n\nIn that selected cohort about two-thirds of isolates were Gram-negative, prominently Acinetobacter, Klebsiella and E. coli, with substantial resistance observed. The pathogen mix did not markedly differ by early/late timing in that dataset. This finding is a reminder that a classic textbook distinction between vertically acquired early pathogens and device-associated later pathogens is imperfect in Indian tertiary care. A local facility needs current microbiological surveillance rather than selecting empirical antibiotics from an old Delhi study's proportions. Differences in referral, preterm care, device use and current resistance affect the clinical picture. Recognize risks in community births as well as hospitalized neonates and facilitate access to timely evaluation.",
+      "sources": [
+        "neoDeNIS",
+        "neoMSD",
+        "neoICMR"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Maternal, neonatal and healthcare-associated risk factors",
+      "text": "Early neonatal bacterial infection can reflect exposure before or around delivery. Maternal fever, suspected intra-amniotic infection, prolonged rupture of membranes and prematurity are important clues; the ICMR workflow specifically lists prolonged membrane rupture of at least 18 hours, preterm prelabour rupture, maternal infection and potentially unclean delivery or examinations as risk context. Group B Streptococcus and E. coli are classic important organisms in early-onset teaching; distribution varies across regions, prophylaxis policies, gestational age and hospitals. Do not assume that one of these is necessarily the pathogen in a given Indian newborn.\n\nPremature and low-birthweight infants have reduced biological reserve and often require prolonged hospitalization, invasive devices and respiratory support. Late-onset infection may be acquired through skin or mucosal colonization, a vascular catheter, healthcare contacts or community exposure. Coagulase-negative staphylococci, S. aureus, Gram-negative bacilli and, particularly among very low birthweight or otherwise high-risk hospitalized babies, Candida are important possibilities. Viral illness, including disseminated herpes simplex, can mimic bacterial sepsis. Timing and risk factors cannot establish the organism. Assess antenatal, intrapartum and postnatal history, prior antimicrobial exposure, device days, local culture and susceptibility patterns, and contacts. Lack of a recognized maternal risk factor does not exclude serious infection in a symptomatic neonate, and prematurity changes the reliability of signs and safety of observation.",
+      "sources": [
+        "neoICMR",
+        "neoMSD",
+        "neoDeNIS"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Why newborns deteriorate rapidly: immature immunity and organ physiology",
+      "text": "A newborn has limited immunological and physiological reserve compared with an older child. Immaturity of skin and mucosal barriers, especially in premature infants, and differences in innate and adaptive defenses make invasion and dissemination more likely. Perinatal exposure or disruption of barriers by procedures and intravascular access can permit organisms to enter tissues and the bloodstream. A vascular catheter may allow colonization at a device interface and systemic infection. Invasive infection can trigger a dysregulated inflammatory response with impaired vascular tone, capillary leakage, abnormal tissue perfusion and disruption of organ function.\n\nThe respiratory system may respond with tachypnoea, grunting, apnoea or escalating oxygen need. Immaturity and systemic compromise reduce feeding and activity; glucose instability can reflect limited stores, poor intake and increased metabolic stress. Poor perfusion, acidosis, renal impairment and clotting disturbances can develop in severe illness. Temperature instability can manifest as hypothermia, normothermia or fever rather than a dependable febrile response. Meningeal infection may present with subtle neurologic changes or seizures without classic meningeal signs. The mechanisms explain why change in feeding, alertness, colour, respiration and perfusion can be important even when findings seem nonspecific. Blood cultures, organ-function measurements and examination help assess infection and severity, but do not replace repeated reassessment. Treatment aims to control the pathogen promptly and support developing organs while avoiding treatment-related injury.",
+      "sources": [
+        "neoMSD",
+        "neoWHORec",
+        "neoICMR",
+        "neoCDC"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Progression from subtle change to organ dysfunction and the recovery period",
+      "text": "Infection may be established before birth, manifest soon after delivery, or develop later during hospitalization or at home. Early signs can be subtle: altered feeding, reduced activity, temperature variation, respiratory instability or jaundice with other signs. A stable appearance at one assessment is not proof that an at-risk infant cannot subsequently deteriorate. Close serial evaluation is important when an observation pathway is appropriate. A baby with significant respiratory, circulation or neurologic deterioration should not be left on observation simply because the initial risk assessment looked reassuring.\n\nWithout adequate management, invasive infection and inflammatory changes can lead to shock, respiratory failure, metabolic disturbance, disseminated clotting abnormalities, acute kidney injury or meningitis. Some organisms cause localized infectious foci that require different treatment duration or interventions. Treatment response varies according to susceptibility, burden, source, gestation and coexisting illness; a persistent clinical problem requires reassessment rather than continued empirical therapy without review. Microbiological results can support narrowing or stopping treatment when the clinical course and validated policy support the decision. Recovery includes stable respiration, perfusion, temperature, feeding and growth, not simply an improving biomarker. Very premature or severely affected survivors may need prolonged monitoring and neurodevelopmental follow-up, especially after CNS infection. Reassess hearing or other complications according to the indication and the treating team's follow-up pathway. No fixed time course applies to all neonatal sepsis.",
+      "sources": [
+        "neoICMR",
+        "neoMSD",
+        "neoWHORec"
+      ],
+      "fields": [
+        "1.Natural history",
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "History and bedside examination: newborn illness often lacks specific signs",
+      "text": "Ask about gestational age, birth weight, maternal fever or infection, rupture of membranes, labour and delivery conditions, neonatal resuscitation, feeding progression, jaundice, previous antibiotics and any hospital or device exposure. Establish when the symptoms began relative to birth and whether care needs have changed. Families may report that a baby is feeding poorly, difficult to wake, breathing differently or less active; these observations deserve attention. In neonates, sepsis can be present with temperature instability or respiratory compromise without obvious fever. Other findings may include apnoea, cyanosis, altered tone, abdominal distension, vomiting, reduced spontaneous movement, seizures, skin changes or bleeding. Interpret findings in the gestational age and clinical context.\n\nExamine temperature, respiratory effort, oxygenation, heart rate and perfusion, colour, responsiveness, hydration, feeding tolerance, abdominal findings, skin and umbilicus; check glucose where appropriate. Signs of poor perfusion, severe respiratory distress, repeated apnoea, seizures or altered consciousness require urgent neonatal assessment. An infant with risk alone and no concerning illness may be eligible for structured facility observation depending on local protocols, but a symptomatic newborn can deteriorate quickly. Do not rule out invasive infection based on a normal temperature or lack of neck stiffness. Document trajectory and actual measurements; repeated examinations can identify deterioration before a single laboratory result becomes informative.",
+      "sources": [
+        "neoMSD",
+        "neoICMR",
+        "neoWHORec"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "4.Clinical assessment",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Investigations: cultures and assessment of organ function without delaying stabilization",
+      "text": "Obtain an appropriately collected blood culture before empirical antibiotics whenever feasible without delaying necessary urgent treatment. Culture volume and collection technique matter in neonates; inadequate samples, contamination and prior antibiotics can alter interpretation. CBC with differential and platelets, CRP or procalcitonin where available can support an assessment but have limitations. Inflammatory markers can be normal early, rise in noninfective conditions or depend on time since birth; serial trends alongside clinical course and cultures are more informative than a single result. A normal initial count or marker cannot justify withholding necessary care in a sick newborn. The Indian STW includes clinical tests of glucose, renal function, electrolytes and chest radiography when indicated. Blood gas and other investigations are chosen to assess respiratory/metabolic compromise, perfusion and relevant organ dysfunction.\n\nConsider lumbar puncture for CSF studies in suspected serious infection/meningitis, when clinically feasible and the infant is stable. Stabilize first if unsafe and do not delay essential antimicrobial treatment solely to obtain CSF. CSF culture and interpretation require age-specific context. Urine culture is more relevant in selected late-onset evaluations than routine early-onset work-up. Evaluate potential focal sources and device-related infection; consult microbiology on unusual or potentially contaminant cultures. Serial examination and culture review guide supportive care, diagnosis and targeted antibiotic decisions. The laboratory should inform rather than replace the clinical assessment.",
+      "sources": [
+        "neoICMR",
+        "neoMSD",
+        "neoWHORec"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Differential of the ill neonate: infectious and noninfectious causes may overlap",
+      "text": "A newborn with tachypnoea soon after delivery may have transient tachypnoea, respiratory distress syndrome, pneumonia or sepsis, and conditions can coexist in a premature baby. Birth asphyxia, hypoxic-ischaemic encephalopathy and metabolic disturbances can cause abnormal tone, feeding failure, apnoea or seizures. Check oxygenation, perfusion, glucose and history before ascribing signs to a benign transition. Cyanosis or poor perfusion may indicate congenital heart disease or another circulatory disorder. Hypoglycaemia can mimic or accompany sepsis; measurement and prompt correction according to neonatal guidance are important while evaluating the underlying illness.\n\nAbdominal distension, feeding intolerance, bloody stools or systemic deterioration in a preterm infant can raise concern for necrotizing enterocolitis, which may coexist with infection and demands specialist assessment. Focal infection, meningitis, urinary infection and pneumonia may all produce systemic signs. Consider viral or fungal infection where age, skin lesions, immune status, healthcare exposure or clinical course suggest them. A positive inflammatory marker does not by itself distinguish infection from perinatal stress, and a negative early result cannot rule out disease. Interpret culture with sample quality, organism and devices in mind. In a clinically unwell neonate evaluate and stabilize in parallel rather than waiting for complete aetiological certainty. Select further diagnostic workup by presentation, exposure, gestation and response to care.",
+      "sources": [
+        "neoMSD",
+        "neoICMR",
+        "neoWHORec"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Risk and severity assessment: local neonatal pathways versus adult scores",
+      "text": "Neonatal sepsis assessment uses gestation, age, maternal exposures, clinical signs and organ function rather than applying an adult SOFA or qSOFA score. The Indian ICMR workflow uses red flags, yellow signs or maternal risk factors, and gestational age to guide facility action. High probability is signalled by any red flag, two yellow signs/risk factors, or even one yellow sign/risk factor when gestation at birth was 32 weeks or less. The listed red features include shock, severe respiratory compromise, multisite bleeding and certain maternal/perinatal findings. A single yellow sign/risk factor in an infant born beyond 32 weeks may fit close observation in the workflow if no red flag is present, with escalation when additional signs develop. This is a structured facility pathway, not authorization for home observation of an ill newborn.\n\nThe workflow is from 2020 and needs local protocol review. Early-onset prediction tools developed in well-resourced settings and specified gestational ages are not universally validated for all Indian neonates, especially very preterm infants or in a different local infection epidemiology. Respiratory support needs, perfusion, consciousness, glucose and acid-base status, signs of CNS or other organ involvement, cultures and clinical trajectory indicate urgency. No single normal test or low calculated risk overrules clinical deterioration. Timely escalation is based on the whole infant, not a biomarker threshold alone.",
+      "sources": [
+        "neoICMR",
+        "neoICMRVol",
+        "neoMSD",
+        "neoWHORec"
+      ],
+      "fields": [
+        "7.Management implications",
+        "7.Risk stratification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Prompt empirical treatment, neonatal supportive care and antimicrobial stewardship",
+      "text": "A newborn with suspected serious infection requires timely neonatal team assessment, cultures where feasible and appropriate empiric antimicrobials without dangerous delay, plus supportive care for breathing, thermoregulation, circulation, glucose and nutrition. ICMR directs empiric antibiotic selection by local/unit policy; this is crucial with differing onset, gestation, suspected CNS involvement and current resistance patterns. WHO 2024 recommendation B.2 for hospitalized young infants aged 0–59 days with suspected sepsis recommends ampicillin plus gentamicin IM/IV for at least ten days as first-choice empiric management in its specified framework. Its guideline table gives ampicillin 50 mg/kg per dose every 12 hours in the first week of life and every 8 hours thereafter; gentamicin 5 mg/kg per dose once daily in the first week and 7.5 mg/kg once daily thereafter. These are source-specific WHO examples, not a unit prescription for every preterm infant or a meningitis regimen. Neonatal dosing must account for gestational/postmenstrual and postnatal age, weight, renal function, local resistance, drug levels when indicated, and exact syndrome. Do not extrapolate to renal impairment, very preterm infants, device-associated or resistant infection without specialist protocols.\n\nReview cultures and clinical course with microbiology/neonatology; narrow, change or stop therapy according to confirmed focus, susceptibility and validated neonatal policy. ICMR reviews around 48 hours and subsequently as indicated rather than committing every low-probability episode to a full course. Suspected meningitis, staphylococcal disease or resistant hospital-associated infection needs different syndrome-specific treatment. Avoid mixing guideline duration or dosing rules between settings.",
+      "sources": [
+        "neoICMR",
+        "neoWHO24",
+        "neoWHOSepsis",
+        "neoWHORec",
+        "neoWHOComparison",
+        "neoDeNIS"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Treatment escalation",
+        "9.Pediatric dosage",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Emergency recognition and initial stabilization for a deteriorating infant",
+      "text": "Severe respiratory distress, apnoea, cyanosis, poor perfusion or shock, convulsions, major change in responsiveness, abnormal temperature with clinical illness or significant feeding failure require immediate assessment and appropriate emergency referral. A potentially septic newborn should be cared for by a neonatal service; seek urgent assistance and arrange safe transport with appropriate support where needed. Assess airway, breathing, circulation, temperature and glucose with neonatal-specific equipment and competencies. Provide indicated respiratory support, correct clinically significant glucose derangement according to neonatal pathways and manage perfusion with close monitoring. Prematurity changes tolerance of both fluid and ventilation; do not copy adult sepsis fluid boluses, vasopressor doses or shock targets to newborns. Seek specialist input for ongoing shock or respiratory failure.\n\nObtain a suitable blood culture if feasible before starting appropriately selected empirical antimicrobial therapy; urgent treatment and stabilization take priority if sampling or transport creates dangerous delay. Investigate likely CNS involvement when safe and evaluate other causes of collapse in parallel. Do not wait for CRP, CBC or a positive culture to treat a critically ill infant. Consider possibility of resistant organisms or device-associated infection and involve the unit's microbiology team. WHO separates hospital care from exceptional non-hospital options when referral is not feasible; that is not advice to treat sepsis at home when referral is possible. This chapter does not provide unverified neonatal resuscitation drug/fluid orders.",
+      "sources": [
+        "neoICMR",
+        "neoWHO24",
+        "neoWHORec",
+        "neoMSD"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "8.Emergency management",
+        "11.Immediate interventions",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Complications: infection focus, systemic inflammation and treatment-related risks",
+      "text": "Neonatal sepsis may progress to respiratory failure, circulatory shock, poor tissue oxygen delivery and acid-base or metabolic disturbances. Renal hypoperfusion and systemic injury can impair filtration, affecting drug clearance as well as fluid and electrolyte handling. Thrombocytopenia or coagulopathy can accompany severe illness. Meningitis is especially important because it may present without obvious focal or meningeal signs, require a different antimicrobial regimen and duration, and lead to later neurologic or hearing sequelae. Focal infections or device-associated bloodstream infection need evaluation for the source and appropriate source-management decisions with specialist support. Prematurity and other neonatal illness increase vulnerability.\n\nTreatment also creates risks. Aminoglycoside exposure requires attention to neonatal dosing, renal function and drug-level monitoring when indicated; accumulation can increase kidney or hearing risk. Prolonged unnecessary broad-spectrum antibiotic courses can promote resistance and disrupt microbiological ecology. Inadequate treatment of true invasive infection is also dangerous, so stewardship means appropriate initial management followed by careful review, not delaying needed therapy. Repeated reassessment of respiratory support, perfusion, feeding, temperature and laboratory findings helps identify evolving complications rather than relying on a single marker. Document organism and susceptibilities, CNS or other focus, infection control concerns and treatment adverse events. Plan follow-up according to severity, gestational age, development and any organ injury, particularly after meningitis or a prolonged critical illness.",
+      "sources": [
+        "neoMSD",
+        "neoWHORec",
+        "neoICMR",
+        "neoCDC",
+        "neoDeNIS"
+      ],
+      "fields": [
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Reassessment, culture-directed management and post-discharge follow-up",
+      "text": "Review the infant frequently for clinical evolution: activity, feeding, temperature, oxygen/ventilatory needs, perfusion, metabolic stability and organ function. Review cultures, specimen reliability, clinical findings and biomarker trends as appropriate. The ICMR 2020 workflow has a formal review at 48 hours, considering clinical disappearance, improvement or deterioration of sepsis signs and supportive laboratory information. If therapy continues it calls for further reassessment with culture and CSF information; follow the actual unit pathway rather than applying exact outpatient stop rules. A negative culture alone is insufficient if the infant remains seriously unwell or a focus is suspected. A transient CRP rise alone also does not require escalation of every treatment episode. Persistent illness or resistant culture results should prompt diagnostic and therapeutic review, including foci, device issues, alternative diagnoses and appropriate drug exposure.\n\nWhen stable enough for discharge, ensure adequate feeding and growth, temperature and respiratory stability, completion or supervised continuation of treatment as appropriate, and clearly documented microbiology and follow-up. Counsel caregivers regarding urgent re-evaluation for poor feeding, temperature instability, reduced activity, respiratory distress, apnoea, seizures or colour change. Infants with CNS infection, prematurity or severe systemic illness may need developmental, hearing or other specialist follow-up tailored to findings. Ensure access and referral arrangements; normal initial recovery does not exclude later sequelae. The care team should document who will follow culture results or pending tests and the return pathway.",
+      "sources": [
+        "neoICMR",
+        "neoICMRVol",
+        "neoMSD",
+        "neoWHORec"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention and screening: maternal, delivery and unit-based interventions",
+      "text": "Prevention begins with appropriate antenatal care, recognition of maternal infection risk, hygienic delivery and obstetric policies for intrapartum antibiotic prophylaxis where indicated. Group B Streptococcus prophylaxis evidence and protocols are setting-specific; do not assume every mother should receive antibiotics because of a single risk factor. After birth assess maternal exposure history, gestational age and neonatal clinical state. Encourage early recognition of feeding, breathing or activity changes. Support safe feeding, thermoregulation and appropriate neonatal care; prematurity and low birthweight require additional care. Risk-based newborn observation should be structured, with clear escalation if signs evolve.\n\nIn neonatal units, hand hygiene, aseptic practices, care of vascular access and other devices, review of continuing device necessity, and appropriate cleaning and infection surveillance are essential. CDC NICU CLABSI guidance recommends removing PICCs as soon as they are no longer needed; this does not mean arbitrary replacement of a necessary catheter. Review local unit infection-prevention policies for insertion and maintenance bundles, age-appropriate products and outbreak detection. Antimicrobial stewardship and local susceptibility monitoring reduce unnecessary exposure while ensuring prompt effective treatment where indicated. Distinguish prevention and surveillance from diagnosis: a baby becoming symptomatic requires urgent clinical evaluation irrespective of earlier risk assessment or prophylaxis. Educate caregivers on early warning signs and safe referral, especially where transport and neonatal services are limited.",
+      "sources": [
+        "neoMSD",
+        "neoICMR",
+        "neoCDC",
+        "neoDeNIS"
+      ],
+      "fields": [
+        "12.Prevention"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Evidence hierarchy and Indian versus WHO guideline scope",
+      "text": "The ICMR/DHR neonatal sepsis standard treatment workflow dated July 2020 was included in later Indian workflow collections. Its red/yellow flag and gestation-based facility assessment, culture collection, neonatal supportive care, local empirical antibiotic policy and 48-hour review provide Indian service context. The WHO 2024 guideline covers serious bacterial infections in infants aged 0–59 days, broader than the neonatal period. It is syndrome- and setting-specific; hospital management is distinct from recommendations used only when referral cannot be achieved. The WHO AWaRe comparison explains updates to suspected-sepsis empirical choices and duration; use the current guideline table and local specialist policy rather than importing a single duration into meningitis, pneumonia or low-probability culture-negative episodes. Neonatal dosing needs gestational age, postnatal age, renal function and unit formulary verification.\n\nDeNIS is a historical selected tertiary-centre cohort in Delhi, not an updated national antibiogram. It highlights the value of local culture and resistance surveillance. MSD Professional is a secondary reference for clinical signs, differential diagnosis and culture investigation; CDC NICU guidance supports device-related prevention. This chapter synthesizes educational material and selected evidence checks, not comprehensive clinical validation or independent neonatal specialist approval. Current hospital antibiotic policy, local microbiology and specialist dosing guidance take precedence for the individual patient. Link clinical learning to neonatal triage, respiratory distress, hypoglycaemia, seizures and transport rather than using a simplified adult emergency pathway.",
+      "sources": [
+        "neoICMR",
+        "neoICMRVol",
+        "neoWHO24",
+        "neoWHOSepsis",
+        "neoWHOComparison",
+        "neoDeNIS",
+        "neoMSD",
+        "neoCDC"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Current clinical guidelines",
+        "18.Indian guidelines"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Original MCQ: 249 case 1",
+      "text": "Which statement about the first 72 hours of life is appropriate in neonatal sepsis definitions?\nA. Every case has the same pathogen\nB. DeNIS classified onset ≤72 hours as early; definitions may vary\nC. Later illness cannot be sepsis\nD. It establishes microbiological confirmation\nAnswer: B. Timing is a surveillance/clinical descriptor rather than proof of cause.",
+      "sources": [
+        "neoDeNIS",
+        "neoMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Original MCQ: 249 case 2",
+      "text": "The 2016 DeNIS study enrolled NICU-admitted neonates at three Delhi tertiary centres. What is a valid inference?\nA. Its 14.3% total sepsis figure applies to all Indian newborns today\nB. It establishes nationwide antibiogram in 2026\nC. Its rates and resistance patterns describe that selected historical cohort\nD. All cases were culture-positive\nAnswer: C. The cohort design and period limit generalization and do not replace local current susceptibility data.",
+      "sources": [
+        "neoDeNIS"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Original MCQ: 249 case 3",
+      "text": "A preterm newborn develops apnoea, poor feeding and hypothermia. Which interpretation is safest?\nA. No fever means no sepsis\nB. Routine home observation\nC. Wait several days for a CBC\nD. Urgent neonatal evaluation for serious infection and alternative causes\nAnswer: D. Temperature instability and nonspecific severe signs can signal neonatal sepsis.",
+      "sources": [
+        "neoICMR",
+        "neoMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 249 case 4",
+      "text": "A very sick infant has a normal early CRP. What is the appropriate interpretation?\nA. A single normal early marker does not exclude sepsis\nB. Sepsis ruled out\nC. Antibiotics can never be needed\nD. Further assessment contraindicated\nAnswer: A. Biomarkers need timing, cultures and clinical correlation; serious illness requires prompt care.",
+      "sources": [
+        "neoICMR",
+        "neoMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Original MCQ: 249 case 5",
+      "text": "In the ICMR 2020 facility workflow, one yellow sign/risk factor in a baby born at 30 weeks suggests which pathway?\nA. Routine home care\nB. High-probability assessment and timely investigation/treatment\nC. No risk if afebrile\nD. Adult qSOFA score only\nAnswer: B. The pathway considers ≤32 weeks gestation with one yellow sign/risk factor as high probability.",
+      "sources": [
+        "neoICMR",
+        "neoICMRVol"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 249 case 6",
+      "text": "A suspected septic neonate is haemodynamically unstable and CSF sampling is unsafe. What is most appropriate?\nA. Delay stabilization and treatment until LP\nB. Discharge\nC. Stabilize, treat urgently and perform LP when clinically safe\nD. No CNS infection is possible\nAnswer: C. Unsafe LP should not delay necessary stabilization and empirical antimicrobial care.",
+      "sources": [
+        "neoICMR",
+        "neoMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: 249 case 7",
+      "text": "Which factor is essential when choosing empiric neonatal antibiotics in an Indian unit?\nA. The 2016 Delhi cohort alone\nB. Adult dose per body weight without neonatal review\nC. Any broad agent for every infant\nD. Current local neonatal policy, age/gestation, source and susceptibility information\nAnswer: D. WHO guidance has defined context and ICMR emphasizes local/unit policy.",
+      "sources": [
+        "neoICMR",
+        "neoWHORec",
+        "neoDeNIS"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Original MCQ: 249 case 8",
+      "text": "A neonate has persisting signs of serious infection despite negative early blood culture. What is appropriate?\nA. Reassess clinical course, sampling, focus and alternative causes with the neonatal team\nB. Stop solely because one result is negative\nC. Repeat the same course indefinitely\nD. No further evaluation\nAnswer: A. Cause-directed clinical review is needed; negative culture alone is not exclusion.",
+      "sources": [
+        "neoICMR",
+        "neoMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Original MCQ: 249 case 9",
+      "text": "Which central line practice is supported by CDC NICU guidance?\nA. Keep unnecessary PICCs indefinitely\nB. Remove PICCs when no longer needed\nC. Replace every line daily in every infant\nD. No aseptic practice needed\nAnswer: B. Review device necessity and remove unnecessary access to reduce infection risk.",
+      "sources": [
+        "neoCDC"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: 249 case 10",
+      "text": "A very ill newborn has poor perfusion, severe breathing difficulty and altered responsiveness. Which strategy is best?\nA. Wait for a biomarker\nB. Apply adult sepsis bolus orders without adaptation\nC. Urgent neonatal stabilization and empirical care under specialist protocol\nD. Delay transfer for oral supplements\nAnswer: C. Neonatal physiology and urgent support require neonatal-specific assessment and treatment.",
+      "sources": [
+        "neoICMR",
+        "neoWHORec",
+        "neoMSD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

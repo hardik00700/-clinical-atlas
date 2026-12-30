@@ -45,7 +45,7 @@ async function smoke(browser,url,variant,width){
   await page.getByRole('button',{name:'Light mode',exact:true}).click();assert.notEqual(await page.locator('.reader8').getAttribute('data-theme'),'dark')
   // Capture actual new clinical visuals in the same offline synthetic session.
   if((variant==='standalone'&&width===390)||(variant==='desktop'&&width===820)||(variant==='standalone'&&width===1366)){
-   const [id,visual]=width===390?[114,'aki-hyperk-ecg']:width===820?[501,'anemia-morphology-map']:[600,'ida-treatment-followup'];
+   const [id,visual]=width===390?[213,'t1dm-stage-map']:width===820?[249,'neo-sepsis-assessment']:[214,'t2dm-therapy-map'];
    await page.evaluate(id=>go(id),id);await page.getByRole('button',{name:'Detailed study',exact:true}).click()
    const figure=page.locator('[data-visual="'+visual+'"]');assert(await figure.isVisible());await figure.scrollIntoViewIfNeeded();await noOverflow(page,variant+' '+visual+' '+width);
    await capture(page,variant+'-'+width+'-'+visual)

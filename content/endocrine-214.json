@@ -10,7 +10,12 @@
     229,
     369,
     1117,
-    97
+    97,
+    101,
+    115,
+    114,
+    501,
+    127
   ],
   "refs": {
     "dmIndia": [
@@ -60,6 +65,38 @@
     "dmSema": [
       "DailyMed Ozempic semaglutide injection label",
       "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42bdd912-2393-44c4-b7e0-47672ca28991"
+    ],
+    "dm27Suite": [
+      "ADA Standards of Care 2027, official clinical guideline suite",
+      "https://professional.diabetes.org/standards-of-care"
+    ],
+    "dmHypo27": [
+      "ADA 2027 section 6, hypoglycaemia treatment and safety",
+      "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=15"
+    ],
+    "dmDxCrisis24": [
+      "2024 adult hyperglycaemic crises consensus, diagnostic criteria",
+      "https://diabetesjournals.org/care/article-pdf/doi/10.2337/dci24-0032/773312/dci240032.pdf#page=6"
+    ],
+    "dmRxT127": [
+      "ADA 2027 section 9, type 1 insulin treatment, pp S209–",
+      "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S209/903319/dc27s009.pdf#page=5"
+    ],
+    "dmFundusPic": [
+      "Hao et al., diabetic retinopathy fundus teaching image, CC BY 4.0",
+      "https://commons.wikimedia.org/wiki/File:Fundus_-_diabetic_retinopathy.png"
+    ],
+    "dmUlcerPic": [
+      "Dr. Lorimer, diabetic plantar ulcer example, CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:Diabetic_Planta_ulcer.jpg"
+    ],
+    "dk2024": [
+      "ADA/EASD/JBDS/AACE/DTS • adult hyperglycemic crises consensus, 2024",
+      "https://diabetesjournals.org/care/article/47/8/1257/156808/"
+    ],
+    "hyADA": [
+      "ADA Standards of Care 2026 • glycemic goals and hypoglycemia",
+      "https://diabetesjournals.org/care/article-split/49/Supplement_1/S132/163927/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic"
     ]
   },
   "rows": [
@@ -77,10 +114,11 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
-      "group": 1,
+      "group": 3,
       "section": "definition",
       "heading": "Risk factors and India burden",
       "text": "Family history, abdominal adiposity, inactivity, previous gestational diabetes, polycystic ovary syndrome, hypertension, dyslipidaemia and advancing age increase risk; South Asian metabolic risk may occur at relatively low BMI. The 2023 ICMR-INDIAB cross-sectional study (data 2008–2020) estimated weighted diabetes prevalence 11.4% (95% CI 10.2–12.5) and prediabetes 15.3% (13.9–16.6) among surveyed adults nationally. These are estimates of all diabetes, not an exact current type 2 count.",
@@ -95,10 +133,11 @@
         "1.Etiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
-      "group": 2,
+      "group": 4,
       "section": "pathophysiology",
       "heading": "Insulin resistance in adipose, muscle and liver",
       "text": "Insulin normally promotes muscle glucose uptake, limits hepatic glucose production and inhibits lipolysis. In insulin resistance, muscle uses less glucose, hepatic gluconeogenesis continues and excess fatty acids contribute to metabolic stress. Beta cells initially compensate by increasing insulin secretion; progressive dysfunction leads to fasting and postprandial hyperglycaemia. Altered incretin physiology, glucagon and renal glucose reabsorption contribute.",
@@ -113,10 +152,11 @@
         "2.Biochemistry"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
-      "group": 2,
+      "group": 4,
       "section": "pathophysiology",
       "heading": "Hyperglycaemia and mechanisms of organ injury",
       "text": "High circulating glucose causes osmotic diuresis with thirst and dehydration. Chronic hyperglycaemia, inflammation, oxidative stress and glycation contribute to microvascular and macrovascular injury. Albuminuria, reduced eGFR, neuropathy and retinal injury may evolve independently. Severe insulin deficiency during acute illness may produce DKA, while profound dehydration and hyperosmolality are prominent in HHS; overlap can occur.",
@@ -131,10 +171,11 @@
         "2.Mechanism of complications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
-      "group": 3,
+      "group": 6,
       "section": "presentation",
       "heading": "Symptoms and danger signs",
       "text": "Often detected on screening while asymptomatic. Polyuria, nocturia, polydipsia, blurring of vision, fatigue, genital infections and delayed wound healing may occur. Weight loss, vomiting, abdominal pain, Kussmaul breathing, confusion, severe dehydration or coma require urgent assessment for DKA/HHS or other acute illness. Neuropathy and retinopathy can precede diagnosis.",
@@ -149,10 +190,11 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
-      "group": 4,
+      "group": 6,
       "section": "presentation",
       "heading": "Comprehensive first clinical evaluation",
       "text": "Assess personal/family history, weight trajectory, prior GDM, steroid use, cardiovascular/renal symptoms, smoking, nutrition, activity, medications, hypoglycaemia, psychosocial and financial constraints. Measure BP, anthropometry, peripheral pulses and inspect feet including sensation. Assess vision and arrange retinal exam. Review diabetes classification if rapid deterioration, early onset, family clustering or suspected pancreatic disease.",
@@ -168,10 +210,11 @@
         "4.Systemic examination"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "investigations",
       "heading": "ADA 2027 laboratory diagnostic routes",
       "text": "In nonpregnant people, diabetes is diagnosed by standardised laboratory A1C ≥6.5%; fasting venous plasma glucose ≥126 mg/dL after at least 8 h without calories; 2-h plasma glucose ≥200 mg/dL after 75 g oral glucose; or random plasma glucose ≥200 mg/dL with classic symptoms or hyperglycaemic crisis. Without unequivocal hyperglycaemia, obtain two abnormal results (two different tests concurrently or repeat on another occasion). For discordance repeat the abnormal test and consider interference.",
@@ -185,10 +228,11 @@
         "5.Laboratory interpretation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "investigations",
       "heading": "A1C limitations, prediabetes and follow-up testing",
       "text": "A1C reflects recent glycaemia but is distorted by altered erythrocyte turnover, anaemia, haemoglobin variants, pregnancy or recent transfusion. Use plasma glucose criteria when unreliable. ADA/ICMR prediabetes ranges include FPG 100–125 mg/dL, 2-h OGTT 140–199 mg/dL or A1C 5.7–6.4%. Risk is continuous; screen according to population/risk and reassess progression. Glucose meters or CGM aid management but should not replace validated diagnostic laboratory tests.",
@@ -202,10 +246,11 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "investigations",
       "heading": "Baseline complication screening",
       "text": "Check A1C, eGFR and random urine albumin/creatinine ratio, lipids, BP and other tests guided by clinical findings. Measure eGFR and UACR at least annually in all with type 2 diabetes; confirm albuminuria persistence, considering exercise, illness and marked hyperglycaemia. Retinal examination at diagnosis, annual comprehensive foot assessment including protective sensation and pulses; review more often if abnormalities. Assess cardiovascular risk and suspected liver disease when indicated.",
@@ -221,10 +266,11 @@
         "5.Diagnostic approach"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 6,
+      "group": 8,
       "section": "differential",
       "heading": "Differentiate type 1, MODY and secondary diabetes",
       "text": "Type 1 diabetes may develop in adults with or without higher BMI; rapid symptomatic deterioration, ketosis or autoimmune history warrants evaluation, including autoantibodies and specialist-interpreted C-peptide when indicated. Young-onset strong multigenerational diabetes may merit monogenic assessment. Consider pancreatic disease, haemochromatosis, endocrine excess, glucocorticoids and other drugs. Treat acute metabolic decompensation first rather than delaying for classification tests.",
@@ -238,10 +284,11 @@
         "6.Clinical differentiation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
-      "group": 7,
+      "group": 9,
       "section": "investigations",
       "heading": "Individualised glycaemic goals and risk assessment",
       "text": "ADA 2027 A1C target <7% is appropriate for many nonpregnant adults with acceptable hypoglycaemia risk; lower targets may suit selected healthy people and less stringent targets may be right with frailty, comorbidity or treatment burden. ICMR 2022 describes ≤7% with exceptions, premeal 80–130 mg/dL and postmeal <180 mg/dL. Use goals together with complication risk, hypoglycaemia, life expectancy, affordability and preferences; do not pursue a numerical goal at the expense of safety.",
@@ -255,10 +302,11 @@
         "8.Treatment endpoints"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
-      "group": 8,
+      "group": 10,
       "section": "management",
       "heading": "Person-centred lifestyle and education",
       "text": "Use structured diabetes education, practical nutrition support, regular physical activity and resistance work as feasible, tobacco cessation, sleep and cardiovascular risk reduction. Tailor affordable local food choices, portions and meal pattern; avoid severe restriction or skipping meals, especially with insulin/secretagogues. Address access, cost and patient priorities. Individualise weight goals; avoid assuming everyone with diabetes should lose weight.",
@@ -273,10 +321,11 @@
         "14.Patient education"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 8,
+      "group": 10,
       "section": "management",
       "heading": "Choose therapy according to comorbidities",
       "text": "Metformin remains useful and affordable when appropriate, but ADA 2027 prioritises cardioprotective SGLT2 inhibitors and/or GLP-1 RA–based therapy for established or high-risk ASCVD, HF or CKD irrespective of A1C or metformin use. Choose an agent with specific outcome evidence, local approval, renal suitability and affordability. If no organ-specific priority, match efficacy, hypoglycaemia risk, patient preferences, cost and weight goals. Avoid therapeutic inertia and reassess all medications.",
@@ -291,10 +340,11 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 8,
+      "group": 10,
       "section": "management",
       "heading": "When insulin is important",
       "text": "ADA 2027 recommends considering insulin when symptomatic hyperglycaemia, evidence of catabolism, A1C >10% or glucose ≥300 mg/dL, even if temporarily required. If ill assess for DKA/HHS and treat using dedicated emergency protocols. Without severe hyperglycaemia or crisis, GLP-1 RA–based treatment is preferred to insulin for initial/add-on therapy where clinically appropriate and accessible. When insulin is needed, teach safe administration, glucose monitoring and hypoglycaemia response; continue beneficial compatible agents.",
@@ -309,10 +359,11 @@
         "8.Emergency management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 9,
+      "group": 10,
       "section": "pharmacology",
       "heading": "Metformin immediate-release: example label",
       "text": "Biguanide reduces hepatic glucose production and improves insulin sensitivity. The cited IR adult label starts 500 mg orally twice daily or 850 mg once daily with meals; gradual increments (500 mg weekly or 850 mg every two weeks) by tolerance and control. Start/titrate individually; formulation-specific maximum and tolerability differ (cited label up to 2550 mg/day divided). GI intolerance is common; consider slow titration or extended-release when appropriate. Monitor B12 in at-risk or symptomatic long-term users.",
@@ -328,10 +379,11 @@
         "9.Adverse effects"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 9,
+      "group": 10,
       "section": "pharmacology",
       "heading": "SGLT2 inhibitors: empagliflozin example",
       "text": "SGLT2 inhibition reduces proximal tubular glucose/sodium reabsorption. ADA 2027 supports selected SGLT2 inhibitors for organ protection in eligible CKD from eGFR ≥20; product and indication matter. Cited empagliflozin label: 10 mg orally once daily, increase to 25 mg only for additional glycaemic control when tolerated. Glycaemic use is not recommended below eGFR 30 in label, which differs from kidney/HF protective indications. Check volume, renal eligibility, genital infection risk and ketone-related illness precautions.",
@@ -348,10 +400,11 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 9,
+      "group": 10,
       "section": "pharmacology",
       "heading": "GLP-1 RA, DPP-4 inhibitor and other classes",
       "text": "GLP-1 RA–based therapy enhances glucose-dependent secretion, suppresses inappropriate glucagon and affects gastric emptying/satiety; specific agents have cardiovascular or kidney benefits. Semaglutide injection is a separate weekly formulation with product-specific titration; verify label and device before prescribing. DPP-4 inhibitors are generally low hypoglycaemia risk but do not combine with GLP-1 based therapies (no added glucose lowering). Sulfonylureas increase insulin secretion but cause hypoglycaemia; TZDs improve insulin sensitivity but may cause fluid retention/weight gain and are unsuitable in symptomatic HF.",
@@ -367,10 +420,11 @@
         "9.Adverse effects"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 9,
+      "group": 10,
       "section": "contraindications",
       "heading": "Metformin and incretin safety boundaries",
       "text": "Metformin label contraindicates eGFR <30, metabolic acidosis/DKA and hypersensitivity; new initiation at 30–45 is not recommended. Reassess benefit/dose if eGFR falls below 45. Hold for selected iodinated contrast, hypoxic illness, AKI/dehydration as directed by protocols to reduce lactic acidosis risk. Semaglutide product label contraindicates personal/family medullary thyroid carcinoma or MEN2 and serious hypersensitivity; monitor severe GI effects, pancreatitis warning symptoms, gallbladder disease and retinopathy risk.",
@@ -385,10 +439,11 @@
         "9.Adverse effects"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 9,
+      "group": 10,
       "section": "interactions",
       "heading": "SGLT2 safety, drug combinations and sick days",
       "text": "Empagliflozin label recommends withholding at least three days if possible before surgery or prolonged fasting and restarting when stable with oral intake. Severe illness, dehydration or ketosis symptoms warrant prompt assessment; SGLT2-associated ketoacidosis can occur with modest glucose. Correct volume depletion; review diuretics and renal status. Reassess insulin/sulfonylureas when adding glucose-lowering therapy to reduce lows. Never discontinue essential insulin indiscriminately; coordinate plan.",
@@ -403,7 +458,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 10,
@@ -423,7 +479,8 @@
         "10.Renal impairment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 11,
@@ -440,7 +497,8 @@
         "11.Monitoring frequency"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 11,
@@ -459,7 +517,8 @@
         "11.Deterioration criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 12,
@@ -479,7 +538,8 @@
         "12.Management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 13,
@@ -497,10 +557,11 @@
         "14.Follow-up schedule"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
-      "group": 13,
+      "group": 14,
       "section": "follow_up",
       "heading": "Longitudinal follow-up and preventive care",
       "text": "Review glucose record and A1C about every three months when therapy changes or control is unstable; stable monitoring individualized (ICMR 6–12 months, ADA generally at least twice yearly). Annual eGFR/UACR and comprehensive foot evaluation; retinal exam at diagnosis and repeat by findings. Educate daily foot inspection, footwear and red flags; screen vaccination needs, dental/mental health and diabetes distress. Reconcile treatment and cost barriers; refer when complications or uncertain classification warrant.",
@@ -517,10 +578,11 @@
         "14.Return precautions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
-      "group": 14,
+      "group": 7,
       "section": "investigations",
       "heading": "Original MCQ: confirmatory diagnosis",
       "text": "An asymptomatic adult has FPG 131 mg/dL on one laboratory test and A1C 6.0%. Next step? A. Confirm diagnosis unconditionally; B. Repeat abnormal fasting glucose promptly; C. Ignore both; D. Treat DKA. Answer B. There is discordance without unequivocal hyperglycaemia; repeat the abnormal test and assess test limitations.",
@@ -533,10 +595,11 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 14,
+      "group": 10,
       "section": "management",
       "heading": "Original MCQ: kidney benefits independent of A1C",
       "text": "A patient with type 2 diabetes and eligible albuminuric CKD has A1C 6.8% on metformin. Is organ-protective therapy still worth considering? A. No because A1C is at goal; B. Yes, consider appropriate SGLT2 inhibitor and/or GLP-1 therapy based on kidney/CV indication and safety; C. Stop all medication; D. Add sulfonylurea automatically. Answer B. Kidney and cardiovascular benefits may be independent of glycaemic need.",
@@ -551,7 +614,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 15,
@@ -572,7 +636,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -593,6 +658,430 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Insulin resistance and relative insulin deficiency: what the diagnosis means",
+      "text": "DM2 is a heterogeneous phenotype rather than one biochemical defect. Many individuals initially retain appreciable insulin secretion, but the insulin effect is inadequate for metabolic needs. It differs from type 1 disease in which progressive immune-mediated loss of beta cells generally produces severe endogenous insulin deficiency. Classification matters because delaying insulin in an insulin-deficient person is dangerous. A common adult presentation is insulin resistance with dyslipidaemia and central adiposity; however diabetes cannot be classified by the person's body habitus or age alone. Acute catabolism or ketoacidosis may occur in either type. Pregnancy, pancreatic disorders and specific genetic or medication-related causes have different evaluation pathways.\n\nDiagnostic thresholds quantify hyperglycaemia, not its cause. A confirmed fasting glucose or HbA1c criterion can establish diabetes but must be interpreted with history, clinical course, and when indicated autoantibodies or specialist assessment. Distinguish a screening result from diagnosis and diagnosis from treatment goal. HbA1c ≥6.5% is a diagnostic threshold in the appropriate assay context, not a universal treatment target. Type 2 disease may improve sufficiently for remission in some, but previous disease and relapse risk remain relevant. Ongoing surveillance is still needed when glycaemia improves.",
+      "sources": [
+        "dmDiag",
+        "dmRx",
+        "dmGoal",
+        "dmIndia"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "India and worldwide burden: interpret population estimates correctly",
+      "text": "Diabetes has become a major chronic disease in India across urban and rural settings. The ICMR-INDIAB-17 cross-sectional study published in 2023 recruited adults aged at least 20 years across states and union territories from 2008 to 2020. Its weighted estimate of diabetes was 11.4% (95% CI 10.2–12.5) and prediabetes 15.3% (13.9–16.6). The study measured all diabetes using the stated WHO criteria, rather than confirming a type 2 diagnosis in every participant. It is a historical cross-sectional prevalence estimate, not the incidence of new disease, a 2026 estimate, or a prediction of an individual's risk. Several related cardiometabolic risk factors were also common in the survey.\n\nThis epidemiology matters for opportunistic detection: a person presenting for hypertension, vascular disease or kidney care may have undiagnosed diabetes. Differences in access to screening, laboratory methods, healthcare utilisation and population age affect observed prevalence. In South Asian populations cardiometabolic risk may develop at comparatively lower BMI, so risk assessment should not be restricted to visible generalised obesity. Social determinants influence diet options, medication affordability and follow-up. The high burden requires prevention, detection, and sustained risk-factor management rather than a glucose-only approach. Exam questions about population statistics must specify the survey, timeframe, denominator and criteria.",
+      "sources": [
+        "dmEpi",
+        "dmDiag",
+        "dmIndia"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Risk is a combination of inherited susceptibility and acquired metabolic stress",
+      "text": "Family history and age are nonmodifiable clues, but do not determine that an individual will develop diabetes. Central adiposity, sedentary behaviour and metabolic comorbidities may signal insulin resistance. Previous gestational diabetes, hypertension, dyslipidaemia, polyendocrine metabolic ovarian syndrome (also termed PCOS in many exam sources), steatotic liver disease and acanthosis nigricans can point to elevated risk. Review exposures to glucocorticoids and other diabetogenic drugs; acute illness can reveal previously unrecognized hyperglycaemia. A family history of diabetes across successive generations with an unusual phenotype may instead suggest monogenic disease.\n\nType 2 disease can affect individuals without obesity. Susceptibility, pancreatic beta-cell reserve and the lived environment jointly affect progression. Recognize patient barriers to obtaining nutritious food, safe physical activity, testing and treatment rather than treating an individual risk factor as blame. In a newly symptomatic individual, the immediate issue is assessment of glucose, hydration and possible ketosis, not classification by risk factors alone. History of pregnancy or pancreatic disease changes the diagnostic branch. Screening in high-risk people helps find asymptomatic disease before complications, but an abnormal result requires the standard confirmation pathway when hyperglycaemia is not unequivocal.",
+      "sources": [
+        "dmDiag",
+        "dmIndia",
+        "dmEpi"
+      ],
+      "fields": [
+        "1.Etiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Integrated metabolic physiology: fasting and postprandial hyperglycaemia",
+      "text": "During fasting the liver normally releases glucose to maintain availability; insulin limits excessive output, while glucagon supports mobilisation when needed. After a meal, pancreatic insulin secretion increases, and responsive muscle and adipose cells dispose of circulating substrate. In type 2 diabetes, impaired muscle uptake and inappropriate hepatic glucose release raise postprandial and fasting glucose to different degrees. Adipose insulin resistance allows inappropriate fatty acid mobilisation, adding metabolic stress. Insulin secretion may initially compensate; when secretion becomes insufficient for the degree of resistance, hyperglycaemia becomes evident. This helps explain why a normal fasting result can coexist with large post-meal excursions.\n\nDifferent drug actions target different physiological mechanisms. Metformin chiefly reduces excessive hepatic glucose output; incretin-based therapies affect glucose-dependent secretion, appetite and related mechanisms; SGLT2 inhibition increases urinary glucose excretion and has important cardiorenal effects in eligible populations. These mechanisms are useful for exams but do not establish treatment suitability. Insulin can replace inadequate secretion but introduces hypoglycaemia risk. Renal function, comorbidities and medication effects alter glucose regulation; treatment must be individualised. Sustained hyperglycaemia damages susceptible tissues through several metabolic and vascular pathways, whereas sudden profound insulin deficiency can activate ketogenesis. The mechanisms link investigation patterns to treatment choices.",
+      "sources": [
+        "dmDiag",
+        "dmRx",
+        "dmCKD",
+        "dmGoal"
+      ],
+      "fields": [
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Natural history: compensation, progression, remission and recurrent risk",
+      "text": "Insulin resistance can be present for years before diagnostic hyperglycaemia develops. Adequate compensatory secretion maintains glucose initially, and impaired fasting glucose or impaired glucose tolerance may precede persistent diabetes. These prediabetes categories describe increased risk, not an inevitable progression. With continued resistance or declining beta-cell reserve, glucose becomes insufficiently controlled; patients may be asymptomatic even when the diagnosis is established. This timeline differs markedly between individuals and can be modified by effective treatment, metabolic changes and concomitant illness.\n\nOver time, the therapeutic requirements can change. Some people initially manage with noninsulin therapy but later need additional agents or insulin. Conversely improved metabolic status can permit less intensive treatment, and some achieve remission. Improved control does not imply permanent cure or remove the patient's history of diabetes. Assess relapse and organ risk, and maintain appropriate surveillance. A sudden marked worsening is not always inevitable progression: evaluate adherence, medication access, infection, corticosteroid exposure, pancreatic disease or misclassified insulin-deficient diabetes. Prolonged progressive hyperglycaemia increases organ injury and acute severe illness can precipitate DKA or HHS. Severe dehydration, reduced intake and kidney dysfunction can further alter metabolic control and drug safety. Review both trajectory and current physiological status; avoid therapeutic inertia when treatment goals are not achieved, while preventing unnecessary hypoglycaemia from over-intensification.",
+      "sources": [
+        "dmDiag",
+        "dmRx",
+        "dmGoal",
+        "dmCKD"
+      ],
+      "fields": [
+        "1.Natural history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Clinical presentation and focused examination at diagnosis",
+      "text": "The common triad of excessive thirst, urine production and hunger is not universally present. Osmotic diuresis causes thirst, nocturia and volume loss; blurred vision and fatigue may accompany hyperglycaemia. Recurrent genital infection, slow healing, sensory disturbance or a nonhealing foot wound may lead to detection. Many patients have no symptoms and are identified by testing. Record timing, weight change, acute illness, steroid exposure, past pregnancy-related diabetes, family history and symptoms suggesting vascular, renal, retinal or nerve disease. A rapid catabolic decline raises concern for insulin deficiency irrespective of age.\n\nAssessment includes vital signs, hydration and general appearance, blood pressure and weight/waist where appropriate, skin and injection sites in previously treated persons, foot skin and nails, deformities, pulses and protective sensation. A painless neuropathic wound can still be severe. Ask about vision and arrange eye assessment based on guidance. Evaluate cardiovascular symptoms rather than assuming all breathlessness or chest discomfort is due to glycaemia. Severe vomiting, deep breathing, altered sensorium or signs of dehydration warrant emergency assessment and ketone testing. Normal appearance or absent urinary symptoms does not exclude asymptomatic hyperglycaemia; clinical suspicion leads to valid objective tests.",
+      "sources": [
+        "dmIndia",
+        "dmDiag",
+        "dmFoot",
+        "dmGoal"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Interpret glycaemic results with their sampling context",
+      "text": "The diagnostic pathways in ADA 2027 include fasting venous plasma glucose at least 126 mg/dL after at least eight hours without caloric intake; 2-hour venous plasma glucose at least 200 mg/dL following a standardized 75-g oral glucose challenge; validated laboratory HbA1c at least 6.5%; or random plasma glucose at least 200 mg/dL with classic symptoms or hyperglycaemic crisis. In non-unequivocal cases two abnormal results establish the diagnosis, using two valid tests or repeat testing. If tests disagree repeat the above-threshold test and investigate potential interference. Acute illness and medicines can change glucose; anaemia, altered erythrocyte survival, transfusion and assay effects may distort HbA1c. Use an appropriate plasma glucose route in contexts where HbA1c is unreliable. Glucose meter or CGM values are valuable for monitoring but not interchangeable with standardized diagnostic laboratory testing.\n\nAfter diagnosis determine baseline organ risk: serum creatinine/eGFR, random urine albumin-to-creatinine ratio, BP, lipids and appropriate retinal/foot assessment. Albuminuria may need repeat assessment to establish persistence. Test ketones and acid-base status promptly with suspected acute insulin deficiency. Do not defer emergency care for confirmatory routine HbA1c. Pregnancy uses distinct diagnostic criteria.",
+      "sources": [
+        "dmDiag",
+        "dmIndia",
+        "dmCKD",
+        "dmFoot"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Differential: distinguish type 2, autoimmune diabetes, monogenic and secondary causes",
+      "text": "The distinction has immediate implications for insulin safety. The typical type 2 phenotype includes metabolic risk factors and gradual hyperglycaemia; nevertheless autoimmune diabetes may present in adults and insulin-resistant people can develop ketosis. A rapid onset, unintentional weight loss, ketones, early insulin requirement or autoimmune history should prompt assessment for type 1. Standardized islet autoantibodies and C-peptide when appropriate, interpreted with glucose and timing, support classification; neither a single negative antibody nor body size rules out insulin deficiency. Never remove necessary insulin just to perform a test.\n\nMonogenic disease may be suspected with young onset, atypical clinical course or diabetes in consecutive generations, but family history is not diagnostic because type 2 also clusters. Pancreatitis, pancreatic surgery or other exocrine pancreatic disease may produce secondary diabetes; medication-induced hyperglycaemia and endocrine disease may need different interventions. Stress hyperglycaemia during acute illness should be reassessed appropriately, rather than assumed to be chronic diabetes without corroboration. Distinguish real glycaemic elevation from a misleading HbA1c in altered red-cell turnover. In pregnancy use separate gestational criteria. The aim is to identify hyperglycaemia, recognize immediate insulin deficiency and acute danger, then refine the aetiology as required. Severe ketosis or catabolism should be treated without waiting for perfect classification.",
+      "sources": [
+        "dmDiag",
+        "dmGoal",
+        "dmRx"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Severity and treatment goals: glycaemia, acute danger and overall organ risk",
+      "text": "Diabetes does not have a single staging score that captures all severity. HbA1c measures a longer glycaemic trend, but it may mask alternating lows and highs. CGM time in range and time below range, when used and interpretably recorded, provide additional safety information. ADA 2027 describes HbA1c below 7% and time in range above 70% as appropriate goals for many nonpregnant adults, not mandatory targets for everyone. Greater relaxation may be necessary with frailty, severe comorbidity, hypoglycaemia vulnerability or high treatment burden; pregnancy has distinct goals.\n\nAcute severity depends on dehydration, ketonaemia, acidosis, osmolality, consciousness and vital signs. Persistent chronic complications and cardiovascular, heart failure and kidney risk drive therapeutic selections independently of HbA1c. Kidney assessment requires both eGFR and UACR rather than creatinine in isolation. Assess established ASCVD or risk factors, foot ulceration and protective sensation, retinal status, and social and medication access barriers. Severe hypoglycaemia is defined by need for assistance, not only a particular glucose result. Consider recent hypoglycaemic episodes before escalating glucose-lowering therapy. In an exam vignette distinguish diagnostic thresholds, treatment targets, acute metabolic emergency criteria and indication-specific organ protective therapy.",
+      "sources": [
+        "dmGoal",
+        "dmCKD",
+        "dmCV",
+        "dmFoot",
+        "dmRx"
+      ],
+      "fields": [
+        "7.Management implications",
+        "7.Risk stratification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Choose and monitor therapy according to patient goals and specific indications",
+      "text": "Provide diabetes self-management education, appropriately individualised nutrition and activity counselling, and timely pharmacotherapy unless contraindicated. ADA 2027 moves beyond a single universal metformin-first sequence: assess cardiovascular and renal risk, heart failure, weight goals, hypoglycaemia risk, cost, tolerance and patient preferences from the beginning. In eligible people with ASCVD or high cardiovascular risk, HF or CKD, agents with demonstrated benefit may be relevant even when glucose is near goal. SGLT2 inhibitor suitability differs across indications and renal function; GLP-1 receptor agonists or related treatments may have cardiovascular and other metabolic benefits depending on the agent. Avoid treating broad drug class benefits as guarantees for all products. Low-cost options may be important where access is limited, but adverse effect risk and monitoring remain relevant.\n\nThe existing drug-specific passages retain a labelled metformin, empagliflozin and semaglutide example; check the current product label, contraindications, renal function and local availability rather than applying US label examples automatically in India. Insulin is particularly important when signs suggest marked insulin deficiency or decompensation. Teaching the reason for medication selection, adverse-effect recognition, sick-day plans and measurable follow-up is as important as choosing a class. Evaluate inadequate response and barriers before simply increasing doses.",
+      "sources": [
+        "dmRx",
+        "dmCV",
+        "dmCKD",
+        "dmGoal",
+        "dmIndia"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Acute DKA, HHS and hypoglycaemia: recognize and escalate safely",
+      "text": "A person with diabetes and severe vomiting, abdominal pain, deep rapid breathing, marked thirst, dehydration, drowsiness or confusion needs emergency evaluation for hyperglycaemic crisis, infection or another acute disorder. In adult DKA the 2024 consensus requires diabetes/hyperglycaemia, ketosis and metabolic acidosis: glucose at least 200 mg/dL or a history of diabetes, beta-hydroxybutyrate at least 3 mmol/L (or urine ketones at least 2+) and pH below 7.3 and/or bicarbonate below 18 mmol/L. Modest glucose does not exclude DKA, including in people receiving SGLT2 inhibition. HHS is characterized by marked hyperglycaemia and hyperosmolality, usually with little significant ketosis/acidosis; overlap is possible. Emergency treatment involves carefully monitored fluid, electrolyte and insulin management using the specific adult protocol and precipitant evaluation. This chapter is not a DKA infusion order set.\n\nHypoglycaemia can occur on insulin or some oral agents. In a conscious person who can swallow, the ADA 2027 overview supports prompt fast-acting carbohydrate and reassessment after 15 minutes, with usual initial 15 g adjusted for special contexts. Impaired consciousness, inability to swallow or persistent severe symptoms require emergency help; never give oral food or liquid to an unalert patient. Clinical rescue medication and repeated monitoring follow appropriate protocols.",
+      "sources": [
+        "dmDxCrisis24",
+        "dmGoal",
+        "dmHypo27",
+        "dmHosp",
+        "dk2024"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "8.Emergency management",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Complications: microvascular, macrovascular and acute treatment risks",
+      "text": "Sustained metabolic and vascular injury can affect retina, kidney and nerves. Retinopathy may progress without symptoms; a linked licensed fundus example displays microaneurysms, exudates and small haemorrhages, but diagnosis and grading require trained assessment. Diabetic kidney disease may manifest with persistent albuminuria or reduced filtration, not always both. Neuropathy can produce pain or loss of protective sensation; combined with ischaemia, deformity or infection this increases ulcer risk. A linked plantar ulcer photograph illustrates a complication, not proof of neuropathy or infection. Inspect feet regularly and refer new concerning wounds promptly.\n\nMacrovascular disease includes coronary, cerebral and peripheral arterial disease. Heart failure and kidney risk inform treatment choice even when HbA1c appears satisfactory. Acute complications include hyperglycaemic crises and treatment-associated hypoglycaemia. Medication safety also includes dehydration, kidney injury or side effects depending on therapy, and prevention through monitoring, sick-day education and review. The presence of one complication raises concern for others but does not establish them. Assess cardiovascular symptoms and risk factors separately, arrange renal and retinal testing and foot examination, and involve specialists for established disease. Do not judge prognosis by a single glucose result. Earlier detection and safe risk-directed therapy help reduce morbidity; individual outcomes vary.",
+      "sources": [
+        "dmFoot",
+        "dmCKD",
+        "dmCV",
+        "dmGoal",
+        "dmFundusPic",
+        "dmUlcerPic"
+      ],
+      "fields": [
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Follow-up: use patterns, treatment risks and complication surveillance",
+      "text": "At each review compare symptoms, glycaemic patterns, hypoglycaemia, weight trajectory, blood pressure, medication access, how medicines are actually used and adverse effects. Reassess individualized goals rather than responding to one glucose value. HbA1c should be measured periodically with frequency based on stability and treatment changes; use monitoring to detect excessive lows or discordance. Arrange eGFR and urine ACR at least annually for type 2 diabetes per ADA 2027; confirmed CKD or treatment changes may warrant more frequent monitoring. A retinal evaluation begins at diagnosis in type 2; intervals depend on findings and risk. Comprehensive foot assessment at least annually and more frequent inspection for high-risk feet is appropriate. Document referrals, vascular risk management and vaccination status where relevant.\n\nReview safe medication use during acute illness with the treating team, and provide a clear route for urgent problems: severe dehydration, vomiting, ketones, altered consciousness or an infected/ischaemic foot. Renin-angiotensin agents, glucose-lowering drugs and other therapies require indication- and patient-specific renal and interaction review. Set who will recheck results and how to overcome cost or travel barriers. Risk persists even when glucose improves, especially after longstanding disease or organ injury; do not stop surveillance just because HbA1c is within goal.",
+      "sources": [
+        "dmGoal",
+        "dmCKD",
+        "dmFoot",
+        "dmCV",
+        "dmRx"
+      ],
+      "fields": [
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Screening and prevention in individuals at higher metabolic risk",
+      "text": "Prevention strategies include addressing physical inactivity, supporting sustainable dietary patterns, smoking cessation, appropriate weight-related treatment when indicated, and early assessment of cardiovascular risk factors. The objective is to reduce future disease and complications, not to prescribe a uniform restrictive diet. Prior gestational diabetes, a family history or other metabolic risk factors justify individualized earlier testing. ADA 2027 advises considering risk-based testing in adults of any age with overweight or obesity and additional risk factors, and screening others from age 35. For normal results the guideline suggests repeating at least every three years, more often with higher risk or clinical change. These are US guideline recommendations, not a claim about a mandatory Indian public health threshold.\n\nUse validated testing when appropriate, and distinguish prediabetes ranges from confirmed diabetes thresholds. People near the diagnostic boundary or at high risk may need earlier review and evidence-based preventive interventions. Introduce education about symptoms of marked hyperglycaemia or insulin deficiency; symptoms require assessment independent of a screening schedule. Secondary prevention after diagnosis includes kidney, retinal, foot and vascular surveillance, together with safe glucose and cardiovascular risk management. Screening alone does not improve outcomes unless abnormal results lead to confirmation, prevention or treatment. Accessible follow-up and affordable therapy are therefore part of prevention in Indian practice.",
+      "sources": [
+        "dmDiag",
+        "dmIndia",
+        "dmRx",
+        "dmCKD",
+        "dmFoot"
+      ],
+      "fields": [
+        "12.Prevention",
+        "14.Primary prevention"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Guidelines and reference hierarchy: compare use cases rather than blending thresholds",
+      "text": "The ICMR/DHR July 2022 type 2 workflow provides Indian service context, diagnostic recognition, practical monitoring and referral. Its earlier treatment sequence predates the newest risk-based international recommendations. ADA published Standards of Care 2027 in December 2026; its section 2 covers diabetes classification and diagnosis, section 6 glycaemic goals and acute safety, section 9 pharmacologic treatment, and sections 10–12 cardiac/renal and eye/nerve/foot risk. Section 16 relates to hospital management rather than outpatient targets. The 2024 adult hyperglycaemic crises consensus underpins the diagnostic distinctions; pediatric and pregnancy-related emergencies need their own protocols. Read the original source and applicable local protocol when exact dosage, renal limitation, interaction or special population is relevant.\n\nICMR-INDIAB-17 is a population survey published in 2023 and cannot give an exact current type 2 incidence or individual's prognosis. Drug-label examples in the preserved material represent specific products; check local marketing and labeling rather than pooling formulations or indications. Linked licensed images illustrate complications and require clinical correlation. The added material is original educational synthesis with selected current source checks, not comprehensive every-claim validation or independent clinician review. Use the linked topic chapters for DKA, HHS, hypoglycaemia, CKD, diabetic retinopathy and neuropathy; do not duplicate or apply simplified treatment algorithms to emergencies.",
+      "sources": [
+        "dm27Suite",
+        "dmIndia",
+        "dmDiag",
+        "dmRx",
+        "dmGoal",
+        "dmCKD",
+        "dmFoot",
+        "dmCV",
+        "dmHosp",
+        "dmEpi",
+        "dk2024"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Current clinical guidelines",
+        "18.Indian guidelines"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 214 case 3",
+      "text": "Asymptomatic patient has fasting plasma glucose 130 mg/dL once. Next step?\nA. Diagnose type 1 immediately\nB. Confirm with repeat or another valid abnormal test\nC. Assume normal\nD. Use only capillary reading\nAnswer: B. Without unequivocal hyperglycaemia confirm with valid testing.",
+      "sources": [
+        "dmDiag"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Original MCQ: 214 case 4",
+      "text": "Normal fasting glucose but high post-meal glucose: which mechanism contributes?\nA. Impaired meal-related insulin response and peripheral glucose uptake\nB. Complete absence of hepatic metabolism\nC. Glucose cannot enter blood from meals\nD. Normal HbA1c is guaranteed\nAnswer: A. Postprandial disposal and insulin response can be impaired even when fasting glucose is less elevated.",
+      "sources": [
+        "dmDiag",
+        "dmRx"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: 214 case 5",
+      "text": "An adult with large unintentional weight loss, vomiting and ketones is labelled type 2 because of age. What is essential?\nA. Delay assessment until antibodies\nB. Start elective weight counselling only\nC. Urgent insulin-deficiency and metabolic crisis assessment\nD. Assume ketosis is never diabetic\nAnswer: C. Age and phenotype cannot exclude type 1 or acute severe insulin deficiency.",
+      "sources": [
+        "dmDiag",
+        "dmGoal"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: 214 case 6",
+      "text": "An SGLT2-treated person develops nausea, acidosis and marked ketones with glucose 170 mg/dL. Which is correct?\nA. DKA categorically excluded\nB. Treat only with oral fluids\nC. Ketones irrelevant\nD. Consider euglycaemic DKA and urgent assessment\nAnswer: D. A history of diabetes with ketosis and acidosis can meet adult DKA criteria without glucose ≥200.",
+      "sources": [
+        "dmDxCrisis24",
+        "dmRx"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Original MCQ: 214 case 7",
+      "text": "A diabetic patient has normal visual acuity. Does this exclude retinopathy?\nA. No; arrange indicated screening\nB. Yes\nC. Yes unless pain\nD. Only HbA1c measures the retina\nAnswer: A. Retinal disease may be asymptomatic; type 2 screening begins at diagnosis.",
+      "sources": [
+        "dmFoot"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Original MCQ: 214 case 8",
+      "text": "Which kidney monitoring combination is recommended routinely in adults with type 2 diabetes?\nA. Only urine colour\nB. eGFR and urine ACR\nC. Only potassium\nD. Only HbA1c\nAnswer: B. Both filtration and urine albumin provide distinct information.",
+      "sources": [
+        "dmCKD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Original MCQ: 214 case 9",
+      "text": "Why may HbA1c goal differ in frail older adults with recurrent hypoglycaemia?\nA. Their HbA1c is always inaccurate\nB. All must reach below 6%\nC. Treatment harms and individual goals must be weighed\nD. Hypoglycaemia is beneficial\nAnswer: C. Goals are individualized considering hypoglycaemia, comorbidity and burden.",
+      "sources": [
+        "dmGoal"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Original MCQ: 214 case 10",
+      "text": "The 2023 ICMR-INDIAB survey reports diabetes prevalence 11.4%. What is valid?\nA. It is an exact 2026 type 2 incidence\nB. All enrolled people had type 2\nC. It predicts individual probability exactly\nD. It is a weighted cross-sectional estimate using its criteria and period\nAnswer: D. A population prevalence estimate is neither new-case incidence nor confirmed type-specific prevalence.",
+      "sources": [
+        "dmEpi"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"
     }
   ]

@@ -5,26 +5,26 @@ Generated from canonical app data using `node tools/workflow.cjs refresh-state`.
 ## Current counts (structure and heuristic depth; not clinical approval)
 
 - topics: 565
-- explicit15: 26
-- legacyExpanded: 66
-- brief: 473
+- explicit15: 29
+- legacyExpanded: 64
+- brief: 472
 - depthReview: 5
-- substantiveCandidates: 21
-- expanded: 92
+- substantiveCandidates: 24
+- expanded: 93
 - structuralErrors: 0
 - legacyWarnings: 344
-- mappedCurriculumLinks: 5343
-- missingSectionTags: 4423
-- limitedCurrentClaimChecks: 254
+- mappedCurriculumLinks: 5412
+- missingSectionTags: 4416
+- limitedCurrentClaimChecks: 287
 - independentClinicianApprovals: 0
 
 ## Latest checked topic
 
-Topic 600; 2026-12-30; selected claims only, not clinician approval.
+Topic 249; 2026-12-30; selected claims only, not clinician approval.
 
 ## Next action
 
-214 - Type 2 diabetes mellitus
+619 - Acute pancreatitis
 
 Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs sections` for cached section-specific review packets. Use `prepare` only when the full topic context is needed. Independently verify primary sources before integration. No parallel chats/subagents, no paid APIs.
 

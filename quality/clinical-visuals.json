@@ -786,5 +786,423 @@
       "access": "external link only; original unchanged",
       "page": "https://commons.wikimedia.org/wiki/File:Severe_iron_deficiency_anemia.jpg"
     }
+  },
+  {
+    "id": "t2dm-metabolic-map",
+    "topic": 214,
+    "outline": 4,
+    "kind": "map",
+    "title": "Four mechanisms of hyperglycaemia",
+    "caption": "Original conceptual diagram of insulin resistance and relative insulin deficiency. Mechanisms coexist and differ by patient.",
+    "sources": [
+      "dmDiag",
+      "dmRx"
+    ],
+    "steps": [
+      {
+        "label": "Muscle",
+        "detail": "Reduced insulin-stimulated glucose uptake."
+      },
+      {
+        "label": "Liver",
+        "detail": "Inappropriate glucose production despite fed state."
+      },
+      {
+        "label": "Adipose",
+        "detail": "Less suppression of lipolysis; excess fatty acid flux."
+      },
+      {
+        "label": "Beta cells",
+        "detail": "Insulin secretion eventually becomes insufficient for demand."
+      }
+    ]
+  },
+  {
+    "id": "t2dm-diagnostic-flow",
+    "topic": 214,
+    "outline": 7,
+    "kind": "flow",
+    "title": "From abnormal glucose to classification",
+    "caption": "Study pathway; do not delay emergency assessment for a symptomatic or unstable patient.",
+    "sources": [
+      "dmDiag",
+      "dmIndia"
+    ],
+    "steps": [
+      {
+        "label": "Identify test context",
+        "detail": "Fasting plasma glucose, A1C, 2-hour OGTT or random glucose with classic symptoms."
+      },
+      {
+        "label": "Confirm when necessary",
+        "detail": "In the absence of unequivocal hyperglycaemia, confirm with repeat abnormal testing."
+      },
+      {
+        "label": "Classify",
+        "detail": "Review age, ketosis, weight trajectory, medications, autoimmune features and family history."
+      },
+      {
+        "label": "Assess baseline risk",
+        "detail": "Evaluate kidney, eye, foot and cardiovascular risk as appropriate."
+      }
+    ]
+  },
+  {
+    "id": "t2dm-therapy-map",
+    "topic": 214,
+    "outline": 10,
+    "kind": "map",
+    "title": "Treatment priorities beyond glucose",
+    "caption": "Individualize therapy with contraindications, access, tolerability and informed choice; not a prescribing order.",
+    "sources": [
+      "dmRx",
+      "dmCKD",
+      "dmCV"
+    ],
+    "steps": [
+      {
+        "label": "ASCVD or high cardiovascular risk",
+        "detail": "Consider agents with demonstrated cardiovascular benefit."
+      },
+      {
+        "label": "Heart failure",
+        "detail": "Prioritize a suitable SGLT2 inhibitor with evidence for heart failure."
+      },
+      {
+        "label": "Chronic kidney disease",
+        "detail": "Choose proven kidney-protective therapy when eligibility allows."
+      },
+      {
+        "label": "Weight and glycaemic goals",
+        "detail": "Consider efficacy, hypoglycaemia risk, cost and treatment burden."
+      },
+      {
+        "label": "Catabolism or severe symptoms",
+        "detail": "Assess urgently for insulin deficiency or hyperglycaemic emergency."
+      }
+    ]
+  },
+  {
+    "id": "t1dm-stage-map",
+    "topic": 213,
+    "outline": 5,
+    "kind": "flow",
+    "title": "Type 1 diabetes staging",
+    "caption": "Conceptual progression; not every at-risk person progresses at the same rate. Stage 2 requires autoimmune markers and dysglycaemia.",
+    "sources": [
+      "dmDiag",
+      "t1"
+    ],
+    "steps": [
+      {
+        "label": "Stage 1",
+        "detail": "Multiple islet autoantibodies; normoglycaemia."
+      },
+      {
+        "label": "Stage 2",
+        "detail": "Islet autoimmunity with dysglycaemia; presymptomatic."
+      },
+      {
+        "label": "Stage 3",
+        "detail": "Clinical diabetes by diagnostic criteria; symptoms may or may not be present."
+      }
+    ]
+  },
+  {
+    "id": "t1dm-ketone-flow",
+    "topic": 213,
+    "outline": 4,
+    "kind": "flow",
+    "title": "From insulin deficiency to ketosis",
+    "caption": "Original schematic for basic science understanding, not an emergency treatment protocol.",
+    "sources": [
+      "dmDiag",
+      "dmDxCrisis24",
+      "t1"
+    ],
+    "steps": [
+      {
+        "label": "Beta-cell loss",
+        "detail": "Insulin availability becomes insufficient."
+      },
+      {
+        "label": "Unrestrained hepatic glucose output",
+        "detail": "Hyperglycaemia and osmotic diuresis."
+      },
+      {
+        "label": "Lipolysis and hepatic ketogenesis",
+        "detail": "Ketones accumulate when insulin deficiency is substantial."
+      },
+      {
+        "label": "Dehydration and metabolic acidosis",
+        "detail": "Recognize DKA and arrange urgent assessment."
+      }
+    ]
+  },
+  {
+    "id": "t1dm-insulin-map",
+    "topic": 213,
+    "outline": 10,
+    "kind": "map",
+    "title": "Insulin replacement: three components",
+    "caption": "Individualized training with a diabetes team; this is a concept map, not a dosing calculation.",
+    "sources": [
+      "dmRx",
+      "dmRxT127",
+      "t1"
+    ],
+    "steps": [
+      {
+        "label": "Basal",
+        "detail": "Covers background needs between meals and overnight."
+      },
+      {
+        "label": "Prandial",
+        "detail": "Matches meal-related glucose excursions."
+      },
+      {
+        "label": "Correction",
+        "detail": "Individualized adjustment for glucose above target; avoid insulin stacking."
+      },
+      {
+        "label": "Monitoring",
+        "detail": "Review glucose trends, carbohydrate, activity, illness and hypoglycaemia."
+      }
+    ]
+  },
+  {
+    "id": "t1dm-crisis-map",
+    "topic": 213,
+    "outline": 11,
+    "kind": "map",
+    "title": "Recognize two different acute dangers",
+    "caption": "Hypoglycaemia and DKA are distinct emergency pathways; do not rely on symptoms or a visual alone.",
+    "sources": [
+      "dmGoal",
+      "dmDxCrisis24",
+      "dmHypo27"
+    ],
+    "steps": [
+      {
+        "label": "Hypoglycaemia",
+        "detail": "Sweating, tremor, confusion, seizure or reduced consciousness; check glucose promptly."
+      },
+      {
+        "label": "DKA",
+        "detail": "Nausea, vomiting, abdominal pain, deep breathing or dehydration; assess glucose, ketones and acidosis."
+      },
+      {
+        "label": "Escalate",
+        "detail": "Severe or persistent symptoms require prompt clinical help. Never give oral intake to someone unable to swallow safely."
+      }
+    ]
+  },
+  {
+    "id": "neo-sepsis-risk-map",
+    "topic": 249,
+    "outline": 3,
+    "kind": "map",
+    "title": "Neonatal sepsis risk at three levels",
+    "caption": "Risk factors support assessment but do not diagnose sepsis or rule it out.",
+    "sources": [
+      "neoICMR",
+      "neoMSD",
+      "neoDeNIS"
+    ],
+    "steps": [
+      {
+        "label": "Maternal and perinatal",
+        "detail": "Maternal fever or suspected infection, prolonged membrane rupture."
+      },
+      {
+        "label": "Neonate",
+        "detail": "Prematurity, low birth weight and immature barriers."
+      },
+      {
+        "label": "Care environment",
+        "detail": "Invasive devices, intensive care, prolonged admission and infection control."
+      }
+    ]
+  },
+  {
+    "id": "neo-sepsis-assessment",
+    "topic": 249,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Recognize, investigate and reassess",
+    "caption": "A sick neonate needs timely supervised clinical care; investigations must not delay stabilization.",
+    "sources": [
+      "neoICMR",
+      "neoMSD",
+      "neoWHORec"
+    ],
+    "steps": [
+      {
+        "label": "Recognize illness",
+        "detail": "Feeding, temperature, breathing, perfusion, movement and glucose."
+      },
+      {
+        "label": "Stabilize and escalate",
+        "detail": "Neonatal trained team assesses airway, breathing, circulation and urgent support."
+      },
+      {
+        "label": "Obtain cultures when feasible",
+        "detail": "Blood cultures before antibiotics when this will not cause unsafe delay; LP as clinically indicated and safe."
+      },
+      {
+        "label": "Treat and review",
+        "detail": "Local empirical policy, susceptibility data and evolving clinical status guide management."
+      }
+    ]
+  },
+  {
+    "id": "neo-sepsis-risk-triage",
+    "topic": 249,
+    "outline": 9,
+    "kind": "map",
+    "title": "Interpret risk categories carefully",
+    "caption": "ICMR 2020 workflow uses neonatal signs and risk factors. The schematic is not a substitute for the local protocol.",
+    "sources": [
+      "neoICMR",
+      "neoICMRVol",
+      "neoWHORec"
+    ],
+    "steps": [
+      {
+        "label": "Symptomatic or unstable infant",
+        "detail": "Urgent neonatal assessment and treatment; no home observation."
+      },
+      {
+        "label": "Well appearing with risk factors",
+        "detail": "Facility-specific structured observation and evaluation pathway."
+      },
+      {
+        "label": "Evolving signs",
+        "detail": "Reassess promptly; a reassuring initial test cannot exclude infection."
+      }
+    ]
+  },
+  {
+    "id": "neo-sepsis-antibiotic-review",
+    "topic": 249,
+    "outline": 10,
+    "kind": "flow",
+    "title": "Antimicrobial stewardship loop",
+    "caption": "The WHO young-infant hospital guidance and Indian neonatal workflow have distinct scopes; follow the neonatal unit policy.",
+    "sources": [
+      "neoICMR",
+      "neoWHOSepsis",
+      "neoWHOComparison",
+      "neoDeNIS"
+    ],
+    "steps": [
+      {
+        "label": "Suspected serious infection",
+        "detail": "Prompt assessment and empirical therapy under local guidance."
+      },
+      {
+        "label": "Microbiology",
+        "detail": "Culture and susceptibility information where feasible."
+      },
+      {
+        "label": "Reassess",
+        "detail": "Examine clinical progress and evidence for infection or alternate diagnosis."
+      },
+      {
+        "label": "Individualize",
+        "detail": "Narrow, stop, or continue according to the neonatal team, focus, organism and safety."
+      }
+    ]
+  },
+  {
+    "id": "neo-sepsis-prevention",
+    "topic": 249,
+    "outline": 14,
+    "kind": "map",
+    "title": "Prevent healthcare-associated infection",
+    "caption": "Original NICU teaching map; based on the cited neonatal infection prevention principles.",
+    "sources": [
+      "neoCDC",
+      "neoICMR",
+      "neoMSD"
+    ],
+    "steps": [
+      {
+        "label": "Hand hygiene",
+        "detail": "Every appropriate patient contact and aseptic task."
+      },
+      {
+        "label": "Device safety",
+        "detail": "Aseptic insertion and maintenance, review line necessity."
+      },
+      {
+        "label": "Human milk and care",
+        "detail": "Support safe feeding and appropriate newborn care."
+      },
+      {
+        "label": "Surveillance",
+        "detail": "Recognize clusters and review infection prevention and antimicrobial use."
+      }
+    ]
+  },
+  {
+    "id": "dm-fundus-214",
+    "topic": 214,
+    "outline": 12,
+    "kind": "media",
+    "title": "Diabetic retinopathy: retinal fundus example",
+    "caption": "Authentic teaching image on Wikimedia Commons. Review the source description; a single retinal image cannot establish a diagnosis or stage.",
+    "sources": [
+      "dmFundusPic"
+    ],
+    "media": {
+      "creator": "Shaofeng Hao et al.",
+      "title": "Diabetic retinopathy: retinal fundus example",
+      "page": "https://commons.wikimedia.org/wiki/File:Fundus_-_diabetic_retinopathy.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "checkedOn": "2026-12-30",
+      "access": "external link only; original unchanged"
+    }
+  },
+  {
+    "id": "dm-fundus-213",
+    "topic": 213,
+    "outline": 12,
+    "kind": "media",
+    "title": "Diabetic retinopathy: retinal fundus example",
+    "caption": "Authentic teaching image on Wikimedia Commons. Review the source description; a single retinal image cannot establish a diagnosis or stage.",
+    "sources": [
+      "dmFundusPic"
+    ],
+    "media": {
+      "creator": "Shaofeng Hao et al.",
+      "title": "Diabetic retinopathy: retinal fundus example",
+      "page": "https://commons.wikimedia.org/wiki/File:Fundus_-_diabetic_retinopathy.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "checkedOn": "2026-12-30",
+      "access": "external link only; original unchanged"
+    }
+  },
+  {
+    "id": "dm-plantar-ulcer-214",
+    "topic": 214,
+    "outline": 12,
+    "kind": "media",
+    "title": "Diabetic plantar ulcer: clinical photograph",
+    "caption": "Clinical photo (may be graphic). Examine site and appearance; depth, infection and perfusion require clinical assessment.",
+    "sources": [
+      "dmUlcerPic"
+    ],
+    "media": {
+      "creator": "Dr. Lorimer",
+      "title": "Diabetic plantar ulcer: clinical photograph",
+      "page": "https://commons.wikimedia.org/wiki/File:Diabetic_Planta_ulcer.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checkedOn": "2026-12-30",
+      "access": "external link only; original unchanged"
+    }
   }
 ]

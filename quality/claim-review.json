@@ -4944,6 +4944,757 @@
       "checkedOn": "2026-12-30",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "Autoimmune beta-cell failure and classification across ages",
+      "scope": "Type 1 classification and autoimmunity across ages",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes",
+          "locator": "ADA 2027 section 2 diagnostic criteria, screening and stages",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://doi.org/10.2337/dci26-0122",
+          "locator": "2026 ADA/EASD adult type 1 diabetes consensus report, classification and management",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "0a70fb6dfd32765fea482d9892b73a4115692e94d23c8f6194d25d64ac1807a4",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "Epidemiology and the Indian young diabetes registry",
+      "scope": "Young registry report context and limits",
+      "sources": [
+        {
+          "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1809811&lang=2&reg=3",
+          "locator": "Indian government 2022 ICMR Young Diabetes Registry release",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "eafc2a1a74b0773126ac90a8f89dc9282a21dee25703b5bb7b90c9daf0566349",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "Genetic susceptibility, islet autoimmunity and environmental context",
+      "scope": "Islet autoantibodies and risk concepts",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes",
+          "locator": "ADA 2027 section 2 diagnostic criteria, screening and stages",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://doi.org/10.2337/dci26-0122",
+          "locator": "2026 ADA/EASD adult type 1 diabetes consensus report, classification and management",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "74c6b57d92dfbea25637c389d1f71a8811d780bcac0f5c6304a0d7e73dae5407",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "Presymptomatic stages, clinical onset and partial remission",
+      "scope": "Stages 1–3 and partial remission versus cure",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes",
+          "locator": "ADA 2027 section 2 diagnostic criteria, screening and stages",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://doi.org/10.2337/dci26-0122",
+          "locator": "2026 ADA/EASD adult type 1 diabetes consensus report, classification and management",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "2e36922a9de5ed035880f6a72d200d0670d4702d97501ffbe4c247ba58119daa",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "Diagnostic confirmation, autoimmune markers, C-peptide and urgent tests",
+      "scope": "Diagnostic routes, antibodies and C-peptide limitations",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes",
+          "locator": "ADA 2027 section 2 diagnostic criteria, screening and stages",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://doi.org/10.2337/dci26-0122",
+          "locator": "2026 ADA/EASD adult type 1 diabetes consensus report, classification and management",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article-pdf/doi/10.2337/dci24-0032/773312/dci240032.pdf#page=6",
+          "locator": "2024 adult hyperglycaemic crisis consensus report, diagnostic criteria",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "75f9ed0aa4c2bae5acab9e831340716027b182a15a123b1ab96e9b7e687e6445",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "Staging and goals: separate autoimmune progression from metabolic urgency",
+      "scope": "Hypoglycaemia definitions and individualized glucose goals",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic",
+          "locator": "ADA 2027 section 6 glycaemic targets and hypoglycaemia",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=15",
+          "locator": "ADA 2027 section 6 hypoglycaemia treatment, PDF p15",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "5c9dd0ee633234c1b0acef23759f45f6b6d839f434d44e8a39f14c5d66aa278f",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "Basal and prandial insulin replacement: practical clinical principles",
+      "scope": "Stable-adult insulin initial dosing example and basal/prandial principles",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S209/903319/dc27s009.pdf#page=5",
+          "locator": "ADA 2027 section 9 insulin replacement, PDF p5",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://doi.org/10.2337/dci26-0122",
+          "locator": "2026 ADA/EASD adult type 1 diabetes consensus report, classification and management",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_endocrinology_all.pdf#page=9",
+          "locator": "ICMR endocrine STW, type 1 pathway p9",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "0e72006aaab9da34189f3ef9fd6a88cecf91af3908ec3deecaee270ad43f42ef",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "DKA and hypoglycaemia: prevent dangerous delay; do not stop basal insulin",
+      "scope": "Adult DKA recognition and hypoglycaemia guidance",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article-pdf/doi/10.2337/dci24-0032/773312/dci240032.pdf#page=6",
+          "locator": "2024 adult hyperglycaemic crisis consensus report, diagnostic criteria",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic",
+          "locator": "ADA 2027 section 6 glycaemic targets and hypoglycaemia",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=15",
+          "locator": "ADA 2027 section 6 hypoglycaemia treatment, PDF p15",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "7a83bbaa6cfb656e33052f7a7e2489969b0c62001079ca4f1ad2cd386d597e56",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "Acute complications, chronic organ injury and associated autoimmunity",
+      "scope": "Retinopathy image provenance and microvascular surveillance",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S296/173024/12-Retinopathy-Neuropathy-and-Foot-Care-Standards",
+          "locator": "ADA 2027 section 12 eye and foot screening",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Fundus_-_diabetic_retinopathy.png",
+          "locator": "Wikimedia Commons file description and CC BY 4.0 license",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "c4b458dc60f72132e18790dae3ac12a4bafcaf3f7ad8dee6601ffc07f99560f4",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "Follow-up: glucose patterns, safe delivery and organ surveillance",
+      "scope": "Five-year type 1 kidney and adult eye screening distinction",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S279/173021/11-Chronic-Kidney-Disease-and-Risk-Management",
+          "locator": "ADA 2027 section 11 kidney screening and risk management",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S296/173024/12-Retinopathy-Neuropathy-and-Foot-Care-Standards",
+          "locator": "ADA 2027 section 12 eye and foot screening",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "2ed8ec1b07f277bbfabf1ef008a610eb2fcd151ebce1e2b4b970c993e42486ff",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "Screening, early detection and prevention of avoidable crises",
+      "scope": "Presymptomatic screening and emergency prevention",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes",
+          "locator": "ADA 2027 section 2 diagnostic criteria, screening and stages",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article-split/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment",
+          "locator": "ADA 2027 section 9 treatment selection and insulin therapy recommendations",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "56f03d8b5ee995d82b4ff556e1fbdb762c187e87d4da44d29be88ec9e1385d55",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 213,
+      "heading": "Reference pathways for type 1 diabetes: updated international and Indian guidance",
+      "scope": "Indian versus international guideline scope",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_endocrinology_all.pdf#page=9",
+          "locator": "ICMR endocrine STW, type 1 pathway p9",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://doi.org/10.2337/dci26-0122",
+          "locator": "2026 ADA/EASD adult type 1 diabetes consensus report, classification and management",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://professional.diabetes.org/standards-of-care",
+          "locator": "ADA 2027 Standards supplement section index",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "68edf330024ce0cf4a47bcea00d83458a6ec2ba43a10aa17deef5769f103fffe",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "Insulin resistance and relative insulin deficiency: what the diagnosis means",
+      "scope": "Classification, insulin resistance and relative insulin deficiency",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes",
+          "locator": "ADA 2027 section 2 diagnostic criteria, screening and stages",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article-split/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment",
+          "locator": "ADA 2027 section 9 treatment selection and insulin therapy recommendations",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "72d5ae152ae083509355bb6eaa1591c1965d2a8997569fafc94277462736a5b1",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "India and worldwide burden: interpret population estimates correctly",
+      "scope": "India study denominators, adult diabetes estimate and limitations",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37301218/",
+          "locator": "ICMR-INDIAB nationwide cross-sectional study, primary report abstract",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "2f7a14b9611d5fc50f72f7bd7139e7e47d4ff762fcad437e568334ac84618e16",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "Interpret glycaemic results with their sampling context",
+      "scope": "Laboratory routes, confirmation and sampling context",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes",
+          "locator": "ADA 2027 section 2 diagnostic criteria, screening and stages",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "ed2f6be3baad6aca42bd0aadd99aa601177d28bff8070eec4ed1deab4adf807b",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "Severity and treatment goals: glycaemia, acute danger and overall organ risk",
+      "scope": "Individualized adult glycaemic goals and risk framing",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic",
+          "locator": "ADA 2027 section 6 glycaemic targets and hypoglycaemia",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "cbbac9948207f34d8eadffe5e3daea3bcfc810e6b11305b92d769e48ba45a486",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "Choose and monitor therapy according to patient goals and specific indications",
+      "scope": "Comorbidity-based selection and insulin indications, not a universal algorithm",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article-split/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment",
+          "locator": "ADA 2027 section 9 treatment selection and insulin therapy recommendations",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S279/173021/11-Chronic-Kidney-Disease-and-Risk-Management",
+          "locator": "ADA 2027 section 11 kidney screening and risk management",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S247/173040/10-Cardiovascular-Disease-and-Risk-Management",
+          "locator": "ADA 2027 cardiovascular risk management section",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "a6a9db3093bd7fbc672c0cfda17deaf710fc66e52247aae3fb55278dfaa00dc9",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "Acute DKA, HHS and hypoglycaemia: recognize and escalate safely",
+      "scope": "Adult DKA/HHS recognition and hypoglycaemia response scope",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article-pdf/doi/10.2337/dci24-0032/773312/dci240032.pdf#page=6",
+          "locator": "2024 adult hyperglycaemic crisis consensus report, diagnostic criteria",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic",
+          "locator": "ADA 2027 section 6 glycaemic targets and hypoglycaemia",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=15",
+          "locator": "ADA 2027 section 6 hypoglycaemia treatment, PDF p15",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "11adceea6f86f2c6d32e2e8a58fbdb094e61a38fbfa7a965635106bf53396f93",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "Complications: microvascular, macrovascular and acute treatment risks",
+      "scope": "Eye and foot surveillance and external image provenance",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S296/173024/12-Retinopathy-Neuropathy-and-Foot-Care-Standards",
+          "locator": "ADA 2027 section 12 eye and foot screening",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Fundus_-_diabetic_retinopathy.png",
+          "locator": "Wikimedia Commons file description and CC BY 4.0 license",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Diabetic_Planta_ulcer.jpg",
+          "locator": "Wikimedia Commons file description and CC BY-SA 4.0 license",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "0aa21da908f19ea30e02c718c8231b43850ef821de66b2f2949071ace61ca860",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "Follow-up: use patterns, treatment risks and complication surveillance",
+      "scope": "Kidney and eye screening and monitoring principles",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S279/173021/11-Chronic-Kidney-Disease-and-Risk-Management",
+          "locator": "ADA 2027 section 11 kidney screening and risk management",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S296/173024/12-Retinopathy-Neuropathy-and-Foot-Care-Standards",
+          "locator": "ADA 2027 section 12 eye and foot screening",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "9f62c504e2ab680c57476b8f75a087af4efeadc0370a853cb5ee91eb3e5ea993",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "Screening and prevention in individuals at higher metabolic risk",
+      "scope": "Adult screening ages and risk-based criteria",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes",
+          "locator": "ADA 2027 section 2 diagnostic criteria, screening and stages",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "8c1da7b0f2b662c47a2b0ca2b992a6619e8e8f4c42ea9b955419f9325aa4fe9a",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 214,
+      "heading": "Guidelines and reference hierarchy: compare use cases rather than blending thresholds",
+      "scope": "Indian workflow and current ADA supplement distinct settings",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf",
+          "locator": "ICMR Indian type 2 diabetes workflow, diagnosis and treatment pathway",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://professional.diabetes.org/standards-of-care",
+          "locator": "ADA 2027 Standards supplement section index",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "021edf2c6e04b850abb0807bbf2ee4cd6e435b62e092b625c883a80a762b3ca8",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 249,
+      "heading": "Define neonatal sepsis and distinguish timing, clinical suspicion and microbiological confirmation",
+      "scope": "Neonatal timing definitions versus WHO 0–59-day scope",
+      "sources": [
+        {
+          "url": "https://www.msdmanuals.com/professional/pediatrics/infections-in-neonates/neonatal-sepsis",
+          "locator": "MSD Professional neonatal sepsis; presentation, diagnosis and agents",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.who.int/publications/i/item/9789240102903/",
+          "locator": "WHO 2024 guideline overview: young-infant SBI scope",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27633433/",
+          "locator": "2016 Delhi neonatal infection study, tertiary-centre cohort abstract",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "21e0ce7baf6571b34e230c22789f05a0b610cef3ba20e77932291b14032c7f84",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 249,
+      "heading": "Indian neonatal infection burden and antimicrobial resistance: DeNIS study",
+      "scope": "DeNIS cohort and resistance findings; not a national prevalence estimate",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27633433/",
+          "locator": "2016 Delhi neonatal infection study, tertiary-centre cohort abstract",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "fc47e9bc69cb4f6b5ac582c0c940316be5f34b4a7444732329f41cfe7e1d0738",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 249,
+      "heading": "Maternal, neonatal and healthcare-associated risk factors",
+      "scope": "Maternal, neonatal and healthcare-associated risk factors",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+          "locator": "ICMR/DHR July 2020 neonatal sepsis pathway; clinical signs, risk, culture, review",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/pediatrics/infections-in-neonates/neonatal-sepsis",
+          "locator": "MSD Professional neonatal sepsis; presentation, diagnosis and agents",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "a442c6a992ac17cea458246db09a5b3561f7de5293a04b5b92d44c67ed845d4a",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 249,
+      "heading": "History and bedside examination: newborn illness often lacks specific signs",
+      "scope": "Clinical danger signs and nonspecific presentation",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+          "locator": "ICMR/DHR July 2020 neonatal sepsis pathway; clinical signs, risk, culture, review",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/pediatrics/infections-in-neonates/neonatal-sepsis",
+          "locator": "MSD Professional neonatal sepsis; presentation, diagnosis and agents",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK610598/",
+          "locator": "WHO 2024 recommendations and evidence for serious infection in young infants",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "a9c192eecf0808700d3cb47bcbe88e80a503d5c4613dce27f4c8bbad04766d6d",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 249,
+      "heading": "Investigations: cultures and assessment of organ function without delaying stabilization",
+      "scope": "Culture, lumbar puncture as appropriate and urgent assessment",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+          "locator": "ICMR/DHR July 2020 neonatal sepsis pathway; clinical signs, risk, culture, review",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/pediatrics/infections-in-neonates/neonatal-sepsis",
+          "locator": "MSD Professional neonatal sepsis; presentation, diagnosis and agents",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "cd123df2bdd6165eb196d971adc3322923fb61c00c88c2138f90dff54527f049",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 249,
+      "heading": "Risk and severity assessment: local neonatal pathways versus adult scores",
+      "scope": "Neonatal risk and clinical pathways; not adult scores",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+          "locator": "ICMR/DHR July 2020 neonatal sepsis pathway; clinical signs, risk, culture, review",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131850_stw_vol_3_20222.pdf#page=55",
+          "locator": "ICMR STW Vol 3 p55 neonatal sepsis workflow",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "049d58577fa42b3dff23e524f6010bae1857ef710675c5da190592780e02f33e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 249,
+      "heading": "Prompt empirical treatment, neonatal supportive care and antimicrobial stewardship",
+      "scope": "WHO hospital B.2 regimen context, age dosing and duration, local resistance caveats",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK610598/table/ch3.tab19/",
+          "locator": "WHO 2024 recommendation B.2 hospitalised infants aged 0–59 days with suspected sepsis",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/surveillance--prevention---control-%28spc%29/control---response-strategies-%28csr%29/infections-in-children.pdf#page=4",
+          "locator": "WHO AWaRe comparison with SBI 2024 guidance, p4",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+          "locator": "ICMR/DHR July 2020 neonatal sepsis pathway; clinical signs, risk, culture, review",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27633433/",
+          "locator": "2016 Delhi neonatal infection study, tertiary-centre cohort abstract",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "c515a84a147f208d243592e5f4862744e757e87c6dc856034d6ce63cfed72950",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 249,
+      "heading": "Emergency recognition and initial stabilization for a deteriorating infant",
+      "scope": "Urgent neonatal escalation and specialist assessment",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+          "locator": "ICMR/DHR July 2020 neonatal sepsis pathway; clinical signs, risk, culture, review",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK610598/",
+          "locator": "WHO 2024 recommendations and evidence for serious infection in young infants",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "1904bd0b2526ca8bbd32807318ada9fcae24cf7b88c5e85a56ae780291f25d32",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 249,
+      "heading": "Reassessment, culture-directed management and post-discharge follow-up",
+      "scope": "Clinical reassessment and ICMR 48-hour workflow context",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+          "locator": "ICMR/DHR July 2020 neonatal sepsis pathway; clinical signs, risk, culture, review",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131850_stw_vol_3_20222.pdf#page=55",
+          "locator": "ICMR STW Vol 3 p55 neonatal sepsis workflow",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "d80bc0db212e3c150c96115d17a001fe5b0cc3b72cae305962c397fe647b6b2f",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 249,
+      "heading": "Prevention and screening: maternal, delivery and unit-based interventions",
+      "scope": "NICU CLABSI prevention and device necessity",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html",
+          "locator": "CDC NICU CLABSI guidance and device removal recommendation",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "1c4642d23968bfa146fa364af0eadfef38e7dccda4762a00a7605b670a1efe71",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 249,
+      "heading": "Evidence hierarchy and Indian versus WHO guideline scope",
+      "scope": "WHO and ICMR distinct pathways and scope",
+      "sources": [
+        {
+          "url": "https://www.who.int/publications/i/item/9789240102903/",
+          "locator": "WHO 2024 guideline overview: young-infant SBI scope",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK610598/table/ch3.tab19/",
+          "locator": "WHO 2024 recommendation B.2 hospitalised infants aged 0–59 days with suspected sepsis",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+          "locator": "ICMR/DHR July 2020 neonatal sepsis pathway; clinical signs, risk, culture, review",
+          "access": "Relevant indexed guideline passage, official source page, or primary report abstract inspected; not comprehensive full-text validation."
+        }
+      ],
+      "finding": "Limited source comparison supports the indicated teaching scope; full claim-by-claim and independent clinician review remain pending.",
+      "rowDigest": "d8362fceb70b4c19d1c51eb10ff2b767b21df264169d8462187ea3760988a90d",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }
