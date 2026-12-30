@@ -50,6 +50,26 @@
     "ob26niceBirth": [
       "NICE NG133 Table 3, timing of birth and postpartum BP",
       "https://www.nice.org.uk/guidance/ng133/resources/hypertension-in-pregnancy-diagnosis-and-management-pdf-66141717671365#page=24"
+    ],
+    "obISSHP": [
+      "ISSHP international classification, diagnosis and management recommendations (2021; published 2022)",
+      "https://isshp.org/wp-content/uploads/2023/09/ISSHP-2021-guidelines.pdf"
+    ],
+    "obWHO26": [
+      "WHO pre-eclampsia fact sheet, 6 October 2026",
+      "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
+    ],
+    "obPlacenta": [
+      "Preeclampsia, StatPearls, NCBI Bookshelf (mechanisms)",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK570611/"
+    ],
+    "obHDP24": [
+      "DGGG/OEGGG/SGGG guideline for hypertensive disorders in pregnancy, 2024",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12324857/"
+    ],
+    "obFIGO25": [
+      "FIGO guideline on liver disease and pregnancy, 2025: pregnancy-associated hepatic and thrombotic disorders",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12177296/pdf/#page=9"
     ]
   },
   "rows": [
@@ -695,6 +715,234 @@
       "verifiedOn": "2026-12-24",
       "reviewStatus": "source-reviewed",
       "outline": 11
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Clinical classification and the distinction from eclampsia",
+      "text": "Chronic hypertension predates pregnancy or is detected before 20 weeks. New hypertension after this point raises the possibility of gestational hypertension or pre-eclampsia; the latter is a multisystem pregnancy disorder rather than merely high blood pressure with urinary protein. Relevant organ or placental dysfunction can establish the diagnosis in the appropriate clinical setting without proteinuria. In chronic hypertension, worsening pressure alone is insufficient to diagnose superimposed pre-eclampsia under ISSHP criteria; new compatible organ or uteroplacental abnormalities need attention. Eclampsia refers to seizures attributable to this pregnancy-related disorder after considering alternative neurological or metabolic causes. It can present during pregnancy, labour or after birth.",
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "sources": [
+        "obISSHP",
+        "ob26fogsi"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Global burden and the importance of pregnancy denominator",
+      "text": "WHO reports a worldwide estimate of 3–8% of women giving birth affected by pre-eclampsia. This does not establish a current Indian rate, and the risk of severe maternal or perinatal outcomes differs with access to detection, effective treatment and referral. Compare studies using consistent inclusion criteria and gestation windows.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "sources": [
+        "obWHO26",
+        "ob26cohort"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Risk markers do not determine who will deteriorate",
+      "text": "Preeclampsia risk assessment helps select preventive measures and surveillance intensity, not a definitive prediction for an individual pregnancy. Prior early severe disease, renal or vascular comorbidity and multifetal gestation warrant particular antenatal attention. The same findings can complicate interpretation of baseline creatinine or proteinuria later, so record these before new suspected disease.",
+      "fields": [
+        "1.Risk factors",
+        "1.Predisposing factors"
+      ],
+      "sources": [
+        "obISSHP",
+        "ob26niceRisk"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Placental stress, maternal endothelial injury and target organs",
+      "text": "The normal placenta remodels maternal spiral arteries to sustain adequate low-resistance intervillous circulation. In a proportion of affected pregnancies this vascular adaptation is inadequate, contributing to placental hypoperfusion and stress. An imbalance of proangiogenic and antiangiogenic factors, including increased soluble fms-like tyrosine kinase-1 relative to placental growth factor, can disturb endothelial function. Glomerular endothelial injury can reduce renal filtration and produce proteinuria; altered vascular permeability contributes to tissue oedema. Vascular and cerebral autoregulatory disturbances contribute to headache, visual symptoms and seizures. Hepatic microvascular injury, platelet consumption and haemolysis underlie HELLP features. Not every case has the same placental phenotype, and maternal cardiovascular and metabolic susceptibility also contributes.",
+      "fields": [
+        "2.Pathophysiology",
+        "16.Physiology"
+      ],
+      "sources": [
+        "obPlacenta",
+        "obISSHP",
+        "obFIGO25"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Delivery does not remove the need for monitoring",
+      "text": "Use serial symptoms, blood pressure, laboratory trends and fetal assessment to understand progression. Improvement in one parameter does not guarantee that the underlying process has resolved. Continued or newly developing postpartum hypertension may be accompanied by neurological, cardiac or renal complications; therefore define a post-delivery observation and return plan before discharge.",
+      "fields": [
+        "1.Natural history",
+        "1.Disease staging",
+        "2.Mechanism of complications"
+      ],
+      "sources": [
+        "obISSHP",
+        "ob26fogsi"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Focused assessment for multisystem involvement",
+      "text": "New right upper quadrant pain or dyspnoea requires prompt evaluation, not automatic attribution to ordinary pregnancy discomfort. Assess oedema and fluid balance in context, examine for focal neurological signs or altered consciousness and check fetal wellbeing after stabilising an acutely ill mother. The absence of conspicuous oedema is not reassuring.",
+      "fields": [
+        "3.Symptoms",
+        "3.Red flags"
+      ],
+      "sources": [
+        "ob26fogsi",
+        "obHDP24"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Interpret angiogenic testing alongside the clinical picture",
+      "text": "ISSHP supports angiogenic marker assessment where available for suspected pre-eclampsia before 37 weeks, with other clinical data. Low placental growth factor or an abnormal soluble receptor-to-growth-factor ratio may strengthen evidence of placental dysfunction, but interpretation depends on assay, gestation and the indication for testing. It is not a replacement for blood pressure, symptoms and assessment of the mother and fetus. A result should not halt escalation of severe hypertension, seizures or progressive organ injury.",
+      "fields": [
+        "5.Laboratory interpretation",
+        "5.Diagnostic criteria"
+      ],
+      "sources": [
+        "obISSHP",
+        "ob26fogsi"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "High-risk mimics require active investigation",
+      "text": "Consider chronic renal disease or lupus nephritis when proteinuria or creatinine abnormalities predate hypertension. Thrombocytopenia, haemolysis, hepatic dysfunction and renal injury overlap with thrombotic thrombocytopenic purpura, complement-mediated haemolytic uraemic syndrome and acute fatty liver of pregnancy, which may require different urgent treatment. Unexplained hypoglycaemia, coagulopathy or disproportionate renal or neurological injury should broaden assessment. In a seizure presentation, evaluate glucose and other acute metabolic causes; if recovery is atypical or focal signs persist, seek urgent neurological assessment. Eclampsia treatment and investigation of competing diagnoses should proceed in parallel.",
+      "fields": [
+        "6.Clinical differentiation",
+        "6.Dangerous differential diagnoses"
+      ],
+      "sources": [
+        "obHDP24",
+        "obFIGO25",
+        "ob26fogsi"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Severity is dynamic, not a reassuring label",
+      "text": "ISSHP advises against dividing ongoing pregnancies into stable mild and severe categories because deterioration can occur unexpectedly. Risk tools estimate maternal outcomes in the populations in which they were validated, not the full fetal or neonatal risk. fullPIERS uses gestation, symptoms, oxygen saturation, platelets, creatinine and transaminase measurements. Clinical instability overrides a reassuring estimate.",
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "sources": [
+        "obISSHP",
+        "ob26niceScore"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Coordinate timing of delivery with maternal stabilisation",
+      "text": "The obstetric team balances gestational age, maternal trajectory, fetal condition and available neonatal support. Expectant care at preterm gestations requires carefully selected patients and appropriate inpatient expertise; it cannot be justified by gestational age alone in a deteriorating mother. Persistent severe blood pressure, worsening organ function, eclampsia, abruption or significant fetal compromise demand urgent senior assessment. Delivery route is an obstetric decision based on maternal and fetal status and circumstances of labour, not automatic caesarean for every diagnosis.",
+      "fields": [
+        "8.First-line treatment",
+        "9.Alternative drugs"
+      ],
+      "sources": [
+        "ob26fogsi",
+        "ob26niceBirth"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Maternal and fetal complications are linked but distinct",
+      "text": "Maternal complications include intracranial haemorrhage or other stroke, eclamptic seizures, pulmonary oedema, acute kidney injury and hepatic or haematologic injury. Haemolysis, elevated liver enzymes and reduced platelet count should raise concern for HELLP; persistent abnormalities require investigation for mimics. Placental dysfunction can restrict fetal growth, produce abnormal placental Doppler findings or result in abruption. Indicated premature birth reduces ongoing exposure to maternal and placental disease but carries neonatal consequences. Escalate new neurological, respiratory or abdominal symptoms promptly and review fetal condition separately; recovery of maternal BP alone does not establish resolution of all organ dysfunction.",
+      "fields": [
+        "12.Life-threatening complications",
+        "12.Early recognition"
+      ],
+      "sources": [
+        "obISSHP",
+        "obHDP24",
+        "obFIGO25"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Postpartum review and long-term vascular health",
+      "text": "ISSHP advises a postnatal check at least once during days 3–7 in women who had antepartum hypertension, and clinical review at about three months to ensure pressure, urine and laboratory findings have normalised. Persistent abnormalities require appropriate referral. Discuss recurrence risk, preconception review before a subsequent pregnancy and long-term cardiovascular risk management.",
+      "fields": [
+        "14.Monitoring targets",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "obISSHP",
+        "ob26fogsi"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Use contemporary guidance within the correct care setting",
+      "text": "FOGSI-GESTOSIS-ICOG 2026 addresses Indian screening, prevention, management, delivery and postnatal care. NICE NG133 gives detailed diagnostic and treatment recommendations for its health system; the ISSHP consensus provides internationally applicable classification, risk assessment and follow-up principles. The WHO fact sheet is useful for public health context but its simplified description is not a substitute for organ-based diagnostic criteria. Choose a complete local obstetric protocol, check actual formulations and reconcile conflicting prevention schedules transparently. The cited references support clinical learning; final dosing and referral plans require trained obstetric staff and local policy.",
+      "fields": [
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "ob26fogsi",
+        "ob24n",
+        "obISSHP",
+        "obWHO26"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
     }
   ]
 }

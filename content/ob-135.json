@@ -77,6 +77,22 @@
     "ppErgoLabel26": [
       "DailyMed • methylergonovine, March 2026 US label",
       "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9a3079e-b62b-4858-920e-d8f5cb38481e"
+    ],
+    "ppQuick26": [
+      "WHO postpartum haemorrhage quick card, updated July 2026",
+      "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf#page=1"
+    ],
+    "ppFIGO22": [
+      "FIGO recommendations on management of postpartum hemorrhage, 2022, shock index and clinical physiology",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9313855/pdf/#page=13"
+    ],
+    "ppSheehan": [
+      "Sheehan syndrome, StatPearls, NCBI Bookshelf, 2023",
+      "https://www.ncbi.nlm.nih.gov/books/NBK459166/"
+    ],
+    "ppFIGOFull": [
+      "FIGO 2022 management of postpartum hemorrhage, full text: damage control resuscitation",
+      "https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002%2Fijgo.14116"
     ]
   },
   "related": [
@@ -1030,6 +1046,255 @@
         "15.Mnemonics"
       ],
       "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Recognition versus a retrospective label",
+      "text": "Primary PPH is a time-sensitive clinical event, not only a retrospective total of measured blood loss. The WHO 2025 definition is designed to trigger initial treatment before severe harm occurs; it should not be misused as permission to observe clinically unstable women below a threshold. Distinguish primary haemorrhage from normal postpartum lochia and later abnormal bleeding; the clinical trajectory and source determine assessment.",
+      "fields": [
+        "1.Definition",
+        "1.Synonyms",
+        "1.ICD classification",
+        "1.Classification"
+      ],
+      "sources": [
+        "ppDx",
+        "ppIN"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Why rates and maternal deaths remain difficult to compare",
+      "text": "A facility that measures loss systematically may detect more cases than one using visual estimates, despite better management. Studies of all births differ from referral-centre studies enriched for complicated deliveries. Rates also change with the threshold used, underlying anaemia, delivery mode and access to emergency transfusion and surgery. A national current rate should be sourced from an appropriate population dataset rather than inferred from a historical training manual or global estimate.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "14.Mortality",
+        "16.PSM"
+      ],
+      "sources": [
+        "ppWHO",
+        "ppGlobal25",
+        "ppImplement26"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Risk identification determines readiness rather than diagnosis",
+      "text": "Prior haemorrhage, antenatal anaemia, placental abnormalities, major operative delivery or a known bleeding disorder should prompt delivery planning suited to the anticipated need for resuscitation and definitive treatment. Anaemia reduces physiological reserve even if it is not the immediate cause of bleeding. Most mechanisms become evident only through examination and the clinical response, so universal observation remains essential.",
+      "fields": [
+        "1.Etiology",
+        "15.Mnemonics",
+        "16.Obstetrics and Gynaecology"
+      ],
+      "sources": [
+        "ppBackground24",
+        "ppWHO"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Physiology of uterine haemostasis and resuscitation",
+      "text": "Contraction and retraction of myometrial fibres normally reduce blood flow through the placental bed after separation. Retained tissue may disrupt effective contraction or leave an actively bleeding implantation site; abnormally adherent placenta can create a major surgical haemorrhage risk. A genital tract laceration creates a separate source not corrected by an effective fundal contraction. Pregnancy-related cardiovascular adaptation may initially compensate for substantial blood loss with increased heart rate and vascular responses, delaying hypotension. As volume falls, oxygen delivery to organs becomes inadequate. Ongoing loss, consumption of coagulation factors and dilution during resuscitation can worsen haemostasis. Source control and circulatory support therefore must proceed together.",
+      "fields": [
+        "2.Normal physiology",
+        "2.Pathophysiology",
+        "16.Physiology"
+      ],
+      "sources": [
+        "ppBackground24",
+        "ppFIGO22",
+        "ppBlood25"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Failure to control the source can produce a self-amplifying emergency",
+      "text": "Do not judge recovery solely by a brief rise in pressure after crystalloid or by an apparently contracted uterus. A continuing vaginal or concealed source can cause renewed instability. Severe blood loss can impair tissue perfusion and coagulation, with diffuse bleeding despite local repair. Repeated examinations, quantified loss, haemodynamic trends and laboratory assessment help distinguish temporary support from effective haemorrhage control. Acidosis, cooling and coagulation factor loss may compound ongoing haemorrhage, so monitor these during major resuscitation and escalate appropriately.",
+      "fields": [
+        "1.Natural history",
+        "2.Pathophysiology",
+        "12.Mechanism of complications",
+        "11.Deterioration criteria"
+      ],
+      "sources": [
+        "ppFIGO22",
+        "ppBlood25",
+        "ppIN",
+        "ppFIGOFull"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Examination for haemorrhage that is not obvious externally",
+      "text": "Observe the speed of blood flow, pooling and clots rather than looking only at single estimated volume. Assess pallor, peripheral perfusion, consciousness and breathing as well as BP and pulse. Severe pain, swelling or worsening haemodynamics despite modest visible bleeding after instrumental or operative delivery warrant immediate evaluation for concealed genital or intra-abdominal loss.",
+      "fields": [
+        "4.History of presenting illness",
+        "4.Vital signs",
+        "4.Drug history",
+        "11.Clinical documentation"
+      ],
+      "sources": [
+        "ppFIGO22",
+        "ppQuick26",
+        "ppBackground24"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Quantify and interpret laboratory tests without delaying treatment",
+      "text": "Use an objective collection or weighing method appropriate to mode of birth and account for cumulative loss. Serial haemoglobin may better reflect evolution than an early value, which can be deceptively normal in acute blood loss. Assess coagulation and the need for blood products with the clinical trajectory and local haemorrhage protocol, not an isolated laboratory threshold.",
+      "fields": [
+        "5.Diagnostic criteria",
+        "5.Diagnostic approach",
+        "7.Management implications"
+      ],
+      "sources": [
+        "ppWHO",
+        "ppBlood25"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Separate uterine tone from source of bleeding",
+      "text": "A persistently soft uterus suggests atony but does not exclude a concurrent injury or retained placenta. A firm uterus and continued bleeding warrants a systematic search for trauma or coagulation abnormalities. Failure of expected response should prompt reassessment of the working diagnosis, senior involvement and readiness for definitive intervention.",
+      "fields": [
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "ppBackground24",
+        "ppBundle25",
+        "ppIN"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Use shock index with serial physiology and reconcile screening aids",
+      "text": "Shock index can detect deteriorating circulation while an individual pulse or pressure measurement still appears acceptable. Its interpretation must account for baseline pulse, BP, treatment and trajectory; it is not a stand-alone transfusion rule. The formal WHO 2025 recommendation 22 uses pulse over 100 per minute as one qualifying abnormal sign at measured loss of at least 300 mL. The July 2026 WHO quick card lists pulse over 120 among operational warning signs, also including rapid flow, clots and anaemia and permitting clinical judgement. Retain the more sensitive formal criterion rather than waiting for the higher quick-card threshold; local implementation should clearly reconcile the two.",
+      "fields": [
+        "7.Score calculation",
+        "7.Score interpretation",
+        "7.Limitations"
+      ],
+      "sources": [
+        "ppDx",
+        "ppQuick26",
+        "ppFIGO22"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "presentation",
+      "heading": "Emergency implementation is a team task",
+      "text": "The coordinated WHO first-response bundle is intended to minimise missed treatment components. The July 2026 quick card specifies completing its bundle within 15 minutes, continuing the elements even when early improvement occurs. Resuscitation and escalation happen concurrently; staff must not wait for completion of a sequential checklist before addressing life-threatening bleeding or arranging transfer.",
+      "fields": [
+        "3.Red flags",
+        "3.Signs",
+        "11.Emergency recognition"
+      ],
+      "sources": [
+        "ppQuick26",
+        "ppBundle25"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Complications and longer-term consequences of haemorrhage",
+      "text": "Acute severe haemorrhage can cause circulatory collapse, renal injury, coagulopathy and multiorgan dysfunction. Continuing reassessment is needed after control because haemodynamic improvement and anaemia recovery occur on different timescales. Major transfusion requires monitoring for treatment complications according to the institutional protocol. Following profound hypotension, rare ischaemic anterior pituitary injury can present later with difficulty lactating or other endocrine symptoms, and warrants evaluation rather than assumption that all postnatal fatigue is due to iron deficiency. Emergency hysterectomy may be necessary to save life, with reproductive and psychological consequences requiring compassionate follow-up.",
+      "fields": [
+        "12.Life-threatening complications",
+        "12.Management",
+        "12.Early recognition"
+      ],
+      "sources": [
+        "ppBackground24",
+        "ppBlood25",
+        "ppSheehan"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Implement universal prevention at facility and referral levels",
+      "text": "Preparation includes trained staff, usable collection devices, reliable uterotonic stocks and storage, a functioning referral and transfusion pathway and antenatal anaemia detection. A high-risk plan does not replace universal prophylaxis and monitoring. Explain prior PPH and relevant operative records during subsequent antenatal visits so that delivery location and emergency resources can be planned.",
+      "fields": [
+        "14.Primary prevention",
+        "16.PSM"
+      ],
+      "sources": [
+        "ppWHO",
+        "ppImplement26",
+        "ppPrevent25"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Maintain evidence hierarchy and separate implementation from dosing",
+      "text": "The formal WHO 2025 consolidated recommendations are the authoritative source of global treatment thresholds and interventions. The 2026 implementation guide and quick card provide practical tools, not justification for discarding the underlying more sensitive criteria or mixing formulations and regimens. The Indian ICMR workflow is an important local reference. Verify doses and blood protocols in the facility and document the reason for any guideline differences.",
+      "fields": [
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Guideline publication date"
+      ],
+      "sources": [
+        "ppMain25",
+        "ppImplement26",
+        "ppQuick26",
+        "ppIN"
+      ],
+      "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"
     }
   ]

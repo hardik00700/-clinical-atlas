@@ -40,6 +40,18 @@
     "sbWHO26": [
       "WHO snakebite envenoming fact sheet, September 2026",
       "https://www.who.int/en/news-room/fact-sheets/detail/snakebite-envenoming"
+    ],
+    "sbWHOFull": [
+      "WHO SEARO Guidelines for management of snakebites, 2nd edition, full text",
+      "https://cdn.who.int/media/docs/default-source/searo/india/health-topic-pdf/who-guidance-on-management-of-snakebites.pdf"
+    ],
+    "sbAKIStudy": [
+      "Kumar et al. Snake envenomation-induced AKI: prognosis and long-term renal outcomes, Postgrad Med J 2022, PMID 33692155",
+      "https://pubmed.ncbi.nlm.nih.gov/33692155/"
+    ],
+    "sbNCDCProgram": [
+      "NCDC National Programme for Prevention and Control of Snakebite Envenoming, 2026 programme page",
+      "https://ncdc.gov.in/includes/About/CentresAndDivision/NPPCSE.php"
     ]
   },
   "rows": [
@@ -705,6 +717,173 @@
         "15.Practice MCQs",
         "15.Clinical case scenarios",
         "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Clinically important toxicity rather than a fang-mark diagnosis",
+      "text": "Bites by venomous snakes can occur without substantial venom delivery, and injury from a nonvenomous snake can still require wound care. These possibilities are assessed over time rather than established by counting puncture marks. Envenoming is a clinical diagnosis supported by objective findings that may develop in more than one organ system. In the Indian setting recognise compatible clinical syndromes, assess dangerous evolving manifestations and use local antivenom coverage information; the regional species and product boundaries matter.",
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "sources": [
+        "sbWHOFull",
+        "sbNAP"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Host vulnerability and circumstances of envenoming",
+      "text": "Severity reflects the amount and nature of injected venom, body size, site and delay to effective care. WHO highlights children and agricultural workers as disproportionately affected; smaller body mass can amplify severity in children. Regional venom variation and species distribution mean that an antivenom formulated for one group of snakes cannot be assumed to neutralise every medically important Indian species.",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Travel and exposure history"
+      ],
+      "sources": [
+        "sbWHO26",
+        "sbNAP",
+        "sbWHOFull"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Why clinical deficits persist after toxin neutralisation",
+      "text": "Antivenom binds susceptible circulating venom components but cannot be relied upon to repair already established tissue damage or a severely injured motor nerve terminal. Therefore normalising one laboratory result is not proof that respiratory muscle function, renal perfusion or local tissue viability has recovered. Support organ function during recovery.",
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms"
+      ],
+      "sources": [
+        "sbWHOFull",
+        "sbWHO26"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Serial assessment for new manifestations",
+      "text": "NAPSE describes repeat clinical checks at 2, 6, 12 and 24 hours in patients without evidence of envenoming at presentation, with its scheduled repeat bedside clotting tests. This observation pathway is for detecting evolution, not for deferring treatment of a patient with new signs. Escalate earlier whenever symptoms or physiology change.",
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression",
+        "11.Deterioration criteria"
+      ],
+      "sources": [
+        "sbNAP",
+        "sbSTG"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Bedside differentiation when the reported species is unknown",
+      "text": "Review actual timing, place of exposure, examination and serial results. Progressive ptosis, ophthalmoplegia or bulbar weakness after an overnight suspected bite raises concern for neurotoxic envenoming even without swelling. Worsening local pain or oedema may reflect venom injury, infection or a harmful first-aid intervention; do not diagnose a surgical compartment syndrome solely from swelling. Alternative causes of paralysis, shock or bleeding should be evaluated in parallel when the pattern is atypical. Neither anxiety nor an early normal clotting test safely excludes delayed envenoming.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "sources": [
+        "sbWHOFull",
+        "sbNAP"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Severity assessment is an organ-based and dynamic decision",
+      "text": "Prioritise airway protection and ability to ventilate, perfusion, evidence of systemic bleeding and the evolution of swelling before attempting fine species classification. A patient with evolving bulbar weakness can deteriorate despite normal oxygen saturation early in ventilatory failure. Clotting abnormality in an otherwise stable patient matters because significant bleeding may follow. Repeated observations and the capacity of the receiving facility determine escalation; do not invent a single universal numeric severity score to gate an emergency response.",
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "sources": [
+        "sbWHOFull",
+        "sbNAP"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Track organ injury and treatment-related adverse events separately",
+      "text": "Persistent ventilatory weakness may need continued respiratory support even after circulating venom has been neutralised. Haemostatic derangement may expose patients to severe spontaneous bleeding and procedural complications, while acute kidney injury may require renal support. Progressing tissue injury can leave deformity and impaired mobility. During antivenom administration monitor specifically for reactions requiring urgent treatment. After stabilisation, look again for renal dysfunction, neurological deficits and wound complications, because these may evolve even when the initial emergency manifestations improve.",
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications",
+        "12.Early recognition",
+        "12.Management"
+      ],
+      "sources": [
+        "sbWHOFull",
+        "sbWHO26",
+        "sbSTG"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Post-discharge renal and functional surveillance",
+      "text": "A 2022 Indian retrospective hospital study examined long-term renal outcomes after snakebite-associated acute kidney injury and found substantial persisting adverse renal findings. It concerns a selected clinical cohort and does not quantify risk for every bite. Document creatinine recovery and arrange appropriate reassessment of renal function, blood pressure and proteinuria after AKI. Significant residual neuromuscular or tissue injury warrants functional assessment, rehabilitation or specialist care; recovery cannot be defined by discharge survival alone.",
+      "fields": [
+        "14.Prognosis",
+        "11.Discharge criteria",
+        "14.Follow-up schedule",
+        "14.Rehabilitation"
+      ],
+      "sources": [
+        "sbAKIStudy",
+        "sbWHOFull",
+        "sbNAPFull"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Translate prevention guidance into referral preparedness",
+      "text": "Community education should explain practical protection and immediate transport after a suspected bite, even if punctures are difficult to see. Avoid harmful first aid and attempts to catch the animal. NCDC launched NAPSE in March 2024 to strengthen prevention, treatment capacity, mapping of antivenom availability, referral networks and surveillance. Antivenom access is necessary but so is respiratory and renal support when organ injury occurs. Coordinate community transport routes with facility capability.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Patient education"
+      ],
+      "sources": [
+        "sbNCDCProgram",
+        "sbNAPFull",
+        "sbFirst"
       ],
       "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"

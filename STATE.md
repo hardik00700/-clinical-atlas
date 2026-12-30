@@ -8,23 +8,23 @@ Generated from canonical app data using `node tools/workflow.cjs refresh-state`.
 - explicit15: 22
 - legacyExpanded: 68
 - brief: 475
-- depthReview: 12
-- substantiveCandidates: 10
+- depthReview: 8
+- substantiveCandidates: 14
 - expanded: 90
 - structuralErrors: 0
 - legacyWarnings: 344
 - mappedCurriculumLinks: 5144
 - missingSectionTags: 4436
-- limitedCurrentClaimChecks: 160
+- limitedCurrentClaimChecks: 187
 - independentClinicianApprovals: 0
 
 ## Latest checked topic
 
-Topic 100; 2026-12-30; selected claims only, not clinician approval.
+Topic 1305; 2026-12-30; selected claims only, not clinician approval.
 
 ## Next action
 
-1309 - Septic shock
+1116 - Hypoglycaemia
 
 Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs prepare` for a single-topic review packet. Independently verify primary sources before integration. No parallel chats/subagents, no paid APIs.
 

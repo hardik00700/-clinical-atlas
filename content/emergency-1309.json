@@ -55,6 +55,10 @@
     "ssRegistry": [
       "SEPSIS INDIA prospective ICU registry, Critical Care 2024; DOI 10.1186/s13054-024-05176-8",
       "https://link.springer.com/article/10.1186/s13054-024-05176-8"
+    ],
+    "ssShockMSD": [
+      "MSD Manual Professional: shock, clinical evaluation and mechanisms",
+      "https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock?ruleredirectid=745"
     ]
   },
   "rows": [
@@ -745,6 +749,157 @@
       "verifiedOn": "2026-12-27",
       "reviewStatus": "source-reviewed",
       "outline": 15
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Infection, sepsis and circulatory shock are distinct clinical states",
+      "text": "An infection can be localized without causing acute dysfunction of another organ. Sepsis is the clinical syndrome in which the host response and infection contribute to new, potentially fatal organ dysfunction. Septic shock further identifies substantial circulatory and metabolic failure despite assessment and correction of volume deficit. Bloodstream culture positivity is neither necessary for sepsis nor sufficient by itself. For example, a stable patient with positive cultures and no acute organ dysfunction is not automatically septic, whereas an unstable patient with pneumonia and new organ dysfunction can be septic before microbiology returns. Classification is not a permission to postpone intervention.",
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "sources": [
+        "ssDef",
+        "ss2026",
+        "ssMSD"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Relate source, host susceptibility and resistance risk",
+      "text": "Look for a plausible entry site, but recognise that multiple infections or an initially occult focus may be present. Recent healthcare exposure, antimicrobial use, colonisation or infection with resistant organisms and invasive devices influence the likely pathogen and whether empiric coverage needs modification. Neutropenia and immunosuppressive treatment can blunt obvious inflammatory findings and alter microbiologic risks. In India, choose source-directed investigations and empiric therapy in the light of institutional susceptibility data and regional exposures; travel, animal contact, sanitation, season and vector exposure can inform testing for non-bacterial febrile illness. Review each presumptive diagnosis when microbiology and the subsequent clinical course become available.",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Indian epidemiology"
+      ],
+      "sources": [
+        "ssIndia",
+        "ssMSD",
+        "ss2026"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Reassess macrovascular targets against organ recovery",
+      "text": "Shock can persist despite correction of a measured arterial pressure because perfusion depends on cardiac function, vascular tone, effective circulating volume and microcirculatory function. Follow the clinical trajectory rather than using a pressure number as a complete surrogate for recovery. New respiratory distress, oliguria or confusion can reflect progressing organ dysfunction or a treatment-related complication.",
+      "fields": [
+        "1.Natural history",
+        "1.Disease staging",
+        "2.Mechanism of complications",
+        "14.Morbidity"
+      ],
+      "sources": [
+        "ssMSD",
+        "ss2026"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Interpret diagnostic results together and track trajectories",
+      "text": "Establish baseline organ function where possible, so acute dysfunction is distinguished from known chronic disease. The 2026 Surviving Sepsis Campaign recommends prompt blood cultures, preferably before antimicrobial therapy, and suggests lactate measurement. Lactate can also rise for reasons other than tissue hypoperfusion; a normal value does not exclude dangerous infection. Serial measurements may support resuscitation assessment, but persistent elevation alone is not a mandate for ongoing fluid loading. Relate microbiology to the suspected focus, consider contaminants, use targeted imaging and revisit alternative diagnoses when results or the response to treatment are discordant.",
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Initial investigation",
+        "5.Imaging",
+        "5.Laboratory interpretation"
+      ],
+      "sources": [
+        "ss2026",
+        "ssMSD"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Distinguish distributive from other shock mechanisms",
+      "text": "Examine the clinical context for major blood loss, fluid loss, cardiac pump failure and obstructed circulation. A patient with raised venous pressure or new pulmonary oedema may have cardiac dysfunction; acute dyspnoea or focal chest findings should prompt evaluation of cardiopulmonary causes. A severe allergic reaction, adrenal insufficiency or drug-related vasodilation can also cause profound circulatory failure. More than one mechanism may coexist in an infected critically ill patient, so bedside echo and targeted testing are useful if initial assessment is unclear. Do not assume that every hypotensive patient with a raised inflammatory marker has bacterial septic shock.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "sources": [
+        "ssShockMSD",
+        "ssMSD",
+        "ss2026"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Monitor the consequences of prolonged shock and intensive care",
+      "text": "Track oxygen needs, renal function and urine output alongside coagulation, mental status and perfusion. Consider ARDS when gas exchange worsens and distinguish this from hydrostatic fluid overload or another pulmonary process. AKI may evolve in the setting of multiple insults, including circulatory failure and drug toxicity; reassess fluid status and medication exposure rather than treating all oliguria with repeated fluid boluses. Persistent weakness or encephalopathy may become apparent during recovery and needs assessment. Clinical changes warrant investigation for new infection, previously missed source, organ injury or treatment-related harm.",
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications",
+        "12.Early recognition",
+        "12.Management"
+      ],
+      "sources": [
+        "ss2026",
+        "ssMSD"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Make post-sepsis recovery part of discharge planning",
+      "text": "Provide the patient and caregivers with an understandable summary of the infection, organ complications, major treatments and medication changes, with follow-up appropriate to persisting deficits. A survivor may have reduced stamina or mobility, disturbed sleep, impaired attention or emotional distress despite microbiological recovery. Assess these sequelae and refer according to need and local resources. The 2026 SSC guideline supports assessment and follow-up for physical, cognitive and emotional difficulties after discharge but does not establish a universally superior early-versus-routine review schedule. Individualize follow-up according to the severity of new impairments and access to care.",
+      "fields": [
+        "14.Prognosis",
+        "14.Recurrence risk",
+        "14.Follow-up schedule",
+        "14.Rehabilitation"
+      ],
+      "sources": [
+        "ss2026"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention extends from community to hospital systems",
+      "text": "Infection prevention reduces the opportunity for a local infection to evolve into sepsis. Combine hand hygiene, safe vaccination and wound-care practices, prompt assessment of serious infections, and hospital measures such as appropriate device indications and aseptic care. Reassess whether invasive devices and antimicrobial orders remain necessary as recovery proceeds. Patients and caregivers should know that severe breathlessness, altered consciousness, poor perfusion or rapidly deteriorating illness require urgent assessment rather than waiting for fever to resolve. Improve referral and escalation protocols in settings with delayed transport or limited diagnostic availability.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Patient education",
+        "14.Return precautions"
+      ],
+      "sources": [
+        "ssWHO",
+        "ss2026",
+        "ssIndia"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
     }
   ]
 }

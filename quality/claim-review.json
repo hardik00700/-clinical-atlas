@@ -2946,6 +2946,470 @@
       "checkedOn": "2026-12-30",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 1309,
+      "heading": "Infection, sepsis and circulatory shock are distinct clinical states",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26903338/?channel=MSN",
+          "locator": "Sepsis-3 consensus abstract and operational definition",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Infection-associated acute organ dysfunction and shock subset distinguished",
+      "rowDigest": "debed7fd824b9aa0bbddffea42cfc13cc015ff264638a69ed2017ad6c623e16c",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1309,
+      "heading": "Relate source, host susceptibility and resistance risk",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://amrtg.icmr.org.in/section-info/3/4",
+          "locator": "ICMR AMRTG 2025 sepsis syndrome community/hospital table",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Empirical pathways depend on acquisition and regional pathogens; source, risk and de-escalation required",
+      "rowDigest": "de4e4bf8ef2316a60022d5003e5bbd9df267813c9322a08cee777afc5665ac75",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1309,
+      "heading": "Interpret diagnostic results together and track trajectories",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "locator": "SSC blood culture, blood lactate and serial lactate recommendations",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Prompt cultures preferably before antimicrobials; lactate as supportive test; no continued fluid solely until normalized",
+      "rowDigest": "d262599f87c114705d359ae11246f9614c95d2db1613142abe635094adafb109",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1309,
+      "heading": "Distinguish distributive from other shock mechanisms",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock?ruleredirectid=745",
+          "locator": "MSD Professional Shock etiology and evaluation",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Shock may be hypovolemic, distributive, cardiogenic or obstructive; use bedside clinical assessment",
+      "rowDigest": "19d72be1a1719c97c1afd8c639f40da1ba63dc3c153a451a7501ffb1f7a492db",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1309,
+      "heading": "Make post-sepsis recovery part of discharge planning",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "locator": "SSC 2026 discharge and post-discharge care statements",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Written and verbal discharge information; follow-up of new impairments; evidence insufficient for early versus routine follow-up timing",
+      "rowDigest": "2febdcb5ca8e17eb565da08aeb3dc8a8e3fe5ac2a095f0b58c8d4b24596498ac",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1309,
+      "heading": "Prevention extends from community to hospital systems",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis/",
+          "locator": "WHO sepsis fact sheet prevention section",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Prevention of infection, hygiene, vaccines and early diagnosis/treatment",
+      "rowDigest": "e24d12a85e4792dfb0d3db3ad2852cd0a61a15fcd156cfe759d6709babb8f8f8",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 631,
+      "heading": "Clinical classification and the distinction from eclampsia",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://isshp.org/wp-content/uploads/2023/09/ISSHP-2021-guidelines.pdf",
+          "locator": "Table 1 and recommendation 11",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Chronic vs gestational hypertension; additional maternal or uteroplacental dysfunction including nonproteinuric diagnosis; BP alone insufficient for superimposed disease",
+      "rowDigest": "4eb4140968b2b3250aa61315504539b04aefe4765cd2656f5fe308632ab66b0e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 631,
+      "heading": "Global burden and the importance of pregnancy denominator",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia",
+          "locator": "6 October 2026 key facts",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "3–8% estimate among women giving birth worldwide, not Indian prevalence",
+      "rowDigest": "0b16dcc7cb3cfd684943db4acaa5c467f0412a2163b4531f44b9aa7e20c9fece",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 631,
+      "heading": "Placental stress, maternal endothelial injury and target organs",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://isshp.org/wp-content/uploads/2023/09/ISSHP-2021-guidelines.pdf",
+          "locator": "Angiogenic imbalance section and classification of organ dysfunction",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Low PlGF or high sFlt/PlGF reflects placental imbalance; maternal organ features",
+      "rowDigest": "bba3483892240f317f2b3bba5b2e1ee7141bf2c3c9f89e065bc28fa2ab40fb1b",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 631,
+      "heading": "Interpret angiogenic testing alongside the clinical picture",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://isshp.org/wp-content/uploads/2023/09/ISSHP-2021-guidelines.pdf",
+          "locator": "Recommendation 12 and angiogenic imbalance text",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Consider with other clinical tests before 37 weeks, when available",
+      "rowDigest": "db5de2cd2bfc1205da2b21ccb52067629fc4ffaea401475e6a23e397affcf127",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 631,
+      "heading": "High-risk mimics require active investigation",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12324857/",
+          "locator": "Differential diagnosis of HELLP and neurological consultation",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "TTP, aHUS, AFLP considered in thrombocytopenia/anaemia/renal failure; atypical neurological recovery requires urgent review",
+      "rowDigest": "848dbcdb50189a58cdb63f3ac22b93a767dbbe7847ada3bdd9247bb2db97c61f",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 631,
+      "heading": "Severity is dynamic, not a reassuring label",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://isshp.org/wp-content/uploads/2023/09/ISSHP-2021-guidelines.pdf",
+          "locator": "Recommendation 10 and fullPIERS model components",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "No mild/severe classification of ongoing pre-eclampsia; model inputs listed",
+      "rowDigest": "7d1f8e4e10caea9cee2b0ea80a754639f6ae4a4e8b1f5752bf0c52646331b6e8",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 631,
+      "heading": "Postpartum review and long-term vascular health",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://isshp.org/wp-content/uploads/2023/09/ISSHP-2021-guidelines.pdf",
+          "locator": "Postpartum recommendations 33, 38, 39",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "At least one check days 3–7; three-month review and referral for persistent abnormalities",
+      "rowDigest": "8051a92bc51658ac42513520a57a43e91f4ba4f3355a1b84b4b4335c2f07e066",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Recognition versus a retrospective label",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab26/",
+          "locator": "WHO 2025 recommendation 22",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Objective and clinical criteria trigger early response; not a reason to wait in clinical deterioration",
+      "rowDigest": "cd4e3bf0213ecea34bba8265aa33427f148667e7cc212d0f39261f7084544e8e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Why rates and maternal deaths remain difficult to compare",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/",
+          "locator": "Objective measurement and diagnosis section",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Visual estimates can miss PPH; ascertainment differences affect comparability",
+      "rowDigest": "2dff33e1686a12ab4a687ec70f56129c2837cf746c2032eda241a147b9949881",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Physiology of uterine haemostasis and resuscitation",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9313855/pdf/#page=13",
+          "locator": "FIGO 2022 section 5 shock index",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Compensation may delay vital sign changes; concurrent perfusion assessment",
+      "rowDigest": "4fa3f81bd77815d2f9d4a34b2e4ea4087e66b0b983100395cb34fb91bab6fb99",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Failure to control the source can produce a self-amplifying emergency",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002%2Fijgo.14116",
+          "locator": "FIGO 2022 damage control resuscitation, table 5",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Acidosis, hypothermia and coagulation factor loss contribute to coagulopathy",
+      "rowDigest": "74907e80575e10a79e60018d91cb554e4165bccd7c32a9fa6d74885f7dbb9a47",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Quantify and interpret laboratory tests without delaying treatment",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/table/ch3.tab45/?report=objectonly",
+          "locator": "WHO 2025 recommendation 41",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Continuous clinical/haematological evaluation; Hb-based thresholds unreliable in rapid ongoing haemorrhage",
+      "rowDigest": "67b5d45658d1ffffe9f51a8fbb85d363a2e2176dbbce7ccfdc230fda5a84fa34",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Use shock index with serial physiology and reconcile screening aids",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab26/",
+          "locator": "WHO 2025 recommendation 22",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        },
+        {
+          "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf#page=1",
+          "locator": "July 2026 quick card, identify/warning signs",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Pulse >100 qualifies at measured loss >=300 mL; retained more sensitive formal trigger; Operational card uses HR >120, rapid flow/clots/anaemia and clinical judgement; explicit discrepancy noted",
+      "rowDigest": "1da6eb6a6561909eb36b1802533f5bf9d8357861a260cfb2a7d0e93abb45743e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Emergency implementation is a team task",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf#page=1",
+          "locator": "July 2026 quick card MOTIVE bundle",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Complete within 15 min; order does not matter and complete bundle even after improvement",
+      "rowDigest": "946fb27343b843dc79b77cb57dcd0d3495fd7f0192f9955a1d6e620bf8b3d1ce",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 135,
+      "heading": "Complications and longer-term consequences of haemorrhage",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK459166/",
+          "locator": "StatPearls Sheehan syndrome introduction",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Ischaemic anterior pituitary injury after substantial haemorrhage/shock",
+      "rowDigest": "9b2187a420c843660ea14be71466984072e218f79c841657932dca98505a9f66",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1305,
+      "heading": "Clinically important toxicity rather than a fang-mark diagnosis",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://cdn.who.int/media/docs/default-source/searo/india/health-topic-pdf/who-guidance-on-management-of-snakebites.pdf",
+          "locator": "WHO SEARO dry bites, section on snakebite clinical signs",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Dry bite defined by no envenoming; clinical observation necessary",
+      "rowDigest": "83b98c517ec461445baa5accbc48edda73c0fcb0c8c35b7a490f26eb7d921199",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1305,
+      "heading": "Host vulnerability and circumstances of envenoming",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.who.int/en/news-room/fact-sheets/detail/snakebite-envenoming",
+          "locator": "WHO 17 September 2026 key facts",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Children and agricultural workers disproportionately affected; smaller mass can worsen effects",
+      "rowDigest": "9a880d3905373e3ceef20e71abe68cf93234102e193d21733d014d5cbd7338de",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1305,
+      "heading": "Why clinical deficits persist after toxin neutralisation",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://cdn.who.int/media/docs/default-source/searo/india/health-topic-pdf/who-guidance-on-management-of-snakebites.pdf",
+          "locator": "Neurotoxin mechanisms, presynaptic and postsynaptic binding",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Established presynaptic injury differs from circulating toxin neutralisation; organ support remains necessary",
+      "rowDigest": "3829f4009cdfc48d8a90cbe42f028cc09336ea3aec2d7b80966cd3615320f1e2",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1305,
+      "heading": "Serial assessment for new manifestations",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf#page=113",
+          "locator": "NAPSE p. 113 algorithm",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Serial clinical evaluation at 2, 6, 12, 24 h; repeat 20WBCT 6, 12, 24 h if no evidence earlier",
+      "rowDigest": "b32c52ff9b2b8c16cea9940ad8b5a05233832bfb3bc5c4a216d784a5695c9d88",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1305,
+      "heading": "Post-discharge renal and functional surveillance",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33692155/",
+          "locator": "2022 retrospective Indian cohort abstract, adverse renal outcomes",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Selected AKI survivor cohort demonstrates long-term renal morbidity; avoid generalizing to all bites",
+      "rowDigest": "9ab5effb376711e5494234481b80579dd7239d60709af6e3ea7c962395bb8261",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1305,
+      "heading": "Translate prevention guidance into referral preparedness",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://ncdc.gov.in/includes/About/CentresAndDivision/NPPCSE.php",
+          "locator": "NCDC programme page, NAPSE launch and objectives",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Launched 12 March 2024; training, digital mapping antivenom availability and clinical guideline dissemination",
+      "rowDigest": "807fab57ffc9888552396f7eedd2fef793cb7265f9ab8efb8401d5726e64b685",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }
