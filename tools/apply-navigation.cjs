@@ -14,6 +14,7 @@ for(let f of ['index.html','standalone.html']){
  h=h.replace("if(innerWidth<721)$('detail').scrollIntoView()","if(innerWidth<=1080)$('detail').scrollIntoView({block:'start'})")
  // Regenerating the reader also replaces its UX wrappers; reapply exact tested patches.
  if(h.includes('productReaderPolishStyle')){const {readerClaimSummary,patchReaderHtml}=require('./apply-reader-polish.cjs');h=patchReaderHtml(h,readerClaimSummary(require('./check-evidence.cjs').loadClaims(snapshot())))}
+ if(fs.existsSync(path.join(root,'quality/clinical-visuals.json'))){const {loadVisuals,patchVisuals}=require('./apply-clinical-visuals.cjs');h=patchVisuals(h,loadVisuals())}
  if(h.includes('atlas-product-journeys-start'))h=require('./apply-product-journeys.cjs').patchJourneyHtml(h,fs.readFileSync(path.join(__dirname,'product-journeys.js'),'utf8'))
  new Function(h.match(/<script>([\s\S]*?)<\/script>/)[1])
  fs.writeFileSync(file,h)

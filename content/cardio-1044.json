@@ -21,7 +21,7 @@
     ],
     "vfBLS": [
       "AHA 2025 adult basic life support",
-      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support-"
+      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
     ],
     "vfALS": [
       "AHA 2025 adult advanced life support",
@@ -54,6 +54,26 @@
     "vfPost25": [
       "AHA 2025 adult post-cardiac arrest care full recommendations",
       "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care"
+    ],
+    "vfOpen": [
+      "StatPearls: Ventricular Fibrillation, November 2025, NCBI Bookshelf",
+      "https://www.ncbi.nlm.nih.gov/books/NBK537120/?report=reader"
+    ],
+    "vfIndiaReg": [
+      "Arrest Outcome Consortium registry analysis AOCRA 2022, Indian tertiary hospitals, data 2017–2022, published 2023",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10196655/"
+    ],
+    "vfAHAALSFull": [
+      "AHA 2025 adult advanced life support guideline, Circulation",
+      "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001376"
+    ],
+    "vfRCUK25": [
+      "Resuscitation Council UK adult advanced life support guidelines (2025)",
+      "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+    ],
+    "vfPostFull": [
+      "AHA 2025 post-cardiac arrest care guideline, Circulation",
+      "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001375"
     ]
   },
   "rows": [
@@ -695,6 +715,223 @@
         "15.Practice MCQs",
         "15.Clinical case scenarios",
         "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Electrical rhythm, cardiac arrest and mechanical circulation",
+      "text": "VF is not simply a very fast coordinated heartbeat: multiple wavefronts activate ventricular muscle without an organised systolic contraction. No reliable circulation is generated, so this is a form of cardiac arrest requiring immediate resuscitation and attempted defibrillation. Pulseless VT may look more organised on ECG but shares the shockable arrest management pathway. Distinguish both from a tachyarrhythmia with a definite pulse, which has a different assessment and treatment algorithm.",
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "sources": [
+        "vfOpen",
+        "vfAHA"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Indian hospital registry context",
+      "text": "The Indian Arrest Outcome Consortium reported tertiary hospital data collected January 2017 to May 2022: VF/pulseless VT accounted for 6.7% of recorded first rhythms among CPR-treated arrests. This was predominantly an in-hospital cohort, not national incidence or the frequency of VF alone.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "sources": [
+        "vfIndiaReg"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Identify substrate, trigger and reversible contributors",
+      "text": "A scarred or acutely ischaemic ventricle may sustain re-entry, while an ectopic impulse or electrolyte disturbance can initiate an unstable rhythm. In younger survivors or those without structural disease, consider inherited channelopathies after assessment of reversible causes. Do not infer the underlying diagnosis solely from VF itself. Review pre-arrest symptoms, family history, medication exposure, serial ECGs and the evaluation after return of circulation.",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Indian epidemiology"
+      ],
+      "sources": [
+        "vfOpen",
+        "vfESC",
+        "vfPostFull"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "From vulnerable myocardium to failed excitation-contraction coupling",
+      "text": "Focal ventricular or Purkinje triggers can initiate re-entry through heterogeneous refractory tissue. As coordinated activation breaks down, individual segments cannot generate a synchronous pressure rise or forward flow. CPR and defibrillation address separate physiological needs: temporary perfusion and interruption of the malignant rhythm.",
+      "fields": [
+        "2.Pathogenesis",
+        "2.Pathophysiology",
+        "2.Mechanism of complications"
+      ],
+      "sources": [
+        "vfOpen",
+        "vfAHAALSFull"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Termination of VF is not the same as restoration of perfusion",
+      "text": "A delivered shock can terminate the arrhythmia without immediate effective cardiac output. Resume compressions promptly after a shock according to the arrest protocol, because another shockable rhythm, asystole, pulseless electrical activity or a perfusing rhythm may follow. Repeated rhythm checks and signs of perfusion guide the subsequent pathway.",
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression",
+        "2.Pathophysiology"
+      ],
+      "sources": [
+        "vfAHA",
+        "vfRCUK25"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Recognition in community and clinical settings",
+      "text": "AHA 2025 advises a lay rescuer to act on unresponsiveness and absent or abnormal breathing, without delaying for a pulse check. Healthcare professionals should complete a pulse assessment within ten seconds and start CPR if no pulse is definite.",
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "3.Red flags"
+      ],
+      "sources": [
+        "vfBLS"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Do not let a monitor investigation delay immediate rescue",
+      "text": "Use a brief rhythm assessment rather than a prolonged diagnostic ECG during arrest. After sustained circulation, review a 12-lead tracing and targeted cardiac investigations; findings such as ischaemia or repolarisation abnormalities may help identify the mechanism and the prevention strategy.",
+      "fields": [
+        "5.ECG findings",
+        "5.Diagnostic approach",
+        "6.Diagnostic pitfalls"
+      ],
+      "sources": [
+        "vfAHAALSFull",
+        "vfPostFull"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Avoid mistaking electrical activity for circulation",
+      "text": "Artefact can resemble a rhythm during compressions and loose electrodes can mimic an absent signal. Assess the person and tracing during a planned brief rhythm check, without creating prolonged pauses. Fine VF remains shockable when confidently identified; asystole and PEA use nonshockable pathways. Polymorphic VT can appear irregular and may require unsynchronised defibrillation when pulseless. Do not apply a pulseless arrest regimen to a person with verified ongoing circulation.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Dangerous differential diagnoses"
+      ],
+      "sources": [
+        "vfAHAALSFull",
+        "vfRCUK25",
+        "vfAHA"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Use dynamic perfusion markers rather than a single prognostic threshold",
+      "text": "Observe compression quality, rhythm, ventilation and clinical signs alongside waveform capnography when available. Changes in ETCO2 can reflect changes in pulmonary blood flow after resuscitation, but also altered ventilation, airway conditions or pharmacological intervention. A sudden rise may suggest ROSC and should prompt assessment in context. AHA 2025 specifically advises against using ETCO2 in isolation to determine termination of resuscitation; apply the relevant institutional and emergency service decision pathway.",
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "sources": [
+        "vfAHAALSFull",
+        "vfALS"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "After arrest, assess brain, cardiac and systemic injury separately",
+      "text": "Successful circulation restoration does not eliminate risk of recurrent arrhythmia, shock or hypoxic-ischaemic injury. Evaluate haemodynamics, oxygenation and ventilation, cardiac function and possible reversible arrest cause. For adults who remain unresponsive to verbal commands, AHA 2025 supports protocolised temperature control, including maintenance for at least 36 hours as a reasonable approach. Delay neurological prognostication until confounding effects have been considered; integrate examinations, investigations and the clinical course rather than one early adverse finding.",
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications",
+        "12.Early recognition"
+      ],
+      "sources": [
+        "vfPostFull",
+        "vfPost25"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention at individual and systems levels",
+      "text": "Patients at risk warrant evaluation and management of structural and ischaemic heart disease, relevant electrolyte and drug factors and inherited arrhythmias. Specialist assessment after surviving VF helps determine whether a defibrillator, ablation, genetic evaluation or other therapy is appropriate. Secondary prevention is distinct from emergency treatment. At community level, training in recognition, compressions and AED use can improve the interval to effective resuscitation, alongside accessible emergency response systems.",
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Patient education"
+      ],
+      "sources": [
+        "vfESC",
+        "vfBLS",
+        "vfIndiaReg"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Choose one current emergency algorithm and preserve regional context",
+      "text": "The cited AHA 2025 pathways are the adult resuscitation framework used here. RCUK 2025 corroborates rapid defibrillation for confirmed VF and minimal pauses; do not merge distinct drug-timing protocols. Indian registry findings describe service and outcome context and cannot substitute for clinical treatment guidelines.",
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Clinical limitations"
+      ],
+      "sources": [
+        "vfAHAALSFull",
+        "vfRCUK25",
+        "vfIndiaReg"
       ],
       "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"

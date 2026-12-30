@@ -62,6 +62,18 @@
     "hyHospital27": [
       "ADA Standards of Care 2027, section 16: diabetes care in hospital",
       "https://diabetesjournals.org/care/article/50/Supplement_1/S383/173028/16-Diabetes-Care-in-the-Hospital-Standards-of-Care"
+    ],
+    "hyEndotext": [
+      "Rayas and Salehi, Endotext: Non-Diabetic Hypoglycemia, NCBI Bookshelf",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK355894/?report=reader"
+    ],
+    "hyHAT": [
+      "Global Hypoglycaemia Assessment Tool (HAT) study, 24 countries including India, 2012–2013 data, published 2016",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5031206/"
+    ],
+    "hyType127": [
+      "ADA/EASD updated 2026 consensus report: management of type 1 diabetes in adults",
+      "https://diabetesjournals.org/care/article/doi/10.2337/dci26-0122/172498/The-Management-of-Type-1-Diabetes-in-Adults-The"
     ]
   },
   "rows": [
@@ -764,6 +776,133 @@
         "15.Practice MCQs",
         "15.Clinical case scenarios",
         "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Diabetes alert thresholds are distinct from spontaneous hypoglycaemic disorders",
+      "text": "The current ADA 2027 standard retains biochemical levels and a clinically defined severe category. A value below 54 mg/dL is significant even if the person can self-treat or has no symptoms. Conversely an episode requiring another person to assist because mental or physical function is impaired is severe even without a reliable measurement. In people without glucose-lowering treatment, investigate a hypoglycaemic disorder when low laboratory plasma glucose, compatible manifestations and their resolution with correction are demonstrated; do not use a diabetes alert threshold as proof of an endocrine disorder.",
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "sources": [
+        "hyADA27",
+        "hyEndotext"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Interpret event frequency in the context of ascertainment",
+      "text": "The global HAT study included India and other countries in a convenience sample of insulin-treated people during 2012–2013, using questionnaires and a prospective diary period. It describes events in the participating population, not national contemporary incidence. CGM captures biochemical episodes including asymptomatic values, while diaries and emergency records measure different phenomena. This distinction is especially important when comparing treatment groups or settings.",
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "1.Risk factors"
+      ],
+      "sources": [
+        "hyHAT",
+        "hyType127"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Use exposure and timing to narrow the mechanism",
+      "text": "For treated diabetes, establish the medication formulation, dose and timing, recent food intake, exercise, intercurrent illness, renal clearance and any changes to nutrition or insulin delivery. In the absence of diabetes treatment, timing relative to fasting, meals or gastrointestinal surgery helps distinguish mechanisms. A careful medication and substance review remains necessary even when endogenous hyperinsulinism is suspected.",
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "1.Indian epidemiology"
+      ],
+      "sources": [
+        "hyADA27Risk",
+        "hyEndotext"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Recognising and preventing recurrent unawareness",
+      "text": "Repeated glucose exposure at low levels may blunt autonomic warnings, so the first noticeable manifestation can be altered behaviour rather than hunger or tremor. Ask directly whether the person reliably notices lows, and compare this report with monitoring data and occurrences requiring assistance. A review of treatment targets and preventive strategy, rather than accepting repeated asymptomatic lows as normal, is warranted.",
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression",
+        "2.Pathophysiology"
+      ],
+      "sources": [
+        "hyADA27",
+        "hyADA27Rescue"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Verify true low glucose versus misleading measurements or other illness",
+      "text": "Symptoms of autonomic activation can also arise from panic, arrhythmia, infection or other physiological stress. Focal deficits or impaired consciousness need emergency assessment and glucose testing, but not every neurological event in a person with diabetes is caused by a low glucose level. Asymptomatic low CGM readings may reflect sensor compression; delayed specimen processing or marked blood cell counts can also produce spurious laboratory results. Correlate credible measurements with the clinical state, while promptly treating dangerous suspected or verified hypoglycaemia. In an adult without diabetes treatment, investigate unexplained episodes in the appropriate supervised diagnostic setting.",
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "sources": [
+        "hyADA27Rescue",
+        "hyEndotext"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Combine measured severity, recurrence risk and ability to self-rescue",
+      "text": "Do not use an isolated HbA1c to infer low risk. Recent significant or severe episodes, impaired awareness, kidney dysfunction, cognitive difficulty and use of hypoglycaemia-prone medicines are important considerations. ADA 2027 recommends CGM in people at high risk and periodic assessment of fear of hypoglycaemia, including at least annual screening in at-risk individuals when applicable. Fear may influence food intake, adherence and avoidance of otherwise appropriate glucose targets; treatment decisions should incorporate both safety and lived experience.",
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "sources": [
+        "hyADA27",
+        "hyADA27Risk"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Separate immediate harm, recurrent risk and alternative diagnoses",
+      "text": "Loss of awareness may lead to unsafe driving, occupational injury or falls; family or caregivers may need rescue training. Recurrent severe episodes can be associated with substantial physical and psychological burden. If cognition or focal neurological findings fail to recover after confirmed glucose correction, evaluate competing neurological or systemic causes rather than repeatedly administering glucose without reassessment. In overdose or persistent drug action, recurrence following initial treatment represents an ongoing toxicity problem.",
+      "fields": [
+        "12.Acute complications",
+        "12.Early recognition",
+        "12.Treatment-related complications",
+        "12.Management"
+      ],
+      "sources": [
+        "hyADA27",
+        "hyTox",
+        "hyMSD"
       ],
       "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"

@@ -3410,6 +3410,181 @@
       "checkedOn": "2026-12-30",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "Diabetes alert thresholds are distinct from spontaneous hypoglycaemic disorders",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK355894/?report=reader",
+          "locator": "Diagnostic evaluation and Whipple triad",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Document low plasma glucose, compatible symptoms and recovery with correction for spontaneous disorder investigation",
+      "rowDigest": "18db2145f21f15ccd34b5a20e1197c14205de05472f810d0a1ca7a4955e96ed5",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "Interpret event frequency in the context of ascertainment",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5031206/",
+          "locator": "Study design and methods",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Convenience sample 24 countries including India, 2012–2013, retrospective questionnaires and prospective diaries",
+      "rowDigest": "28766360e4d0d8358b228e12d0f9720fd2945cd299a53dd9123cd0df5960558a",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "Recognising and preventing recurrent unawareness",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic",
+          "locator": "Impaired hypoglycemia awareness section",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Recurrent lows and long-standing diabetes predispose; screen by clinical assessment",
+      "rowDigest": "e3c022483a102d849b39e442849e37bc7eb151df4223f0d902f1df73fc2c2157",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "Verify true low glucose versus misleading measurements or other illness",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article-pdf/50/Supplement_1/S144/903302/dc27s006.pdf#page=15",
+          "locator": "ADA 2027 section 6 PDF p. 15",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK355894/?report=reader",
+          "locator": "Artifactual hypoglycemia",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Correlate clinical context with meter/CGM data; sensor compression may cause artifact; In vitro glycolysis in samples with high cellular counts can cause misleading readings",
+      "rowDigest": "634ee945addf762509e5fdf31a946158ff54f0504a0830b4180c1793d45f1406",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1116,
+      "heading": "Combine measured severity, recurrence risk and ability to self-rescue",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic",
+          "locator": "ADA 2027 recommendations 6.13–6.15",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Screen fear of hypoglycemia at least annually and when appropriate; recommend CGM in individuals at high risk",
+      "rowDigest": "131a105fcff28b5da76bc0b932ae3c720f33dea7356a41514b434a3cb8f4ff07",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1044,
+      "heading": "Indian hospital registry context",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10196655/",
+          "locator": "AOCRA 2022 abstract results, first rhythm proportions",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "6.7% VF/pVT in CPR-treated tertiary hospital cohort; not nation-wide VF prevalence",
+      "rowDigest": "03377e124c616317842bbd2a9c9637288c79ad84370eeafe0e2439a06059fbb7",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1044,
+      "heading": "Recognition in community and clinical settings",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support",
+          "locator": "AHA 2025 BLS recognition recommendations",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Unresponsive plus abnormal breathing implies arrest for lay rescuer; clinician pulse check <=10 s",
+      "rowDigest": "5cf7ac48142bbc6b606a00612c532eabe91ab1930b3bb6ad1f06bd9b0aecc4c5",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1044,
+      "heading": "Avoid mistaking electrical activity for circulation",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+          "locator": "2025 ALS manual defibrillation section",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Attempt defibrillation for confirmed VF of any amplitude with minimal interruptions",
+      "rowDigest": "e3754c2779c5aad436fd2810df8953901ab271bee70dd49cd6db673daf625d7b",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1044,
+      "heading": "Use dynamic perfusion markers rather than a single prognostic threshold",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001376",
+          "locator": "2025 ALS guideline summary, termination of resuscitation",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "ETCO2 should not be used in isolation to end resuscitative efforts",
+      "rowDigest": "bcf334b5a910c667911ff9f7a56fdd29245f33a422aea7e973843a69a26a3559",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1044,
+      "heading": "After arrest, assess brain, cardiac and systemic injury separately",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001375",
+          "locator": "2025 post-arrest guideline temperature control and neuroprognostication recommendations",
+          "access": "Retrieved indexed guideline/full-text excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Temperature control for >=36 h reasonable in unresponsive adults; defer and use multimodal prognosis",
+      "rowDigest": "22de9315a592fb2e98a1789f49733ce8935ff25853970d84658aaf41740d79fb",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }

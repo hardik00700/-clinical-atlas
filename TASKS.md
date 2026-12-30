@@ -1,13 +1,13 @@
 # Clinical backlog (preserved — paused)
 The owner released the usability gate on 28 December 2026 after main QA passed. PRODUCT_PLAN.json records approval. `node tools/workflow.cjs next` selects one prioritized incomplete heading or shallow chapter. Preserve existing chapters and continue bounded local screening and clinical research; no wholesale regeneration.
-The first three numbered IDs are the immediate priorities established in the current workflow. After these, the live queue prioritizes emergency flags, this common-disease order, then audit priority and stable ID. The selector skips only substantive depth candidates for drafting; the evidence/clinical review tail remains active. Shallow chapters with 15 headings are eligible immediately according to priority, not deferred until every outline exists. **Outline completion is not clinical approval.**
+The owner singled out hypertension as the next quality benchmark on 30 December; it is the first immediate priority, with inherited emergency priorities preserved. The first three numbered IDs are the immediate priorities established in the current workflow. After these, the live queue prioritizes emergency flags, this common-disease order, then audit priority and stable ID. The selector skips only substantive depth candidates for drafting; the evidence/clinical review tail remains active. Shallow chapters with 15 headings are eligible immediately according to priority, not deferred until every outline exists. **Outline completion is not clinical approval.**
 
 ## Common, emergency and high-yield
+- 101 Hypertension
 - 158 Asthma
 - 208 Urticaria and angioedema
 - 218 Hypothyroidism
 - 159 COPD
-- 101 Hypertension
 - 613 Community-acquired pneumonia
 - 114 Acute kidney injury
 - 127 Stroke
