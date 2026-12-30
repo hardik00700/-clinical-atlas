@@ -25,6 +25,13 @@ async function smoke(browser,url,variant,width){
  try{
   page.on('pageerror',e=>errors.push(e.message));await page.route('**/*',route=>{const u=new URL(route.request().url());return u.protocol==='file:'||u.protocol==='data:'||u.protocol==='blob:'||u.hostname==='127.0.0.1'?route.continue():route.abort()})
   await page.goto(url);await page.locator('#find').waitFor();await page.locator('#count').waitFor();await noOverflow(page,variant+' home '+width)
+  assert.equal(await page.locator('#results button').count(),100);assert.equal(await page.locator('[data-scope="core"]').getAttribute('aria-pressed'),'true')
+  await page.locator('[data-scope="archive"]').click();assert.equal(await page.locator('#results button').count(),465)
+  await page.locator('#find').fill('low potassium');assert.equal(await page.locator('#results button').first().getAttribute('data-topic'),'1311')
+  await page.locator('[data-scope="core"]').click();assert.equal(await page.locator('#results button').count(),100)
+  assert.equal(await page.locator('#find').inputValue(),'')
+  await page.evaluate(()=>go(1311));assert.equal(await page.locator('[data-scope="archive"]').getAttribute('aria-pressed'),'true');assert.match(await page.locator('#detail h2').first().innerText(),/hypokalaemia/i)
+  await page.locator('[data-scope="core"]').click()
   const primary=page.locator('#nav > button'),menu=page.locator('#nav .productMenu > summary'),improved=await menu.count()>0
   assert(await primary.count()>=3);assert(await primary.first().isVisible())
   if(improved){
@@ -33,7 +40,7 @@ async function smoke(browser,url,variant,width){
    await page.keyboard.press('Escape');assert.equal(await page.locator('.productMenu[open]').count(),0)
   }
   if(width!==820)await capture(page,`${variant}-${width}-home-light`)
-  for(const [query,id] of [['blood pressure',101],['high potassium',1310],['low potassium',1311],['COPD',159],['CKD',115],['MI',100],['rifapentine noninferiority',6]]){await page.locator('#find').fill(query);assert.equal(await page.locator('#results button').first().getAttribute('data-topic'),String(id),query+' top result');assert.equal(await page.locator('#results button').first().getAttribute('aria-current'),'true')}
+  for(const [query,id] of [['blood pressure',101],['high potassium',1310],['COPD',159],['CKD',115],['MI',100],['rifapentine noninferiority',6]]){await page.locator('#find').fill(query);assert.equal(await page.locator('#results button').first().getAttribute('data-topic'),String(id),query+' top result');assert.equal(await page.locator('#results button').first().getAttribute('aria-current'),'true')}
   await page.locator('#find').fill('zzzznomatch');assert.equal(await page.locator('#results button').count(),0);assert.match(await page.locator('#detail h2').innerText(),/no matching topic/i)
   await page.locator('#find').fill('asthma');await page.locator('#find').press('Enter');assert.match(await page.locator('#detail h2').first().innerText(),/asthma/i);
   const first=page.locator('#results button').first();await first.waitFor();assert.match(await first.innerText(),/asthma/i);await first.click()
@@ -72,7 +79,7 @@ async function smoke(browser,url,variant,width){
   await page.locator('#find').fill('asthma');assert.equal(await page.locator('.readerJourneyGap8').innerText(),'No dedicated emergency pathway');assert.equal(await page.getByRole('button',{name:'Emergency pathway',exact:true}).count(),0)
   await page.getByRole('button',{name:'Detailed study',exact:true}).click()
   await navButton(page,improved?'Emergency':'ER');assert.match(await page.locator('h1').first().innerText(),/emergency/i);await noOverflow(page,variant+' emergency '+width)
-  await navButton(page,improved?'Learning':'Recall');assert(await page.locator('h1').count()>0);await noOverflow(page,variant+' learning '+width)
+  await navButton(page,improved?'Learning':'Recall');assert(await page.locator('h1').count()>0);assert.match(await page.locator('article small').first().innerText(),/\/ 100 ·/);await page.getByRole('button',{name:'Archive · 465',exact:true}).click();assert.match(await page.locator('article small').first().innerText(),/\/ 465 ·/);await page.getByRole('button',{name:'Core 100',exact:true}).click();await noOverflow(page,variant+' learning '+width)
   await navButton(page,'Calculators');assert.match(await page.locator('h1').first().innerText(),/calculator/i)
   if(variant==='desktop'){
    await navButton(page,'Ask AI')

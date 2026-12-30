@@ -5,6 +5,7 @@ const fs=require('node:fs'),path=require('node:path')
 const {audit,dir,read,save,digest}=require('./audit-queue.cjs')
 const {snapshot}=require('./catalog.cjs')
 const {prioritize}=require('./priority-queue.cjs')
+const {focusQueue}=require('./focus-100.cjs')
 const {fields,inventory}=require('./framework.cjs')
 const {loadClaims}=require('./check-evidence.cjs')
 const keyOK=k=>/^[a-f0-9]{64}$/.test(k)
@@ -57,7 +58,7 @@ function buildPackets(s,queue,jobs,readCache,top=12,claims=[]){
 }
 function run(){
  fs.mkdirSync(dir,{recursive:true})
- const s=snapshot(),q=prioritize(s,audit(s)),jobs=read('screening.json',{}),packets=buildPackets(s,q,jobs,read,12,loadClaims(s))
+ const s=snapshot(),q=focusQueue(prioritize(s,audit(s))),jobs=read('screening.json',{}),packets=buildPackets(s,q,jobs,read,12,loadClaims(s))
  const index=[]
  for(const p of packets){
   const hash=digest(p),name='review-'+p.id+'-'+hash+'.json',target=path.join(dir,name)

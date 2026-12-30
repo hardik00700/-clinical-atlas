@@ -53,5 +53,10 @@
       "evidence": "Technical acceptance in USABILITY_RELEASE.md; final preview Actions 52334017132 passed full structural, evidence, immutable baseline, responsive and reader QA, with representative real screenshots inspected. Both catalog snapshots identical to original, 83 existing protected files unchanged. Owner priorities and prior feedback incorporated; no manual post-change trial or independent clinical approval claimed. Explicit user release approval remains required before enabling clinical queue."
     }
   ],
-  "releaseApproval": "2026-12-28: Owner explicitly approved continuing medical content development after confirmed usability completion and main browser QA run 52334898772; use small prioritized batches, local models for nonclinical work, no paid APIs, preserve existing content and independent clinical review boundary."
+  "releaseApproval": "2026-12-28: Owner explicitly approved continuing medical content development after confirmed usability completion and main browser QA run 52334898772; use small prioritized batches, local models for nonclinical work, no paid APIs, preserve existing content and independent clinical review boundary.",
+  "clinicalScope": {
+    "activeCollection": "Core 100",
+    "manifest": "quality/focus-100.json",
+    "archivePolicy": "Preserve remaining 465; routine expansion paused by owner 2026-12-30"
+  }
 }

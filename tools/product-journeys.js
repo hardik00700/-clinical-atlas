@@ -4,11 +4,11 @@ let productJourneyReturn=null
 function productDisclosureKey(d){const row=d.closest('.passage8')?.id||'';return row+'|'+(d.querySelector(':scope > summary')?.textContent.trim()||'')}
 function captureProductReader(){
  const detail=$('detail'),library=detail?.closest('.library')
- return [active,query,field,mode,scrollY,$('results')?.scrollTop||0,current7,detail?.querySelector('.find8')?.value||'',!!library?.classList.contains('focus8'),[...(detail?.querySelectorAll('.readerOutline8[open],.readerSupplement8[open],.passage8 details[open]')||[])].map(productDisclosureKey)]
+ return [active,query,field,mode,scrollY,$('results')?.scrollTop||0,current7,detail?.querySelector('.find8')?.value||'',!!library?.classList.contains('focus8'),[...(detail?.querySelectorAll('.readerOutline8[open],.readerSupplement8[open],.passage8 details[open]')||[])].map(productDisclosureKey),libraryScope]
 }
 function restoreProductReader(context){
  let y,listY,chapterFind,focus,disclosures
- ;[active,query,field,mode,y,listY,current7,chapterFind,focus,disclosures]=context
+ ;[active,query,field,mode,y,listY,current7,chapterFind,focus,disclosures,libraryScope]=context
  const id=active
  show(0)
  const detail=$('detail'),find=detail?.querySelector('.find8')

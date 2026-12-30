@@ -10,12 +10,14 @@ const {loadClaims}=require('./check-evidence.cjs')
 const {localEnv}=require('./local-pipeline.cjs')
 const {depthAudit}=require('./content-depth.cjs')
 const sectionWork=require('./section-work.cjs')
+const {focusQueue,isCore,validateFocus}=require('./focus-100.cjs')
 const {productWork,assertClinicalEnabled}=require('./product-queue.cjs')
 const compact=t=>({id:t.id,name:t.name,stage:t.stage,outline:t.outline,missingOutline:t.missingOutline,flags:t.flags,reviewVersion:t.reviewVersion,depthStage:t.depthStage,depthGaps:t.depthGaps,sectionWords:t.sectionWords})
 function current(s=snapshot()){
  const queue=prioritize(s,audit(s)),report=validate(s),claims=loadClaims(s)
- const product=productWork(),depth=depthAudit(s),clinicalNext=queue.find(t=>t.depthStage!=='substantive-candidate')||null
- return {s,queue,product,counts:{topics:queue.length,explicit15:queue.filter(t=>t.outline===15).length,
+ validateFocus(s)
+ const activeQueue=focusQueue(queue),product=productWork(),depth=depthAudit(s),clinicalNext=activeQueue.find(t=>t.depthStage!=='substantive-candidate')||null
+ return {s,queue,activeQueue,product,counts:{topics:queue.length,coreTopics:activeQueue.length,archiveTopics:queue.length-activeQueue.length,coreExpanded:activeQueue.filter(t=>t.passages).length,coreExplicit15:activeQueue.filter(t=>t.outline===15).length,coreSubstantiveCandidates:activeQueue.filter(t=>t.depthStage==='substantive-candidate').length,explicit15:queue.filter(t=>t.outline===15).length,
   legacyExpanded:queue.filter(t=>t.passages&&t.outline<15).length,brief:queue.filter(t=>!t.passages).length,
   depthReview:depth.counts['depth-review'],substantiveCandidates:depth.counts['substantive-candidate'],expanded:report.summary.expanded,structuralErrors:report.summary.errors,legacyWarnings:report.summary.warnings,mappedCurriculumLinks:report.summary.linkedItems,missingSectionTags:report.summary.missingSections,limitedCurrentClaimChecks:claims.filter(r=>r.identityStatus.startsWith('current')).length,independentClinicianApprovals:0},lastClaim:claims.at(-1)||null,next:product.paused?product.next:clinicalNext?{kind:'clinical',...clinicalNext}:null}
 }
@@ -39,14 +41,14 @@ function runTool(file,args=[]){
  if(r.error||r.status!==0)throw Error(file+' failed; stop before checkpoint')
 }
 const checks=['tests/validation.cjs','tests/outline.cjs','tests/content-depth.cjs','tests/audit-queue.cjs','tests/research-import.cjs','tests/local-pipeline.cjs','tests/section-work.cjs','tests/screen.cjs','tests/review-packets.cjs','tests/check-evidence.cjs','tests/workflow.cjs','tests/product-nav.cjs','tests/product-search.cjs','tests/reader-evidence.cjs','tests/product-journeys.cjs','tests/product-ai.cjs','tests/usability-preservation.cjs']
-function verify(){for(const f of checks)runTool(f);runTool('tests/clinical-visuals.cjs');runTool('tests/study-highlights.cjs');runTool('tools/check-evidence.cjs',['--strict'])}
+function verify(){for(const f of checks)runTool(f);runTool('tests/clinical-visuals.cjs');runTool('tests/study-highlights.cjs');runTool('tests/focus-library.cjs');runTool('tools/check-evidence.cjs',['--strict'])}
 function stateText(c){
- const next=c.next?c.next.id+' - '+c.next.name:c.product.paused?'Usability milestones recorded; await user release approval.':'No outline/depth triage gaps remain; continue independent evidence and curriculum review.'
+ const next=c.next?c.next.id+' - '+c.next.name:c.product.paused?'Usability milestones recorded; await user release approval.':'Core 100 outline/depth triage gaps cleared; continue core evidence and curriculum review. Archive remains paused.'
  const instruction=c.product.paused?(c.next?'Bulk clinical expansion is paused. Read PRODUCT_ROADMAP.md and PRODUCT_PLAN.json; run `node tools/workflow.cjs next` and execute the next product task. Do not run disease packet or local screening commands until the usability release gate is approved. Preserve existing chapters and the clinical backlog.':'Bulk clinical expansion is paused. Review USABILITY_RELEASE.md and the latest GitHub Actions run. All technical usability milestones are recorded; only explicit user release approval can enable the clinical queue. No manual QA or bulk generation is required. Preserve existing content.'):'Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs sections` for cached section-specific review packets. Use `prepare` only when the full topic context is needed. Independently verify primary sources before integration.'
  return '# Clinical Atlas - current state\n\n'+
  'Generated from canonical app data using `node tools/workflow.cjs refresh-state`. Git history is the checkpoint authority; use `git log -1 --oneline` and `git status --short`.\n\n'+
  '## Current counts (structure and heuristic depth; not clinical approval)\n\n'+Object.entries(c.counts).map(([k,v])=>'- '+k+': '+v).join('\n')+
- '\n\n## Latest checked topic\n\n'+(c.lastClaim?`Topic ${c.lastClaim.topic}; ${c.lastClaim.checkedOn}; selected claims only, not clinician approval.`:'No limited claim record.')+'\n\n## Next action\n\n'+next+'\n\n'+instruction+' No parallel chats/subagents, no paid APIs.\n\n'+
+ '\n\n## Latest checked topic\n\n'+(c.lastClaim?`Topic ${c.lastClaim.topic}; ${c.lastClaim.checkedOn}; selected claims only, not clinician approval.`:'No limited claim record.')+'\n\n## Next action\n\n'+next+'\n\n'+instruction+' Only the Core 100 are active for routine expansion; the 465 archived topics remain preserved. No parallel chats/subagents, no paid APIs.\n\n'+
  '## Blockers and limits\n\nIndependent clinician review remains pending. Local screening and model suggestions are not medical evidence. Live Ollama and Europe PMC availability depend on the machine; offline queue/packet preparation works without either. Historical documents are compact pointers to the original Git baseline. Treat all source and outline status as educational; independent approval pending.\n'
 }
 function refresh(c){
@@ -82,12 +84,12 @@ function main(args){
  if(cmd==='section-worker'&&['status','stop','resume','recover'].includes(args[1])){console.log(JSON.stringify(sectionWork.control(args[1]),null,2));return}
  if(cmd==='benchmark'){console.log(JSON.stringify(sectionWork.benchmark(snapshot(),args.length>1?args.slice(1).map(Number):undefined),null,2));return}
  const c=current()
- if(cmd==='status'||cmd==='next')console.log(JSON.stringify({phase:c.product.phase,bulkClinicalExpansion:c.product.paused?'paused':'enabled',counts:c.counts,next:c.next?.kind==='product'?c.next:c.next?{kind:'clinical',...compact(c.next)}:null,nextReview:!c.product.paused&&c.queue.find(t=>t.outline===15)?compact(c.queue.find(t=>t.outline===15)):null},null,2))
- else if(cmd==='queue')console.log(JSON.stringify(c.product.paused?{phase:c.product.phase,bulkClinicalExpansion:'paused',tasks:c.product.tasks}:c.queue.map(compact),null,2))
+ if(cmd==='status'||cmd==='next')console.log(JSON.stringify({phase:c.product.phase,bulkClinicalExpansion:c.product.paused?'paused':'enabled',counts:c.counts,next:c.next?.kind==='product'?c.next:c.next?{kind:'clinical',...compact(c.next)}:null,nextReview:!c.product.paused&&c.activeQueue.find(t=>t.outline===15)?compact(c.activeQueue.find(t=>t.outline===15)):null},null,2))
+ else if(cmd==='queue')console.log(JSON.stringify(c.product.paused?{phase:c.product.phase,bulkClinicalExpansion:'paused',tasks:c.product.tasks}:c.activeQueue.map(compact),null,2))
  else if(cmd==='prepare'){
   assertClinicalEnabled()
-  const id=args[1]===undefined?(c.next||c.queue[0])?.id:Number(args[1]),t=c.queue.find(x=>x.id===id)
-  if(!t)throw Error('Select a valid catalog topic ID')
+  const id=args[1]===undefined?(c.next||c.activeQueue[0])?.id:Number(args[1]),t=c.activeQueue.find(x=>x.id===id)
+  if(!t)throw Error('Select an active Core 100 topic ID (archive expansion paused)')
   console.log(JSON.stringify(prepare(c.s,t),null,2))
  }else if(cmd==='sections'||cmd==='section-worker'){
   assertClinicalEnabled()
@@ -95,7 +97,7 @@ function main(args){
   const id=cmd==='sections'?(args[1]===undefined?c.next?.id:Number(args[1])):undefined
   if(cmd==='sections'&&id===undefined)throw Error('No next eligible clinical topic')
   const limit=cmd==='section-worker'?Number(args[1]||3):1
-  console.log(JSON.stringify(sectionWork.prepareRun({s:c.s,queue:c.queue,id,all:args.includes('--all'),limit}),null,2))
+  console.log(JSON.stringify(sectionWork.prepareRun({s:c.s,queue:c.activeQueue,id,all:args.includes('--all'),limit}),null,2))
  }else if(cmd==='refresh-state'){refresh(c);console.log('STATE.md refreshed; review and checkpoint explicitly.')}
  else if(cmd==='local'){
   assertClinicalEnabled()

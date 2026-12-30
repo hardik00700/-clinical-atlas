@@ -14,7 +14,7 @@ assert.equal(c.counts.explicit15+c.counts.legacyExpanded+c.counts.brief,c.counts
 assert.equal(c.counts.independentClinicianApprovals,0)
 assert(c.queue.slice(0,c.counts.topics-c.counts.substantiveCandidates).every(t=>t.depthStage!=='substantive-candidate'))
 assert(c.queue.slice(c.counts.topics-c.counts.substantiveCandidates).every(t=>t.depthStage==='substantive-candidate'))
-const clinical=c.queue.find(t=>t.depthStage!=='substantive-candidate')
+const clinical=c.activeQueue.find(t=>t.depthStage!=='substantive-candidate')
 if(clinical){
  const p=packet(s,clinical,{},()=>null,[])
  assert.equal(p.id,clinical.id)

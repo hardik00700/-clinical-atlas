@@ -68,12 +68,12 @@ env.GROQ_API_KEY='test-only-placeholder-123456'
  fs.writeFileSync(preload,`
  const a=require(${JSON.stringify(require.resolve('../tools/audit-queue.cjs'))})
  a.dir=__dirname
- a.audit=()=>[{id:1,version:'bad',flags:[],priority:0},{id:2,version:'good',name:'synthetic',flags:[],priority:0}]
- require(${JSON.stringify(require.resolve('../tools/catalog.cjs'))}).snapshot=()=>({topics:[{id:1,name:'bad'},{id:2,name:'synthetic'}]})
+ a.audit=()=>[{id:0,version:'bad',flags:[],priority:0},{id:1,version:'good',name:'synthetic',flags:[],priority:0},{id:2,version:'archived',name:'synthetic archived',flags:[],priority:0}]
+ require(${JSON.stringify(require.resolve('../tools/catalog.cjs'))}).snapshot=()=>({topics:[{id:0,name:'bad'},{id:1,name:'synthetic'},{id:2,name:'synthetic archived'}]})
  require('node:os').freemem=()=>4e9
  const bundle={data:{resultList:{result:[{title:'A'},{title:'B'}]}}}
  const job={done:true,selection:{provider:'Europe PMC default order'},titles:['A','B'],sourceDigest:a.digest(bundle)}
- const jobs={bad:{...job,sourceDigest:'mismatch'},good:job}
+ const jobs={bad:{...job,sourceDigest:'mismatch'},good:job,archived:{...job}}
  a.read=(key,d)=>key==='screening.json'?jobs:key.startsWith('literature-')?bundle:d
  a.save=(key,value)=>{if(key==='screening.json')console.log(JSON.stringify(value))}
  global.fetch=async url=>{
@@ -86,6 +86,7 @@ env.GROQ_API_KEY='test-only-placeholder-123456'
  assert.equal(resultJobs.bad.selection.provider,'Europe PMC default order')
  assert.equal(resultJobs.good.selection.provider,'local')
  assert.equal(resultJobs.good.selection.index,1)
+ assert.equal(resultJobs.archived.selection.provider,'Europe PMC default order')
  assert.match(output,/changed: 1, invalid: 1/)
  console.log('PASS simulated local-first routing, free-only gate, response parsing, rate limit, daily cap and fallback')
 })().catch(e=>{console.error(e);process.exitCode=1})
