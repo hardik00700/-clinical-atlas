@@ -75,6 +75,50 @@
     "coIndiaCatalog": [
       "ICMR COPD workflow: original catalog source",
       "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf"
+    ],
+    "coPre27": [
+      "GOLD 2027 full report, pre-COPD and PRISm (November 2026)",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=25"
+    ],
+    "coTraj27": [
+      "GOLD 2027 pocket guide, lung function trajectories (Figure 1.2)",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.0-15Nov2026_WMV.pdf#page=8"
+    ],
+    "coIndiaGBD": [
+      "India State-Level Disease Burden Initiative CRD Collaborators, Lancet Global Health 2018, GBD 1990–2016 (PMID 30219316)",
+      "https://pubmed.ncbi.nlm.nih.gov/30219316/"
+    ],
+    "coPath26": [
+      "GOLD 2026 full report, airflow limitation and hyperinflation (December 2025)",
+      "https://goldcopd.org/wp-content/uploads/2026/01/GOLD-REPORT-2026-v1.3-8Dec2025_WMV2.pdf#page=29"
+    ],
+    "coSmallAirway": [
+      "The role of small airways in obstructive airway diseases, review",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9487720/"
+    ],
+    "coNICEdiff": [
+      "NICE NG115, recommendations 1.1.18–1.1.20 and table 3",
+      "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary%20disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=13"
+    ],
+    "coNICEtests": [
+      "NICE NG115, additional investigations and reversibility",
+      "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=12"
+    ],
+    "coMulti27": [
+      "GOLD 2027 report, chapter 5 COPD and multimorbidity",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_WMV.pdf#page=134"
+    ],
+    "coPrevention27": [
+      "GOLD 2027 report, chapter 3 prevention and management",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=66"
+    ],
+    "coReview27": [
+      "GOLD 2027 pocket guide, management cycle",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf#page=25"
+    ],
+    "coIndiaSTW": [
+      "ICMR/DHR standard treatment workflow manual v1, COPD, October 2019",
+      "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=63"
     ]
   },
   "rows": [
@@ -551,6 +595,268 @@
       "reviewStatus": "source-reviewed"
     },
     {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Obstruction is not the same as an at-risk lung phenotype",
+      "text": "A patient with breathlessness and CT emphysema but preserved post-bronchodilator FEV1/FVC has a different diagnostic problem from someone with spirometrically established COPD. GOLD 2027 describes pre-COPD as a risk state, not a confirmed obstructive diagnosis; symptoms, structural change or abnormal physiology can precede persistent obstruction. Preserved ratio impaired spirometry (PRISm) refers to a post-bronchodilator FEV1/FVC of at least 0.70 with FEV1 below 80% predicted. It is not synonymous with restriction: assessment of lung volumes may be needed to characterize the pattern. Neither category guarantees subsequent COPD. For a clinician, the distinction changes the next question: is there an exposure to address, an alternative explanation for symptoms, or a reason for repeat testing? For an exam candidate, do not infer the diagnosis from the words emphysema or chronic bronchitis alone. Document the actual test pattern and disease phenotype separately.",
+      "sources": [
+        "coPre27",
+        "coDx27",
+        "coNICEtests"
+      ],
+      "fields": [
+        "1.Synonyms",
+        "1.Classification",
+        "5.Functional testing",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Indian disease burden: interpreting historical estimates in practice",
+      "text": "The India State-Level Disease Burden Initiative's 2018 analysis of GBD 2016 estimated an increase from 28.1 million people with COPD in 1990 to 55.3 million in 2016 (95% uncertainty interval 53.1–57.6 million for 2016); estimated crude prevalence changed from 3.3% to 4.2%. These are modelled historical population estimates, not a survey of today's patients or a contemporary national prevalence figure. A prevalence proportion tells us how many in a defined population have disease; deaths and disability-adjusted life years describe different dimensions of burden. A busy respiratory outpatient department is also not a valid population denominator. In India, asking about household and occupational exposures in addition to tobacco is especially important. Where confirmatory spirometry is unavailable, arranging a diagnostic referral is preferable to using inhaler prescribing as a substitute for establishing the diagnosis. A more recent, representative India estimate remains a separate evidence gap.",
+      "sources": [
+        "coIndiaGBD",
+        "coWho26",
+        "coIndiaSTW"
+      ],
+      "fields": [
+        "1.Indian epidemiology",
+        "1.Demographics",
+        "1.Epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Exposure history beyond smoking: identifying modifiable contributors",
+      "text": "An exposure history should establish what was inhaled, the duration and intensity of contact, whether exposure is continuing and whether it can be reduced. Two patients who have never smoked may differ substantially: one has spent decades near poorly ventilated solid-fuel cooking and another has neither household nor workplace exposure but a history of severe childhood respiratory illness. Ask specifically about work tasks rather than relying on a job title, and about the actual cooking fuel and ventilation rather than assuming all homes use clean energy. Lung development matters because reduced peak function leaves less respiratory reserve later in life. In the patient with emphysema much earlier than expected, familial lung or liver disease makes an inherited contributor worth investigating. A risk factor raises suspicion but is not a diagnostic test. A helpful clinical record links the exposure to a prevention discussion rather than attributing all impairment to one cause.",
+      "sources": [
+        "coWho26",
+        "coTraj27",
+        "coIndiaSTW"
+      ],
+      "fields": [
+        "1.Predisposing factors",
+        "1.Protective factors",
+        "4.Personal history",
+        "4.Family history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Why trapped gas causes disproportionate exercise symptoms",
+      "text": "In a healthy person, faster breathing during exertion can be accommodated by both increasing tidal volume and expanding ventilatory flow. In COPD, damaged small airways can limit how quickly gas leaves the lung even when expiratory effort increases. A shorter breath cycle therefore allows less complete emptying, shifting the next breath to a higher lung volume. The inspiratory muscles then work from a less favorable mechanical position with less room for the next breath. This is why a patient can have substantial exertional limitation with only modest resting findings. Resting spirometry quantifies flow impairment, while lung volumes and exercise assessment address partly different physiological questions. In airway-predominant pathology, wall remodeling and obstructing secretions contribute to resistance; in emphysema, failure of surrounding parenchyma to hold airways open adds expiratory instability. These processes may coexist and are not mutually exclusive histological subtypes.",
+      "sources": [
+        "coPath26",
+        "coSmallAirway"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "2.Microscopic pathology",
+        "2.Mechanism of symptoms",
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Life-course trajectories and the difference between decline and disability",
+      "text": "Think of the development of COPD as a trajectory rather than a single inevitable sequence of stages. One patient reaches a normal early adult lung function level but loses function quickly after years of inhalational injury; another begins adult life with a smaller reserve and develops obstruction despite a less dramatic subsequent decline. Serial measurements must be comparable in quality and interpreted with clinical change, not taken as an exact slope from two isolated poor efforts. Loss of exercise function may also reflect inactivity after an admission, nutritional decline or cardiac disease rather than faster loss of FEV1. This distinction matters during follow-up: assess whether worsening reflects persistent airflow limitation, recurrent exacerbations, or another potentially modifiable source of disability. A patient who feels better after rehabilitation may have gained functional capacity without reversal of structural emphysema. Conversely, symptoms that do not improve with appropriate management prompt reconsideration rather than acceptance as unavoidable disease progression.",
+      "sources": [
+        "coTraj27",
+        "coReview27",
+        "coPrevention27"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression",
+        "14.Rehabilitation",
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Examination findings must answer a clinical question",
+      "text": "At rest, observe breathing pattern before auscultation. Reduced breath sounds or hyperresonance support hyperinflation but are neither necessary nor sufficient to diagnose COPD. Compare new findings with the patient's usual function: walking to the bathroom may represent a major deterioration for one person and usual limitation for another. Check for an alternative focal finding such as asymmetric breath sounds, localized crackles or findings suggesting cardiac congestion. In advanced disease, oedema and a raised jugular venous pressure may indicate a right-heart problem, but these findings also require assessment for other causes. Record meaningful functional limitations and positive and negative observations rather than a generic label of chest clear.",
+      "sources": [
+        "coIndiaSTW",
+        "coDx27"
+      ],
+      "fields": [
+        "4.General physical examination",
+        "4.Positive findings",
+        "4.Relevant negative findings"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Interpret spirometry and targeted tests as distinct decisions",
+      "text": "A technically acceptable forced expiratory manoeuvre is needed before making a durable diagnosis. If the ratio is preserved but FEV1 is reduced, consider the possibility of a low-volume pattern, suboptimal technique or another physiological abnormality; do not assign an obstructive diagnosis automatically. Imaging asks a structural question and gas transfer tests ask a functional question different from expiratory flow. Choose additional tests when the symptoms and spirometry do not agree, when the examination suggests another disorder, or when the result will change management or referral. A test that documents emphysema does not replace diagnostic spirometry in a stable patient.",
+      "sources": [
+        "coPre27",
+        "coDx27",
+        "coNICEtests"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Investigation of choice",
+        "5.Functional testing",
+        "5.Imaging"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "A practical differential using timing, sputum and imaging",
+      "text": "Compare the time profile before comparing the wheeze. Asthma typically produces more variability over time, while COPD often produces persistent exertional limitation; longstanding asthma may also produce fixed obstruction, and coexistence is possible. Recurrent infections with large amounts of sputum and characteristic structural airway changes suggest bronchiectasis, which can accompany COPD. A patient with chronic cough, constitutional symptoms or haemoptysis requires evaluation for tuberculosis and malignancy as appropriate; do not postpone evaluation because the spirometry is abnormal. Orthopnoea, new swelling or evidence of congestion should redirect attention to the cardiovascular system. Sudden asymmetric chest findings or acute pain and dyspnoea require a separate urgent assessment for conditions such as pneumothorax or pulmonary embolism. For teaching cases, use time course, risk history, appropriate investigations and objective spirometry together. Any single clue may overlap; bronchodilator responsiveness alone cannot reliably decide between asthma and COPD.",
+      "sources": [
+        "coNICEdiff",
+        "coIndiaSTW",
+        "coNICEtests"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls",
+        "6.Radiological differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Use severity measures to support rather than replace clinical reasoning",
+      "text": "A spirometric grade describes impaired flow, whereas a symptom assessment describes the impact on daily life; recording both prevents low symptom reporting in an inactive patient from being mistaken for mild disease. Ask about activity avoided because of breathlessness and review actual exacerbation treatment and admissions over the preceding year. Exacerbation history guides prevention priorities even when the patient currently feels well. Document the version of the GOLD grouping used, particularly when comparing older notes to newer guidance. Initial grouping is not an automatic follow-up prescription; persistent symptoms and further exacerbations require review of the current regimen and other causes.",
+      "sources": [
+        "coAssess27",
+        "coReview27",
+        "coGold27"
+      ],
+      "fields": [
+        "7.Severity scores",
+        "7.Grading systems",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Multimorbidity and secondary complications: look beyond the lungs",
+      "text": "Chronic hypoxaemia can contribute to increased pulmonary vascular load; in advanced disease right-heart dysfunction may present with dependent oedema and reduced exercise tolerance. These symptoms still need evaluation for left-heart disease, venous disorders and other causes. Respiratory infections, worsening ventilation and medication adverse effects may precipitate acute or recurrent clinical deterioration. Screen for coexisting cardiovascular disease and consider contributors such as frailty, muscle weakness, depression, anxiety and osteoporosis when patients report disability. A useful distinction is between a complication of impaired gas exchange, a shared-risk comorbidity, and a treatment-related adverse effect. For instance, breathlessness from heart failure is not corrected simply by escalating bronchodilators, and inactivity-related loss of strength calls for a rehabilitation assessment. Follow appropriate guidance for each comorbid disease rather than attempting to attribute every problem to airflow obstruction. These evaluations also help plan discharge and follow-up after exacerbation.",
+      "sources": [
+        "coMulti27",
+        "coPath26",
+        "coPrevention27"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Chronic complications",
+        "12.Systemic complications",
+        "12.Mechanism of complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Follow-up as a repeatable clinical review rather than a repeat prescription",
+      "text": "At the first visit after an acute deterioration, establish whether function is returning toward baseline and whether a new diagnosis or treatment complication needs attention. Verify the medicines actually being used, ask the patient to demonstrate the device and compare medication supply with intended maintenance therapy. Reassess exposure, activity, patient goals and adverse effects before changing the regimen. The ICMR 2019 workflow gives an older Indian service-planning example of visits every three to six months in mild to moderate disease and one to three months in severe disease; individual needs and current local protocols override these intervals, and acute deterioration warrants earlier assessment. GOLD 2027 emphasizes repeat assessment of symptoms, exacerbations and barriers. A normal resting oxygen reading does not quantify functional limitation; if persistent hypoxaemia is suspected, assess eligibility rather than assuming a patient needs lifelong oxygen. Ensure access to a follow-up location, rehabilitation where appropriate and clear instructions for new deterioration.",
+      "sources": [
+        "coIndiaSTW",
+        "coReview27",
+        "coPrevention27"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Monitoring targets",
+        "14.Patient education",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention in the home, workplace and outpatient clinic",
+      "text": "Primary prevention includes reducing inhaled hazards before persistent obstruction develops. Discuss how cooking smoke accumulates in poorly ventilated spaces, how work tasks generate dust or fumes, and whether safer fuel, ventilation or workplace exposure controls are feasible. Tobacco cessation is still useful after diagnosis and should be supported rather than reduced to blame or a one-time instruction. Secondary prevention involves finding symptomatic at-risk people and arranging appropriate spirometry; vaccination and planned follow-up help reduce avoidable illness in established disease. Rehabilitation, education and prevention of recurrent exacerbations aim to preserve function, a tertiary-prevention goal. For a patient trying to quit tobacco, identify practical barriers and arrange continued support, including assessment for appropriate cessation treatment. Immunization choices depend on age, prior vaccination, availability and current local recommendations; a foreign vaccination schedule should not be presented as India's universal schedule. An action plan should include when and where to obtain help if symptoms worsen.",
+      "sources": [
+        "coWho26",
+        "coPrevention27",
+        "coIndiaSTW"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Secondary prevention",
+        "14.Tertiary prevention",
+        "14.Vaccination",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Read guideline versions with their clinical scope and limits",
+      "text": "Separate the roles of source documents. GOLD 2027 is a current international strategy for assessment and management; its diagnostic criteria require a clinical context, and classification tables should be read in the edition actually cited. The October 2019 ICMR/DHR workflow is valuable for Indian service levels, locally important exposures and alternative diagnoses, but it is not evidence that every detail remains current. NICE recommendations apply within a UK guideline framework and are useful when comparing specific investigations or acute-care statements; they do not define Indian licensing or antimicrobial resistance. The WHO fact sheet summarizes international public-health burden; the 2018 India State-Level Disease Burden study provides historical estimates with a different denominator and purpose. These source roles should remain visible rather than blending them into one unqualified protocol. This is educational material: exact medication products, local antimicrobial practice, individual care decisions and complete independent review require separate verification.",
+      "sources": [
+        "coGold27",
+        "coIndiaSTW",
+        "coNICEdiff",
+        "coIndiaGBD",
+        "coWho26"
+      ],
+      "fields": [
+        "18.Guideline publication date",
+        "18.Quality of evidence",
+        "18.Clinical limitations",
+        "18.Guideline comparison",
+        "18.References"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
       "group": 7,
       "outline": 7,
       "section": "investigations",
@@ -631,6 +937,90 @@
         "15.Practice MCQs",
         "15.Clinical case scenarios",
         "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Original MCQ: COPD case 6",
+      "text": "A 52-year-old with long-term exposure to cooking smoke has dyspnoea, post-bronchodilator FEV1/FVC of 0.76 and FEV1 of 65% predicted. Which describes the spirometric pattern?\nA. Spirometry-confirmed COPD\nB. Preserved ratio impaired spirometry (PRISm)\nC. Proven pure restriction\nD. Normal spirometry\nAnswer: B. The ratio is preserved while FEV1 is below 80% predicted. A requires persistent obstruction in the clinical context; C cannot be established from spirometry alone; D ignores reduced FEV1. Investigate symptoms and actual lung physiology rather than treating the risk label as a confirmed diagnosis.",
+      "sources": [
+        "coPre27",
+        "coDx27"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Original MCQ: COPD case 7",
+      "text": "A patient with established COPD becomes breathless when walking rapidly even though resting oxygen saturation is unchanged. Which mechanism can explain progressively reduced room for each inspiration?\nA. More complete expiration between breaths\nB. Dynamic hyperinflation\nC. Regrowth of alveolar walls\nD. Increased bronchial lumen from retained mucus\nAnswer: B. Shortened expiratory time with limited expiratory flow leaves more gas behind, reducing available inspiratory volume. A would counter trapping; C does not explain this rapid change; D reverses the effect of obstruction. Consider other causes of breathlessness if clinically appropriate.",
+      "sources": [
+        "coPath26",
+        "coSmallAirway"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: COPD case 8",
+      "text": "A person labelled with COPD develops new blood-streaked sputum, unintentional weight loss and persistent fever. What is the best diagnostic principle?\nA. Assume stable COPD alone explains the change\nB. Escalate maintenance inhalers without reassessment\nC. Evaluate alternative or concurrent disease, including tuberculosis and malignancy\nD. Regard prior spirometry as excluding infection\nAnswer: C. These findings need investigation; persistent airflow obstruction does not exclude other disease. A and B invite diagnostic anchoring, and D confuses a physiological test with microbiologic or structural diagnosis.",
+      "sources": [
+        "coIndiaSTW",
+        "coNICEtests"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Original MCQ: COPD case 9",
+      "text": "A student cites the GBD 2016 estimate of 4.2% COPD prevalence for India as the exact prevalence today. What is the main error?\nA. Confusing a historical modelled estimate with contemporary measured prevalence\nB. Using a percentage to express prevalence\nC. Distinguishing India from the world\nD. Citing a defined year\nAnswer: A. Estimates apply to the population and period modeled; current prevalence requires current representative evidence. B and C are not errors, and D is necessary for correct interpretation.",
+      "sources": [
+        "coIndiaGBD"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Original MCQ: COPD case 10",
+      "text": "After an exacerbation, an older adult still has limited walking distance and reports difficulty using a newly prescribed inhaler. Which approach best supports follow-up?\nA. Repeat prescriptions without review\nB. Automatically attribute all limitation to worsening FEV1\nC. Reassess technique, adherence, functional recovery and coexisting contributors before adjusting treatment\nD. Assume every patient needs long-term oxygen\nAnswer: C. The review should identify preventable barriers, symptom course and other causes. A can perpetuate poor use; B excludes competing explanations; D ignores oxygen eligibility assessment.",
+      "sources": [
+        "coReview27",
+        "coPrevention27"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
       ],
       "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"

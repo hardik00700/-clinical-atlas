@@ -1,6 +1,6 @@
 'use strict'
 const fs=require('node:fs'),os=require('node:os'),path=require('node:path')
-const {audit,collect,dir,read,save,digest}=require('./audit-queue.cjs')
+const {audit,collect,cachedLiterature,dir,read,save,digest}=require('./audit-queue.cjs')
 const {snapshot}=require('./catalog.cjs')
 const {prioritize}=require('./priority-queue.cjs')
 const models={anthropic:'claude-haiku-4-5-20251001',local:'qwen2.5-coder:3b',large:'qwen3:8b',gemini:'gemini-3.1-flash-lite',groq:'openai/gpt-oss-20b'}
@@ -46,10 +46,14 @@ async function choose(p,topic,titles,ledger,write,send=fetch){
   }
  }
  let phase="network"
+ const bodyJson=JSON.stringify(body),started=now()
+ entry.model=model
+ entry.requestPayloadBytes=(entry.requestPayloadBytes||0)+Buffer.byteLength(bodyJson)
+ entry.monetaryCost=local?0:null // actual provider billing is unavailable; never estimate it from token counts.
  entry.calls++
  write()
  try{
-  const r=await send(url,{method:'POST',redirect:'error',headers,body:JSON.stringify(body),signal:AbortSignal.timeout(p==='large'?150000:local?60000:25000)})
+  const r=await send(url,{method:'POST',redirect:'error',headers,body:bodyJson,signal:AbortSignal.timeout(p==='large'?150000:local?60000:25000)})
   if(!r.ok){
    const wait=Number(r.headers.get('retry-after'))
    entry.until=now()+1000*([401,403,404].includes(r.status)?86400:Math.max(60,wait||0,r.status===429?900:0))
@@ -58,13 +62,21 @@ async function choose(p,topic,titles,ledger,write,send=fetch){
    throw Error('provider rejected request')
   }
   phase='invalid JSON response'
-  const j=await r.json()
+  const responseText=await r.text()
+  entry.responsePayloadBytes=(entry.responsePayloadBytes||0)+Buffer.byteLength(responseText)
+  const j=JSON.parse(responseText)
   phase='provider returned no usable ranking'
 
   const idx=parse(local?j.response:p==='anthropic'?j.content?.find(x=>x.type==='text')?.text:p==='gemini'?j.candidates?.[0]?.content?.parts?.filter(x=>!x.thought).at(-1)?.text:j.choices?.[0]?.message?.content,titles.length)
   delete entry.lastError
   entry.success=(entry.success||0)+1
-  entry.tokens=(entry.tokens||0)+(j.usageMetadata?.totalTokenCount||j.usage?.total_tokens||(j.usage?.input_tokens+j.usage?.output_tokens)||j.eval_count||0)
+  const input=j.usageMetadata?.promptTokenCount??j.usage?.prompt_tokens??j.usage?.input_tokens??j.prompt_eval_count
+  const output=j.usageMetadata?.candidatesTokenCount??j.usage?.completion_tokens??j.usage?.output_tokens??j.eval_count
+  const total=j.usageMetadata?.totalTokenCount??j.usage?.total_tokens??(Number.isFinite(input)&&Number.isFinite(output)?input+output:undefined)
+  for(const [field,value] of [['inputTokensReported',input],['outputTokensReported',output],['tokens',total]]){
+   if(Number.isFinite(value))entry[field]=(entry[field]||0)+value
+   else entry[field+'Missing']=(entry[field+'Missing']||0)+1
+  }
   return idx
  }catch(e){
   entry.until=Math.max(entry.until,now()+60000)
@@ -75,7 +87,7 @@ async function choose(p,topic,titles,ledger,write,send=fetch){
    phase==='network'?'connection failed':phase
   entry.lastError=reason
   throw Error(reason)
- }finally{write()}
+ }finally{entry.elapsedMs=(entry.elapsedMs||0)+Math.max(0,now()-started);write()}
 }
 async function rank(topic,titles,ledger,write,send=fetch,available=os.freemem()){
  const order=[]
@@ -136,7 +148,9 @@ async function run(args){
   return
  }
  let blocked=false
- try{
+ const eligible=queue.filter(t=>{const p=jobs[t.version];return !(p?.done||p?.retryAfter>now()||p?.attempts>=3)})
+ // No connectivity probe for cached/idle work. A stable query cache is valid even when the chapter version changed.
+ if(eligible.some(t=>!cachedLiterature(t)))try{
   const r=await fetch('https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=dengue&format=json&pageSize=1',{redirect:'error',signal:AbortSignal.timeout(15000)})
   if(!r.ok||!(await r.json()).resultList?.result?.length)throw Error('preflight')
   console.log('Europe PMC connected')
@@ -146,7 +160,7 @@ async function run(args){
   if(count>=limit)break
   const k=t.version,prev=jobs[k]
   if(prev?.done||prev?.retryAfter>now()||prev?.attempts>=3)continue
-  if(blocked&&!read('literature-'+k+'.json'))continue
+  if(blocked&&!cachedLiterature(t))continue
   count++
   const job=jobs[k]={id:t.id,attempts:(prev?.attempts||0)+1,status:'started'}
   save('screening.json',jobs)

@@ -1,0 +1,837 @@
+{
+  "schemaVersion": 1,
+  "referenceOrigin": "7921bd053d973ad1b05fa36bc8b972d494642008",
+  "benchmarkIds": [
+    96,
+    100,
+    127,
+    135,
+    158,
+    208,
+    215,
+    218,
+    613,
+    631,
+    645,
+    1043,
+    1305,
+    1309,
+    101
+  ],
+  "notes": [
+    "14 substantive-candidates at reference Git checkpoint, plus owner-requested adult hypertension benchmark.",
+    "Measures structural proxies only; clinical depth, source accuracy, safety, appropriateness and usability require independent review. No clinical approval."
+  ],
+  "examples": [
+    {
+      "id": 96,
+      "name": "Bradyarrhythmias",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        140,
+        151,
+        138,
+        130,
+        150,
+        179,
+        221,
+        152,
+        133,
+        481,
+        199,
+        124,
+        140,
+        140,
+        129
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2607,
+      "passages": 44,
+      "uniqueSourceKeys": 9,
+      "mappedFields": 96,
+      "limitedCurrentClaimChecks": 5,
+      "visuals": 0,
+      "originalExamQuestionRows": 5,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 221,
+          "checks": 0
+        },
+        {
+          "outline": 9,
+          "words": 133,
+          "checks": 0
+        },
+        {
+          "outline": 10,
+          "words": 481,
+          "checks": 2
+        },
+        {
+          "outline": 11,
+          "words": 199,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 100,
+      "name": "STEMI",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        150,
+        145,
+        138,
+        161,
+        148,
+        120,
+        215,
+        152,
+        140,
+        646,
+        205,
+        137,
+        143,
+        148,
+        155
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2803,
+      "passages": 45,
+      "uniqueSourceKeys": 18,
+      "mappedFields": 90,
+      "limitedCurrentClaimChecks": 10,
+      "visuals": 0,
+      "originalExamQuestionRows": 5,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 215,
+          "checks": 0
+        },
+        {
+          "outline": 9,
+          "words": 140,
+          "checks": 1
+        },
+        {
+          "outline": 10,
+          "words": 646,
+          "checks": 1
+        },
+        {
+          "outline": 11,
+          "words": 205,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 127,
+      "name": "Stroke",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        154,
+        194,
+        155,
+        211,
+        189,
+        146,
+        172,
+        166,
+        138,
+        423,
+        255,
+        152,
+        153,
+        163,
+        162
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2833,
+      "passages": 45,
+      "uniqueSourceKeys": 17,
+      "mappedFields": 127,
+      "limitedCurrentClaimChecks": 14,
+      "visuals": 1,
+      "originalExamQuestionRows": 11,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 172,
+          "checks": 1
+        },
+        {
+          "outline": 9,
+          "words": 138,
+          "checks": 1
+        },
+        {
+          "outline": 10,
+          "words": 423,
+          "checks": 4
+        },
+        {
+          "outline": 11,
+          "words": 255,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 135,
+      "name": "Post partum haemorrhage(PPH)",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        171,
+        128,
+        148,
+        145,
+        136,
+        139,
+        160,
+        165,
+        153,
+        510,
+        412,
+        130,
+        175,
+        151,
+        172
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2895,
+      "passages": 65,
+      "uniqueSourceKeys": 23,
+      "mappedFields": 108,
+      "limitedCurrentClaimChecks": 16,
+      "visuals": 0,
+      "originalExamQuestionRows": 10,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 160,
+          "checks": 2
+        },
+        {
+          "outline": 9,
+          "words": 153,
+          "checks": 1
+        },
+        {
+          "outline": 10,
+          "words": 510,
+          "checks": 3
+        },
+        {
+          "outline": 11,
+          "words": 412,
+          "checks": 3
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 158,
+      "name": "Asthma",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        141,
+        156,
+        153,
+        143,
+        150,
+        193,
+        222,
+        169,
+        126,
+        272,
+        331,
+        145,
+        154,
+        157,
+        178
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2901,
+      "passages": 43,
+      "uniqueSourceKeys": 17,
+      "mappedFields": 78,
+      "limitedCurrentClaimChecks": 11,
+      "visuals": 1,
+      "originalExamQuestionRows": 5,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 222,
+          "checks": 2
+        },
+        {
+          "outline": 9,
+          "words": 126,
+          "checks": 0
+        },
+        {
+          "outline": 10,
+          "words": 272,
+          "checks": 0
+        },
+        {
+          "outline": 11,
+          "words": 331,
+          "checks": 4
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 208,
+      "name": "Urticaria and angioedema",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        150,
+        138,
+        149,
+        137,
+        151,
+        146,
+        174,
+        157,
+        162,
+        186,
+        170,
+        135,
+        141,
+        164,
+        147
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2524,
+      "passages": 41,
+      "uniqueSourceKeys": 10,
+      "mappedFields": 63,
+      "limitedCurrentClaimChecks": 6,
+      "visuals": 0,
+      "originalExamQuestionRows": 5,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 174,
+          "checks": 1
+        },
+        {
+          "outline": 9,
+          "words": 162,
+          "checks": 1
+        },
+        {
+          "outline": 10,
+          "words": 186,
+          "checks": 1
+        },
+        {
+          "outline": 11,
+          "words": 170,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 215,
+      "name": "Diabetic Ketoacidosis",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        129,
+        158,
+        151,
+        187,
+        157,
+        195,
+        284,
+        137,
+        152,
+        404,
+        228,
+        152,
+        205,
+        149,
+        199
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2887,
+      "passages": 47,
+      "uniqueSourceKeys": 7,
+      "mappedFields": 99,
+      "limitedCurrentClaimChecks": 6,
+      "visuals": 0,
+      "originalExamQuestionRows": 5,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 284,
+          "checks": 1
+        },
+        {
+          "outline": 9,
+          "words": 152,
+          "checks": 0
+        },
+        {
+          "outline": 10,
+          "words": 404,
+          "checks": 0
+        },
+        {
+          "outline": 11,
+          "words": 228,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 218,
+      "name": "Hypothyroidism",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        139,
+        142,
+        125,
+        139,
+        133,
+        132,
+        153,
+        142,
+        134,
+        283,
+        128,
+        134,
+        150,
+        135,
+        129
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2508,
+      "passages": 42,
+      "uniqueSourceKeys": 13,
+      "mappedFields": 56,
+      "limitedCurrentClaimChecks": 7,
+      "visuals": 0,
+      "originalExamQuestionRows": 5,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 153,
+          "checks": 1
+        },
+        {
+          "outline": 9,
+          "words": 134,
+          "checks": 0
+        },
+        {
+          "outline": 10,
+          "words": 283,
+          "checks": 2
+        },
+        {
+          "outline": 11,
+          "words": 128,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 613,
+      "name": "Community-acquired pneumonia in adults",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        153,
+        171,
+        130,
+        162,
+        160,
+        127,
+        223,
+        156,
+        144,
+        509,
+        147,
+        154,
+        140,
+        154,
+        175
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2705,
+      "passages": 41,
+      "uniqueSourceKeys": 14,
+      "mappedFields": 70,
+      "limitedCurrentClaimChecks": 8,
+      "visuals": 0,
+      "originalExamQuestionRows": 5,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 223,
+          "checks": 0
+        },
+        {
+          "outline": 9,
+          "words": 144,
+          "checks": 1
+        },
+        {
+          "outline": 10,
+          "words": 509,
+          "checks": 4
+        },
+        {
+          "outline": 11,
+          "words": 147,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 631,
+      "name": "Pre-eclampsia and eclampsia",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        138,
+        141,
+        132,
+        142,
+        136,
+        168,
+        194,
+        160,
+        125,
+        351,
+        201,
+        134,
+        144,
+        142,
+        128
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2436,
+      "passages": 51,
+      "uniqueSourceKeys": 15,
+      "mappedFields": 67,
+      "limitedCurrentClaimChecks": 14,
+      "visuals": 0,
+      "originalExamQuestionRows": 7,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 194,
+          "checks": 2
+        },
+        {
+          "outline": 9,
+          "words": 125,
+          "checks": 2
+        },
+        {
+          "outline": 10,
+          "words": 351,
+          "checks": 1
+        },
+        {
+          "outline": 11,
+          "words": 201,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 645,
+      "name": "Anaphylaxis",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        164,
+        169,
+        176,
+        121,
+        162,
+        170,
+        212,
+        181,
+        163,
+        457,
+        178,
+        152,
+        213,
+        174,
+        123
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2815,
+      "passages": 45,
+      "uniqueSourceKeys": 11,
+      "mappedFields": 94,
+      "limitedCurrentClaimChecks": 16,
+      "visuals": 0,
+      "originalExamQuestionRows": 7,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 212,
+          "checks": 2
+        },
+        {
+          "outline": 9,
+          "words": 163,
+          "checks": 2
+        },
+        {
+          "outline": 10,
+          "words": 457,
+          "checks": 4
+        },
+        {
+          "outline": 11,
+          "words": 178,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 1043,
+      "name": "Ventricular tachycardia",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        158,
+        158,
+        133,
+        181,
+        143,
+        187,
+        130,
+        148,
+        136,
+        470,
+        408,
+        137,
+        148,
+        140,
+        123
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2800,
+      "passages": 46,
+      "uniqueSourceKeys": 12,
+      "mappedFields": 86,
+      "limitedCurrentClaimChecks": 5,
+      "visuals": 0,
+      "originalExamQuestionRows": 5,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 130,
+          "checks": 0
+        },
+        {
+          "outline": 9,
+          "words": 136,
+          "checks": 0
+        },
+        {
+          "outline": 10,
+          "words": 470,
+          "checks": 2
+        },
+        {
+          "outline": 11,
+          "words": 408,
+          "checks": 3
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 1305,
+      "name": "Snakebite envenomation",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        145,
+        146,
+        137,
+        163,
+        129,
+        140,
+        246,
+        142,
+        138,
+        528,
+        293,
+        134,
+        135,
+        129,
+        128
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2733,
+      "passages": 44,
+      "uniqueSourceKeys": 13,
+      "mappedFields": 90,
+      "limitedCurrentClaimChecks": 11,
+      "visuals": 0,
+      "originalExamQuestionRows": 5,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 246,
+          "checks": 2
+        },
+        {
+          "outline": 9,
+          "words": 138,
+          "checks": 0
+        },
+        {
+          "outline": 10,
+          "words": 528,
+          "checks": 2
+        },
+        {
+          "outline": 11,
+          "words": 293,
+          "checks": 0
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 1309,
+      "name": "Septic shock",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        166,
+        140,
+        166,
+        135,
+        167,
+        129,
+        162,
+        156,
+        132,
+        655,
+        141,
+        145,
+        163,
+        148,
+        121
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2726,
+      "passages": 45,
+      "uniqueSourceKeys": 12,
+      "mappedFields": 97,
+      "limitedCurrentClaimChecks": 14,
+      "visuals": 0,
+      "originalExamQuestionRows": 7,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 162,
+          "checks": 1
+        },
+        {
+          "outline": 9,
+          "words": 132,
+          "checks": 0
+        },
+        {
+          "outline": 10,
+          "words": 655,
+          "checks": 3
+        },
+        {
+          "outline": 11,
+          "words": 141,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 101,
+      "name": "Hypertension in Adults",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        210,
+        213,
+        212,
+        213,
+        221,
+        245,
+        395,
+        221,
+        223,
+        548,
+        321,
+        272,
+        330,
+        238,
+        225
+      ],
+      "depthGaps": [],
+      "narrativeWords": 4087,
+      "passages": 29,
+      "uniqueSourceKeys": 13,
+      "mappedFields": 66,
+      "limitedCurrentClaimChecks": 8,
+      "visuals": 6,
+      "originalExamQuestionRows": 5,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 395,
+          "checks": 1
+        },
+        {
+          "outline": 9,
+          "words": 223,
+          "checks": 0
+        },
+        {
+          "outline": 10,
+          "words": 548,
+          "checks": 2
+        },
+        {
+          "outline": 11,
+          "words": 321,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    }
+  ]
+}

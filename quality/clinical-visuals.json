@@ -346,5 +346,97 @@
         "detail": "Structured oral outpatient treatment when appropriate, gradual pressure reduction and close follow-up; avoid rapid unmonitored correction."
       }
     ]
+  },
+  {
+    "id": "copd-mechanisms",
+    "topic": 159,
+    "outline": 4,
+    "kind": "map",
+    "title": "Two mechanisms converge on limited expiration",
+    "caption": "Original schematic anatomy/physiology teaching aid, not a diagnostic image. The two components often coexist and vary between patients.",
+    "sources": [
+      "coPath26",
+      "coSmallAirway"
+    ],
+    "steps": [
+      {
+        "label": "Small conducting airway injury",
+        "detail": "Inflammation and remodeling narrow the lumen; secretions add resistance."
+      },
+      {
+        "label": "Alveolar support is lost",
+        "detail": "Emphysema reduces driving recoil and the attachments that keep small airways open."
+      },
+      {
+        "label": "Obstruction during expiration",
+        "detail": "Lung emptying is limited; not all gas leaves before the next breath."
+      },
+      {
+        "label": "Hyperinflation during exercise",
+        "detail": "A faster breathing cycle gives less expiratory time and can constrain the next inspiration."
+      }
+    ]
+  },
+  {
+    "id": "copd-objective-diagnosis",
+    "topic": 159,
+    "outline": 7,
+    "kind": "flow",
+    "title": "From clinical suspicion to objective confirmation",
+    "caption": "Original educational summary of GOLD 2027 and ICMR 2019. The sequence assumes a stable clinical setting; emergencies require separate immediate assessment.",
+    "sources": [
+      "coDx27",
+      "coPre27",
+      "coIndiaSTW"
+    ],
+    "steps": [
+      {
+        "label": "Symptoms and exposure",
+        "detail": "Persistent breathlessness, cough or sputum and relevant exposure history prompt assessment."
+      },
+      {
+        "label": "Check alternative explanations",
+        "detail": "Fever, haemoptysis, focal findings or abrupt worsening change the investigation plan."
+      },
+      {
+        "label": "Measure post-bronchodilator spirometry",
+        "detail": "In appropriate context, FEV1/FVC below 0.70 establishes persistent obstruction; repeat borderline or poor-quality studies."
+      },
+      {
+        "label": "If ratio remains preserved",
+        "detail": "Consider PRISm, pre-COPD or another cause when compatible; do not diagnose COPD from low FEV1 or CT alone."
+      }
+    ]
+  },
+  {
+    "id": "copd-follow-up-domain",
+    "topic": 159,
+    "outline": 13,
+    "kind": "map",
+    "title": "Persistent breathlessness: review different contributors",
+    "caption": "Original clinical learning map; not a standalone prescribing or discharge protocol. Review medications and other causes with a qualified clinician.",
+    "sources": [
+      "coReview27",
+      "coPrevention27",
+      "coMulti27"
+    ],
+    "steps": [
+      {
+        "label": "Symptoms and change from baseline",
+        "detail": "Assess functional goals, admissions and changes in breathlessness or activity."
+      },
+      {
+        "label": "Medication and delivery",
+        "detail": "Confirm actual inhaler use, technique, supply and adverse effects."
+      },
+      {
+        "label": "Modifiable exposures and function",
+        "detail": "Address exposures and consider rehabilitation feasibility."
+      },
+      {
+        "label": "Additional contributors",
+        "detail": "Look for relevant comorbid conditions and assess the need for further investigations or referral."
+      }
+    ]
   }
 ]

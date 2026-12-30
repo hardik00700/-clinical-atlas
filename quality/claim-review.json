@@ -3721,6 +3721,357 @@
       "checkedOn": "2026-12-30",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Obstruction is not the same as an at-risk lung phenotype",
+      "scope": "Pre-COPD, preserved ratio impaired spirometry and need to distinguish structural disease from established obstruction.",
+      "sources": [
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=25",
+          "locator": "Pre-COPD, PRISm and uncertainty of progression",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=34",
+          "locator": "Chapter 2 diagnostic overview",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=12",
+          "locator": "Additional investigations",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "f41fc63850da941beacadb725cd0bb1b03c047a639d6050bd30ea71c6984d697",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Indian disease burden: interpreting historical estimates in practice",
+      "scope": "Historical India modelled burden, uncertainty and distinction between prevalence and mortality.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30219316/",
+          "locator": "Abstract, Findings (1990–2016 COPD case counts, uncertainty interval and prevalence)",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29",
+          "locator": "Key facts and causes",
+          "access": "primary source opened and relevant sections inspected"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=63",
+          "locator": "When to suspect; document airflow obstruction",
+          "access": "primary source opened and relevant sections inspected"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "4890b2746f9ecc8a839e14e2e35a2979d52a06ddc34c262ee1331be04382556f",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Exposure history beyond smoking: identifying modifiable contributors",
+      "scope": "Environmental/early-life risk and feasibility of prevention; not individual causal attribution.",
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29",
+          "locator": "Causes, including early-life factors, occupation and household fuel",
+          "access": "primary source opened and relevant sections inspected"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.0-15Nov2026_WMV.pdf#page=8",
+          "locator": "Figure 1.2 life-course trajectories",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=63",
+          "locator": "Risk factors",
+          "access": "primary source opened and relevant sections inspected"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "788dc44c4da74c3621d20ba9722285bd9c6cb7591ee625ce56f5d106e210b9a7",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Why trapped gas causes disproportionate exercise symptoms",
+      "scope": "Mechanistic teaching about airway remodeling, gas trapping and dynamic hyperinflation.",
+      "sources": [
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/01/GOLD-REPORT-2026-v1.3-8Dec2025_WMV2.pdf#page=29",
+          "locator": "Pathophysiology, airflow obstruction and hyperinflation",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9487720/",
+          "locator": "Small airway pathology in COPD",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "7276a3c1df45f20cc057817d510489f67d0953d85a8f8832d9fcf211ff0e92ae",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Life-course trajectories and the difference between decline and disability",
+      "scope": "Early low peak vs accelerated decline and functional effect of rehabilitation.",
+      "sources": [
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.0-15Nov2026_WMV.pdf#page=8",
+          "locator": "Figure 1.2 lung function trajectories",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf#page=25",
+          "locator": "Management review: symptoms, exacerbations, activity and comorbidity",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=66",
+          "locator": "Non-pharmacological management and pulmonary rehabilitation",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "83110a3ea81024db03a2006b08c4b84fd00cfd70bc4b05003a4200171fb2398d",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Examination findings must answer a clinical question",
+      "scope": "Supportive examination and red flags; observations do not diagnose obstruction.",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=63",
+          "locator": "Clinical features suggesting COPD; try and rule out",
+          "access": "primary source opened and relevant sections inspected"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=34",
+          "locator": "Clinical context and spirometry",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "104ce27f0feee8f84e8abb0a2934514bfd8b11e01e14afe27842ce637d234c5e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Interpret spirometry and targeted tests as distinct decisions",
+      "scope": "Interpretation of preserved ratio and role of targeted additional investigations.",
+      "sources": [
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=25",
+          "locator": "Pre-COPD and PRISm",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=34",
+          "locator": "Diagnosis and assessment key points",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=12",
+          "locator": "Additional investigations",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "3a320e9de28749154f6159a90c26baa14d9dba5feb528e32ba2d3779dbfe9e4e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "A practical differential using timing, sputum and imaging",
+      "scope": "Differential with asthma, TB, other respiratory/cardiac explanations and red flags.",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary%20disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=13",
+          "locator": "Table 3 and limitations of single reversibility tests",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=63",
+          "locator": "Try and rule out; alternative explanations and complications",
+          "access": "primary source opened and relevant sections inspected"
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=12",
+          "locator": "Targeted additional investigations",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "91eec53a0d6a2dc446140f9691bb78b72f6943806a8b934c7acc849046856682",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Use severity measures to support rather than replace clinical reasoning",
+      "scope": "Clinical meaning of symptom/physiologic measures and initial vs follow-up assessment.",
+      "sources": [
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=68",
+          "locator": "GOLD 2027 assessment",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf#page=25",
+          "locator": "Initial assessment and review cycle",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+          "locator": "GOLD 2027 version",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "92dd1d1e438167b7763ca8016e53ec98a99c5bebe86125fb2ca99e1a593a30b5",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Multimorbidity and secondary complications: look beyond the lungs",
+      "scope": "Respiratory gas-exchange complications and multimorbidity as distinct problems.",
+      "sources": [
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_WMV.pdf#page=134",
+          "locator": "Chapter 5 key points and cardiovascular/systemic multimorbidity",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/01/GOLD-REPORT-2026-v1.3-8Dec2025_WMV2.pdf#page=29",
+          "locator": "Gas exchange abnormalities",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=66",
+          "locator": "Pulmonary rehabilitation and management goals",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "9591e7305703e3afebe7d7a2ba962977e7bd214cba8f45b441b6ffcdd593ec25",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Follow-up as a repeatable clinical review rather than a repeat prescription",
+      "scope": "2019 Indian review intervals and 2027 individualized reassessment/oxygen caveat.",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=63",
+          "locator": "Treatment and follow-up intervals",
+          "access": "primary source opened and relevant sections inspected"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf#page=25",
+          "locator": "Figure 3.2 review and adjust",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=66",
+          "locator": "Non-pharmacological therapies and LTOT caveat",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "9ca8f5bc1b5ad72f88d5bc503c1ffec2fe819918e5c26693398f922b92c47131",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Prevention in the home, workplace and outpatient clinic",
+      "scope": "Exposure reduction, cessation, case finding and locally appropriate immunization.",
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29",
+          "locator": "Causes and treatment overview",
+          "access": "primary source opened and relevant sections inspected"
+        },
+        {
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=66",
+          "locator": "Risk reduction and non-pharmacological treatment key points",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=63",
+          "locator": "Risk factor counselling and confirmation/referral",
+          "access": "primary source opened and relevant sections inspected"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "57f2bdc7ad3bd908b9a0ab94d9cf282af0996a2ce2b4cb6e93fc6a9f74970eb7",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 159,
+      "heading": "Read guideline versions with their clinical scope and limits",
+      "scope": "Source versions, jurisdiction and limitations of clinical versus population guidance.",
+      "sources": [
+        {
+          "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+          "locator": "2027 report and pocket guide landing page",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=63",
+          "locator": "October 2019 Indian STW and advisory scope",
+          "access": "primary source opened and relevant sections inspected"
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary%20disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=13",
+          "locator": "NG115 diagnosis and management",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30219316/",
+          "locator": "2018 study, estimates for 1990–2016",
+          "access": "indexed source/primary guideline excerpt or study abstract inspected; full text/independent clinical verification not claimed"
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29",
+          "locator": "Fact sheet key facts",
+          "access": "primary source opened and relevant sections inspected"
+        }
+      ],
+      "finding": "Selected factual statements checked against the specified source excerpts; original clinical teaching and interpretation remain pending independent clinical and full claim-level review.",
+      "rowDigest": "be8ec0b021b7575f2cb09233ee54307d8037cb0997886d097ce41d39aa316871",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }

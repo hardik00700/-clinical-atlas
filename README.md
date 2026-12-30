@@ -53,3 +53,42 @@ Export encrypted backup to a local protected destination. To restore, close all 
 See HANDOFF.md and PROGRESS.json. Automated checklist entries indicate potential material or gaps; no clinical sign-off. Medicine and lab links open local reference views with a return button. Dengue and malaria use categorized, source-linked rows. Fifteen newer chapters (acute paralysis, dementia, epilepsy, headache, neuro-infections, stroke, paediatric AES, paediatric dengue, paediatric diarrhoea, antenatal care, uterine fibroids and polyps, fever in children, paediatric sepsis, severe acute malnutrition and severe pneumonia) use explicit 15-section navigation, chapter-local search and source-linked expanded passages. All 565 catalog entries remain available; 499 are still concise summaries and expanded entries need continued item-level review. Use the existing server and tools; avoid regenerating the entire medical catalog.
 
 
+
+## Section-level preparation and review (Business workspace)
+
+The clinical queue, existing import gate and canonical catalog are unchanged. Prefer
+compact section packets to full-topic prompts:
+
+```text
+node tools/workflow.cjs next
+node tools/workflow.cjs sections              # next topic, only missing/shallow headings
+node tools/workflow.cjs sections 159 --all    # explicit full heading review (no publishing)
+node tools/workflow.cjs section-worker 3     # bounded automatic preparation of up to 3 topics
+node tools/workflow.cjs section-worker status
+node tools/workflow.cjs section-worker stop
+node tools/workflow.cjs section-worker resume
+node tools/workflow.cjs benchmark 159 1309 127
+```
+
+`resume` clears a local stop request; run the bounded worker again to continue.
+`recover` is only for a confirmed stale PID lock on the same machine, never for
+a live worker. Do not run independent writers on multiple machines. A cache
+manifest is not a clinical completion indicator. Packet hashes invalidate only
+changed section context/evidence; topic manifests retain the full review version.
+The ignored `research-import/inbox/audit/sections-v1/` directory contains
+packets (content-addressed), manifests, current limited-check source/locator
+index and a JSONL usage ledger. Missing metadata stays null. Source notes are
+existing limited-check scope/finding metadata, not full downloaded documents or
+independently verified quotations. Current source review remains required.
+
+The 15-topic reference benchmark in `quality/section-benchmark.json` freezes
+structural metrics for the 14 substantive candidates at commit 7921bd0 and the
+owner's expanded hypertension benchmark at c81974a. It is a comparative triage
+baseline, not a model quality or clinical certification. Review content,
+evidence, safety, and usability separately. The section worker does not create
+medical prose, approve, apply chapters or push. Local preparation runs entirely
+offline without token usage, paid API calls or application writes; request the
+actual clinical authoring/review workflow only after primary evidence is checked.
+Run the Windows-local Ollama/evidence screening commands described above when
+available. This cloud environment cannot operate a PC's separate Ollama instance
+or guarantee a worker will survive the chat.

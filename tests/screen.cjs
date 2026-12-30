@@ -52,6 +52,11 @@ env.GROQ_API_KEY='test-only-placeholder-123456'
  },0)
  assert.equal(result.provider,'anthropic')
  assert.equal(ledger.anthropic.tokens,16)
+ assert.equal(ledger.anthropic.inputTokensReported,12)
+ assert.equal(ledger.anthropic.outputTokensReported,4)
+ assert(ledger.anthropic.requestPayloadBytes>0)
+ assert(ledger.anthropic.responsePayloadBytes>0)
+ assert.equal(ledger.anthropic.monetaryCost,null)
  const local=await rank('demo',titles,{},write,async()=>Response.json({response:'{"index":1}'}),4e9)
  assert.equal(local.provider,'local')
  // Exercise the CLI with a temporary cache, even with cloud flags enabled.

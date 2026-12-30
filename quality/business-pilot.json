@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "parent": "c81974a0bc079d8fc8488d08f6edd889a2cee8ac",
+  "baselineGitHubQA": {
+    "run": 52716847671,
+    "conclusion": "success",
+    "scope": "parent only"
+  },
+  "status": "candidate; structural/evidence checks only; new browser QA and independent medical review pending",
+  "preserved": {
+    "stableTopics": 565,
+    "otherTopicChaptersUnchanged": 564,
+    "previousCopdPassagesRetained": 32,
+    "previousSourceKeysRetained": 633
+  },
+  "authoredPilot": {
+    "topic": 159,
+    "oldDepthStage": "depth-review",
+    "newDepthStage": "substantive-candidate",
+    "oldWords": 1838,
+    "newWords": 3603,
+    "oldSectionWords": [
+      73,
+      72,
+      66,
+      116,
+      64,
+      131,
+      138,
+      63,
+      139,
+      403,
+      294,
+      63,
+      74,
+      66,
+      76
+    ],
+    "newSectionWords": [
+      211,
+      215,
+      216,
+      256,
+      218,
+      238,
+      237,
+      205,
+      239,
+      403,
+      294,
+      204,
+      227,
+      217,
+      223
+    ],
+    "newCaseQuestions": 5,
+    "newVisuals": 3,
+    "newLimitedSourceCheckRecords": 13,
+    "independentClinicianApproval": false
+  },
+  "preparationBenchmarks": [
+    {
+      "topic": 159,
+      "scope": "10 initial shallow headings before chapter expansion",
+      "createdPackets": 10,
+      "compactPayloadBytes": 30614,
+      "elapsedMs": 4
+    },
+    {
+      "topic": 159,
+      "scope": "repeat identical initial 10 headings",
+      "createdPackets": 0,
+      "cacheHits": 10,
+      "compactPayloadBytes": 30614,
+      "elapsedMs": 3,
+      "evidenceLocatorCacheHits": 233
+    },
+    {
+      "topic": 1309,
+      "scope": "15 headings of existing emergency benchmark",
+      "createdPackets": 15,
+      "compactPayloadBytes": 77663,
+      "elapsedMs": 9
+    },
+    {
+      "topic": 127,
+      "scope": "15 headings of existing complex diagnostic benchmark",
+      "createdPackets": 15,
+      "compactPayloadBytes": 84566,
+      "elapsedMs": 8
+    }
+  ],
+  "currentRepresentativeStructuralComparison": [
+    {
+      "id": 159,
+      "name": "Chronic Obstructive Pulmonary Disease(COPD)",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        211,
+        215,
+        216,
+        256,
+        218,
+        238,
+        237,
+        205,
+        239,
+        403,
+        294,
+        204,
+        227,
+        217,
+        223
+      ],
+      "depthGaps": [],
+      "narrativeWords": 3603,
+      "passages": 50,
+      "uniqueSourceKeys": 27,
+      "mappedFields": 85,
+      "limitedCurrentClaimChecks": 21,
+      "visuals": 3,
+      "originalExamQuestionRows": 10,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 237,
+          "checks": 2
+        },
+        {
+          "outline": 9,
+          "words": 239,
+          "checks": 2
+        },
+        {
+          "outline": 10,
+          "words": 403,
+          "checks": 2
+        },
+        {
+          "outline": 11,
+          "words": 294,
+          "checks": 3
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 1309,
+      "name": "Septic shock",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        166,
+        140,
+        166,
+        135,
+        167,
+        129,
+        162,
+        156,
+        132,
+        655,
+        141,
+        145,
+        163,
+        148,
+        121
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2726,
+      "passages": 45,
+      "uniqueSourceKeys": 12,
+      "mappedFields": 97,
+      "limitedCurrentClaimChecks": 14,
+      "visuals": 0,
+      "originalExamQuestionRows": 7,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 162,
+          "checks": 1
+        },
+        {
+          "outline": 9,
+          "words": 132,
+          "checks": 0
+        },
+        {
+          "outline": 10,
+          "words": 655,
+          "checks": 3
+        },
+        {
+          "outline": 11,
+          "words": 141,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    },
+    {
+      "id": 127,
+      "name": "Stroke",
+      "stage": "substantive-candidate",
+      "explicitHeadings": 15,
+      "sectionWords": [
+        154,
+        194,
+        155,
+        211,
+        189,
+        146,
+        172,
+        166,
+        138,
+        423,
+        255,
+        152,
+        153,
+        163,
+        162
+      ],
+      "depthGaps": [],
+      "narrativeWords": 2833,
+      "passages": 45,
+      "uniqueSourceKeys": 17,
+      "mappedFields": 127,
+      "limitedCurrentClaimChecks": 14,
+      "visuals": 1,
+      "originalExamQuestionRows": 11,
+      "highRiskSections": [
+        {
+          "outline": 7,
+          "words": 172,
+          "checks": 1
+        },
+        {
+          "outline": 9,
+          "words": 138,
+          "checks": 1
+        },
+        {
+          "outline": 10,
+          "words": 423,
+          "checks": 4
+        },
+        {
+          "outline": 11,
+          "words": 255,
+          "checks": 1
+        }
+      ],
+      "independentClinicianApproval": false
+    }
+  ],
+  "currentContextComparison": {
+    "topic": 159,
+    "compactFullTopicPacketBytes": 78875,
+    "compactSection1PacketBytes": 6218,
+    "compactSection11PacketBytes": 8553,
+    "notice": "Serialized UTF-8 input bytes measured for the same snapshot without discovery leads; not token or clinical-quality measurements."
+  },
+  "providerChecks": {
+    "EuropePMC": "live keyless bibliography retrieval; four leads; exact-query cache reuse after chapter change tested with network disabled",
+    "ollama": "loopback ECONNREFUSED; no inference or memory/speed benchmark possible",
+    "external": "no available authorized keys; no external model calls",
+    "paidAPIRequests": 0,
+    "subscriptionTokenUsage": null,
+    "localInferenceTokens": null
+  },
+  "next": {
+    "topic": 114,
+    "name": "Acute Kidney Injury(AKI)",
+    "preparation": "15 section packets prepared; manual clinical source review required"
+  },
+  "limits": [
+    "The preparation tests on septic shock and stroke are not newly generated content or medical model evaluations.",
+    "Medical sources include selected indexed primary excerpts as well as opened primary sources. No independent clinician review or full claim approval.",
+    "Browser binaries absent; browser download denied in cloud. Remote candidate browser QA pending.",
+    "No unattended medical generation, auto-publication, or promise of cloud background processing."
+  ]
+}

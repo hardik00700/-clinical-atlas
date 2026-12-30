@@ -8,25 +8,25 @@ Generated from canonical app data using `node tools/workflow.cjs refresh-state`.
 - explicit15: 23
 - legacyExpanded: 67
 - brief: 475
-- depthReview: 6
-- substantiveCandidates: 17
+- depthReview: 5
+- substantiveCandidates: 18
 - expanded: 90
 - structuralErrors: 0
 - legacyWarnings: 344
-- mappedCurriculumLinks: 5210
+- mappedCurriculumLinks: 5254
 - missingSectionTags: 4435
-- limitedCurrentClaimChecks: 205
+- limitedCurrentClaimChecks: 218
 - independentClinicianApprovals: 0
 
 ## Latest checked topic
 
-Topic 101; 2026-12-30; selected claims only, not clinician approval.
+Topic 159; 2026-12-30; selected claims only, not clinician approval.
 
 ## Next action
 
-159 - Chronic Obstructive Pulmonary Disease(COPD)
+114 - Acute Kidney Injury(AKI)
 
-Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs prepare` for a single-topic review packet. Independently verify primary sources before integration. No parallel chats/subagents, no paid APIs.
+Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs sections` for cached section-specific review packets. Use `prepare` only when the full topic context is needed. Independently verify primary sources before integration. No parallel chats/subagents, no paid APIs.
 
 ## Blockers and limits
 

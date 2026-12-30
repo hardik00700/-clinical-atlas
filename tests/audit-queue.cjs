@@ -45,3 +45,25 @@ for(const t of queue){
  assert.equal(next.reviewVersion!==t.reviewVersion,shared[0].split(' ').includes(String(t.id)))
 }
 console.log('PASS regimen coverage, shared review invalidation and stable literature keys')
+
+// The same public bibliography query is reusable even when original chapter text changes.
+// Exercise the copied module and temporary cache only, with a simulated public API.
+;(async()=>{
+ const a=require(path.join(temp,'tools/audit-queue.cjs'))
+ let requests=0
+ const originalFetch=global.fetch
+ global.fetch=async url=>{requests++;return Response.json({resultList:{result:[{title:'Synthetic guideline lead',pubYear:'2025'}]}})}
+ try{
+  const base={id:159,name:'Synthetic topic',version:'old-version'}
+  const first=await a.collect(base),again=await a.collect({...base,version:'new-version'})
+  assert.equal(requests,1)
+  assert.deepEqual(again,first)
+  assert.equal(again.verification,'discovery only')
+  assert.equal(again.when,first.when)
+  assert(fs.existsSync(path.join(dir,'literature-new-version.json')))
+  const usage=fs.readFileSync(path.join(dir,'discovery-usage.jsonl'),'utf8').trim().split('\n').map(JSON.parse)
+  assert.equal(usage[0].apiRequests,1);assert(usage[0].responsePayloadBytes>0)
+  assert.equal(usage[1].cacheHit,true);assert.equal(usage[1].apiRequests,0)
+  console.log('PASS exact public bibliography query reused across changed chapter versions')
+ }finally{global.fetch=originalFetch;fs.rmSync(temp,{recursive:true,force:true})}
+})().catch(e=>{console.error(e);process.exitCode=1})

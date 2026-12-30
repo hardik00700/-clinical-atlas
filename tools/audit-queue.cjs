@@ -46,27 +46,46 @@ function audit(s){
    version:digest([a,s.rx.filter(r=>r[0]===t.id),s.emergency.filter(r=>r[0]===t.id)]),clinical:'medical review pending'}
  }).sort((a,b)=>b.priority-a.priority||a.id-b.id)
 }
-async function request(url,options={}){
- const r=await fetch(url,{...options,redirect:'error',signal:AbortSignal.timeout(20000)})
- if(!r.ok)throw Error('HTTP '+r.status)
- return r.json()
+async function request(url,options={},measurement=null){
+ const started=Date.now()
+ if(measurement)measurement.apiRequests++
+ try{
+  const r=await fetch(url,{...options,redirect:'error',signal:AbortSignal.timeout(20000)})
+  if(!r.ok)throw Error('HTTP '+r.status)
+  if(!measurement)return r.json()
+  const raw=await r.text()
+  measurement.responsePayloadBytes+=Buffer.byteLength(raw)
+  return JSON.parse(raw)
+ }finally{if(measurement)measurement.requestElapsedMs+=Date.now()-started}
 }
-async function collect(t){
- const key='literature-'+t.version+'.json'
- const cached=read(key)
- if(cached)return cached
+function literatureKeys(t){
  const q=encodeURIComponent('TITLE_ABS:"'+t.name.replace(/"/g,'')+'" AND (TITLE_ABS:guideline OR TITLE_ABS:review)')
  const url='https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=4&query='+q
- let data
- for(let n=0;n<3;n++){
-  try{data=await request(url);break}
-  catch(e){if(n===2||/HTTP 4(?!29)/.test(e.message))throw e
-   await new Promise(r=>setTimeout(r,1500*2**n))}
- }
- if(!data.resultList?.result?.length)throw Error('No literature leads')
- const result={url,when:new Date().toISOString(),data,verification:'discovery only'}
- save(key,result)
- return result
+ return {key:'literature-'+t.version+'.json',url,queryKey:'literature-query-'+digest(url)+'.json'}
+}
+function cachedLiterature(t){
+ const {key,url,queryKey}=literatureKeys(t)
+ const valid=x=>x?.url===url&&typeof x.when==='string'&&x.data?.resultList?.result?.length
+ return [read(key),read(queryKey)].find(valid)||null
+}
+async function collect(t){
+ fs.mkdirSync(dir,{recursive:true})
+ const {key,url,queryKey}=literatureKeys(t),measurement={at:new Date().toISOString(),task:'Europe PMC bibliography discovery',topic:t.id,apiRequests:0,responsePayloadBytes:0,requestElapsedMs:0,cacheHit:false,monetaryCost:0}
+ try{
+  // Bibliographic searches depend on exact query, not changes to educational chapter content.
+  const cached=cachedLiterature(t)
+  if(cached){measurement.cacheHit=true;if(digest(read(queryKey,null))!==digest(cached))save(queryKey,cached);if(digest(read(key,null))!==digest(cached))save(key,cached);return cached}
+  let data
+  for(let n=0;n<3;n++){
+   try{data=await request(url,{},measurement);break}
+   catch(e){if(n===2||/HTTP 4(?!29)/.test(e.message))throw e
+    await new Promise(r=>setTimeout(r,1500*2**n))}
+  }
+  if(!data.resultList?.result?.length)throw Error('No literature leads')
+  const result={url,when:new Date().toISOString(),data,verification:'discovery only'}
+  save(queryKey,result);save(key,result);return result
+ }catch(e){measurement.failure=true;throw e}
+ finally{fs.appendFileSync(file('discovery-usage.jsonl'),JSON.stringify(measurement)+'\n')}
 }
 function stage(t,a,p){
  const k='pilot'+p.id
@@ -136,5 +155,5 @@ async function run(args){
   console.log(t.id,item.status,item.error||'')
  }
 }
-module.exports={audit,collect,dir,read,save,digest}
+module.exports={audit,collect,cachedLiterature,dir,read,save,digest}
 if(require.main===module)run(process.argv.slice(2)).catch(e=>{console.error(e);process.exitCode=1})
