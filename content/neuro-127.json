@@ -59,6 +59,18 @@
     "sRankin": [
       "Modified Rankin Scale (mRS), Digital Health, 2022, Table 1 (NCBI Bookshelf)",
       "https://www.ncbi.nlm.nih.gov/books/NBK580624/table/Ch6-t0001/"
+    ],
+    "sAIS26Top": [
+      "AHA/ASA 2026 acute ischemic stroke guideline, top things to know",
+      "https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-%20ischemic-stroke/top-things-to-know"
+    ],
+    "sRehab26": [
+      "AHA/ASA 2026 guideline for adult stroke rehabilitation and recovery",
+      "https://professional.heart.org/en/science-news/2026-guideline-for-adult-stroke-rehabilitation-and-recovery"
+    ],
+    "sICH26Prev": [
+      "AHA/ASA 2026 spontaneous ICH guideline top messages, PDF p.3",
+      "https://professional.heart.org/-/media/PHD-Files-2/Science-News/2/2026/Top-Things-to-Know-2026-Guideline-Management-of-Spontaneous-ICH.pdf#page=3"
     ]
   },
   "rows": [
@@ -712,6 +724,244 @@
       ],
       "verifiedOn": "2026-12-28",
       "reviewStatus": "draft"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Classify vascular events before choosing acute therapy",
+      "text": "Ischaemic stroke results from inadequate arterial perfusion and infarction, whereas intracerebral haemorrhage causes tissue injury through bleeding and mass effect; subarachnoid haemorrhage requires its own acute pathway. TIA is a transient episode of dysfunction from focal ischaemia without acute infarction and still needs urgent assessment. The clinical presentation may overlap between subtypes; do not assume that headache or the absence of headache determines haemorrhage. Acute brain imaging and expert assessment are crucial before subtype-specific antithrombotic or reperfusion treatment.",
+      "sources": [
+        "sMerck",
+        "sAIS",
+        "sICH"
+      ],
+      "fields": [
+        "1.Classification",
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Understand registry denominators and uncertainty",
+      "text": "The 2018–2019 Indian National Stroke Registry Programme data came from five defined population-based registry areas with rural and urban coverage, and included incident first-ever stroke in eligible adult residents. These findings strengthen regional surveillance but do not measure every district or a current nationwide rate. Distinguish incident events, prevalence of stroke survivors, disability burden and case fatality; each answers a different public-health question. Differences in case ascertainment, imaging access and health-facility referral can affect observed subtype and outcome distributions.",
+      "sources": [
+        "sIndiaRegistry",
+        "sIndiaStudy",
+        "sWHO"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Mechanism-driven vascular risk assessment",
+      "text": "Hypertension, smoking, diabetes and vascular disease influence both risk and prevention decisions; atrial fibrillation particularly raises concern for cardioembolism. Atherosclerotic large-artery disease, small-vessel disease and embolic sources may produce distinct patterns, but imaging and targeted work-up establish likely mechanism. For ICH consider hypertension, anticoagulants, vascular or structural lesions and location-dependent causes. Prior events, medications and bleeding risks change the prevention plan. Do not attribute every event to a single risk factor merely because that factor is present.",
+      "sources": [
+        "sMerck",
+        "sPrev",
+        "sICH"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Time-dependent injury and deterioration despite initial improvement",
+      "text": "In ischaemia, tissue survival depends on residual collateral circulation and time to reperfusion; potentially salvageable tissue can become irreversibly injured. In haemorrhage, expansion, edema or ventricular involvement may worsen mass effect or consciousness. Early transient improvement does not eliminate the risk of deterioration, recurrent events or evolving deficits. Serial examination, monitoring and appropriate repeat imaging matter, especially if a new headache, neurological change or decline occurs after treatment. Recovery and disability vary with the injury site, severity, comorbidity and access to multidisciplinary rehabilitation.",
+      "sources": [
+        "sAIS",
+        "sICH",
+        "sRehab26"
+      ],
+      "fields": [
+        "3.Disease progression",
+        "1.Natural history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Mimics and diagnostic traps in the first assessment",
+      "text": "Check glucose promptly because hypoglycaemia can cause focal symptoms. Seizure-related postictal weakness, migraine aura and functional neurological presentations may mimic stroke, but a new acute focal deficit requires urgent assessment even when another explanation seems plausible. Posterior circulation injury can present through ataxia, diplopia, dysarthria or other brainstem findings rather than classic isolated hemiparesis. Noncontrast CT is important for identifying hemorrhage; an initially normal scan does not exclude acute ischemia. Use the symptom timeline, neurological examination and appropriate imaging rather than delaying stroke activation for a perfect diagnosis.",
+      "sources": [
+        "sAIS",
+        "sMerck",
+        "icmrNeuro127"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Diagnostic pitfalls",
+        "6.Dangerous differential diagnoses"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Prevent early complications and monitor new neurological changes",
+      "text": "Dysphagia increases aspiration risk; assess swallowing before oral intake and maintain appropriate nutrition and hydration. Reduced mobility can lead to venous thrombosis, skin injury and deconditioning, while neurologic deficits contribute to falls and communication difficulty. New decline after reperfusion or ICH warrants urgent reassessment for hemorrhage, edema, extension or other complications; do not assume sleepiness is expected. Stroke-unit monitoring, diagnosis-specific blood pressure management and avoidance of preventable secondary injuries support recovery. Address pain, mood and continence alongside the neurological deficit.",
+      "sources": [
+        "sAIS",
+        "sICH",
+        "sRehab26"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Early recognition",
+        "12.Prevention"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Multidisciplinary rehabilitation and meaningful outcomes",
+      "text": "Assess pre-stroke function, current mobility, language, cognition, vision, swallowing, mood and home support before discharge. The 2026 AHA/ASA rehabilitation guideline emphasizes multidisciplinary rehabilitation starting in acute care when appropriate, with sufficient task-specific practice and compensatory strategies tailored to the person. ICH guidance also emphasizes coordinated rehabilitation and discharge planning. Baseline severity scales help communicate status but must not alone determine limits on life-sustaining treatment. Track functional recovery, caregiver needs, secondary prevention adherence and follow-up for recurrent symptoms.",
+      "sources": [
+        "sRehab26",
+        "sICH",
+        "sRankin"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Secondary prevention: choose therapy according to mechanism",
+      "text": "After ischemic stroke determine likely etiology and distinguish antiplatelet pathways for appropriate noncardioembolic disease from anticoagulation in selected atrial fibrillation-related disease when safe. Avoid automatically combining different antithrombotics or extrapolating ischemic recommendations to active haemorrhage. Address blood pressure, tobacco, lipid and diabetes management, activity and adherence. AHA/ASA 2026 ICH guidance recommends individualized recurrent bleeding and ischemic risk assessment and emphasizes long-term BP control; its selected poorly controlled post-acute hypertension pathway targets below 130/80. Timing and drug choices require treating-team review for bleeding risk and comorbidities.",
+      "sources": [
+        "sPrev",
+        "sICH26Prev",
+        "sAIS"
+      ],
+      "fields": [
+        "12.Prevention",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Reconcile current guidelines and local resources",
+      "text": "The 2026 AHA/ASA ischemic stroke guideline addresses early reperfusion and systems of care, whereas the newly issued 2026 ICH guidance covers spontaneous intracerebral bleeding; do not exchange their treatment thresholds. The 2026 rehabilitation guidance informs personalized recovery and the 2021 secondary prevention guideline remains a mechanism-based reference for ischemic stroke/TIA. ICMR 2019 offers Indian pathway context but predates recent updates; local stroke-centre capacity and approved drugs matter. Indian registry data are regional and historical. Check full guideline and product labeling for each treatment decision; independent clinical sign-off remains pending.",
+      "sources": [
+        "sAIS26Top",
+        "sICH",
+        "sRehab26",
+        "sPrev",
+        "icmrNeuro127",
+        "sIndiaStudy"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: stroke depth case 1",
+      "text": "A patient has sudden speech disturbance and unilateral weakness. Which immediately available test can detect an important mimic without delaying stroke activation?\nA. Glucose\nB. TPO antibody\nC. Urine ketones alone\nD. Allergy panel\nAnswer: A. Hypoglycaemia can cause focal neurological findings; assess quickly while activating the stroke pathway.",
+      "sources": [
+        "sAIS",
+        "sMerck"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Original MCQ: stroke depth case 2",
+      "text": "After acute stroke a patient coughs with an attempted sip of water. Which safety step is indicated?\nA. Continue oral medicines without assessment\nB. Assess dysphagia and aspiration risk before oral intake\nC. Give all fluids rapidly\nD. Ignore the finding\nAnswer: B. Swallowing impairment is common and can cause aspiration; use the appropriate stroke-unit protocol.",
+      "sources": [
+        "sAIS",
+        "sRehab26"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Original MCQ: stroke depth case 3",
+      "text": "An older patient has ICH with a high initial severity score. Which is the appropriate prognostic principle?\nA. The score alone determines limits of care\nB. Consider comorbidity, clinical evolution and patient preferences rather than using score alone\nC. No multidisciplinary assessment\nD. Rehabilitation never helps\nAnswer: B. The 2026 ICH guideline warns against using baseline severity scores as sole grounds for limiting life-sustaining treatments.",
+      "sources": [
+        "sICH"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Original MCQ: stroke depth case 4",
+      "text": "A five-region Indian population registry reports stroke incidence for 2018–2019. Which interpretation is valid?\nA. It is current exact incidence for every Indian district\nB. It describes selected defined areas and study period\nC. It represents prevalence in all survivors\nD. No value because not universal\nAnswer: B. Population-based regional surveillance is useful, but geography and period constrain extrapolation.",
+      "sources": [
+        "sIndiaStudy"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
     }
   ]
 }

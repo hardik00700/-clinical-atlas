@@ -2387,6 +2387,373 @@
       "checkedOn": "2026-12-30",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 158,
+      "heading": "Distinguish clinical syndrome, phenotype and severity",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://ncbi.nlm.nih.gov/sites/books/NBK526018/",
+          "locator": "NCBI Bookshelf asthma phenotypes",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Variable expiratory obstruction and inflammatory phenotypes distinguished",
+      "rowDigest": "3afcc2fa88c51ac9427a665d4e965494a0a23d79c4bd6b53d0825318cb8c829a",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 158,
+      "heading": "Interpret prevalence, mortality and access separately",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/asthma",
+          "locator": "WHO asthma fact sheet, April 2026 key facts",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Worldwide all-age estimates and limitations, not national India",
+      "rowDigest": "0f912b51ae77e9e0956148370298ee532213d7b3c1d8eccfc6873fadae60e0b1",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 158,
+      "heading": "Disease-related deterioration and treatment-related harm",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://ginasthma.org/wp-content/uploads/2026/06/GINA-Severe-Asthma-Guide-2026-WEB-WMS.pdf#page=15",
+          "locator": "GINA severe asthma PDF p.15",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "SABA dispensing risk markers and corticosteroid adverse effects",
+      "rowDigest": "9f0abfb18d880a6e8420c00affbb0c9365d1b1137781e2fe41306943b4cc6639",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 158,
+      "heading": "Control review, post-attack reassessment and step-down",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=18",
+          "locator": "GINA summary PDF p.18",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "1–3 months after start; 3–12 months routine; step down when control sustained 2–3 months",
+      "rowDigest": "de201c33d37907cfdafd3b92f808e6b289bb757f08b635c591751e849a7eebb5",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 158,
+      "heading": "Self-management and prevention of avoidable attacks",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=21",
+          "locator": "GINA summary PDF p.21",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Written action plan and avoid SABA-only treatment",
+      "rowDigest": "34423bbefb881e70b5b7d6c3212bcec65f928e2cfc194f773fe4590baad4f173",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 208,
+      "heading": "Epidemiology, chronic disease burden and Indian applicability",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/",
+          "locator": "International guideline 2026 abstract",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Approximate 20% lifetime acute urticaria estimate not chronic or Indian prevalence",
+      "rowDigest": "645ad0a8bdf513050bfce866f78e5773bb64962db72fe2ea738742e7a13e93f0",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 208,
+      "heading": "Selective investigations and phenotype-guided testing",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/pdf/#page=28",
+          "locator": "International guideline PDF p.28",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Directed C4/C1-INH evaluation for suspected bradykinin angioedema; activity assessment",
+      "rowDigest": "826677f0a604ee9d7e371ab563e20670845006a59d8c448b7eece2867be3ff70",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 208,
+      "heading": "Activity, control and the 2026 treatment cycle",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/pdf/#page=32",
+          "locator": "International guideline PDF p.32",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "UCT below 12 uncontrolled; 12–15 well-controlled; 16 complete",
+      "rowDigest": "dae92471e674b3be079482ff669e6090947ad2818dc40984c6fc45853133ca94",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 208,
+      "heading": "Rational escalation and role of advanced agents",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/",
+          "locator": "International guideline, H1 treatment and omalizumab",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Up-dose selected H1; 300 mg every four weeks omalizumab reference; specialist context",
+      "rowDigest": "2439be2610f95ad5b527a5e7ab3091c5aba2ef6c94e4f66ddafbbf51ab672adf",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 208,
+      "heading": "Anaphylaxis versus isolated bradykinin edema: time-critical care",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.worldallergyorganizationjournal.org/article/S1939455120303756/pdf#page=12",
+          "locator": "WAO 2020 Table 6, p.12",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13735166/pdf/#page=8",
+          "locator": "WAO HAE executive summary PDF p.8",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "IM adrenaline 0.01 mg/kg up to 0.5 mg, adult 0.5 mg example; Early on-demand treatment and upper airway emergency evaluation",
+      "rowDigest": "82b5f205d2e03c7e258905c1af61614f89c80c190ce581e6a2561c8aefb31bfa",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 208,
+      "heading": "Assess, adjust and consider step-down with documented control",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/pdf/#page=32",
+          "locator": "2026 guideline PDF p.32",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Step down after symptom-free 3–6 months, individualized",
+      "rowDigest": "cdd2e2b3b4e271ca385e7b725b5efe2dc136395f792ee6b24094a46ad9ddfc5f",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 218,
+      "heading": "Indian epidemiology: historical cohort rather than national estimate",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3743364/pdf/#page=3",
+          "locator": "2013 study results p.3",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "587/5360 (10.95%), 2011 urban eight-city cohort",
+      "rowDigest": "56405d8b36b02e6aa9ee2b22095273edfd1c779358b6f6c3898bd48ca7742377",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 218,
+      "heading": "Indian and UK dose examples, administration and absorption",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_endocrinology_all.pdf#page=13",
+          "locator": "ICMR 2022 primary replacement and elderly/CAD dosing",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/ng145/resources/thyroid-disease-ssessment-and-management-pdf-66141781496773#page=12",
+          "locator": "NG145 recommendations 1.3.6/1.3.7",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "1.6–1.8 mcg/kg/day; cautious 12.5–25 mcg/day elderly/CAD; NICE separate initial regimens",
+      "rowDigest": "aab7ba2641aa6267c8080ea74b93c811af7caa08bcd1c59564688da794c16728",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 218,
+      "heading": "Subclinical disease and pregnancy require distinct decisions",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng145/resources/thyroid-disease-assessment-and-managementpdf-66141781496773#page=14",
+          "locator": "NG145 recommendation 1.5.3",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "TSH at least 10 on two occasions 3 months apart",
+      "rowDigest": "96457549777e9a8c73966d3eb9d2a8a1fadfa097d2a79993bc8da37277e0d0b9",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 218,
+      "heading": "Myxoedema coma: emergency recognition and protocol boundary",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267409/",
+          "locator": "ATA 2014 recommendations 21a/21b",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Stress-state IV glucocorticoid before IV levothyroxine; 200–400 mcg loading example with lower dose cardiac-risk context",
+      "rowDigest": "b6a03f19817434a9c6894e04e81575e1d01dc1cb08e2591e3e909a8cb78c363d",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 218,
+      "heading": "A low FT4 or fatigue is not always primary thyroid failure",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6198777/",
+          "locator": "ETA 2018 management of central hypothyroidism",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Cortisol status or coverage before starting LT4",
+      "rowDigest": "153d008282f17dc32b046e4f550285b7dfca241c1e8a61f0004bb59a9717e59f",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 218,
+      "heading": "Prevention, detection and practical counseling",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.who.int/tools/elena/interventions/salt-iodization",
+          "locator": "WHO salt iodization recommendation",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Iodization and reduced salt intake compatible; no excess intake advice",
+      "rowDigest": "b77794a34cb937da98d59247890981598f2c41b442caf191ed678de11c89678e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 127,
+      "heading": "Understand registry denominators and uncertainty",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10884975/",
+          "locator": "2018–2019 study methods and background",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Five population-based areas, incident adult stroke, not a national current denominator",
+      "rowDigest": "7d398bb7b2ed062d70ae25e8f7d2b978de169f4a8e8ee10291374cd39006f547",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 127,
+      "heading": "Multidisciplinary rehabilitation and meaningful outcomes",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://professional.heart.org/en/science-news/2026-guideline-for-adult-stroke-rehabilitation-and-recovery",
+          "locator": "AHA/ASA 2026 Rehabilitation top messages",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Acute-phase multidisciplinary rehabilitation",
+      "rowDigest": "f7f6740b7137c2281191db683fdd90cbef85193065663f2c625108177a731496",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 127,
+      "heading": "Secondary prevention: choose therapy according to mechanism",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://professional.heart.org/-/media/PHD-Files-2/Science-News/2/2026/Top-Things-to-Know-2026-Guideline-Management-of-Spontaneous-ICH.pdf#page=3",
+          "locator": "2026 ICH guideline top messages p.3",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Post-acute selected poorly controlled hypertension below 130/80, individualized risk",
+      "rowDigest": "f41d50922286c6dfbd26a352bc4709a61a0f9b81106dc569b10aae2512f57ce7",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 127,
+      "heading": "Original MCQ: stroke depth case 3",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage/top-things-to-know",
+          "locator": "2026 ICH top things to know",
+          "access": "Indexed source and guideline excerpt retrieved 2026-12-30"
+        }
+      ],
+      "finding": "Baseline severity scores not sole basis for limits of life-sustaining care",
+      "rowDigest": "78c6a17bacbc739bf1451533e69643ccbf4dbf09cf457ac871963546992c0b62",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }

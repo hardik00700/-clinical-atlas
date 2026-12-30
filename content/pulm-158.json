@@ -54,6 +54,30 @@
     "asthmaICMRStandalone19": [
       "ICMR asthma workflow, October 2019",
       "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_asthma.pdf"
+    ],
+    "asthmaOpen26": [
+      "StatPearls: Asthma, allergic, nonallergic and environmental phenotypes (NCBI Bookshelf, 2026)",
+      "https://ncbi.nlm.nih.gov/sites/books/NBK526018/"
+    ],
+    "asthmaICMR62": [
+      "ICMR adult asthma workflow, October 2019, manual page 62",
+      "https://www.icmr.gov.in/icmrobject/uploads/Documents/1725444938_stw_manual_v1_stw_i.pdf#page=62"
+    ],
+    "asthmaStepDown26": [
+      "GINA 2026 Strategy Report, stepping down, PDF p.112",
+      "https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=112"
+    ],
+    "asthmaSevereGuide26": [
+      "GINA 2026 Severe Asthma Guide, modifiable factors, PDF p.15",
+      "https://ginasthma.org/wp-content/uploads/2026/06/GINA-Severe-Asthma-Guide-2026-WEB-WMS.pdf#page=15"
+    ],
+    "asthmaAction26": [
+      "GINA 2026 Summary Guide, written action plan, PDF p.21",
+      "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=21"
+    ],
+    "asthmaAfter26": [
+      "GINA 2026 Summary Guide, post-exacerbation review, PDF p.37",
+      "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=37"
     ]
   },
   "rows": [
@@ -610,6 +634,212 @@
         "asthmaGINA26"
       ],
       "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Distinguish clinical syndrome, phenotype and severity",
+      "text": "Asthma is heterogeneous: allergic asthma may coexist with rhinitis or eczema, while other presentations involve nonallergic or occupational exposures. A phenotype describes a recognizable clinical pattern; an inflammatory endotype describes underlying biology. Neither a history of allergy nor isolated wheeze confirms asthma, and a normal examination between episodes does not exclude it. The defining clinical combination is variable respiratory symptoms with objective evidence of variable expiratory airflow, obtained when feasible and safe. Severity is assessed retrospectively by treatment needs rather than assuming an infrequently symptomatic patient has no future exacerbation risk.",
+      "sources": [
+        "asthmaOpen26",
+        "asthmaDiagnosis26",
+        "asthmaGINA26"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Interpret prevalence, mortality and access separately",
+      "text": "The WHO estimate refers to people of all ages worldwide living with asthma in 2023; deaths are a different denominator and should not be read as the probability of death for one patient. Asthma is common in children but also begins or persists in adults. Underdiagnosis and undertreatment contribute to disproportionate mortality in resource-limited settings. In Indian clinical settings, access to spirometry, ICS-containing inhalers, suitable devices and follow-up may vary, and exposure to indoor/outdoor air pollution is relevant. No independently verified national prevalence estimate for adult India is inferred here.",
+      "sources": [
+        "asthmaWHO26",
+        "asthmaICMR62"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Exposure mechanisms and a useful trigger history",
+      "text": "Differentiate susceptibility factors from exposures that precipitate symptoms in an already susceptible airway. Ask whether symptoms worsen at work and improve away from work, after viral illness, exercise, cold air, smoke, or particular allergens, and whether there are medication-associated episodes. A temporal association may suggest a trigger but does not automatically prove allergic sensitization. Obesity, rhinitis, smoking and other comorbidities can worsen symptoms or alter assessment; address relevant contributors rather than imposing broad lifestyle restrictions. If occupational asthma is suspected, seek timely specialist evaluation and discuss safe exposure assessment.",
+      "sources": [
+        "asthmaOpen26",
+        "asthmaWHO26",
+        "asthmaSevereGuide26"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Travel and exposure history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Airway inflammation, hyperresponsiveness and variable airflow",
+      "text": "Airway smooth muscle narrowing, mucosal swelling and mucus increase resistance to expiration; the narrower intrathoracic airway during expiration helps explain prolonged expiration and air trapping. Bronchial hyperresponsiveness means exaggerated narrowing in response to otherwise tolerable stimuli. In allergic type 2 asthma, IgE-associated mast-cell activation and eosinophilic inflammation can amplify bronchoconstriction and epithelial injury; not every patient has the same inflammatory phenotype. Repeated inflammation and remodeling can contribute to less reversible obstruction over time. Clinically a bronchodilator can relieve smooth muscle contraction without treating the underlying inflammation; ICS-containing treatment targets inflammatory risk as well as symptoms. In severe attacks, increased resistance can lead to dynamic hyperinflation, exhausting respiratory effort and poor ventilation. Audible wheeze is not required when airflow is critically reduced. This explains why apparent symptom improvement or a quieter chest must be interpreted with effort, speech, oxygenation and objective airflow when feasible.",
+      "sources": [
+        "asthmaOpen26",
+        "asthmaGINA26",
+        "asthmaAcute26"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms",
+        "2.Mechanism of treatment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Trajectory and why absence of symptoms is not cure",
+      "text": "A patient may have variable episodes with normal function in between, persistent poor control, or a serious exacerbation after infection or exposure despite previously mild symptoms. Repeated attacks and airway remodeling can contribute to fixed airflow limitation in some patients. During a worsening episode increasing obstruction and fatigue can threaten ventilation; once recovered, reassess baseline lung function and factors leading to the event. Effective long-term inflammation control reduces risk but does not mean the underlying predisposition has disappeared. GINA treats a supervised step-down as a trial with a written plan rather than abrupt withdrawal of ICS.",
+      "sources": [
+        "asthmaOpen26",
+        "asthmaStepDown26",
+        "asthmaAfter26"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Recognize discordance between symptoms and findings",
+      "text": "A detailed timeline is often more helpful than the presence of a single wheeze: timing, variability, nocturnal awakening, trigger exposure and response to prior inhaled treatment inform the diagnosis. Record missed activities and previous emergency visits as well as current symptoms. At examination, focal signs, fever, haemoptysis or unexpected inspiratory noise should prompt an alternative assessment. In an acute presentation assess accessory muscle use and whether the patient can speak; a quiet chest with exhaustion or altered alertness can signal severe airflow limitation rather than improvement.",
+      "sources": [
+        "asthmaICMR62",
+        "asthmaDiagnosis26",
+        "asthmaAcute26"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Red flags",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Differentiate typical asthma from another cause of breathlessness",
+      "text": "Persistent obstruction related to smoking or other exposures suggests COPD, though asthma and COPD may coexist; use measured airflow and clinical history rather than relying on reversibility alone. Inspiratory throat noise, abrupt onset during activity and symptoms inconsistent with expiratory obstruction may suggest inducible laryngeal obstruction. Orthopnoea, oedema or cardiac symptoms raise concern for heart failure. Fever, focal chest signs, chronic weight loss or haemoptysis need assessment for infection, including TB in India, or other pathology. If symptoms persist despite appropriate treatment, confirm the diagnosis and search for comorbidities instead of escalating indiscriminately.",
+      "sources": [
+        "asthmaICMR62",
+        "asthmaGINA26",
+        "asthmaDiagnosis26"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Dangerous differential diagnoses"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Disease-related deterioration and treatment-related harm",
+      "text": "Poorly controlled asthma can cause recurrent exacerbations, impaired sleep/activity and loss of work or study time. Severe attacks may progress to respiratory failure and arrest; monitor for exhaustion, reduced air entry, worsening oxygenation or altered consciousness rather than relying on wheeze loudness. Persistent airflow limitation can develop in some patients. Inhaled corticosteroids can cause local symptoms such as dysphonia or oral candidiasis, especially at high doses or with poor technique, whereas repeated or long systemic corticosteroid courses have broader metabolic, skeletal and infectious adverse effects. Excessive reliance on SABA is a marker of increased exacerbation risk: GINA notes associations with at least three canisters per year and substantially increased mortality risk with at least twelve. These are dispensing-risk indicators, not precise individual prognoses. Review device technique and adherence, medication interactions and cumulative systemic steroid exposure, and arrange specialist input if frequent exacerbations or toxicity persists.",
+      "sources": [
+        "asthmaSevereGuide26",
+        "asthmaGINA26",
+        "asthmaAcute26"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Chronic complications",
+        "12.Treatment-related complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Control review, post-attack reassessment and step-down",
+      "text": "GINA 2026 generally suggests review one to three months after starting treatment and every three to twelve months thereafter, more frequently during pregnancy and following an exacerbation. Review symptoms, lung function, reliever use, emergency events, device technique and treatment preferences; keep follow-up after an attack until recovery and ensure an ICS-containing regimen. If stable control and lung function plateau for two to three months, consider carefully supervised reduction to the lowest effective treatment. A step-down requires instructions about recognizing worsening and reverting to the prior plan; stopping ICS altogether increases exacerbation risk.",
+      "sources": [
+        "asthmaFU26",
+        "asthmaAfter26",
+        "asthmaStepDown26"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "8.Treatment de-escalation",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Self-management and prevention of avoidable attacks",
+      "text": "Give a personalized written or digital plan in a language the patient understands, explaining the usual controller and reliever, recognition of deterioration, treatment instructions appropriate to their regimen and how to seek emergency help. Check technique by observing actual inhaler use, address affordability and adherence, and reduce relevant tobacco, workplace and household irritant exposure. Encourage appropriate physical activity and vaccination according to local age and risk recommendations. Avoid relying on SABA alone and avoid generic action plans that confuse different reliever tracks. Early review after an attack is a prevention opportunity, not just a check that wheeze has settled.",
+      "sources": [
+        "asthmaAction26",
+        "asthmaAfter26",
+        "asthmaWHO26"
+      ],
+      "fields": [
+        "12.Prevention",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Evidence hierarchy and application in Indian practice",
+      "text": "Use GINA 2026 as the current international primary source for diagnosis, ICS-containing treatment tracks, deterioration and individualized review. The ICMR 2019 workflow supports symptom assessment, spirometry access and Indian referral context, but predates recent anti-inflammatory reliever and acute-care updates, so do not blend its drug pathway with new GINA recommendations uncritically. WHO provides global burden estimates and the open NCBI Bookshelf chapter supports basic-science interpretation; the latter is not a substitute for current dosing guidance. Product-specific inhaler strength, availability, licensing, and local emergency capability require verification before orders. Independent clinical review remains pending.",
+      "sources": [
+        "asthmaGINA26",
+        "asthmaICMR62",
+        "asthmaWHO26",
+        "asthmaOpen26"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Indian guidelines",
+        "18.International guidelines"
+      ],
+      "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"
     }
   ]

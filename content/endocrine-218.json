@@ -31,6 +31,34 @@
     "thyICMR22": [
       "ICMR/DHR Standard Treatment Workflow: Hypothyroidism, July 2022; local diagnostic comparison",
       "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_hypothyroidism.pdf"
+    ],
+    "thyEndotext": [
+      "Endotext: Adult Hypothyroidism (open textbook, older basic science/clinical reference)",
+      "https://ncbi.nlm.nih.gov/sites/books/NBK285561/"
+    ],
+    "thyIndia2013": [
+      "Unnikrishnan et al. 2013 eight-city Indian adult study, results PDF p.3",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3743364/pdf/#page=3"
+    ],
+    "thyICMRpdf22": [
+      "ICMR/DHR hypothyroidism workflow July 2022, endocrinology manual p.13",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_endocrinology_all.pdf#page=13"
+    ],
+    "thyETACentral18": [
+      "ETA 2018 central hypothyroidism guideline",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6198777/"
+    ],
+    "thyNICEStart": [
+      "NICE NG145 levothyroxine initiation and monitoring, PDF p.12",
+      "https://www.nice.org.uk/guidance/ng145/resources/thyroid-disease-ssessment-and-management-pdf-66141781496773#page=12"
+    ],
+    "thyNICESub": [
+      "NICE NG145 subclinical hypothyroidism, PDF p.14",
+      "https://www.nice.org.uk/guidance/ng145/resources/thyroid-disease-assessment-and-managementpdf-66141781496773#page=14"
+    ],
+    "thyIodineWHO": [
+      "WHO eLENA salt iodization for prevention of iodine deficiency disorders",
+      "https://www.who.int/tools/elena/interventions/salt-iodization"
     ]
   },
   "rows": [
@@ -403,6 +431,408 @@
       ],
       "verifiedOn": "2026-12-28",
       "reviewStatus": "draft"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Clinical meaning of primary and central hormone patterns",
+      "text": "In primary disease thyroid hormone production is inadequate despite pituitary stimulation, so TSH rises as feedback is lost. In subclinical primary disease FT4 remains within the laboratory reference range despite raised TSH; symptoms alone do not determine overt deficiency. In central disease reduced or biologically inadequate pituitary stimulation leaves FT4 low despite a TSH that may be low, normal or sometimes mildly elevated. The classification has consequences for interpretation, associated pituitary assessment and monitoring; normal TSH alone can miss central disease.",
+      "sources": [
+        "thyEndotext",
+        "thyETACentral18",
+        "thyICMRpdf22"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Indian epidemiology: historical cohort rather than national estimate",
+      "text": "An eight-city urban study enrolled Indian adults in 2011 and reported in 2013 that 587 of 5,360 analyzed participants (10.95%) had hypothyroidism, with some already diagnosed and others newly identified. This is a dated selected urban study, not a contemporary nationwide or rural prevalence estimate; the sampling, age distribution and diagnostic methods influence the result. It illustrates that previously unrecognized cases are clinically relevant. Risk assessment should account for age, sex, autoimmune history, iodine exposure and prior thyroid treatment rather than applying this percentage as personal probability.",
+      "sources": [
+        "thyIndia2013",
+        "thyEndotext"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Identify irreversible, transient and treatment-related causes",
+      "text": "Autoimmune thyroid inflammation can cause gradual permanent loss of functional tissue. Thyroidectomy, radioiodine or neck radiotherapy can reduce gland reserve; thyroiditis can produce a transient hypothyroid phase. Both inadequate and excessive iodine exposure and certain drugs can affect synthesis or release. A pituitary or hypothalamic lesion may reduce stimulation rather than damage the thyroid itself; review pituitary symptoms, prior surgery and irradiation. Etiology matters because some patients need lifelong replacement, while others need reassessment of recovery, concurrent medicine or underlying pituitary disease.",
+      "sources": [
+        "thyEndotext",
+        "thyETACentral18",
+        "thyICMRpdf22"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Drug history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Why thyroid deficiency affects many organ systems",
+      "text": "Thyroid hormone influences cellular energy use, thermogenesis and cardiovascular function. Reduced metabolic activity contributes to cold intolerance, fatigue and slowed gastrointestinal transit. Reduced cardiac contractility and output with increased vascular resistance help explain low pulse rate, exercise limitation and sometimes diastolic hypertension. Altered connective-tissue water handling can produce nonpitting puffiness or effusions. Muscle and neurological effects may cause weakness, delayed relaxation of tendon reflexes and neuropathic symptoms. These mechanisms are useful for bedside reasoning but do not replace laboratory confirmation; symptoms may have multiple other causes.",
+      "sources": [
+        "thyEndotext",
+        "thyICMRpdf22"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Progression, reserve, and when recovery is possible",
+      "text": "Declining thyroid reserve may initially be offset by increased pituitary stimulation, producing subclinical primary hypothyroidism before FT4 falls. Progression is variable, and transient changes around illness or thyroiditis may resolve. In central disease TSH is not a reliable gauge of reserve; pituitary-associated deficits may evolve alongside thyroid hormone deficiency. Severe untreated illness can impair ventilation, mental state, thermoregulation and cardiovascular function, especially with infection or other stress. Repeated biochemical assessment and clinical trajectory guide management rather than a single TSH value or symptom score.",
+      "sources": [
+        "thyEndotext",
+        "thyNICESub",
+        "thyETACentral18",
+        "thyATA14"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Focused bedside history and examination reasoning",
+      "text": "Ask about symptom onset and impact, previous thyroid testing, surgery, radioiodine, neck irradiation, autoimmune conditions and medicines. Explore menstrual change, fertility or pregnancy plans, constipation, dry skin, voice change and cognition while recognizing nonspecificity. Examine thyroid size, pulse, blood pressure, skin temperature, hair, edema, tendon reflex relaxation and signs of cardiac or pituitary disease. Assess for hypothermia, hypoventilation, hypotension or altered alertness if severe disease is suspected. Avoid diagnosing solely from a symptom cluster; correlate with the correct hormone pattern and context.",
+      "sources": [
+        "thyICMRpdf22",
+        "thyEndotext"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Systemic examination",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Use two hormone measurements when central disease is possible",
+      "text": "When pituitary pathology is plausible, request FT4 together with TSH rather than a TSH-only screen. Low FT4 with an inappropriately nonraised TSH raises concern for central hypothyroidism; assess other pituitary axes and suitable imaging. In primary disease, TPO antibodies can support autoimmune etiology but repeated antibody measurement is not a replacement-monitoring tool. Review intercurrent illness, medication or supplement interference and assay ranges when results do not fit the clinical picture. Confirm borderline primary abnormalities at an appropriate interval rather than prescribing automatically.",
+      "sources": [
+        "thyETACentral18",
+        "thyNICE",
+        "thyICMRpdf22"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory interpretation",
+        "5.Confirmatory test"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "A low FT4 or fatigue is not always primary thyroid failure",
+      "text": "Distinguish primary vs central disease by the FT4–TSH relationship. Severe nonthyroidal illness may alter thyroid tests without permanent thyroid gland failure; re-evaluate as clinically appropriate. Anemia, depression, sleep-disordered breathing and chronic renal disease may explain fatigue or cognitive complaints, and persistent symptoms after biochemical correction need further evaluation. Medication effects, inconsistent replacement absorption and assay interference can distort results. Pituitary pathology with cortisol deficiency creates particular risk: thyroid replacement before adrenal assessment or treatment can precipitate crisis.",
+      "sources": [
+        "thyNICE",
+        "thyETACentral18",
+        "thyEndotext"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Laboratory differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Biochemical category, urgency and treatment risk",
+      "text": "Overt primary hormone deficiency usually warrants replacement; subclinical disease requires discussion of persistence, TSH magnitude, age, symptoms and underlying disease. A low FT4 with inappropriate TSH requires central evaluation. The ICMR clinical signs score is a supportive historical tool, not a substitute for hormone testing. Frailty, older age, established ischemic heart disease or arrhythmia affect starting and titration decisions. Profound systemic deterioration with impaired mental state, hypothermia or hypoventilation requires emergency management independent of whether a bedside score has been calculated.",
+      "sources": [
+        "thyICMRpdf22",
+        "thyNICESub",
+        "thyNICEStart",
+        "thyATA14"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Indian and UK dose examples, administration and absorption",
+      "text": "ICMR 2022 gives an adult primary replacement example of 1.6–1.8 micrograms/kg/day with fasting administration and cautious elderly/CAD initiation at 12.5–25 micrograms/day. NICE gives 1.6 micrograms/kg/day for adults under 65 without cardiovascular disease and 25–50 micrograms/day for older adults or cardiovascular history with titration. These are alternative guideline examples, not interchangeable orders; tailor to cardiac status and clinical severity. ETA 2025 emphasizes consistent absorption and interference from food, coffee, calcium and iron; ATA advises consistent fasting timing or bedtime well after food. Separate iron by at least four hours per ETA table and review product-specific guidance. Assess central adrenal status before replacement, follow FT4 rather than TSH alone in central disease, and use pregnancy-specific guidance.",
+      "sources": [
+        "thyICMRpdf22",
+        "thyNICEStart",
+        "thyETA25",
+        "thyATA14",
+        "thyETACentral18",
+        "thyATA26"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Food interactions",
+        "9.Monitoring parameters",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "contraindications",
+      "heading": "Subclinical disease and pregnancy require distinct decisions",
+      "text": "For nonpregnant adults with primary subclinical disease, NICE considers therapy when TSH is at least 10 mIU/L on two samples three months apart, and a monitored trial for selected symptomatic younger adults with persistent lesser elevation. Symptoms may have other causes, so avoid indefinite escalation after biochemical normalization. ICMR lists risk features that may favour considering treatment. Pregnancy is separate: the 2026 ATA update distinguishes overt deficiency and mild abnormalities by hormone results, gestational timing and clinical context; TPO antibodies alone should not decide treatment in mild disease. Arrange prompt pregnancy review and verify current recommended targets.",
+      "sources": [
+        "thyNICESub",
+        "thyICMRpdf22",
+        "thyATA26",
+        "thyPreg26"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "9.Contraindications",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Myxoedema coma: emergency recognition and protocol boundary",
+      "text": "Severe decompensated hypothyroidism with altered consciousness, hypothermia, hypoventilation, bradycardia or hypotension is a critical illness even if the patient is not literally comatose. Support airway, ventilation and perfusion, evaluate glucose and electrolytes, obtain relevant endocrine and precipitant investigations without delaying stabilization, and seek immediate ICU/endocrine input. ATA 2014 recommends empiric IV glucocorticoid coverage at stress-state doses before IV levothyroxine. Its example loading amount is 200–400 micrograms IV, with lower doses for smaller or older adults or those with coronary disease/arrhythmia; subsequent replacement differs from ordinary outpatient dosing. These recommendations have low-quality evidence and require a verified critical-care protocol, product availability and specialist cardiac monitoring. Treat precipitating infection or other stress, and monitor mental, respiratory, cardiovascular and metabolic recovery; do not extrapolate the adult regimen to children or pregnancy.",
+      "sources": [
+        "thyATA14",
+        "thyEndotext",
+        "thyETACentral18"
+      ],
+      "fields": [
+        "8.Emergency management",
+        "11.Immediate interventions",
+        "9.Loading dose",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Untreated disease and harms of over-replacement",
+      "text": "Significant untreated disease may contribute to dyslipidemia, impaired cardiovascular function, effusions, neurocognitive impairment, muscle weakness and reproductive disturbance. Severe decompensation is life-threatening and may be triggered by additional illness. Excess replacement is also harmful: chronically suppressed TSH in primary replacement can indicate iatrogenic thyrotoxicosis and increase risks such as atrial fibrillation and skeletal loss. In an older or ischemic patient, too rapid escalation may provoke symptoms. Assess clinical response, appropriate hormone results and medication interactions to avoid replacing untreated disease with drug-related harm.",
+      "sources": [
+        "thyEndotext",
+        "thyATA14",
+        "thyNICEStart"
+      ],
+      "fields": [
+        "12.Chronic complications",
+        "12.Treatment-related complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Long-term review and what to do with persistent symptoms",
+      "text": "For primary disease aim for appropriate TSH within the assay reference interval rather than suppression; a markedly raised TSH after prolonged deficiency can take months to normalize. NICE recommends repeat review until stable and then annual testing, with FT4 considered when symptoms persist. Evaluate consistent administration, calcium or iron timing, gastrointestinal disease, product changes, adherence and alternative symptom causes before increasing doses. Central disease requires FT4-based specialist monitoring, and pregnancy requires much closer thyroid review and a separate target. Document laboratory timing and agreed next testing.",
+      "sources": [
+        "thyNICE",
+        "thyNICEStart",
+        "thyETA25",
+        "thyETACentral18",
+        "thyATA26"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "9.Monitoring parameters",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention, detection and practical counseling",
+      "text": "Iodized salt is a population strategy for preventing iodine deficiency disorders; WHO emphasizes monitoring iodine status and recognizes compatibility with reducing total salt intake, rather than advising additional salt or excess iodine supplements. Not all hypothyroidism is preventable, particularly autoimmune and necessary post-surgical disease. Identify patients at risk after thyroid-directed procedures, pituitary disease or relevant medicines and use appropriately timed testing. Counsel about consistent levothyroxine administration, medicine/supplement interactions, pregnancy planning and signs of excessive or insufficient replacement. Neonatal screening and pregnancy require their own jurisdictional protocols and age-specific thresholds; an adult TSH cutoff is not interchangeable. Support reliable access to medication and periodic testing, and arrange prompt reassessment when major treatment or health-status changes occur. During follow-up, check whether the patient can obtain the same formulation reliably and understands when to contact the treating clinician.",
+      "sources": [
+        "thyIodineWHO",
+        "thyICMRpdf22",
+        "thyETA25",
+        "thyATA26"
+      ],
+      "fields": [
+        "12.Prevention",
+        "5.Screening test",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Current sources and scope of recommendations",
+      "text": "For Indian adult practice use the ICMR July 2022 workflow as local reference for clinical recognition and representative starting doses; compare rather than merge its recommendations with NICE NG145 for primary and subclinical disease. The 2025 ETA guideline addresses administration, formulations and absorption; 2018 ETA specifically addresses central hypothyroidism and cortisol safety. ATA 2014 provides the detailed myxoedema emergency recommendation but evidence quality is limited; use current institutional critical-care protocol. The 2026 ATA pregnancy guideline and its November summary apply to pregnancy/preconception and should not be replaced by older nonpregnant thresholds. Endotext is a verified open textbook source for physiology and manifestations, not a source of updated drug orders. The 2013 Indian urban cohort is labeled historical. Clinical approval remains independent; older draft passages remain visible until separately reviewed.",
+      "sources": [
+        "thyICMRpdf22",
+        "thyNICE",
+        "thyETA25",
+        "thyETACentral18",
+        "thyATA14",
+        "thyATA26",
+        "thyEndotext",
+        "thyIndia2013"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.Guideline comparison",
+        "18.References"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: thyroid case 1",
+      "text": "An adult after pituitary surgery has low FT4 with normal TSH. What is the best interpretation?\nA. Normal TSH excludes all hypothyroidism\nB. Consider central disease and assess other pituitary axes including cortisol\nC. Diagnose isolated primary hyperthyroidism\nD. Monitor only TSH\nAnswer: B. An inappropriately normal TSH with low FT4 in pituitary disease suggests central hypothyroidism.",
+      "sources": [
+        "thyETACentral18",
+        "thyICMRpdf22"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Original MCQ: thyroid case 2",
+      "text": "An older patient with coronary disease requires primary hypothyroidism treatment. Which principle applies?\nA. Automatically start full replacement\nB. Use individualized cautious initiation and titration\nC. Use supraphysiological T3 for all\nD. Ignore angina during dose changes\nAnswer: B. Both ICMR and NICE support cautious starting strategies, with different examples.",
+      "sources": [
+        "thyICMRpdf22",
+        "thyNICEStart"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: thyroid case 3",
+      "text": "A confused hypothermic hypotensive person has severe hypothyroidism and possible cortisol deficiency. Which principle applies?\nA. Routine outpatient follow-up\nB. Immediate monitored critical care, stress glucocorticoid coverage before thyroid hormone\nC. Give oral thyroid tablets and discharge\nD. Delay resuscitation until all tests return\nAnswer: B. Myxoedema decompensation needs emergency stabilization; ATA recommends empiric glucocorticoid before thyroid replacement.",
+      "sources": [
+        "thyATA14"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "interactions",
+      "heading": "Original MCQ: thyroid case 4",
+      "text": "TSH rises on a previously effective levothyroxine dose after starting oral iron taken together. What is the first relevant check?\nA. Ignore medication timing\nB. Review absorption and spacing before automatic escalation\nC. Always stop iron\nD. Diagnose central hypothyroidism solely\nAnswer: B. Iron can reduce levothyroxine absorption; consistent spacing and reassessment are important.",
+      "sources": [
+        "thyETA25"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: thyroid case 5",
+      "text": "A nonpregnant adult has TSH 7 mIU/L on one test with normal FT4 and mild nonspecific fatigue. Which approach is appropriate?\nA. Label irreversible overt deficiency\nB. Repeat and assess context before treatment decisions\nC. Treat as myxoedema emergency\nD. Use only T3 replacement\nAnswer: B. Subclinical primary disease requires persistence and risk/symptom assessment; a single mild elevation is not overt disease.",
+      "sources": [
+        "thyNICESub",
+        "thyNICE"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
     }
   ]
 }

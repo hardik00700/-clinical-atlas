@@ -85,7 +85,7 @@
     "allReadingSections": 52,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 5085,
+    "linkedItems": 5144,
     "topics": 565,
     "expanded": 90,
     "short": 475,
@@ -94,7 +94,7 @@
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1454,
+    "referenceSyntaxChecks": 1477,
     "errors": 0,
     "warnings": 344,
     "missingSections": 4436
@@ -7409,7 +7409,7 @@
       ],
       "reviewStages": {
         "draft": 5,
-        "recordedSourceReview": 27,
+        "recordedSourceReview": 40,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
@@ -7419,27 +7419,33 @@
             0
           ],
           "1.Classification": [
-            0
+            0,
+            32
           ],
           "1.Natural history": [
             0,
-            6
+            6,
+            35
           ],
           "1.Epidemiology": [
-            1
+            1,
+            33
           ],
           "1.Indian epidemiology": [
-            1
+            1,
+            33
           ],
           "1.Demographics": [
             1,
             2
           ],
           "1.Etiology": [
-            2
+            2,
+            34
           ],
           "1.Risk factors": [
-            2
+            2,
+            34
           ],
           "1.Associated conditions": [
             2
@@ -7498,7 +7504,8 @@
           ],
           "12.Early recognition": [
             6,
-            21
+            21,
+            37
           ],
           "14.Rehabilitation": [
             6,
@@ -7538,7 +7545,8 @@
             8
           ],
           "5.Diagnostic approach": [
-            9
+            9,
+            32
           ],
           "5.Initial investigation": [
             9
@@ -7574,22 +7582,26 @@
           ],
           "7.Limitations": [
             10,
-            12
+            12,
+            38
           ],
           "6.Common differential diagnoses": [
-            11
+            11,
+            36
           ],
           "6.Clinical differentiation": [
             11
           ],
           "6.Dangerous differential diagnoses": [
-            11
+            11,
+            36
           ],
           "6.Mimicking conditions": [
             11
           ],
           "6.Diagnostic pitfalls": [
-            11
+            11,
+            36
           ],
           "7.Prognostic scores": [
             12
@@ -7717,7 +7729,8 @@
             20
           ],
           "12.Acute complications": [
-            21
+            21,
+            37
           ],
           "12.Chronic complications": [
             21
@@ -7741,7 +7754,8 @@
             22
           ],
           "14.Follow-up schedule": [
-            22
+            22,
+            38
           ],
           "14.Return precautions": [
             22
@@ -7765,13 +7779,15 @@
             23
           ],
           "18.Indian guidelines": [
-            24
+            24,
+            40
           ],
           "18.International guidelines": [
             24
           ],
           "18.Guideline comparison": [
-            24
+            24,
+            40
           ],
           "18.Recent advances": [
             24
@@ -7783,14 +7799,26 @@
             24
           ],
           "15.Clinical case scenarios": [
-            25
+            25,
+            41,
+            42,
+            43,
+            44
           ],
           "15.Practice MCQs": [
             25,
-            26
+            26,
+            41,
+            42,
+            43,
+            44
           ],
           "15.Common examination traps": [
-            25
+            25,
+            41,
+            42,
+            43,
+            44
           ],
           "15.Flashcards": [
             26
@@ -7800,9 +7828,22 @@
           ],
           "15.Important exceptions": [
             26
+          ],
+          "3.Disease progression": [
+            35
+          ],
+          "12.Prevention": [
+            37,
+            39
+          ],
+          "11.Follow-up instructions": [
+            39
+          ],
+          "18.Current clinical guidelines": [
+            40
           ]
         },
-        "unmapped": 187
+        "unmapped": 183
       },
       "id": 127,
       "name": "Stroke",
@@ -7812,9 +7853,13 @@
           "status": "candidate",
           "candidates": [
             "Definition and clinical types",
+            "Classify vascular events before choosing acute therapy",
             "Epidemiology: global burden and Indian registries",
             "Causes and risk factors",
-            "Link the clinical and basic sciences"
+            "Link the clinical and basic sciences",
+            "Understand registry denominators and uncertainty",
+            "Mechanism-driven vascular risk assessment",
+            "Original MCQ: stroke depth case 4"
           ]
         },
         "presentation": {
@@ -7829,9 +7874,12 @@
           "status": "candidate",
           "candidates": [
             "Identify the mechanism after acute decisions",
+            "Mechanism-driven vascular risk assessment",
+            "Secondary prevention: choose therapy according to mechanism",
             "Vascular anatomy and localising the injury",
             "Ischaemic core, penumbra and bleeding",
-            "Disease progression: acute injury, reassessment and recovery"
+            "Disease progression: acute injury, reassessment and recovery",
+            "Time-dependent injury and deterioration despite initial improvement"
           ]
         },
         "investigations": {
@@ -7840,6 +7888,8 @@
             "Disease progression: acute injury, reassessment and recovery",
             "Emergency investigations and neuroimaging",
             "Severity assessment: NIHSS and functional disability",
+            "Mechanism-driven vascular risk assessment",
+            "Mimics and diagnostic traps in the first assessment",
             "Identify the mechanism after acute decisions"
           ]
         },
@@ -7847,7 +7897,9 @@
           "status": "candidate",
           "candidates": [
             "Mimics: separate before selecting therapy",
-            "Original MCQ — normal early CT"
+            "Mimics and diagnostic traps in the first assessment",
+            "Original MCQ — normal early CT",
+            "Original MCQ: stroke depth case 1"
           ]
         },
         "management": {
@@ -7860,6 +7912,8 @@
             "Alteplase adult AIS regimen",
             "Tenecteplase adult stroke regimen",
             "Original MCQ - deterioration after reperfusion",
+            "Classify vascular events before choosing acute therapy",
+            "Secondary prevention: choose therapy according to mechanism",
             "Emergency, admission and stroke-unit care",
             "Original MCQ - isolated disabling aphasia",
             "Original MCQ - posterior circulation warning",
@@ -7898,7 +7952,9 @@
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Complications and prevention of secondary injury"
+            "Complications and prevention of secondary injury",
+            "Prevent early complications and monitor new neurological changes",
+            "Original MCQ: stroke depth case 2"
           ]
         },
         "prognosis": {
@@ -7916,13 +7972,18 @@
             "Fibrinolysis safety and monitoring",
             "Complications and prevention of secondary injury",
             "Prognosis and discharge follow-up",
-            "Prevention according to stroke subtype"
+            "Prevention according to stroke subtype",
+            "Prevent early complications and monitor new neurological changes",
+            "Secondary prevention: choose therapy according to mechanism",
+            "Multidisciplinary rehabilitation and meaningful outcomes",
+            "Original MCQ: stroke depth case 3"
           ]
         },
         "references": {
           "status": "candidate",
           "candidates": [
             "Guideline comparison and remaining verification",
+            "Reconcile current guidelines and local resources",
             "Chapter row citation keys"
           ]
         }
@@ -16420,38 +16481,46 @@
       ],
       "reviewStages": {
         "draft": 3,
-        "recordedSourceReview": 29,
+        "recordedSourceReview": 40,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
       "curriculum": {
         "linked": {
           "1.Definition": [
-            0
+            0,
+            32
           ],
           "1.Classification": [
-            0
+            0,
+            32
           ],
           "1.Epidemiology": [
-            1
+            1,
+            33
           ],
           "1.Indian epidemiology": [
-            1
+            1,
+            33
           ],
           "1.Etiology": [
-            2
+            2,
+            34
           ],
           "1.Risk factors": [
-            2
+            2,
+            34
           ],
           "4.Drug history": [
             2
           ],
           "1.Natural history": [
-            4
+            4,
+            36
           ],
           "3.Disease progression": [
-            4
+            4,
+            36
           ],
           "3.Classical presentation": [
             5
@@ -16473,7 +16542,8 @@
           ],
           "3.Red flags": [
             6,
-            18
+            18,
+            37
           ],
           "5.Diagnostic criteria": [
             7
@@ -16503,10 +16573,12 @@
             9
           ],
           "6.Common differential diagnoses": [
-            10
+            10,
+            38
           ],
           "6.Dangerous differential diagnoses": [
-            10
+            10,
+            38
           ],
           "6.Diagnostic pitfalls": [
             10
@@ -16553,7 +16625,8 @@
             16
           ],
           "9.Monitoring parameters": [
-            16
+            16,
+            40
           ],
           "10.Pregnancy": [
             17
@@ -16594,7 +16667,8 @@
             23
           ],
           "8.Treatment de-escalation": [
-            23
+            23,
+            40
           ],
           "1.Protective factors": [
             24
@@ -16606,13 +16680,16 @@
             25
           ],
           "18.Indian guidelines": [
-            25
+            25,
+            42
           ],
           "18.International guidelines": [
-            25
+            25,
+            42
           ],
           "18.Guideline comparison": [
-            25
+            25,
+            42
           ],
           "18.Clinical limitations": [
             25
@@ -16626,9 +16703,51 @@
             29,
             30,
             31
+          ],
+          "4.Travel and exposure history": [
+            34
+          ],
+          "2.Pathophysiology": [
+            35
+          ],
+          "2.Mechanism of symptoms": [
+            35
+          ],
+          "2.Mechanism of treatment": [
+            35
+          ],
+          "3.Symptoms": [
+            37
+          ],
+          "4.Clinical assessment": [
+            37
+          ],
+          "6.Clinical differentiation": [
+            38
+          ],
+          "12.Acute complications": [
+            39
+          ],
+          "12.Chronic complications": [
+            39
+          ],
+          "12.Treatment-related complications": [
+            39
+          ],
+          "12.Early recognition": [
+            39
+          ],
+          "14.Follow-up schedule": [
+            40
+          ],
+          "12.Prevention": [
+            41
+          ],
+          "11.Follow-up instructions": [
+            41
           ]
         },
-        "unmapped": 246
+        "unmapped": 232
       },
       "id": 158,
       "name": "Asthma",
@@ -16637,9 +16756,12 @@
         "definition": {
           "status": "candidate",
           "candidates": [
+            "Distinguish clinical syndrome, phenotype and severity",
             "Recognize variable airway disease",
             "Burden and access to treatment",
-            "Susceptibility versus triggers"
+            "Susceptibility versus triggers",
+            "Interpret prevalence, mortality and access separately",
+            "Exposure mechanisms and a useful trigger history"
           ]
         },
         "presentation": {
@@ -16647,13 +16769,18 @@
           "candidates": [
             "Recognize variable airway disease",
             "History at the bedside",
+            "Exposure mechanisms and a useful trigger history",
+            "Recognize discordance between symptoms and findings",
             "Examine airflow and work of breathing"
           ]
         },
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
-            "Variable obstruction and airway inflammation"
+            "Exposure mechanisms and a useful trigger history",
+            "Trajectory and why absence of symptoms is not cure",
+            "Variable obstruction and airway inflammation",
+            "Airway inflammation, hyperresponsiveness and variable airflow"
           ]
         },
         "investigations": {
@@ -16661,6 +16788,7 @@
           "candidates": [
             "When to order additional tests",
             "Original MCQ 5: alternative diagnosis",
+            "Control review, post-attack reassessment and step-down",
             "Adult spirometry: document variability",
             "Peak flow and biomarkers"
           ]
@@ -16670,7 +16798,9 @@
           "candidates": [
             "Find the mimic instead of escalating blindly",
             "Alternative track and resource-limited practice",
-            "Original MCQ 5: alternative diagnosis"
+            "Original MCQ 5: alternative diagnosis",
+            "Distinguish clinical syndrome, phenotype and severity",
+            "Differentiate typical asthma from another cause of breathlessness"
           ]
         },
         "management": {
@@ -16680,6 +16810,9 @@
             "Control is different from asthma severity",
             "Controller and reliever are not interchangeable",
             "Exacerbations and treatment-related harm",
+            "Disease-related deterioration and treatment-related harm",
+            "Control review, post-attack reassessment and step-down",
+            "Self-management and prevention of avoidable attacks",
             "Difficult-to-treat and severe asthma",
             "Choose an anti-inflammatory reliever strategy",
             "Alternative track and resource-limited practice",
@@ -16719,7 +16852,8 @@
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Exacerbations and treatment-related harm"
+            "Exacerbations and treatment-related harm",
+            "Disease-related deterioration and treatment-related harm"
           ]
         },
         "prognosis": {
@@ -16733,6 +16867,8 @@
           "candidates": [
             "Discharge is a clinical decision, not just a saturation reading",
             "Prevention and case finding",
+            "Control review, post-attack reassessment and step-down",
+            "Self-management and prevention of avoidable attacks",
             "Follow patients beyond resolution of symptoms"
           ]
         },
@@ -16746,6 +16882,7 @@
             "Original MCQ 3: quiet chest",
             "Original MCQ 4: persistent symptoms",
             "Original MCQ 5: alternative diagnosis",
+            "Evidence hierarchy and application in Indian practice",
             "Chapter row citation keys"
           ]
         }
@@ -20691,32 +20828,38 @@
       ],
       "reviewStages": {
         "draft": 8,
-        "recordedSourceReview": 13,
+        "recordedSourceReview": 33,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
       "curriculum": {
         "linked": {
           "1.Definition": [
-            0
+            0,
+            21
           ],
           "1.Classification": [
-            0
+            0,
+            21
           ],
           "1.Synonyms": [
             0
           ],
           "1.Etiology": [
-            2
+            2,
+            23
           ],
           "1.Risk factors": [
-            2
+            2,
+            23
           ],
           "4.Drug history": [
-            2
+            2,
+            23
           ],
           "2.Pathophysiology": [
-            3
+            3,
+            24
           ],
           "2.Immunology": [
             3
@@ -20725,10 +20868,12 @@
             3
           ],
           "1.Natural history": [
-            4
+            4,
+            25
           ],
           "3.Disease progression": [
-            4
+            4,
+            25
           ],
           "3.Symptoms": [
             5
@@ -20737,43 +20882,53 @@
             5
           ],
           "4.History of presenting illness": [
-            5
+            5,
+            26
           ],
           "4.Systemic examination": [
-            5
+            5,
+            26
           ],
           "3.Red flags": [
-            5
+            5,
+            26
           ],
           "5.Diagnostic approach": [
-            6
+            6,
+            27
           ],
           "5.Laboratory investigations": [
-            6
+            6,
+            27
           ],
           "5.Investigations to avoid": [
-            6
+            6,
+            27
           ],
           "5.Confirmatory test": [
             6
           ],
           "6.Common differential diagnoses": [
-            7
+            7,
+            28
           ],
           "6.Dangerous differential diagnoses": [
-            7
+            7,
+            28
           ],
           "6.Diagnostic pitfalls": [
             7
           ],
           "7.Severity scores": [
-            8
+            8,
+            29
           ],
           "7.Score calculation": [
             8
           ],
           "7.Score interpretation": [
-            8
+            8,
+            29
           ],
           "8.First-line treatment": [
             9
@@ -20794,22 +20949,26 @@
             11
           ],
           "11.Immediate interventions": [
-            11
+            11,
+            31
           ],
           "11.Referral criteria": [
             11
           ],
           "12.Life-threatening complications": [
-            12
+            12,
+            32
           ],
           "12.Treatment-related complications": [
-            12
+            12,
+            32
           ],
           "12.Long-term sequelae": [
             12
           ],
           "14.Follow-up schedule": [
-            13
+            13,
+            33
           ],
           "14.Monitoring targets": [
             13
@@ -20825,9 +20984,82 @@
           ],
           "14.Lifestyle modifications": [
             14
+          ],
+          "1.Epidemiology": [
+            22
+          ],
+          "1.Indian epidemiology": [
+            22
+          ],
+          "2.Mechanism of symptoms": [
+            24
+          ],
+          "6.Clinical differentiation": [
+            28
+          ],
+          "7.Management implications": [
+            29
+          ],
+          "8.Treatment escalation": [
+            30
+          ],
+          "9.Adult dosage": [
+            30,
+            31
+          ],
+          "9.Monitoring parameters": [
+            30
+          ],
+          "9.Adverse effects": [
+            30
+          ],
+          "8.Emergency management": [
+            31
+          ],
+          "12.Chronic complications": [
+            32
+          ],
+          "8.Treatment de-escalation": [
+            33
+          ],
+          "12.Prevention": [
+            34
+          ],
+          "11.Follow-up instructions": [
+            34
+          ],
+          "18.Current clinical guidelines": [
+            35
+          ],
+          "18.Indian guidelines": [
+            35
+          ],
+          "18.Guideline comparison": [
+            35
+          ],
+          "15.Practice MCQs": [
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "15.Clinical case scenarios": [
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "15.Common examination traps": [
+            36,
+            37,
+            38,
+            39,
+            40
           ]
         },
-        "unmapped": 267
+        "unmapped": 247
       },
       "id": 208,
       "name": "Urticaria and angioedema",
@@ -20837,20 +21069,29 @@
           "status": "candidate",
           "candidates": [
             "Definitions, lesion duration, and classification",
+            "Selective investigations and phenotype-guided testing",
             "Burden and Indian applicability",
-            "Triggers are not synonymous with chronic causes"
+            "Triggers are not synonymous with chronic causes",
+            "Describe the skin lesion and mechanism separately",
+            "Epidemiology, chronic disease burden and Indian applicability",
+            "History of triggers without overdiagnosing food allergy"
           ]
         },
         "presentation": {
           "status": "candidate",
           "candidates": [
-            "History, skin examination and red-flag questioning"
+            "History, skin examination and red-flag questioning",
+            "History of triggers without overdiagnosing food allergy",
+            "Clinical documentation and emergency discriminators"
           ]
         },
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
-            "Mast-cell versus bradykinin mechanisms"
+            "Mast-cell versus bradykinin mechanisms",
+            "Describe the skin lesion and mechanism separately",
+            "Mediators, dermal edema and why response differs",
+            "Distinguish individual lesion persistence from ongoing disease"
           ]
         },
         "investigations": {
@@ -20858,13 +21099,22 @@
           "candidates": [
             "Clinical diagnosis and selective testing",
             "Emergency ABC assessment: never miss anaphylaxis",
-            "Original exam scenario — Case: tests in uncomplicated new hives"
+            "Original exam scenario — Case: tests in uncomplicated new hives",
+            "History of triggers without overdiagnosing food allergy",
+            "Selective investigations and phenotype-guided testing",
+            "Assess, adjust and consider step-down with documented control",
+            "Activity, control and the 2026 treatment cycle",
+            "Original MCQ: urticaria case 2",
+            "Original MCQ: urticaria case 4"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
-            "Mimics that alter management"
+            "Mimics that alter management",
+            "Distinguish individual lesion persistence from ongoing disease",
+            "Identify mimics and their treatment implications",
+            "Original MCQ: urticaria case 1"
           ]
         },
         "management": {
@@ -20875,17 +21125,25 @@
             "Stepwise CSU treatment and escalation",
             "Clinical and treatment-related complications",
             "Original exam scenario — Case: persistent CSU despite labeled H1 therapy",
+            "Identify mimics and their treatment implications",
+            "Activity, control and the 2026 treatment cycle",
+            "Chronic disability and avoidable treatment-related harm",
+            "Assess, adjust and consider step-down with documented control",
             "Emergency ABC assessment: never miss anaphylaxis",
             "Original exam scenario — Case: fixed painful purpuric plaques",
             "Original exam scenario — Case: recurrent swelling without wheals",
             "Original exam scenario — Case: acute airway and circulatory signs",
-            "Original exam scenario — Case: tests in uncomplicated new hives"
+            "Original exam scenario — Case: tests in uncomplicated new hives",
+            "Anaphylaxis versus isolated bradykinin edema: time-critical care",
+            "Original MCQ: urticaria case 3"
           ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
             "Medication cautions, monitoring and special populations",
+            "Rational escalation and role of advanced agents",
+            "Original MCQ: urticaria case 5",
             "Cetirizine · allergy symptoms"
           ]
         },
@@ -20910,7 +21168,8 @@
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Clinical and treatment-related complications"
+            "Clinical and treatment-related complications",
+            "Chronic disability and avoidable treatment-related harm"
           ]
         },
         "prognosis": {
@@ -20924,13 +21183,16 @@
           "candidates": [
             "Medication cautions, monitoring and special populations",
             "Follow-up and response-guided care",
-            "Prevention and patient education"
+            "Prevention and patient education",
+            "Prevention and practical patient counseling",
+            "Assess, adjust and consider step-down with documented control"
           ]
         },
         "references": {
           "status": "candidate",
           "candidates": [
             "Evidence hierarchy and local limitations",
+            "Current guideline hierarchy and India-specific distinctions",
             "Chapter row citation keys"
           ]
         }
@@ -22361,47 +22623,58 @@
       ],
       "reviewStages": {
         "draft": 9,
-        "recordedSourceReview": 12,
+        "recordedSourceReview": 33,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
       "curriculum": {
         "linked": {
           "1.Definition": [
-            0
+            0,
+            21
           ],
           "1.Classification": [
-            0
+            0,
+            21
           ],
           "1.Epidemiology": [
-            1
+            1,
+            22
           ],
           "1.Indian epidemiology": [
-            1
+            1,
+            22
           ],
           "1.Etiology": [
-            2
+            2,
+            23
           ],
           "1.Risk factors": [
-            2
+            2,
+            23
           ],
           "4.Drug history": [
-            2
+            2,
+            23
           ],
           "2.Normal physiology": [
             3
           ],
           "2.Pathophysiology": [
-            3
+            3,
+            24
           ],
           "2.Mechanism of symptoms": [
-            3
+            3,
+            24
           ],
           "1.Natural history": [
-            4
+            4,
+            25
           ],
           "3.Disease progression": [
-            4
+            4,
+            25
           ],
           "3.Symptoms": [
             5
@@ -22410,16 +22683,20 @@
             5
           ],
           "4.History of presenting illness": [
-            5
+            5,
+            26
           ],
           "4.Systemic examination": [
-            5
+            5,
+            26
           ],
           "3.Red flags": [
-            5
+            5,
+            26
           ],
           "5.Diagnostic approach": [
-            6
+            6,
+            27
           ],
           "5.Diagnostic criteria": [
             6
@@ -22431,49 +22708,138 @@
             6
           ],
           "6.Common differential diagnoses": [
-            7
+            7,
+            28
           ],
           "6.Dangerous differential diagnoses": [
             7
           ],
           "6.Diagnostic pitfalls": [
-            7
+            7,
+            28
           ],
           "7.Risk stratification": [
-            8
+            8,
+            29
           ],
           "7.Management implications": [
-            8
+            8,
+            29
           ],
           "8.First-line treatment": [
-            9
+            9,
+            31
           ],
           "8.Management algorithm": [
             9
           ],
           "9.Adult dosage": [
-            9
+            9,
+            30
           ],
           "9.Geriatric considerations": [
             9
           ],
           "12.Chronic complications": [
-            12
+            12,
+            33
           ],
           "12.Treatment-related complications": [
-            12
+            12,
+            33
           ],
           "14.Follow-up schedule": [
-            13
+            13,
+            34
           ],
           "14.Monitoring targets": [
             13
           ],
           "14.Patient education": [
             13
+          ],
+          "5.Laboratory interpretation": [
+            27
+          ],
+          "5.Confirmatory test": [
+            27
+          ],
+          "6.Laboratory differentiation": [
+            28
+          ],
+          "7.Limitations": [
+            29
+          ],
+          "9.Food interactions": [
+            30
+          ],
+          "9.Monitoring parameters": [
+            30,
+            32,
+            34
+          ],
+          "18.Guideline comparison": [
+            30,
+            31,
+            36
+          ],
+          "9.Contraindications": [
+            31
+          ],
+          "8.Emergency management": [
+            32
+          ],
+          "11.Immediate interventions": [
+            32
+          ],
+          "9.Loading dose": [
+            32
+          ],
+          "12.Early recognition": [
+            33
+          ],
+          "11.Follow-up instructions": [
+            34,
+            35
+          ],
+          "12.Prevention": [
+            35
+          ],
+          "5.Screening test": [
+            35
+          ],
+          "18.Current clinical guidelines": [
+            36
+          ],
+          "18.Indian guidelines": [
+            36
+          ],
+          "18.References": [
+            36
+          ],
+          "15.Practice MCQs": [
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "15.Clinical case scenarios": [
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "15.Common examination traps": [
+            37,
+            38,
+            39,
+            40,
+            41
           ]
         },
-        "unmapped": 275
+        "unmapped": 254
       },
       "id": 218,
       "name": "Hypothyroidism",
@@ -22483,8 +22849,12 @@
           "status": "candidate",
           "candidates": [
             "Disease definition and types",
+            "Myxoedema coma: emergency recognition and protocol boundary",
             "Population patterns and Indian applicability",
-            "Autoimmunity and iatrogenic etiologies"
+            "Autoimmunity and iatrogenic etiologies",
+            "Clinical meaning of primary and central hormone patterns",
+            "Indian epidemiology: historical cohort rather than national estimate",
+            "Identify irreversible, transient and treatment-related causes"
           ]
         },
         "presentation": {
@@ -22496,26 +22866,35 @@
             "Original examination vignette — Pituitary surgery plus low FT4",
             "Original examination vignette — Older adult with stable angina",
             "Original examination vignette — New mild isolated TSH elevation",
-            "Original examination vignette — New pregnancy on replacement"
+            "Original examination vignette — New pregnancy on replacement",
+            "Focused bedside history and examination reasoning",
+            "Myxoedema coma: emergency recognition and protocol boundary"
           ]
         },
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
-            "Feedback-axis physiology and clinical mechanisms"
+            "Feedback-axis physiology and clinical mechanisms",
+            "Why thyroid deficiency affects many organ systems",
+            "Progression, reserve, and when recovery is possible"
           ]
         },
         "investigations": {
           "status": "candidate",
           "candidates": [
             "TSH and FT4 diagnostic reasoning",
-            "Clinical mimics and diagnostic traps"
+            "Clinical mimics and diagnostic traps",
+            "Use two hormone measurements when central disease is possible",
+            "Biochemical category, urgency and treatment risk",
+            "Original MCQ: thyroid case 1",
+            "Original MCQ: thyroid case 5"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
-            "Clinical mimics and diagnostic traps"
+            "Clinical mimics and diagnostic traps",
+            "A low FT4 or fatigue is not always primary thyroid failure"
           ]
         },
         "management": {
@@ -22525,24 +22904,32 @@
             "Consequences of untreated or excessive replacement",
             "Review intervals and long-term biochemical control",
             "Original examination vignette — New pregnancy on replacement",
+            "Identify irreversible, transient and treatment-related causes",
+            "Biochemical category, urgency and treatment risk",
+            "Untreated disease and harms of over-replacement",
             "Levothyroxine selection, initiation and titration",
             "Myxoedema coma and adrenal-risk escalation",
             "Original examination vignette — Marked TSH elevation with low FT4",
             "Original examination vignette — Pituitary surgery plus low FT4",
             "Original examination vignette — Older adult with stable angina",
-            "Original examination vignette — New mild isolated TSH elevation"
+            "Original examination vignette — New mild isolated TSH elevation",
+            "Myxoedema coma: emergency recognition and protocol boundary",
+            "Original MCQ: thyroid case 3"
           ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
             "Subclinical disease, absorption and special populations",
+            "Indian and UK dose examples, administration and absorption",
+            "Original MCQ: thyroid case 2",
             "Levothyroxine · primary hypothyroidism"
           ]
         },
         "contraindications": {
           "status": "candidate",
           "candidates": [
+            "Subclinical disease and pregnancy require distinct decisions",
             "Levothyroxine · primary hypothyroidism"
           ]
         },
@@ -22555,32 +22942,38 @@
         "interactions": {
           "status": "candidate",
           "candidates": [
+            "Original MCQ: thyroid case 4",
             "Levothyroxine · primary hypothyroidism"
           ]
         },
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Consequences of untreated or excessive replacement"
+            "Consequences of untreated or excessive replacement",
+            "Untreated disease and harms of over-replacement"
           ]
         },
         "prognosis": {
           "status": "candidate",
           "candidates": [
-            "Natural history and potential reversibility"
+            "Natural history and potential reversibility",
+            "Progression, reserve, and when recovery is possible"
           ]
         },
         "follow_up": {
           "status": "candidate",
           "candidates": [
             "Prevention, case finding and counseling",
-            "Review intervals and long-term biochemical control"
+            "Prevention, detection and practical counseling",
+            "Review intervals and long-term biochemical control",
+            "Long-term review and what to do with persistent symptoms"
           ]
         },
         "references": {
           "status": "candidate",
           "candidates": [
             "Primary sources and limitations",
+            "Current sources and scope of recommendations",
             "Chapter row citation keys"
           ]
         }

@@ -29,9 +29,9 @@ for(const record of groupedRecords){
  assert.deepEqual(entry.chapter.rows,record.rows.map(x=>[x.heading,x.text,x.sources]))
  assert.deepEqual(entry.chapter.sectionMeta,record.rows.map(({section,verifiedOn,reviewStatus,fields,group,outline})=>({section,verifiedOn,reviewStatus,fields,group,...(outline===undefined?{}:{outline})})))
  assert.deepEqual([...new Set(record.rows.map(x=>x.group))].sort((a,b)=>a-b),Array.from({length:15},(_,j)=>j+1))
- // Initial 208/218 drafts have 21 passages each; retain the older minimum for all other chapters.
+ // Preserve the initial 208/218 draft content and require expanded substantive clinical chapters.
  if([208,218].includes(record.id)){
-  assert.equal(record.rows.length,21);assert.equal(new Set(record.rows.filter(r=>r.outline!==undefined).map(r=>r.outline)).size,15);assert(record.rows.some(r=>r.reviewStatus==='draft'));
+  assert(record.rows.length>=36);assert.equal(new Set(record.rows.filter(r=>r.outline!==undefined).map(r=>r.outline)).size,15);assert(record.rows.some(r=>r.reviewStatus==='draft'));assert.equal(require('../tools/content-depth.cjs').assess(entry).stage,'substantive-candidate');
  }else assert(record.rows.length>=24)
  assert.equal(new Set(record.rows.map(x=>x.heading)).size,record.rows.length)
  assert(Object.values(record.refs).some(ref=>ref[1]===entry.url))
