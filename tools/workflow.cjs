@@ -10,10 +10,10 @@ const {loadClaims}=require('./check-evidence.cjs')
 const {localEnv}=require('./local-pipeline.cjs')
 const {depthAudit}=require('./content-depth.cjs')
 const {productWork,assertClinicalEnabled}=require('./product-queue.cjs')
-const compact=t=>({id:t.id,name:t.name,stage:t.stage,outline:t.outline,missingOutline:t.missingOutline,flags:t.flags,reviewVersion:t.reviewVersion})
+const compact=t=>({id:t.id,name:t.name,stage:t.stage,outline:t.outline,missingOutline:t.missingOutline,flags:t.flags,reviewVersion:t.reviewVersion,depthStage:t.depthStage,depthGaps:t.depthGaps,sectionWords:t.sectionWords})
 function current(s=snapshot()){
  const queue=prioritize(s,audit(s)),report=validate(s),claims=loadClaims(s)
- const product=productWork(),depth=depthAudit(s),depthGaps=new Set(depth.entries.filter(t=>t.stage==='depth-review').map(t=>t.id)),clinicalNext=queue.find(t=>t.outline<15)||queue.find(t=>depthGaps.has(t.id))||null
+ const product=productWork(),depth=depthAudit(s),clinicalNext=queue.find(t=>t.depthStage!=='substantive-candidate')||null
  return {s,queue,product,counts:{topics:queue.length,explicit15:queue.filter(t=>t.outline===15).length,
   legacyExpanded:queue.filter(t=>t.passages&&t.outline<15).length,brief:queue.filter(t=>!t.passages).length,
   depthReview:depth.counts['depth-review'],substantiveCandidates:depth.counts['substantive-candidate'],expanded:report.summary.expanded,structuralErrors:report.summary.errors,legacyWarnings:report.summary.warnings,mappedCurriculumLinks:report.summary.linkedItems,missingSectionTags:report.summary.missingSections,limitedCurrentClaimChecks:claims.filter(r=>r.identityStatus.startsWith('current')).length,independentClinicianApprovals:0},lastClaim:claims.at(-1)||null,next:product.paused?product.next:clinicalNext?{kind:'clinical',...clinicalNext}:null}

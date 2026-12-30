@@ -55,6 +55,7 @@
     214,
     215,
     218,
+    613,
     618,
     628,
     629,
@@ -80,23 +81,23 @@
     1309
   ],
   "summary": {
-    "explicitFullOutlines": 18,
-    "allReadingSections": 51,
+    "explicitFullOutlines": 22,
+    "allReadingSections": 52,
     "focusedReviews": 26,
     "curriculumItems": 310,
-    "linkedItems": 4991,
+    "linkedItems": 5085,
     "topics": 565,
-    "expanded": 89,
-    "short": 476,
+    "expanded": 90,
+    "short": 475,
     "clinicianSignedOff": 0,
     "medicineRegimens": 32,
     "medicineNotes": 14,
     "labs": 12,
     "emergency": 12,
-    "referenceSyntaxChecks": 1435,
+    "referenceSyntaxChecks": 1454,
     "errors": 0,
     "warnings": 344,
-    "missingSections": 4441
+    "missingSections": 4436
   },
   "errors": [],
   "warnings": [
@@ -1598,10 +1599,26 @@
         14,
         15
       ],
-      "outlineGroups": [],
+      "outlineGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "reviewStages": {
         "draft": 0,
-        "recordedSourceReview": 28,
+        "recordedSourceReview": 44,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
@@ -1611,16 +1628,21 @@
             0
           ],
           "1.Classification": [
-            0
+            0,
+            35
           ],
           "1.Etiology": [
-            1
+            1,
+            37
           ],
           "1.Risk factors": [
-            1
+            1,
+            37
           ],
           "1.Indian epidemiology": [
-            1
+            1,
+            28,
+            36
           ],
           "2.Relevant anatomy": [
             2
@@ -1653,10 +1675,12 @@
             4
           ],
           "4.History of presenting illness": [
-            5
+            5,
+            39
           ],
           "4.Drug history": [
-            5
+            5,
+            37
           ],
           "4.Vital signs": [
             5
@@ -1665,7 +1689,8 @@
             5
           ],
           "5.ECG findings": [
-            6
+            6,
+            35
           ],
           "5.Diagnostic criteria": [
             6
@@ -1695,16 +1720,20 @@
             9
           ],
           "6.Clinical differentiation": [
-            9
+            9,
+            40
           ],
           "6.Diagnostic pitfalls": [
-            9
+            9,
+            40
           ],
           "7.Risk stratification": [
-            10
+            10,
+            41
           ],
           "7.Management implications": [
-            10
+            10,
+            41
           ],
           "7.Limitations": [
             10
@@ -1713,7 +1742,8 @@
             11
           ],
           "8.Emergency management": [
-            11
+            11,
+            30
           ],
           "8.Treatment escalation": [
             11
@@ -1728,7 +1758,8 @@
             12
           ],
           "13.Indications": [
-            13
+            13,
+            31
           ],
           "13.Procedural principles": [
             13
@@ -1800,10 +1831,12 @@
             19
           ],
           "12.Acute complications": [
-            20
+            20,
+            42
           ],
           "12.Treatment-related complications": [
-            20
+            20,
+            42
           ],
           "12.Life-threatening complications": [
             20
@@ -1818,7 +1851,8 @@
             21
           ],
           "14.Follow-up schedule": [
-            21
+            21,
+            31
           ],
           "14.Primary prevention": [
             22
@@ -1834,13 +1868,22 @@
           ],
           "15.Practice MCQs": [
             23,
-            24
+            24,
+            32,
+            33,
+            34
           ],
           "15.Common examination traps": [
-            23
+            23,
+            32,
+            33,
+            34
           ],
           "15.Clinical case scenarios": [
-            24
+            24,
+            32,
+            33,
+            34
           ],
           "15.Rapid revision notes": [
             25
@@ -1877,9 +1920,33 @@
           ],
           "16.Pharmacology": [
             27
+          ],
+          "1.Epidemiology": [
+            28,
+            36
+          ],
+          "1.Natural history": [
+            29,
+            38
+          ],
+          "3.Disease progression": [
+            29,
+            38
+          ],
+          "11.Resuscitation": [
+            30
+          ],
+          "4.Clinical assessment": [
+            39
+          ],
+          "12.Prevention": [
+            43
+          ],
+          "11.Follow-up instructions": [
+            43
           ]
         },
-        "unmapped": 221
+        "unmapped": 214
       },
       "id": 96,
       "name": "Bradyarrhythmias",
@@ -1889,22 +1956,31 @@
           "status": "candidate",
           "candidates": [
             "Definition and practical classification",
-            "Causes, predisposition and Indian context"
+            "Classify by impulse origin and conduction level",
+            "Causes, predisposition and Indian context",
+            "Epidemiology and the population under study",
+            "Why observed cases differ across clinical settings",
+            "Reversible versus progressive causes"
           ]
         },
         "presentation": {
           "status": "candidate",
           "candidates": [
             "Presentation across the severity spectrum",
-            "Targeted history and examination"
+            "Targeted history and examination",
+            "Correlation of symptoms with activity and rhythm"
           ]
         },
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
             "Investigations selected by the mechanism",
+            "Why observed cases differ across clinical settings",
+            "Risk stratification by physiology and mechanism",
             "Conduction anatomy and hemodynamics",
-            "Autonomic and conduction-system physiology"
+            "Autonomic and conduction-system physiology",
+            "Disease progression and variable escape rhythms",
+            "Intermittent disease and risk of deterioration"
           ]
         },
         "investigations": {
@@ -1913,14 +1989,22 @@
             "ECG reading sequence",
             "Investigations selected by the mechanism",
             "Risk assessment without a single score",
+            "Disease progression and variable escape rhythms",
+            "Bradycardia with a pulse: assess the perfusion problem",
+            "Reassess symptom-rhythm correlation and device indication",
+            "Correlation of symptoms with activity and rhythm",
+            "Rhythm deterioration and pacing-related vigilance",
             "Sinus-node dysfunction and intermittent events",
-            "Original MCQ: two-to-one conduction"
+            "Original MCQ: two-to-one conduction",
+            "Original MCQ: case 3",
+            "Risk stratification by physiology and mechanism"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
-            "Distinguish the mimics"
+            "Distinguish the mimics",
+            "When a slow peripheral pulse is misleading"
           ]
         },
         "management": {
@@ -1931,9 +2015,12 @@
             "Hospital and transfer priorities",
             "Disease and treatment-related complications",
             "Prognosis and follow-up after stabilization",
+            "Rhythm deterioration and pacing-related vigilance",
             "Stable patients and reversible causes",
             "Original MCQ: no symptoms, high-grade block",
-            "Rapid revision: three contrasts"
+            "Rapid revision: three contrasts",
+            "Bradycardia with a pulse: assess the perfusion problem",
+            "Original MCQ: case 4"
           ]
         },
         "pharmacology": {
@@ -1967,13 +2054,17 @@
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Disease and treatment-related complications"
+            "Disease and treatment-related complications",
+            "Rhythm deterioration and pacing-related vigilance"
           ]
         },
         "prognosis": {
           "status": "candidate",
           "candidates": [
-            "Prognosis and follow-up after stabilization"
+            "Prognosis and follow-up after stabilization",
+            "Disease progression and variable escape rhythms",
+            "Reassess symptom-rhythm correlation and device indication",
+            "Original MCQ: case 5"
           ]
         },
         "follow_up": {
@@ -1981,7 +2072,8 @@
           "candidates": [
             "Medication reconciliation and monitoring",
             "Prognosis and follow-up after stabilization",
-            "Prevention and counselling"
+            "Prevention and counselling",
+            "Prevent avoidable recurrence and missed warning signs"
           ]
         },
         "references": {
@@ -21553,29 +21645,51 @@
         14,
         15
       ],
-      "outlineGroups": [],
+      "outlineGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "reviewStages": {
         "draft": 0,
-        "recordedSourceReview": 29,
+        "recordedSourceReview": 47,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
       "curriculum": {
         "linked": {
           "1.Definition": [
-            0
+            0,
+            37
           ],
           "1.Classification": [
-            0
+            0,
+            37
           ],
           "1.Etiology": [
-            1
+            1,
+            39
           ],
           "1.Risk factors": [
-            1
+            1,
+            39
           ],
           "1.Indian epidemiology": [
-            1
+            1,
+            29,
+            38
           ],
           "2.Pathogenesis": [
             2
@@ -21584,7 +21698,9 @@
             2
           ],
           "2.Pathophysiology": [
-            2
+            2,
+            30,
+            40
           ],
           "2.Biochemistry": [
             2
@@ -21605,13 +21721,15 @@
             4
           ],
           "3.Red flags": [
-            4
+            4,
+            42
           ],
           "4.History of presenting illness": [
             5
           ],
           "4.Drug history": [
-            5
+            5,
+            39
           ],
           "4.Vital signs": [
             5
@@ -21620,10 +21738,12 @@
             5
           ],
           "5.Diagnostic criteria": [
-            6
+            6,
+            31
           ],
           "5.Diagnostic approach": [
-            6
+            6,
+            31
           ],
           "5.Initial investigation": [
             7
@@ -21636,7 +21756,8 @@
           ],
           "5.Laboratory interpretation": [
             7,
-            8
+            8,
+            40
           ],
           "5.Point-of-care testing": [
             8
@@ -21648,22 +21769,26 @@
             8
           ],
           "6.Common differential diagnoses": [
-            9
+            9,
+            43
           ],
           "6.Dangerous differential diagnoses": [
             9
           ],
           "6.Laboratory differentiation": [
-            9
+            9,
+            43
           ],
           "7.Risk stratification": [
-            10
+            10,
+            44
           ],
           "7.Grading systems": [
             10
           ],
           "7.Management implications": [
-            10
+            10,
+            44
           ],
           "8.Initial stabilization": [
             11
@@ -21690,7 +21815,8 @@
           ],
           "8.Treatment endpoints": [
             13,
-            20
+            20,
+            32
           ],
           "8.Treatment escalation": [
             13
@@ -21754,7 +21880,8 @@
             19
           ],
           "11.Discharge criteria": [
-            20
+            20,
+            32
           ],
           "8.Treatment de-escalation": [
             20
@@ -21763,10 +21890,12 @@
             21
           ],
           "12.Treatment-related complications": [
-            21
+            21,
+            45
           ],
           "12.Early recognition": [
-            21
+            21,
+            45
           ],
           "12.Management": [
             21
@@ -21778,7 +21907,8 @@
             22
           ],
           "14.Follow-up schedule": [
-            22
+            22,
+            32
           ],
           "14.Primary prevention": [
             23
@@ -21794,13 +21924,22 @@
           ],
           "15.Practice MCQs": [
             24,
-            25
+            25,
+            34,
+            35,
+            36
           ],
           "15.Clinical case scenarios": [
-            24
+            24,
+            34,
+            35,
+            36
           ],
           "15.Common examination traps": [
-            25
+            25,
+            34,
+            35,
+            36
           ],
           "15.Rapid revision notes": [
             26
@@ -21815,7 +21954,8 @@
             27
           ],
           "18.Guideline comparison": [
-            27
+            27,
+            33
           ],
           "18.Clinical limitations": [
             27
@@ -21834,9 +21974,41 @@
           ],
           "16.Pharmacology": [
             28
+          ],
+          "1.Epidemiology": [
+            29,
+            38
+          ],
+          "1.Natural history": [
+            30
+          ],
+          "3.Disease progression": [
+            30,
+            41
+          ],
+          "18.Guideline publication date": [
+            33
+          ],
+          "12.Mechanism of complications": [
+            41
+          ],
+          "3.Symptoms": [
+            42
+          ],
+          "4.Clinical assessment": [
+            42
+          ],
+          "7.Limitations": [
+            44
+          ],
+          "12.Prevention": [
+            46
+          ],
+          "11.Follow-up instructions": [
+            46
           ]
         },
-        "unmapped": 221
+        "unmapped": 211
       },
       "id": 215,
       "name": "Diabetic Ketoacidosis",
@@ -21846,21 +22018,32 @@
           "status": "candidate",
           "candidates": [
             "Definition and clinical boundary",
-            "Precipitants and recurrence risk"
+            "Precipitants and recurrence risk",
+            "DKA burden and recurrence in clinical practice",
+            "Metabolic syndrome rather than a glucose reading",
+            "Burden estimates and interpretation of admissions",
+            "Precipitating events and actionable history"
           ]
         },
         "presentation": {
           "status": "candidate",
           "candidates": [
             "History and examination in the first assessment",
-            "Common symptoms and dangerous features"
+            "Precipitating events and actionable history",
+            "Severity assessment as a continuous bedside process",
+            "Common symptoms and dangerous features",
+            "Distinguish metabolic breathing from respiratory pathology"
           ]
         },
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
+            "Acid-base reasoning: why pH and chemistry can disagree",
+            "Why correction can uncover additional risk",
             "Insulin deficiency, hormones and ketone production",
-            "Water, potassium and acid-base physiology"
+            "Water, potassium and acid-base physiology",
+            "Progression from insulin deficiency to circulatory compromise",
+            "Original MCQ: case 5"
           ]
         },
         "investigations": {
@@ -21871,16 +22054,22 @@
             "Initial laboratory assessment and ECG",
             "Ketone testing and anion gap pitfalls",
             "Hospital reassessment schedule",
+            "Severity assessment as a continuous bedside process",
             "Adult severity and care setting",
             "Original MCQ: near-normal glucose",
-            "Rapid recall: resolving ketosis"
+            "Rapid recall: resolving ketosis",
+            "December 2026 ADA publication: distinguish DKA and HHS",
+            "Original MCQ: case 3"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
             "When an alternative insulin route may be used",
-            "Differentiate DKA, HHS and other acidoses"
+            "December 2026 ADA publication: distinguish DKA and HHS",
+            "Distinguish metabolic breathing from respiratory pathology",
+            "Differentiate DKA, HHS and other acidoses",
+            "Other causes of ketones and acidosis"
           ]
         },
         "management": {
@@ -21889,6 +22078,7 @@
             "First priorities: circulation, fluids and trigger",
             "Insulin with dextrose and treatment endpoint",
             "Recognise metabolic treatment complications",
+            "Treatment complications and safety monitoring",
             "Potassium before insulin: safety decision",
             "Hospital reassessment schedule",
             "Resolution and transition to subcutaneous insulin",
@@ -21923,13 +22113,17 @@
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Recognise metabolic treatment complications"
+            "Recognise metabolic treatment complications",
+            "Treatment complications and safety monitoring"
           ]
         },
         "prognosis": {
           "status": "candidate",
           "candidates": [
-            "Prognosis and discharge planning"
+            "Prognosis and discharge planning",
+            "Progression from insulin deficiency to circulatory compromise",
+            "Resolution, handover and recurrence prevention",
+            "Original MCQ: case 4"
           ]
         },
         "follow_up": {
@@ -21937,7 +22131,10 @@
           "candidates": [
             "Hospital reassessment schedule",
             "Prognosis and discharge planning",
-            "Sick-day counselling and prevention"
+            "Sick-day counselling and prevention",
+            "Resolution, handover and recurrence prevention",
+            "Treatment complications and safety monitoring",
+            "Practical prevention and patient education before discharge"
           ]
         },
         "references": {
@@ -21945,6 +22142,7 @@
           "candidates": [
             "Indian workflow and updated consensus reconciliation",
             "Integrated knowledge and cross-links",
+            "Guideline reconciliation: ADA 2027 and 2024 consensus",
             "Chapter row citation keys"
           ]
         }
@@ -30345,94 +30543,430 @@
       "reviewStatus": "not signed off"
     },
     {
-      "readingGroups": [],
-      "outlineGroups": [],
+      "readingGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "outlineGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "reviewStages": {
         "draft": 0,
-        "recordedSourceReview": 0,
+        "recordedSourceReview": 41,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
       "curriculum": {
-        "linked": {},
-        "unmapped": 310
+        "linked": {
+          "1.Definition": [
+            0
+          ],
+          "1.Classification": [
+            0,
+            33
+          ],
+          "1.Epidemiology": [
+            1,
+            34
+          ],
+          "1.Indian epidemiology": [
+            1,
+            34
+          ],
+          "1.Etiology": [
+            2
+          ],
+          "1.Risk factors": [
+            2
+          ],
+          "1.Predisposing factors": [
+            3
+          ],
+          "4.Past medical history": [
+            3
+          ],
+          "4.Travel and exposure history": [
+            3
+          ],
+          "2.Pathophysiology": [
+            4,
+            35
+          ],
+          "2.Mechanism of symptoms": [
+            4,
+            35
+          ],
+          "1.Natural history": [
+            5
+          ],
+          "3.Disease progression": [
+            5,
+            36
+          ],
+          "12.Mechanism of complications": [
+            5
+          ],
+          "3.Symptoms": [
+            6
+          ],
+          "3.Signs": [
+            6
+          ],
+          "4.Vital signs": [
+            6
+          ],
+          "4.Systemic examination": [
+            6
+          ],
+          "3.Red flags": [
+            7
+          ],
+          "4.History of presenting illness": [
+            7
+          ],
+          "4.Drug history": [
+            7
+          ],
+          "5.Diagnostic approach": [
+            8,
+            33
+          ],
+          "5.Imaging": [
+            8,
+            25
+          ],
+          "5.Microbiological investigations": [
+            9
+          ],
+          "5.Initial investigation": [
+            9
+          ],
+          "5.Laboratory investigations": [
+            10
+          ],
+          "5.Monitoring investigations": [
+            10
+          ],
+          "6.Common differential diagnoses": [
+            11
+          ],
+          "6.Clinical differentiation": [
+            11,
+            37
+          ],
+          "7.Risk stratification": [
+            12
+          ],
+          "7.Limitations": [
+            12
+          ],
+          "7.Severity scores": [
+            12
+          ],
+          "7.Score calculation": [
+            12
+          ],
+          "7.Management implications": [
+            13
+          ],
+          "11.Deterioration criteria": [
+            13,
+            21
+          ],
+          "8.Goals of treatment": [
+            14
+          ],
+          "8.Management algorithm": [
+            14
+          ],
+          "8.Empirical treatment": [
+            15
+          ],
+          "18.Indian guidelines": [
+            15,
+            27
+          ],
+          "9.Adult dosage": [
+            16
+          ],
+          "9.Route of administration": [
+            16
+          ],
+          "9.Mechanism of action": [
+            16
+          ],
+          "9.Contraindications": [
+            17
+          ],
+          "9.Adverse effects": [
+            17
+          ],
+          "9.Drug interactions": [
+            17
+          ],
+          "8.Treatment de-escalation": [
+            18
+          ],
+          "9.Monitoring parameters": [
+            18
+          ],
+          "9.Renal dose adjustment": [
+            19
+          ],
+          "9.Hepatic dose adjustment": [
+            19
+          ],
+          "9.Duration of treatment": [
+            20
+          ],
+          "18.Guideline comparison": [
+            20,
+            27,
+            40
+          ],
+          "8.Emergency management": [
+            21
+          ],
+          "8.Initial stabilization": [
+            21
+          ],
+          "8.Treatment escalation": [
+            22
+          ],
+          "11.Immediate interventions": [
+            22
+          ],
+          "12.Acute complications": [
+            23,
+            38
+          ],
+          "12.Life-threatening complications": [
+            23
+          ],
+          "12.Early recognition": [
+            23,
+            36,
+            38
+          ],
+          "11.Discharge criteria": [
+            24
+          ],
+          "14.Follow-up schedule": [
+            24,
+            25
+          ],
+          "12.Prevention": [
+            26,
+            39
+          ],
+          "11.Follow-up instructions": [
+            26,
+            39
+          ],
+          "18.Current clinical guidelines": [
+            27
+          ],
+          "15.Practice MCQs": [
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "15.Clinical case scenarios": [
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "15.Common examination traps": [
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "6.Dangerous differential diagnoses": [
+            37
+          ],
+          "12.Management": [
+            38
+          ],
+          "18.International guidelines": [
+            40
+          ],
+          "18.References": [
+            40
+          ]
+        },
+        "unmapped": 240
       },
       "id": 613,
       "name": "Community-acquired pneumonia in adults",
-      "expanded": false,
+      "expanded": true,
       "sections": {
         "definition": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Definition and scope",
+            "Clinical, radiographic and etiological classification",
+            "Burden and Indian context",
+            "Likely organisms and exposure-dependent differential",
+            "Host factors and prevention opportunities",
+            "Interpret pneumonia statistics and clinical risk appropriately"
+          ]
         },
         "presentation": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Clinical presentation and examination",
+            "Recovery trajectory and recognition of a second problem",
+            "Bedside approach to a discordant or persistent presentation",
+            "Recognize and investigate complications without delay",
+            "How to use the evidence sources at the bedside",
+            "Red flags and diagnostic context"
+          ]
         },
         "pathophysiology": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Why oxygenation and physical signs differ across patients",
+            "Infection, inflammation and gas exchange",
+            "Progression from localized infection to organ dysfunction",
+            "Recovery trajectory and recognition of a second problem"
+          ]
         },
         "investigations": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Red flags and diagnostic context",
+            "Imaging to support diagnosis",
+            "Microbiology and respiratory virus testing",
+            "Duration and viral-test controversy in the 2025 update",
+            "Clinical stability, reassessment and discharge",
+            "Recognize and investigate complications without delay",
+            "Laboratory evaluation and limitations",
+            "CURB-65: hospital mortality-risk support",
+            "Severity and escalation beyond a score",
+            "Original MCQ: CAP case 1",
+            "Original MCQ: CAP case 2"
+          ]
         },
         "differential": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Likely organisms and exposure-dependent differential",
+            "Pneumonia mimics and distinguishing features",
+            "Bedside approach to a discordant or persistent presentation"
+          ]
         },
         "management": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Treatment plan and site of care",
+            "Example supervised ward regimen and preparation caveats",
+            "Emergency management and sepsis escalation",
+            "Clinical stability, reassessment and discharge",
+            "Duration and viral-test controversy in the 2025 update",
+            "Respiratory support and selected corticosteroids",
+            "Original MCQ: CAP case 3",
+            "Original MCQ: CAP case 4"
+          ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
+            "Indian empirical outpatient and ward choices",
+            "Example supervised ward regimen and preparation caveats",
             "Amoxicillin · susceptible lower respiratory infection"
           ]
         },
         "contraindications": {
           "status": "candidate",
           "candidates": [
+            "Safety, interactions and antimicrobial stewardship",
             "Amoxicillin · susceptible lower respiratory infection"
           ]
         },
         "dose_adjustments": {
           "status": "candidate",
           "candidates": [
+            "Population and organ-function adjustments",
             "Amoxicillin · susceptible lower respiratory infection"
           ]
         },
         "interactions": {
           "status": "candidate",
           "candidates": [
+            "MRSA and Pseudomonas decisions",
             "Amoxicillin · susceptible lower respiratory infection"
           ]
         },
         "complications": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Pleural and systemic complications",
+            "Recognize and investigate complications without delay"
+          ]
         },
         "prognosis": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Progression from localized infection to organ dysfunction",
+            "Recovery trajectory and recognition of a second problem",
+            "Prevention through vaccination review and safer recovery",
+            "Clinical stability, reassessment and discharge"
+          ]
         },
         "follow_up": {
-          "status": "missing",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Host factors and prevention opportunities",
+            "Clinical stability, reassessment and discharge",
+            "Selective follow-up imaging rather than universal imaging",
+            "Prevention and reducing future episodes",
+            "Prevention through vaccination review and safer recovery",
+            "Original MCQ: CAP case 5"
+          ]
         },
         "references": {
-          "status": "overview",
-          "candidates": []
+          "status": "candidate",
+          "candidates": [
+            "Current guidelines, disagreements and source limits",
+            "How to use the evidence sources at the bedside",
+            "Chapter row citation keys"
+          ]
         }
       },
-      "missing": [
-        "definition",
-        "differential",
-        "complications",
-        "prognosis",
-        "follow_up"
-      ],
+      "missing": [],
       "reviewStatus": "not signed off"
     },
     {
@@ -44153,10 +44687,26 @@
         14,
         15
       ],
-      "outlineGroups": [],
+      "outlineGroups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "reviewStages": {
         "draft": 0,
-        "recordedSourceReview": 28,
+        "recordedSourceReview": 46,
         "legacyOrUnclassified": 0,
         "independentClinicianApproval": false
       },
@@ -44166,19 +44716,23 @@
             0
           ],
           "1.Classification": [
-            0
+            0,
+            35
           ],
           "1.Etiology": [
-            1
+            1,
+            37
           ],
           "1.Risk factors": [
-            1
+            1,
+            37
           ],
           "2.Pathogenesis": [
             2
           ],
           "2.Pathophysiology": [
-            2
+            2,
+            38
           ],
           "2.Mechanism of complications": [
             2
@@ -44187,7 +44741,8 @@
             3
           ],
           "2.Mechanism of symptoms": [
-            3
+            3,
+            38
           ],
           "2.Mechanism of treatment": [
             3
@@ -44202,19 +44757,23 @@
             4
           ],
           "4.History of presenting illness": [
-            5
+            5,
+            40
           ],
           "4.Drug history": [
-            5
+            5,
+            37
           ],
           "4.Vital signs": [
             5
           ],
           "4.Clinical assessment": [
-            5
+            5,
+            40
           ],
           "5.ECG findings": [
-            6
+            6,
+            35
           ],
           "5.Diagnostic approach": [
             6,
@@ -44230,7 +44789,8 @@
             7
           ],
           "6.Common differential diagnoses": [
-            8
+            8,
+            41
           ],
           "6.Dangerous differential diagnoses": [
             8
@@ -44239,13 +44799,16 @@
             8
           ],
           "6.Clinical differentiation": [
-            8
+            8,
+            41
           ],
           "7.Risk stratification": [
-            9
+            9,
+            42
           ],
           "7.Management implications": [
-            9
+            9,
+            42
           ],
           "7.Limitations": [
             9
@@ -44255,10 +44818,12 @@
             12
           ],
           "8.Initial stabilization": [
-            10
+            10,
+            30
           ],
           "11.Resuscitation": [
-            10
+            10,
+            30
           ],
           "8.Definitive management": [
             11
@@ -44277,7 +44842,8 @@
           "8.Treatment escalation": [
             12,
             13,
-            20
+            20,
+            31
           ],
           "8.First-line treatment": [
             13
@@ -44311,7 +44877,8 @@
           ],
           "9.Contraindications": [
             16,
-            17
+            17,
+            31
           ],
           "9.Adverse effects": [
             16
@@ -44353,13 +44920,16 @@
             20
           ],
           "12.Acute complications": [
-            21
+            21,
+            43
           ],
           "12.Treatment-related complications": [
-            21
+            21,
+            43
           ],
           "12.Early recognition": [
-            21
+            21,
+            43
           ],
           "14.Prognosis": [
             22
@@ -44368,7 +44938,8 @@
             22
           ],
           "14.Follow-up schedule": [
-            22
+            22,
+            44
           ],
           "14.Secondary prevention": [
             23
@@ -44381,14 +44952,23 @@
           ],
           "15.Practice MCQs": [
             24,
-            25
+            25,
+            32,
+            33,
+            34
           ],
           "15.Clinical case scenarios": [
-            24
+            24,
+            32,
+            33,
+            34
           ],
           "15.Common examination traps": [
             24,
-            25
+            25,
+            32,
+            33,
+            34
           ],
           "15.High-yield facts": [
             25
@@ -44416,9 +44996,34 @@
           ],
           "16.Pharmacology": [
             27
+          ],
+          "1.Epidemiology": [
+            28,
+            36
+          ],
+          "1.Indian epidemiology": [
+            28,
+            36
+          ],
+          "1.Natural history": [
+            29,
+            39
+          ],
+          "3.Disease progression": [
+            29,
+            39
+          ],
+          "13.Indications": [
+            44
+          ],
+          "12.Prevention": [
+            45
+          ],
+          "11.Follow-up instructions": [
+            45
           ]
         },
-        "unmapped": 231
+        "unmapped": 224
       },
       "id": 1043,
       "name": "Ventricular tachycardia",
@@ -44428,21 +45033,29 @@
           "status": "candidate",
           "candidates": [
             "Definition and classification",
-            "Causes and structural substrate"
+            "Causes and structural substrate",
+            "Epidemiology and different clinical denominators",
+            "Monomorphic, polymorphic and sustained rhythm terminology",
+            "Risk-based interpretation of rhythm occurrence",
+            "Substrate, triggers and modifiable contributors"
           ]
         },
         "presentation": {
           "status": "candidate",
           "candidates": [
             "Presentation across severity",
+            "Bedside assessment during and after an episode",
             "Clinical assessment in the first minutes"
           ]
         },
         "pathophysiology": {
           "status": "candidate",
           "candidates": [
+            "Mechanism of loss of effective perfusion",
             "Re-entry, automaticity and triggered activity",
-            "Electrical rhythm and mechanical output"
+            "Electrical rhythm and mechanical output",
+            "Progression from a ventricular rhythm to circulatory failure",
+            "Recurrence after conversion and the underlying substrate"
           ]
         },
         "investigations": {
@@ -44458,33 +45071,47 @@
             "Recurrent polymorphic rhythm and electrical storm",
             "Complications of rhythm and treatment",
             "Original MCQ: regular wide-complex rhythm",
-            "Risk stratification and immediate branch"
+            "Progression from a ventricular rhythm to circulatory failure",
+            "Do not apply one electrical pathway to every wide rhythm",
+            "Monomorphic, polymorphic and sustained rhythm terminology",
+            "Risk-based interpretation of rhythm occurrence",
+            "Bedside assessment during and after an episode",
+            "Risk stratification and immediate branch",
+            "Risk depends on immediate physiology and later substrate"
           ]
         },
         "differential": {
           "status": "candidate",
           "candidates": [
-            "Wide complex differential diagnosis"
+            "Wide complex differential diagnosis",
+            "Wide-complex tachycardia: distinguish electrical possibilities",
+            "Original MCQ: case 3"
           ]
         },
         "management": {
           "status": "candidate",
           "candidates": [
             "Complications of rhythm and treatment",
+            "Immediate and treatment-related effects",
+            "Secondary prevention after stabilization",
             "Pulseless ventricular tachycardia",
             "Unstable monomorphic VT with a pulse",
             "Sustained polymorphic VT: do not synchronise",
             "Stable regular monomorphic wide tachycardia",
             "Emergency reassessment and escalation",
             "Recurrent polymorphic rhythm and electrical storm",
-            "Original MCQ: sustained polymorphic VT"
+            "Original MCQ: sustained polymorphic VT",
+            "Do not apply one electrical pathway to every wide rhythm",
+            "Stable wide tachycardia: monitor during drug selection",
+            "Original MCQ: case 5"
           ]
         },
         "pharmacology": {
           "status": "candidate",
           "candidates": [
             "Procainamide: adult stable WCT option",
-            "Amiodarone: adult perfusing VT infusion"
+            "Amiodarone: adult perfusing VT infusion",
+            "Original MCQ: case 4"
           ]
         },
         "contraindications": {
@@ -44508,13 +45135,16 @@
         "complications": {
           "status": "candidate",
           "candidates": [
-            "Complications of rhythm and treatment"
+            "Complications of rhythm and treatment",
+            "Immediate and treatment-related effects"
           ]
         },
         "prognosis": {
           "status": "candidate",
           "candidates": [
-            "Prognosis and specialist secondary prevention"
+            "Prognosis and specialist secondary prevention",
+            "Progression from a ventricular rhythm to circulatory failure",
+            "Secondary prevention after stabilization"
           ]
         },
         "follow_up": {
@@ -44522,7 +45152,10 @@
           "candidates": [
             "Emergency reassessment and escalation",
             "Prognosis and specialist secondary prevention",
-            "Follow-up, prevention and counselling"
+            "Follow-up, prevention and counselling",
+            "Stable wide tachycardia: monitor during drug selection",
+            "Secondary prevention after stabilization",
+            "Prevent recurrence and support the patient after discharge"
           ]
         },
         "references": {

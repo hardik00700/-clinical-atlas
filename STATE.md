@@ -5,26 +5,26 @@ Generated from canonical app data using `node tools/workflow.cjs refresh-state`.
 ## Current counts (structure and heuristic depth; not clinical approval)
 
 - topics: 565
-- explicit15: 18
-- legacyExpanded: 71
-- brief: 476
-- depthReview: 3
-- substantiveCandidates: 15
-- expanded: 89
+- explicit15: 22
+- legacyExpanded: 68
+- brief: 475
+- depthReview: 18
+- substantiveCandidates: 4
+- expanded: 90
 - structuralErrors: 0
 - legacyWarnings: 344
-- mappedCurriculumLinks: 4991
-- missingSectionTags: 4441
-- limitedCurrentClaimChecks: 112
+- mappedCurriculumLinks: 5085
+- missingSectionTags: 4436
+- limitedCurrentClaimChecks: 128
 - independentClinicianApprovals: 0
 
 ## Latest checked topic
 
-Topic 159; 2026-12-30; selected claims only, not clinician approval.
+Topic 613; 2026-12-30; selected claims only, not clinician approval.
 
 ## Next action
 
-96 - Bradyarrhythmias
+158 - Asthma
 
 Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs prepare` for a single-topic review packet. Independently verify primary sources before integration. No parallel chats/subagents, no paid APIs.
 

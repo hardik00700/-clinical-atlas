@@ -30,6 +30,14 @@
     "dkIns": [
       "DailyMed • HUMULIN R US label, supervised IV use",
       "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b519bd83-038c-4ec5-a231-a51ec5cc291f"
+    ],
+    "dkADA27": [
+      "ADA Standards of Care 2027, section 16, Table 16.1",
+      "https://diabetesjournals.org/care/article/50/Supplement_1/S383/173028/16-Diabetes-Care-in-the-Hospital-Standards-of-Care"
+    ],
+    "dkConsensus24": [
+      "2024 hyperglycemic crises in adults consensus full report",
+      "https://diabetesjournals.org/care/article/doi/10.2337/dci24-0032/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
     ]
   },
   "rows": [
@@ -48,7 +56,8 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
       "group": 1,
@@ -65,7 +74,8 @@
         "1.Indian epidemiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
       "group": 2,
@@ -83,7 +93,8 @@
         "2.Biochemistry"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 2,
@@ -100,7 +111,8 @@
         "2.Normal physiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 3,
@@ -117,7 +129,8 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -135,7 +148,8 @@
         "4.Systemic examination"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 5,
@@ -151,7 +165,8 @@
         "5.Diagnostic approach"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -169,7 +184,8 @@
         "5.Laboratory interpretation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -187,7 +203,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -204,7 +221,8 @@
         "6.Laboratory differentiation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 5,
@@ -221,7 +239,8 @@
         "7.Management implications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 6,
@@ -238,7 +257,8 @@
         "11.Fluid management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 6,
@@ -255,7 +275,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 6,
@@ -272,7 +293,8 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -291,7 +313,8 @@
         "9.Infusion rate"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -309,7 +332,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -326,7 +350,8 @@
         "9.Route of administration"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -344,7 +369,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -363,7 +389,8 @@
         "10.Renal impairment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -380,7 +407,8 @@
         "11.Ward management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 9,
@@ -397,7 +425,8 @@
         "8.Treatment endpoints"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 10,
@@ -416,7 +445,8 @@
         "12.Management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 11,
@@ -433,7 +463,8 @@
         "14.Follow-up schedule"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 12,
@@ -451,7 +482,8 @@
         "14.Return precautions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
       "group": 13,
@@ -467,7 +499,8 @@
         "15.Clinical case scenarios"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 13,
@@ -482,7 +515,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 13,
@@ -497,7 +531,8 @@
         "15.High-yield facts"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 14,
@@ -516,7 +551,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -536,6 +572,319 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "DKA burden and recurrence in clinical practice",
+      "text": "The 2027 ADA hospital standards report that hyperglycaemic crises account for approximately 1% of hospitalizations in people with diabetes. That denominator includes both DKA and HHS, not only DKA. DKA occurs in type 1 and type 2 diabetes, and population estimates depend on case definitions and access to inpatient care. Recurrent admissions prompt assessment of insulin access, missed doses, illness, education and socioeconomic barriers. A national Indian incidence estimate has not been independently verified here.",
+      "sources": [
+        "dkADA27",
+        "dkConsensus24"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Progression from insulin deficiency to circulatory compromise",
+      "text": "Inadequate effective insulin promotes lipolysis and hepatic ketone generation, which consumes bicarbonate and produces metabolic acidosis. Increased glucose delivery to urine, when present, causes osmotic fluid and electrolyte loss; vomiting can compound dehydration. Deep rapid breathing is respiratory compensation, not a primary pulmonary diagnosis. As volume and perfusion fall, renal clearance of glucose and ketones may decline and mental status or circulation can deteriorate. Serum potassium may initially mask whole-body depletion, then fall during correction.",
+      "sources": [
+        "dkConsensus24",
+        "dk2024"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression",
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "December 2026 ADA publication: distinguish DKA and HHS",
+      "text": "The ADA 2027 table retains three required DKA components: known diabetes or glucose of at least 200 mg/dL, significant ketones (blood beta-hydroxybutyrate at least 3 mmol/L or urine ketones at least 2+), and acidosis (pH below 7.3 and/or bicarbonate below 18 mmol/L). Approximately one in ten DKA presentations are described as euglycaemic in the standards. The HHS definition uses marked hyperglycaemia and hyperosmolality without significant ketonaemia or acidosis; mixed presentations occur. Do not dismiss low-glucose DKA in insulin deficiency, during pregnancy or with SGLT2 inhibitor exposure.",
+      "sources": [
+        "dkADA27",
+        "dkConsensus24"
+      ],
+      "fields": [
+        "5.Diagnostic criteria",
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Resolution, handover and recurrence prevention",
+      "text": "Separate the metabolic endpoint from the improvement in glucose. Review ketones, acid-base recovery, fluid state, renal function and potassium before changing treatment; consider persistent hyperchloraemic acidosis during recovery rather than relying on anion gap alone. Ensure the subcutaneous regimen is safely established with appropriate overlap per local protocol, and the precipitating problem is addressed. Reassess access to insulin and ketone supplies, sick-day instructions, follow-up and practical barriers rather than attributing recurrence simply to nonadherence.",
+      "sources": [
+        "dkConsensus24",
+        "dkADA27"
+      ],
+      "fields": [
+        "8.Treatment endpoints",
+        "11.Discharge criteria",
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Guideline reconciliation: ADA 2027 and 2024 consensus",
+      "text": "The 2027 ADA hospital standards were published in December 2026 and supersede the 2026 annual standards for current selected diagnostic claims. The multi-society 2024 adult hyperglycaemic-crises consensus remains a detailed treatment source here. Earlier ICMR guidance provides Indian-system context but may use an older glucose threshold or electrolyte pathway. Use the institution-specific validated adult protocol before orders; pregnancy, children and severe renal or cardiac impairment require a separate approach.",
+      "sources": [
+        "dkADA27",
+        "dkConsensus24",
+        "dkICMR"
+      ],
+      "fields": [
+        "18.Guideline comparison",
+        "18.Guideline publication date"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: case 3",
+      "text": "A known diabetic adult has beta-hydroxybutyrate 4 mmol/L, pH 7.28 and glucose 165 mg/dL. Which statement is correct?\nA. DKA cannot occur below 200\nB. Ketosis plus acidosis and diabetes meet the 2027 DKA criteria\nC. All ketones indicate HHS\nD. Glucose alone establishes resolution\nAnswer: B. Known diabetes substitutes for the glucose threshold but the ketosis and acidosis components remain necessary.",
+      "sources": [
+        "dkADA27"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Original MCQ: case 4",
+      "text": "After treatment glucose has fallen to normal, but blood ketones remain significantly elevated and acidosis persists. What must guide the next action?\nA. Stop all insulin solely because glucose is normal\nB. Continue the supervised ketosis-directed pathway with carbohydrate support as indicated\nC. Discharge immediately\nD. Never recheck potassium\nAnswer: B. Glucose often improves before ketosis; monitor the metabolic endpoint and avoid hypoglycaemia and potassium-related harm.",
+      "sources": [
+        "dkConsensus24"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Original MCQ: case 5",
+      "text": "A patient with DKA has apparently normal serum potassium before treatment. Which explanation is most important?\nA. Total body potassium is necessarily normal\nB. Potassium depletion can coexist with normal serum concentration\nC. Insulin cannot change potassium\nD. Acidosis always causes low serum potassium\nAnswer: B. Osmotic urinary losses and shifts between compartments make the measured concentration an unreliable measure of total-body stores.",
+      "sources": [
+        "dkConsensus24"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Metabolic syndrome rather than a glucose reading",
+      "text": "DKA is defined by ketone accumulation and metabolic acidosis in the setting of diabetes or the guideline-defined hyperglycaemia component. Hyperosmolar hyperglycaemic state (HHS) differs through marked hyperosmolarity and hyperglycaemia without significant ketonaemia/acidosis, though mixed crises occur. A glucose concentration alone cannot determine diagnosis, severity or resolution. This adult chapter excludes a universal paediatric or obstetric regimen because fluid and insulin decisions, risk and monitoring differ; consult the appropriate clinical pathway.",
+      "sources": [
+        "dkADA27",
+        "dkConsensus24"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Burden estimates and interpretation of admissions",
+      "text": "Case ascertainment differs according to diabetes type, diagnostic thresholds, local access to blood ketone measurement, inpatient coding and referral patterns. Hospital mortality and readmission figures represent selected hospital populations, not all people with diabetes. The 2024 consensus reports that modern outcomes vary with population and healthcare setting, with substantial costs of admission. Epidemiological findings should guide prevention and resource planning, not be used to predict an individual outcome without severity and underlying disease assessment. Recognize particular vulnerability when insulin or follow-up is inaccessible.",
+      "sources": [
+        "dkConsensus24",
+        "dkADA27"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Precipitating events and actionable history",
+      "text": "Infection and omission or interruption of insulin are common precipitating considerations, but DKA can also reveal previously unrecognized diabetes. Evaluate acute myocardial illness, other physiological stress, medication changes, vomiting or fasting and inadequate insulin delivery. SGLT2 inhibitor exposure can be associated with a lower glucose presentation. Do not presume nonadherence without asking about affordability, availability, pump/device problems, education, fear of hypoglycaemia and access to sick-day assistance. Identification and treatment of a precipitant are as important for preventing recurrence as correction of the acute metabolic abnormalities.",
+      "sources": [
+        "dkConsensus24",
+        "dkADA27"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Drug history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Acid-base reasoning: why pH and chemistry can disagree",
+      "text": "Ketone acids consume buffering capacity and lower bicarbonate; compensatory ventilation helps lower carbon dioxide. Coexisting vomiting, respiratory disease or lactic acidosis can alter the measured pH and anion gap, so interpret the actual biochemical components rather than assuming every low bicarbonate has the same cause. During recovery, chloride-related non-gap acidosis can persist after ketones resolve. This is why serial ketone and acid-base assessment is more informative than relying on glucose or anion gap as the sole treatment endpoint.",
+      "sources": [
+        "dkConsensus24",
+        "dk2024"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "5.Laboratory interpretation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Why correction can uncover additional risk",
+      "text": "Fluid replacement and insulin change the distribution of electrolytes and glucose while improving perfusion and interrupting ketogenesis. Potassium can fall rapidly as insulin moves potassium intracellularly, even when the initial level seemed reassuring; glucose may normalize before ketoacidosis resolves. Reassess fluid status, potassium, glucose and acid-base results at the protocol-defined times, with closer observation if unstable. In a mixed hyperosmolar crisis, the trajectory of effective osmolality is also relevant. Physiological improvement must be monitored rather than inferred from a single normal value.",
+      "sources": [
+        "dkConsensus24",
+        "dk2024"
+      ],
+      "fields": [
+        "3.Disease progression",
+        "12.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Distinguish metabolic breathing from respiratory pathology",
+      "text": "Deep rapid breathing may arise from metabolic compensation, while nausea, vomiting, abdominal pain, thirst, polyuria and dehydration support a hyperglycaemic crisis. Abdominal pain can also reflect a precipitating surgical or infectious condition; persistence after metabolic correction requires reassessment. Evaluate mental state, circulation, urine output and respiratory work. A person with near-normal glucose and severe nausea or deep breathing can still have DKA, especially with a relevant diabetes history or drug exposure. Obtain appropriate bedside and laboratory assessment rather than relying on classic symptoms.",
+      "sources": [
+        "dkConsensus24",
+        "dkADA27"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Red flags",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Other causes of ketones and acidosis",
+      "text": "Ketones can occur in starvation or alcohol-related ketoacidosis, while lactic acidosis, renal dysfunction or toxins can cause metabolic acidosis with other mechanisms. Hyperosmolar hyperglycaemic state has different biochemical criteria and may overlap with DKA. Review history of diabetes, food and alcohol intake, medication exposure, glucose, quantitative ketone measurement, pH, bicarbonate, osmolality and perfusion; investigate relevant alternative precipitants. A mixed or atypical biochemical picture warrants expert interpretation rather than imposing a diagnosis from an isolated ketone result or applying a fixed protocol without checking criteria.",
+      "sources": [
+        "dkConsensus24",
+        "dkADA27"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Laboratory differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Severity assessment as a continuous bedside process",
+      "text": "Severity grading in the consensus incorporates ketone concentration, bicarbonate or pH and altered consciousness, but each variable may not fit one category. Consider shock, sepsis, kidney injury, pregnancy, heart failure, mixed HHS and capacity for repeated biochemical monitoring. An apparently mild laboratory pattern with major comorbidity or deterioration may need higher-acuity care. Conversely selected uncomplicated mild DKA may be managed in a suitable monitored environment under a validated protocol. Do not use a grade as a substitute for serial clinical and laboratory reassessment.",
+      "sources": [
+        "dkConsensus24",
+        "dkADA27"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Treatment complications and safety monitoring",
+      "text": "DKA may be complicated by acute kidney injury, shock and electrolyte abnormalities; treatment can produce hypoglycaemia, hypokalaemia or fluid overload, especially with organ impairment. A persistent non-anion-gap acidosis may reflect chloride shifts rather than ongoing ketoacidosis. New neurological symptoms require urgent assessment, including consideration of osmotic or other intracranial complications. Ensure the correct insulin and fluid pathways and repeat measurements; avoid administering concentrated potassium outside approved dilution, infusion and monitoring standards. Review unexpected trends and escalate instead of continuing a standard order unchanged.",
+      "sources": [
+        "dkConsensus24",
+        "dk2024"
+      ],
+      "fields": [
+        "12.Treatment-related complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Practical prevention and patient education before discharge",
+      "text": "Provide an individualized written sick-day plan addressing ongoing basal insulin, glucose and ketone checks, fluid intake where tolerated, medicines that may need review during illness and criteria for seeking urgent care. Teach recognition of vomiting, persistent ketones, inability to maintain intake and abnormal breathing, and ensure patients know how to obtain urgent help. Assess insulin and monitoring supply, technique, caregiver support and cost barriers; consider diabetes educator and early follow-up. Review SGLT2 inhibitor risks and future use with the treating clinician, especially following an episode of DKA.",
+      "sources": [
+        "dkConsensus24",
+        "dkADA27"
+      ],
+      "fields": [
+        "12.Prevention",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"
     }
   ]

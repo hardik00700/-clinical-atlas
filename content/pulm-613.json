@@ -1,0 +1,822 @@
+{
+  "id": 613,
+  "title": "Community-acquired pneumonia (adult CAP)",
+  "related": [
+    159,
+    160,
+    6,
+    615,
+    608,
+    97,
+    1051,
+    1063
+  ],
+  "refs": {
+    "capMSD": [
+      "MSD Professional, community-acquired pneumonia, existing source",
+      "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/community-acquired-pneumonia"
+    ],
+    "capATS25": [
+      "ATS adult CAP guideline update 2025 (2026 journal issue), DOI 10.1164/rccm.202507-1692ST",
+      "https://doi.org/10.1164/rccm.202507-1692ST"
+    ],
+    "capATSNews": [
+      "ATS official 2025 guideline publication and scope",
+      "https://site.thoracic.org/press-releases/treatment-with-antibiotics-and-steroids-in-adults-with-pneumonia-addressed-in-latest-clinical-practice-guideline"
+    ],
+    "capATS19": [
+      "ATS/IDSA adult CAP 2019 summary, inpatient empiric treatment",
+      "https://www.idsociety.org/globalassets/idsa/practice-guidelines/community-acquired-pneumonia-in-adults/executive_summary.pdf#page=7"
+    ],
+    "capRisk": [
+      "ATS/IDSA 2019, resistant organism risk and de-escalation",
+      "https://www.idsociety.org/globalassets/idsa/practice-guidelines/community-acquired-pneumonia-in-adults/executive_summary.pdf#page=9"
+    ],
+    "capPath": [
+      "IDSA CAP pathway, initial evaluation",
+      "https://www.idsociety.org/globalassets/idsa/practice-guidelines/community-acquired-pneumonia-in-adults/cap-clinical-pathway-final-online.pdf#page=2"
+    ],
+    "capICMR": [
+      "ICMR/DHR adult acute respiratory infection workflow, 2019",
+      "https://www.icmr.gov.in/icmrobject/uploads/Documents/1725444938_stw_manual_v1_stw_i.pdf#page=61"
+    ],
+    "capIndiaAMR": [
+      "ICMR antimicrobial treatment guidelines 2019, table 4.2 adult CAP",
+      "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf#page=45"
+    ],
+    "capICMRPath": [
+      "ICMR AMR treatment portal, annexure B.12.5 CAP organisms",
+      "https://amrtg.icmr.org.in/annexure-info/2%23B.18"
+    ],
+    "capNICE": [
+      "NICE NG250 pneumonia, 2025",
+      "https://www.nice.org.uk/guidance/ng250"
+    ],
+    "capCURB": [
+      "NICE NG250 Box 2, CURB65",
+      "https://www.nice.org.uk/guidance/ng250/resources/pneumonia-diagnosis-and-management-pdf-66144010347205#page=12"
+    ],
+    "capHospital": [
+      "NICE NG250 adult hospital care, antimicrobial duration and corticosteroids",
+      "https://www.nice.org.uk/guidance/ng250/resources/visual-summary-community-acquired-pneumonia-adults-presenting-to-hospital-pdf-15434376301#page=2"
+    ],
+    "capFollow": [
+      "NICE NG250 recommendations 1.12.1–1.12.3, follow-up chest radiography",
+      "https://www.nice.org.uk/guidance/ng250/resources/pneumonia-diagnosis-and-management-pdf-66144010347205#page=39"
+    ],
+    "capDisagree": [
+      "IDSA commentary, February 2026, disagreement with 2025 ATS recommendations on virus-positive CAP",
+      "https://www.idsociety.org/science-speaks-blog/2026/antibiotics-in-community-acquired-pneumonia-when-respiratory-viruses-are-detected-adding-more-fuel-to-the-fire/"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Definition and scope",
+      "text": "Community-acquired pneumonia is an acute infection involving the pulmonary parenchyma acquired outside hospital or a relevant healthcare-associated setting. In adults, compatible symptoms and signs with evidence of a new pulmonary infiltrate support diagnosis. Radiographic consolidation is a pattern, not a pathogen diagnosis. The main pathway here concerns immunocompetent nonpregnant adults; hospital-acquired pneumonia, ventilation-associated infection, aspiration syndromes, tuberculosis and immunocompromised hosts require additional pathways and different antimicrobial considerations.",
+      "sources": [
+        "capMSD",
+        "capATS25",
+        "capPath"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Burden and Indian context",
+      "text": "The ATS publication accompanying its 2025 update cites more than two million pneumonia deaths globally in 2021 from Global Burden of Disease estimates. That figure includes pneumonia broadly and is not an incidence estimate for adult Indian CAP. Older adults, people with chronic lung and cardiovascular disease and those with impaired host defences carry substantial risk. In India a prolonged or atypical respiratory presentation requires attention to tuberculosis and local resistance. A representative contemporary adult Indian CAP incidence was not established in this chapter.",
+      "sources": [
+        "capATSNews",
+        "capICMR",
+        "capIndiaAMR"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Likely organisms and exposure-dependent differential",
+      "text": "Streptococcus pneumoniae, Haemophilus influenzae and respiratory viruses are common considerations; Mycoplasma pneumoniae, Chlamydia pneumoniae and Legionella may be relevant. Severe disease, post-influenza illness or individual exposure can alter the differential. Do not infer MRSA or Pseudomonas solely from a diagnosis of CAP; previous respiratory isolation, advanced airway disease and recent hospitalization with parenteral antibiotics are important context for decisions about broader therapy. Local data and diagnostic results should refine empirical coverage.",
+      "sources": [
+        "capICMRPath",
+        "capATS19",
+        "capRisk"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Host factors and prevention opportunities",
+      "text": "Ask about age, smoking, chronic lung disease, diabetes, renal or cardiac disease, frailty, immunosuppression, swallowing and aspiration risk, prior antibiotics, respiratory outbreak exposure and vaccination. Barriers to early care, ability to take oral medicines and safe follow-up modify the management setting. Recurrent infection in the same lung region may suggest obstruction or structural disease rather than repeated uncomplicated infections.",
+      "sources": [
+        "capMSD",
+        "capPath",
+        "capICMR"
+      ],
+      "fields": [
+        "1.Predisposing factors",
+        "4.Past medical history",
+        "4.Travel and exposure history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Infection, inflammation and gas exchange",
+      "text": "Microorganisms reach the lower airway, often via aspiration of colonized oropharyngeal material or inhalation, and evade local defences. The inflammatory response recruits cells and fluid into distal airways and alveoli, impairing ventilation of perfused regions. This can cause shunt-like hypoxaemia even when ventilation in other areas is adequate. Increased respiratory drive and work of breathing arise from gas-exchange impairment and systemic inflammation. Pleuritic pain may reflect inflammation adjacent to the pleural surface.",
+      "sources": [
+        "capMSD",
+        "capATS19"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Progression from localized infection to organ dysfunction",
+      "text": "Early focal inflammation may produce fever, cough and focal pain; spread or severe host response can cause multilobar involvement, worsening oxygenation and respiratory fatigue. Systemic inflammation can produce sepsis, vasodilatation, impaired perfusion and kidney or other organ dysfunction. Pleural fluid may become infected, or tissue necrosis and abscess may occur. Reassess the trend in oxygen requirement, circulation and consciousness rather than interpreting fever alone as a marker of clinical progression.",
+      "sources": [
+        "capMSD",
+        "capPath",
+        "capHospital"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression",
+        "12.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Clinical presentation and examination",
+      "text": "Elicit timing of fever, dry or productive cough, dyspnoea, pleuritic pain, chills and functional decline. Older or frail patients may show confusion or reduced intake rather than prominent fever. Record respiratory rate, oxygen saturation, heart rate, temperature, blood pressure and mental state. Focal crackles, bronchial breathing, impaired percussion resonance or increased vocal transmission support consolidation but are neither universal nor sufficient for the diagnosis. Pleural fluid can modify these findings.",
+      "sources": [
+        "capMSD",
+        "capICMR"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "3.Signs",
+        "4.Vital signs",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Red flags and diagnostic context",
+      "text": "Rapidly increasing breathlessness, marked tachypnoea, new confusion, cyanosis, hypotension, oliguria or inability to maintain oral intake demand urgent assessment. Haemoptysis, chronic weight loss, night sweats, recurrent focal symptoms, recent aspiration or prolonged cough should broaden the differential. Document antibiotic exposure, prior resistant isolates and drug allergy before selecting empirical treatment, and obtain information about support at home.",
+      "sources": [
+        "capPath",
+        "capICMR",
+        "capHospital"
+      ],
+      "fields": [
+        "3.Red flags",
+        "4.History of presenting illness",
+        "4.Drug history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Imaging to support diagnosis",
+      "text": "Chest radiography helps confirm an infiltrate and may show pleural effusion, multilobar involvement or alternative pathology. A normal early image in a strongly suspicious case does not exclude evolving illness; consider repeat or alternative imaging when clinically appropriate. The 2025 ATS update addresses lung ultrasound as an alternative in settings with appropriate expertise. Interpretation depends on operator skill, image availability and lesion location. CT is reserved for selected uncertain cases or suspected complications, not routine confirmation in every low-risk patient.",
+      "sources": [
+        "capATS25",
+        "capMSD",
+        "capNICE"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Imaging"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Microbiology and respiratory virus testing",
+      "text": "The intensity of microbiological testing depends on severity and whether results would change treatment. Obtain quality respiratory samples and blood cultures in appropriate severe or resistant-pathogen-risk cases, preferably before antibiotics when this can be done without delaying urgent treatment. Consider respiratory virus testing based on epidemiology and treatment implications; a positive viral test does not always exclude bacterial coinfection. In India order appropriate TB investigations when the history or imaging suggests it.",
+      "sources": [
+        "capPath",
+        "capRisk",
+        "capICMR"
+      ],
+      "fields": [
+        "5.Microbiological investigations",
+        "5.Initial investigation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Laboratory evaluation and limitations",
+      "text": "For hospitalized or acutely ill adults, blood count, electrolytes, renal function and glucose help identify complications and guide safe therapy; evaluate gases and lactate where respiratory failure or sepsis is suspected. Urea can contribute to severity scores, but interpretation varies with renal water balance. Inflammatory markers can support reassessment if treatment failure is suspected; neither a single normal CRP nor procalcitonin measurement alone excludes bacterial pneumonia in a clinically concerning presentation.",
+      "sources": [
+        "capHospital",
+        "capPath",
+        "capMSD"
+      ],
+      "fields": [
+        "5.Laboratory investigations",
+        "5.Monitoring investigations"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Pneumonia mimics and distinguishing features",
+      "text": "Acute bronchitis usually lacks clear parenchymal evidence; COPD or asthma exacerbation can cause widespread wheeze without consolidation. Heart failure may cause bilateral oedema with orthopnoea and volume findings, and embolism may cause sudden pleurisy, tachycardia and hypoxaemia. Tuberculosis, malignancy and post-obstructive infection are important causes of persistent or recurrent imaging abnormalities. Aspiration pneumonitis can occur after gastric-content aspiration without initial bacterial infection. Interpret time course, exposures and imaging together.",
+      "sources": [
+        "capMSD",
+        "capICMR"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "CURB-65: hospital mortality-risk support",
+      "text": "Give one point each for new confusion, urea greater than 7 mmol/L, respiratory rate at least 30/min, systolic BP below 90 or diastolic BP no more than 60 mmHg, and age at least 65 years. NICE groups 0–1 as lower, 2 as intermediate and 3–5 as higher mortality risk; combine with clinical judgment. In community settings CRB-65 omits urea. Do not use a low score alone to discharge a person with hypoxaemia, unsafe oral intake or unreliable follow-up.",
+      "sources": [
+        "capCURB",
+        "capICMR"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Limitations",
+        "7.Severity scores",
+        "7.Score calculation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Severity and escalation beyond a score",
+      "text": "Physiologic compromise and organ support requirements often outweigh a numerical score. Assess oxygen needs, work of breathing, circulation, mentation, renal function, acute comorbidity and trajectory. Hospital or critical-care review is particularly important with acute respiratory failure, shock, increasing oxygen requirements or failure of initial treatment. PSI or CURB-65 can aid disposition, but scores estimate risk in defined populations and do not replace recognition of serious illness.",
+      "sources": [
+        "capPath",
+        "capHospital",
+        "capNICE"
+      ],
+      "fields": [
+        "7.Management implications",
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Treatment plan and site of care",
+      "text": "Plan treatment based on risk, suspected pathogen, oxygenation, oral tolerance, comorbidities, medication safety and capacity for reassessment. Low-risk clinically stable patients may be suitable for outpatient care with clear safety-netting. Hospitalized adults need supportive treatment, severity-appropriate testing and timely empiric therapy with later review. Seek prompt expert support for immunosuppression, pregnancy, suspected TB, complicated pleural infection or unusual pathogens rather than applying this standard pathway mechanically.",
+      "sources": [
+        "capPath",
+        "capICMR",
+        "capHospital"
+      ],
+      "fields": [
+        "8.Goals of treatment",
+        "8.Management algorithm"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Indian empirical outpatient and ward choices",
+      "text": "ICMR adult CAP guidance from 2019 favours beta-lactam therapy over macrolide monotherapy for low-risk outpatients because resistance may limit the latter. It gives co-amoxiclav as a preferred example, with additional macrolide or doxycycline coverage for selected comorbidities/recent antimicrobial use. For non-ICU admission ceftriaxone plus macrolide or doxycycline is an example. Adjust to current institutional antibiogram, allergy, renal/hepatic function and specific organism suspicion; do not automatically broaden or use fluoroquinolones when TB has not been adequately considered.",
+      "sources": [
+        "capIndiaAMR",
+        "capICMR",
+        "capATS19"
+      ],
+      "fields": [
+        "8.Empirical treatment",
+        "18.Indian guidelines"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Example supervised ward regimen and preparation caveats",
+      "text": "The Indian 2019 adult workflow lists IV ceftriaxone 1 g twice daily plus oral azithromycin 500 mg once daily among options for selected higher-risk adult presentations. This is a named historical local-source example, not a universal order; the patient category, current institutional protocol, allergy, renal/hepatic impairment, prior microbiology and route tolerance determine whether it is suitable. Beta-lactams inhibit bacterial cell-wall synthesis; macrolides inhibit bacterial protein synthesis. Verify current product and infusion instructions, and reassess as results return.",
+      "sources": [
+        "capICMR",
+        "capIndiaAMR"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Mechanism of action"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "contraindications",
+      "heading": "Safety, interactions and antimicrobial stewardship",
+      "text": "Consider immediate and severe delayed beta-lactam allergy accurately rather than treating every intolerance as anaphylaxis. Macrolides can prolong QT and interact with other medicines; fluoroquinolones have important adverse effects and may obscure TB diagnosis. Review arrhythmia history, renal and liver function and drug interactions before treatment. Add targeted resistant-organism coverage only when indicated by severity, locally validated risks or microbiology, and narrow promptly when safe.",
+      "sources": [
+        "capRisk",
+        "capIndiaAMR",
+        "capMSD"
+      ],
+      "fields": [
+        "9.Contraindications",
+        "9.Adverse effects",
+        "9.Drug interactions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "interactions",
+      "heading": "MRSA and Pseudomonas decisions",
+      "text": "Previous respiratory isolation is especially relevant. ATS/IDSA 2019 distinguishes nonsevere versus severe CAP with recent hospitalization and IV antibiotics within 90 days and validated resistance risks; obtain appropriate cultures and use risk-adapted coverage rather than treating all hospitalized patients broadly. In severe cases with appropriate risk, empiric extended-spectrum coverage may be needed; review microbiology and clinical response at about 48 hours to reduce or discontinue unnecessary coverage. Local susceptibility and facility policy remain central.",
+      "sources": [
+        "capRisk",
+        "capATS19",
+        "capPath"
+      ],
+      "fields": [
+        "8.Treatment de-escalation",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "dose_adjustments",
+      "heading": "Population and organ-function adjustments",
+      "text": "Dose, interval and route depend on the specific antibiotic, renal clearance, hepatic function, severity and product. Frail adults may have deceptively low creatinine from reduced muscle mass, so verify kidney function and medication history. Pregnancy, severe immune compromise, structural lung disease with repeated resistant isolates, aspiration risk and dialysis warrant tailored pathway review. Do not use a universal antibiotic adjustment table for all agents; consult the actual current formulary and pharmacy when organ function changes.",
+      "sources": [
+        "capMSD",
+        "capNICE",
+        "capICMR"
+      ],
+      "fields": [
+        "9.Renal dose adjustment",
+        "9.Hepatic dose adjustment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Duration and viral-test controversy in the 2025 update",
+      "text": "NICE NG250 generally stops adult CAP antibiotics after five days if clinically stable and microbiology does not require longer. The ATS 2025 update suggests shorter therapy (minimum three days) for selected stable nonsevere cases, while severe CAP needs at least five days; complication, pathogen and patient factors can require longer. ATS and IDSA differ on empiric antibacterial therapy in certain virus-positive CAP situations, so use severity, coinfection risk and local policy, not a blanket positive-test rule.",
+      "sources": [
+        "capATS25",
+        "capHospital",
+        "capDisagree"
+      ],
+      "fields": [
+        "9.Duration of treatment",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Emergency management and sepsis escalation",
+      "text": "Assess airway, breathing and circulation immediately; administer controlled oxygen according to the patient-specific saturation target, establish monitoring and assess perfusion. Patients with acute respiratory failure, deteriorating awareness, shock, or rapidly increasing oxygen needs require urgent monitored care and critical-care input. Obtain necessary samples without delaying time-critical antimicrobials or resuscitation. Reassess fluid response and overload risk; do not administer repeated unassessed boluses in frail adults or heart failure.",
+      "sources": [
+        "capPath",
+        "capHospital",
+        "capICMR"
+      ],
+      "fields": [
+        "8.Emergency management",
+        "8.Initial stabilization",
+        "11.Deterioration criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Respiratory support and selected corticosteroids",
+      "text": "When standard oxygen cannot maintain the intended target, NICE advises considering high-flow nasal oxygen in suitable monitored patients after multidisciplinary assessment; selected comorbid conditions may warrant NIV or CPAP, and deterioration requires invasive-airway evaluation. NICE 2025 considers a short corticosteroid course in high-severity adult CAP alongside antibiotics; nonsevere cases do not justify routine steroids solely for pneumonia. Distinguish this from separate indications such as asthma, COPD or refractory shock. Monitor glucose and infection-related risks and follow current local critical-care guidance.",
+      "sources": [
+        "capHospital",
+        "capATS25"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "11.Immediate interventions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Pleural and systemic complications",
+      "text": "Parapneumonic effusion, empyema, necrotizing infection, lung abscess, respiratory failure and sepsis are important complications. Persistent fever, pleuritic pain, an enlarging effusion or failure to improve should prompt reassessment for an infected pleural space, obstruction or resistant/different pathogen. Empyema generally requires drainage assessment as well as antimicrobial therapy. Acute kidney injury, delirium and cardiac decompensation may complicate severe infection and modify management and prognosis.",
+      "sources": [
+        "capMSD",
+        "capHospital",
+        "capIndiaAMR"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Life-threatening complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Clinical stability, reassessment and discharge",
+      "text": "Improvement should be judged by oxygenation and respiratory effort, vital signs, alertness, oral intake, temperature trajectory and ability to manage at home, not just a falling inflammatory marker. Review antibiotics and switch route or narrow when appropriate. Reassess rapidly worsening symptoms, new complications or failure to improve. NICE suggests considering CRP or procalcitonin on day three or four if there is concern about treatment failure. Provide clear return precautions and timely follow-up.",
+      "sources": [
+        "capHospital",
+        "capPath",
+        "capNICE"
+      ],
+      "fields": [
+        "11.Discharge criteria",
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Selective follow-up imaging rather than universal imaging",
+      "text": "NICE NG250 does not recommend a routine follow-up chest radiograph for every person discharged after pneumonia. Consider imaging at roughly six weeks for people with lung cancer/underlying respiratory disease risk (including smokers or older adults), persistent or worsening symptoms or unexplained weight loss. Use recent imaging, frailty, prognosis and patient preferences to decide. In India persistent symptoms may also need specific TB evaluation rather than repeated empiric antibiotics.",
+      "sources": [
+        "capFollow",
+        "capICMR"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "5.Imaging"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention and reducing future episodes",
+      "text": "Encourage tobacco cessation, influenza and pneumococcal vaccination according to applicable age and risk recommendations, management of chronic illnesses and appropriate aspiration precautions when swallowing is impaired. Respiratory hygiene and early evaluation of progressive infection reduce preventable harm. For repeated focal pneumonia assess underlying obstruction or structural lung disease; address difficulty accessing treatment and support before discharge. Vaccination schedules and products depend on the local public-health and clinical recommendations.",
+      "sources": [
+        "capMSD",
+        "capNICE",
+        "capICMR"
+      ],
+      "fields": [
+        "12.Prevention",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Current guidelines, disagreements and source limits",
+      "text": "ATS 2025 updates four focused questions from the 2019 ATS/IDSA guideline, including imaging, virus-positive disease, treatment duration and systemic corticosteroids. NICE NG250 2025 provides current UK guidance for care setting, treatment, reassessment and selective imaging. The ICMR 2019 adult sources give Indian-context empirical examples and TB considerations, not a guarantee of current local susceptibility; use current local AMR guidance. IDSA did not endorse the 2025 ATS update, highlighting a disagreement in certain virus-positive patients. Selected claims were source checked; independent clinical sign-off remains pending.",
+      "sources": [
+        "capATS25",
+        "capDisagree",
+        "capNICE",
+        "capIndiaAMR",
+        "capICMR"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Original MCQ: CAP case 1",
+      "text": "A 70-year-old adult with CAP has new confusion, urea 5 mmol/L, RR 34/min and BP 112/64. What is CURB-65?\nA. 1\nB. 2\nC. 3\nD. 5\nAnswer: C. Age, confusion and respiratory rate each score one; neither urea nor blood pressure meets the specified threshold. Use the score in clinical context.",
+      "sources": [
+        "capCURB"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Original MCQ: CAP case 2",
+      "text": "A 35-year-old has a low CURB-65 but increasing oxygen requirement and inability to maintain oral intake. What is the best interpretation?\nA. Low score overrides all clinical findings\nB. Reassess urgently and consider hospital care\nC. No monitoring needed\nD. Pneumonia excluded\nAnswer: B. Disposition depends on physiologic compromise and practical care, not just mortality score.",
+      "sources": [
+        "capPath",
+        "capHospital"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: CAP case 3",
+      "text": "A stable nonsevere patient improves on inpatient antibiotics and cultures remain negative. What principle guides duration?\nA. Treat every case for 30 days\nB. Clinical stability and current local duration guideline\nC. Stop whenever first dose administered\nD. Always broaden therapy\nAnswer: B. NICE uses five days in most stable adults; ATS permits selected shorter nonsevere courses. Complications and microbiology change the decision.",
+      "sources": [
+        "capHospital",
+        "capATS25"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: CAP case 4",
+      "text": "A patient with CAP has prior respiratory Pseudomonas isolation. Which action is most relevant?\nA. Ignore previous microbiology\nB. Obtain appropriate cultures, assess severity and resistance risk and select local risk-adapted therapy\nC. Prescribe only cough suppressant\nD. Assume TB excluded\nAnswer: B. Prior isolation strongly influences empirical choice and supports microbiological reassessment and de-escalation.",
+      "sources": [
+        "capRisk",
+        "capATS19"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Original MCQ: CAP case 5",
+      "text": "A 68-year-old smoker has persistent symptoms and weight loss following treatment for pneumonia. Which follow-up principle is appropriate?\nA. Never repeat imaging\nB. Consider follow-up chest radiograph and investigate underlying disease\nC. Repeat identical antibiotics indefinitely\nD. Routine imaging for every unrelated patient\nAnswer: B. NICE recommends selective follow-up imaging with malignancy risk or persistent/deteriorating symptoms.",
+      "sources": [
+        "capFollow"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Clinical, radiographic and etiological classification",
+      "text": "Separate the clinical syndrome from the anatomical and microbial descriptions. Lobar or multifocal airspace opacities and interstitial patterns can help characterize the disease, but they overlap between organisms and other pathologies. A clinical diagnosis may be necessary where imaging is unavailable, especially during prompt assessment of serious illness, yet uncertain findings should be reviewed rather than assumed to confirm infection. Classify severity and acquisition setting separately: a clinically stable community patient and one requiring ventilatory support may have the same pathogen yet very different treatment needs.",
+      "sources": [
+        "capMSD",
+        "capPath",
+        "capATS25"
+      ],
+      "fields": [
+        "1.Classification",
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Interpret pneumonia statistics and clinical risk appropriately",
+      "text": "Mortality estimates depend on whether pneumonia is recorded as a primary cause of death, a complication of another disease, or a hospital diagnosis. These denominators do not identify the proportion of adults with pneumonia who have pneumococcal infection or need broad antibiotics. Epidemiological context is useful for recognizing vulnerability, seasonal respiratory viruses and healthcare access, but clinical severity and local microbiology guide treatment. In India, outpatient prescribing must also account for tuberculosis as a competing diagnosis and avoid extrapolating an ICU pathogen distribution to otherwise stable patients.",
+      "sources": [
+        "capATSNews",
+        "capICMR",
+        "capICMRPath",
+        "capIndiaAMR"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Why oxygenation and physical signs differ across patients",
+      "text": "As alveolar gas is replaced by inflammatory exudate, sound transmission through consolidated tissue can increase, producing bronchial-quality breath sounds in some patients. Fluid in the pleural space, obstruction or a deep lesion may instead reduce audible breath sounds. Inflammation also stimulates respiratory drive and can produce tachypnoea before obvious cyanosis. Poor oxygenation reflects both the extent of impaired aeration and physiological reserve, so existing COPD, cardiac disease or frailty may magnify functional consequences. These mechanisms explain why serial oximetry and respiratory effort are more useful than an isolated auscultatory finding.",
+      "sources": [
+        "capMSD",
+        "capHospital"
+      ],
+      "fields": [
+        "2.Mechanism of symptoms",
+        "2.Pathophysiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Recovery trajectory and recognition of a second problem",
+      "text": "After effective therapy, physiological stability and improved oral intake may precede full resolution of cough, fatigue or radiographic abnormalities. Lack of immediate radiographic clearing alone does not establish antibiotic failure. However a reversal of improvement, increasing respiratory support, persistent or new fever, pleural pain or circulatory dysfunction should prompt a renewed diagnosis and assessment of complications. Possible explanations include ongoing infection, inadequate drug exposure, a resistant organism, an undrained collection, aspiration, cardiac decompensation or an alternative diagnosis. Compare the current state with the recorded baseline rather than automatically extending treatment.",
+      "sources": [
+        "capMSD",
+        "capHospital",
+        "capFollow"
+      ],
+      "fields": [
+        "3.Disease progression",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Bedside approach to a discordant or persistent presentation",
+      "text": "Use discriminating clues rather than assuming every infiltrate represents ordinary CAP. Sudden pleuritic pain out of proportion to findings or provoking thrombotic risks can raise concern for embolism; orthopnoea, fluid overload and bilateral congestion suggest cardiac disease. Constitutional symptoms, haemoptysis and prolonged cough raise suspicion for tuberculosis or malignancy. Severe immune compromise changes the potential pathogens; repeated same-lobe disease raises the possibility of a local obstruction. Select targeted tests based on these findings, especially when expected improvement does not occur. In urgent respiratory distress, stabilize while investigating.",
+      "sources": [
+        "capMSD",
+        "capICMR",
+        "capPath"
+      ],
+      "fields": [
+        "6.Dangerous differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Recognize and investigate complications without delay",
+      "text": "A pleural effusion may be sterile or infected; increasing pain, persistent sepsis or a significant collection may trigger ultrasound and diagnostic drainage assessment by the treating team. New cavitation may suggest necrotizing infection or abscess and requires review of organism, aspiration risk and obstruction. Organ dysfunction can emerge beyond the lung: declining urine output, altered consciousness, hypotension and myocardial stress signal the need for systemic evaluation. Monitor trends, avoid assuming every persistent abnormality requires indiscriminate antibiotic expansion, and obtain prompt specialist review if drainage, respiratory support or critical care is required.",
+      "sources": [
+        "capMSD",
+        "capHospital",
+        "capPath"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Early recognition",
+        "12.Management"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention through vaccination review and safer recovery",
+      "text": "At a recovery visit review vaccination history and discuss appropriate current local influenza and pneumococcal immunization eligibility. In adults with impaired swallowing, assessment of swallowing and practical measures with the relevant care team can reduce aspiration events; recurrent respiratory infection may require a search for structural or immune vulnerability. Help people who smoke access cessation support. Explain that recurrence of fever, worsening dyspnoea, confusion or chest pain after discharge requires assessment, not automatic reuse of leftover antibiotics. Maintain follow-up for persistent symptoms or underlying disease risk.",
+      "sources": [
+        "capMSD",
+        "capNICE",
+        "capFollow"
+      ],
+      "fields": [
+        "12.Prevention",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "How to use the evidence sources at the bedside",
+      "text": "Open the local ICMR adult workflow and local antimicrobial policy first for the Indian prescribing setting, accounting for current resistance and available agents. Use the 2019 ATS/IDSA guideline and IDSA pathway for organized risk-based inpatient empirical selection, with the focused 2025 ATS update for its four questions and NICE 2025 for separate UK recommendations. Note disagreements rather than averaging recommendations: antibiotic duration, virus-positive illness and corticosteroid indications require clinical context. The reference links are originals or authoritative source pages; they do not replace drug labels, facility protocols or independent clinical approval.",
+      "sources": [
+        "capICMR",
+        "capATS19",
+        "capPath",
+        "capATS25",
+        "capDisagree",
+        "capNICE"
+      ],
+      "fields": [
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.References"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

@@ -37,6 +37,14 @@
     "brEpinephrine": [
       "DailyMed • epinephrine IV solution product label",
       "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60efd409-3555-4182-a68d-1cd7bc0d1bfc"
+    ],
+    "brALS25": [
+      "AHA 2025 adult advanced life support, bradycardia section",
+      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+    ],
+    "brSleep18": [
+      "ACC/AHA/HRS 2018 bradycardia guideline, chronic sinus node dysfunction",
+      "https://www.acc.org/-/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/Guidelines/2018/Guidelines_Made_Simple_2018_Bradycardia.pdf#page=16"
     ]
   },
   "rows": [
@@ -54,7 +62,8 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
       "group": 1,
@@ -71,7 +80,8 @@
         "1.Indian epidemiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
       "group": 2,
@@ -88,7 +98,8 @@
         "2.Mechanism of symptoms"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 2,
@@ -104,7 +115,8 @@
         "2.Molecular mechanisms"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 3,
@@ -123,7 +135,8 @@
         "3.Asymptomatic disease"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -141,7 +154,8 @@
         "4.Systemic examination"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 5,
@@ -156,7 +170,8 @@
         "5.Diagnostic criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -173,7 +188,8 @@
         "5.False-negative results"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -191,7 +207,8 @@
         "5.Functional testing"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -207,7 +224,8 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 5,
@@ -225,7 +243,8 @@
         "7.Limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 6,
@@ -242,7 +261,8 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 6,
@@ -259,7 +279,8 @@
         "8.Definitive management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 6,
@@ -277,7 +298,8 @@
         "8.Interventional management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -299,7 +321,8 @@
         "9.Indications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -317,7 +340,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -336,7 +360,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 7,
@@ -353,7 +378,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 8,
@@ -371,7 +397,8 @@
         "10.Pediatric patients"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -388,7 +415,8 @@
         "11.Clinical documentation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 10,
@@ -407,7 +435,8 @@
         "12.Early recognition"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 11,
@@ -424,7 +453,8 @@
         "14.Follow-up schedule"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 12,
@@ -442,7 +472,8 @@
         "14.Return precautions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
       "group": 13,
@@ -457,7 +488,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 13,
@@ -472,7 +504,8 @@
         "15.Clinical case scenarios"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 13,
@@ -488,7 +521,8 @@
         "15.Important exceptions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 14,
@@ -507,7 +541,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -528,6 +563,290 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Epidemiology and the population under study",
+      "text": "A slow sinus rate can occur in healthy trained adults and during sleep, while disease-related bradycardia is more likely with conduction-system disease, medication exposure or acute illness. Estimates depend on whether an ECG cohort counts incidental slow rates, symptomatic sinus node dysfunction or clinically important AV block. Device implantation figures measure selected treatment, not disease prevalence. An independently verified contemporary India-wide incidence of clinically important bradyarrhythmia is not available in this chapter.",
+      "sources": [
+        "br2018",
+        "brSleep18",
+        "brICMR"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Disease progression and variable escape rhythms",
+      "text": "When sinus impulse formation or AV conduction deteriorates, an escape focus may maintain circulation with a slower rhythm. Some patients remain well perfused at rest, yet cannot increase output during exertion; others experience pauses or abrupt syncope. Disease below the AV node can progress to a slower, unreliable ventricular escape and profound compromise. Monitor for changing conduction, declining blood pressure and altered consciousness, rather than assuming an initially stable tracing guarantees stability.",
+      "sources": [
+        "br2018",
+        "brALS25",
+        "brICMR"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Bradycardia with a pulse: assess the perfusion problem",
+      "text": "The AHA 2025 pathway is intended for a slow rhythm associated with clinical compromise. Evaluate unstable blood pressure, new confusion, ischaemic symptoms, shock and acute heart failure; support breathing and circulation, evaluate reversible causes and monitor during therapy. Atropine is an option for persistent compromised bradycardia; failure may require external pacing and/or monitored adrenergic support with urgent expert involvement. When circulation disappears, switch to cardiac arrest management rather than continuing to treat the heart rate in isolation.",
+      "sources": [
+        "brAHA",
+        "brALS25"
+      ],
+      "fields": [
+        "8.Emergency management",
+        "11.Resuscitation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Reassess symptom-rhythm correlation and device indication",
+      "text": "Keep the timeline of symptoms, rhythm recordings and treatment changes together. A patient with fatigue or syncope but no contemporaneous bradycardia may have another mechanism; correlate before committing to permanent pacing for sinus node dysfunction. Sleep-related slowing alone is generally not an indication, but warrants evaluation of underlying sleep or respiratory problems where appropriate. In contrast, acquired Mobitz II, high-grade or complete AV block without a reversible or physiological cause requires definitive pacing assessment even without symptoms.",
+      "sources": [
+        "br2018",
+        "brSleep18"
+      ],
+      "fields": [
+        "13.Indications",
+        "14.Follow-up schedule"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Original MCQ: case 3",
+      "text": "A trained athlete has a resting sinus rate of 48/min, normal BP, no symptoms and appropriate exertional rate response. What is the appropriate principle?\nA. Automatic atropine\nB. Permanent pacing based only on resting rate\nC. Assess clinical context and avoid automatic intervention\nD. Treat as pulseless arrest\nAnswer: C. Physiological sinus slowing without compromised circulation does not itself require the acute bradycardia pathway.",
+      "sources": [
+        "brAHA",
+        "br2018"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: case 4",
+      "text": "An adult with persistent compromised bradycardia has not improved after initial atropine. What next?\nA. Wait without monitoring\nB. Prepare external pacing and/or titrated adrenergic support with expert help\nC. Give oral atropine\nD. Use the stable wide tachycardia pathway\nAnswer: B. The 2025 adult pulse pathway provides these escalation options while considering transvenous pacing.",
+      "sources": [
+        "brAHA",
+        "brALS25"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Original MCQ: case 5",
+      "text": "An ambulatory monitor shows sinus bradycardia during sleep only. The patient has no other pacing indication. What is the best approach?\nA. Implant a pacemaker for all such pauses\nB. Review sleep-related causes and clinical context\nC. Give indefinite epinephrine\nD. Diagnose complete block automatically\nAnswer: B. Sleep-related sinus slowing alone is not a permanent pacing indication.",
+      "sources": [
+        "brSleep18"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Classify by impulse origin and conduction level",
+      "text": "The key distinction is sinus-node slowing or failure versus impairment of impulse propagation through the atrioventricular conduction system. First-degree AV delay has prolonged conduction without dropped beats; second-degree block intermittently fails to conduct, while complete AV block has independent atrial and ventricular activity. A junctional or ventricular escape rhythm may provide effective but sometimes unreliable circulation. Rate alone cannot reliably distinguish these mechanisms. Classify the pattern with a clinical tracing and assess whether it explains current symptoms or haemodynamic compromise.",
+      "sources": [
+        "br2018",
+        "brICMR"
+      ],
+      "fields": [
+        "1.Classification",
+        "5.ECG findings"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Why observed cases differ across clinical settings",
+      "text": "Physiological bradycardia and sleeping pauses are often discovered incidentally, whereas emergency cohorts select symptomatic patients, drug effects, acute ischaemia or serious conduction block. Ambulatory monitoring increases detection of intermittent rhythms that a short resting ECG can miss. Consequently, a reported percentage from a monitoring clinic or pacemaker service cannot establish community disease burden. In practical Indian care, access to ECG, ambulatory recording and pacing facilities may affect recognition and referral; record these limitations rather than assigning unsupported regional incidence.",
+      "sources": [
+        "br2018",
+        "brICMR",
+        "brSleep18"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Reversible versus progressive causes",
+      "text": "Review recently introduced or increased beta blockers, non-dihydropyridine calcium channel blockers, digoxin and other rate-slowing agents; renal dysfunction or interactions may amplify effects. Hypoxaemia, major electrolyte disturbance and myocardial ischaemia can aggravate bradycardia. Slowing may also reflect autonomic responses or sleep. The diagnostic task is to distinguish a reversible provoking problem from intrinsic conduction disease; both may coexist. A patient whose rhythm improves after medication review may still require monitoring if advanced block or recurrent symptoms are present.",
+      "sources": [
+        "brAHA",
+        "brALS25",
+        "br2018"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Drug history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Intermittent disease and risk of deterioration",
+      "text": "Conduction disease does not always produce a continuously slow rate. Alternation between normal conduction and high-grade block can cause episodic abrupt loss of output, so a normal tracing between symptoms is not definitive exclusion. Exercise intolerance may reflect failure to increase heart rate sufficiently, whereas syncope may reflect a pause, inadequate escape or another mechanism. Recognize underlying structural disease and monitor the transition between compensated and compromised circulation; the urgency depends on both rhythm type and physiological response.",
+      "sources": [
+        "br2018",
+        "brALS25"
+      ],
+      "fields": [
+        "3.Disease progression",
+        "1.Natural history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Correlation of symptoms with activity and rhythm",
+      "text": "Ask whether dizziness occurs at rest, during exercise, on standing or after medication changes. Obtain a witnessed description of syncope, associated chest symptoms and the time to recovery. Compare symptoms with rhythm recording whenever possible, because nonspecific fatigue or dizziness need not be caused by a slow pulse. In acute care prioritize mental state, breathing, pressure and signs of poor perfusion; in stable patients directed ambulatory monitoring may be more informative than repeated isolated resting readings.",
+      "sources": [
+        "br2018",
+        "brAHA"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "When a slow peripheral pulse is misleading",
+      "text": "Premature beats may not generate a detectable peripheral pulse, creating an apparent pulse deficit despite a higher electrical ventricular rate. Poor perfusion, technical monitor artefact, sinus arrhythmia and blocked atrial premature beats can also mimic conduction disease. Compare the ECG, arterial waveform or reliable pulse assessment in context. Distinguish physiological nocturnal slowing and drug-related effects from true intrinsic AV block, and investigate alternative causes of syncope when the rhythm does not correspond to symptoms. Avoid diagnosing a specific block from a single uncertain tracing.",
+      "sources": [
+        "br2018",
+        "brICMR",
+        "brAHA"
+      ],
+      "fields": [
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Risk stratification by physiology and mechanism",
+      "text": "A stable rate is not necessarily a low-risk rhythm. Persistent advanced acquired conduction block, prolonged symptomatic pauses, an unreliable escape rhythm, syncope with structural disease or evidence of ischaemia requires urgent assessment. In the AHA emergency pathway, cardiopulmonary compromise is recognized through hypotension, altered mental state, shock, acute heart failure or ischaemic symptoms; the approximate rate threshold supports clinical recognition but is not the sole indication for treatment. An asymptomatic individual with normal perfusion warrants a different evaluation.",
+      "sources": [
+        "br2018",
+        "brAHA",
+        "brALS25"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Rhythm deterioration and pacing-related vigilance",
+      "text": "Bradycardia-related low output may cause falls or head injury, ischemia, acute heart failure and renal or cerebral hypoperfusion. Advanced block can progress to arrest if an escape rhythm fails. Following temporary or permanent pacing, examine for persistent symptoms despite apparent electrical capture, bleeding, infection, lead displacement or other device problems. Electrical pacing spikes or QRS complexes do not establish effective mechanical output in isolation; reassess circulation and obtain expert device review for suspected failure.",
+      "sources": [
+        "br2018",
+        "brALS25",
+        "brICMR"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevent avoidable recurrence and missed warning signs",
+      "text": "Review medicines with the prescriber, including dose changes and interactions, and correct reversible contributors such as electrolyte derangement or sleep-associated problems. Provide a clear plan for worsening presyncope, syncope, chest pain or dyspnoea; these symptoms warrant reassessment rather than waiting for a routine visit. Patients with implanted devices should understand scheduled device checks and signs of infection or malfunction and follow the device team advice. Chronic pacing decisions are mechanism-specific, and prevention depends on addressing underlying cardiovascular disease, not trying to normalize every slow rate.",
+      "sources": [
+        "br2018",
+        "brSleep18",
+        "brICMR"
+      ],
+      "fields": [
+        "12.Prevention",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"
     }
   ]

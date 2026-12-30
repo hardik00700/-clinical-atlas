@@ -34,6 +34,10 @@
     "vtAde": [
       "DailyMed adenosine injection label",
       "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d28ff4f3-baf4-4640-ae00-f0eb065417be"
+    ],
+    "vtALS25": [
+      "AHA 2025 Adult Advanced Life Support, wide complex tachycardia",
+      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/"
     ]
   },
   "rows": [
@@ -51,7 +55,8 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
       "group": 1,
@@ -67,7 +72,8 @@
         "1.Risk factors"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
       "group": 2,
@@ -84,7 +90,8 @@
         "2.Mechanism of complications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 2,
@@ -101,7 +108,8 @@
         "2.Mechanism of treatment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "group": 3,
@@ -119,7 +127,8 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 4,
@@ -137,7 +146,8 @@
         "4.Clinical assessment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "group": 5,
@@ -154,7 +164,8 @@
         "5.Initial investigation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 5,
@@ -172,7 +183,8 @@
         "5.Diagnostic approach"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
       "group": 6,
@@ -190,7 +202,8 @@
         "6.Clinical differentiation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
       "group": 7,
@@ -209,7 +222,8 @@
         "7.Limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
       "group": 8,
@@ -226,7 +240,8 @@
         "11.Resuscitation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 8,
@@ -244,7 +259,8 @@
         "8.Management algorithm"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 8,
@@ -261,7 +277,8 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 8,
@@ -278,7 +295,8 @@
         "8.Management algorithm"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -298,7 +316,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -319,7 +338,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -338,7 +358,8 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 9,
@@ -357,7 +378,8 @@
         "9.Route of administration"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 10,
@@ -376,7 +398,8 @@
         "10.Critically ill patients"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 11,
@@ -395,7 +418,8 @@
         "11.ICU admission criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 11,
@@ -412,7 +436,8 @@
         "11.Immediate interventions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 12,
@@ -431,7 +456,8 @@
         "12.Early recognition"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 13,
@@ -448,7 +474,8 @@
         "14.Follow-up schedule"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "group": 13,
@@ -465,7 +492,8 @@
         "14.Return precautions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
       "group": 14,
@@ -482,7 +510,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 14,
@@ -499,7 +528,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "group": 15,
@@ -520,7 +550,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -540,6 +571,321 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Epidemiology and different clinical denominators",
+      "text": "VT may be found as brief runs on ambulatory monitoring, as sustained symptomatic tachycardia, during acute myocardial disease, or as a rhythm at cardiac arrest. These populations have different ascertainment and prognosis; a prevalence from a selected cardiomyopathy or implanted-device cohort is not a general population estimate. Prior infarction and structural heart disease are important clinical contexts. Reliable current population-level Indian VT incidence has not been independently established for this chapter.",
+      "sources": [
+        "vtMSD",
+        "vtALS25"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Progression from a ventricular rhythm to circulatory failure",
+      "text": "Some ventricular runs end spontaneously, whereas sustained VT can impair ventricular filling and contraction and reduce coronary and cerebral perfusion. The haemodynamic effect depends on ventricular rate, myocardial function and other pathology. Ischaemia, hypotension and metabolic derangement may worsen the substrate, and VT can deteriorate to VF or pulseless arrest. Reassess pulse and perfusion after interventions and when consciousness changes; a previously palpable pulse cannot be assumed to persist.",
+      "sources": [
+        "vtMSD",
+        "vtALS25"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Do not apply one electrical pathway to every wide rhythm",
+      "text": "First establish whether a definite pulse is present. In a patient with a pulse, hypotension, shock, acute altered mental state, ischaemic chest discomfort or acute heart failure attributable to a sustained organised tachycardia indicate urgent electrical treatment; use synchronised cardioversion for unstable monomorphic VT. Sustained polymorphic VT cannot be reliably synchronised and needs unsynchronised shock. When pulseless, use the shockable-arrest protocol. Obtain a diagnostic tracing if this does not delay emergency care.",
+      "sources": [
+        "vtAHA",
+        "vtShock",
+        "vtALS25"
+      ],
+      "fields": [
+        "8.Initial stabilization",
+        "11.Resuscitation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Stable wide tachycardia: monitor during drug selection",
+      "text": "A stable patient can deteriorate during evaluation or infusion. Establish monitored access, prepare a defibrillator, assess prior ECG and structural disease, and seek experienced interpretation. AHA permits adenosine in selected stable regular monomorphic wide-complex tachycardia, not an irregular or polymorphic uncertain rhythm. Avoid inappropriate AV nodal blockers in undifferentiated WCT. Antiarrhythmics have different contraindications; if ineffective or contraindicated, synchronised cardioversion is appropriate for stable organised WCT under the guideline.",
+      "sources": [
+        "vtAHA",
+        "vtALS25"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "9.Contraindications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Original MCQ: case 3",
+      "text": "A stable regular wide rhythm has AV dissociation, capture and fusion beats. What is the best interpretation?\nA. Ventricular origin is strongly favoured\nB. SVT is proven\nC. Pulseless arrest is proven\nD. All wide rhythms are pre-excited AF\nAnswer: A. These findings favour VT, but absence of these signs would not reliably exclude it.",
+      "sources": [
+        "vtMSD",
+        "vtALS25"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Original MCQ: case 4",
+      "text": "When may adenosine be considered in uncertain wide-complex tachycardia under the adult AHA pathway?\nA. Every irregular wide rhythm\nB. Stable regular monomorphic rhythm with monitored expert evaluation\nC. Pulseless VT instead of defibrillation\nD. Sustained polymorphic VT instead of a shock\nAnswer: B. The guideline limits this option to the stable regular monomorphic context.",
+      "sources": [
+        "vtAHA",
+        "vtALS25"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: case 5",
+      "text": "During treatment for perfusing VT a patient becomes unresponsive and has no definite pulse. Which pathway now applies?\nA. Continue the elective infusion unchanged\nB. Cardiac arrest with shockable rhythm and CPR\nC. Observe for five minutes\nD. Wait for an ECG consultation\nAnswer: B. Loss of circulation changes priority to immediate arrest management.",
+      "sources": [
+        "vtAHA",
+        "vtALS25"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Monomorphic, polymorphic and sustained rhythm terminology",
+      "text": "Monomorphic VT has a relatively consistent ventricular QRS morphology from beat to beat, while polymorphic VT exhibits changing morphology; torsades de pointes is a specific polymorphic pattern associated with prolonged repolarization. Sustained versus nonsustained describes duration or the need to terminate because of instability, not whether the patient has a pulse. The initial clinical pathway depends on circulation and stability, followed by rhythm morphology and underlying substrate. Distinguish an ECG definition from the decision to shock an adult in arrest.",
+      "sources": [
+        "vtMSD",
+        "vtALS25"
+      ],
+      "fields": [
+        "1.Classification",
+        "5.ECG findings"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Risk-based interpretation of rhythm occurrence",
+      "text": "Monitored populations with prior infarction, cardiomyopathy or an implanted defibrillator detect episodes differently from unselected community populations. Emergency datasets may capture only sustained VT or rhythms recorded after collapse, while ambulatory monitors can detect brief episodes in people otherwise well. Therefore estimates are not interchangeable. For local practice the important questions are whether structural heart disease is present, whether the rhythm caused syncope or compromise, whether reversible factors were identified, and whether post-event specialist evaluation is accessible; do not infer local burden from a selected foreign registry.",
+      "sources": [
+        "vtMSD",
+        "vtALS25"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Substrate, triggers and modifiable contributors",
+      "text": "In structural cardiac disease a region of scar or heterogeneous conduction can support re-entrant ventricular rhythms. Acute ischaemia, electrolyte disturbance and medications affecting depolarization or repolarization can trigger or sustain arrhythmia. Some ventricular tachycardias occur without obvious structural disease but still require appropriate characterization. Review prior infarction, cardiomyopathy, inherited arrhythmia suspicion, family history, QT-prolonging medicines and electrolyte or organ disturbances. Identify triggers without assuming that their presence removes the need for secondary prevention assessment.",
+      "sources": [
+        "vtMSD",
+        "vtALS25"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Drug history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Mechanism of loss of effective perfusion",
+      "text": "Rapid ventricular activation shortens diastolic filling time and may remove normal atrioventricular coordination, reducing stroke volume. Diseased myocardium has reduced reserve; tachycardia also increases oxygen demand while shortening diastole. The resulting low output or ischaemia can worsen arrhythmic instability. A faster rhythm need not always be the least tolerated if baseline ventricular function differs, so assessment of pulse, pressure and consciousness remains essential even when ECG morphology is unchanged.",
+      "sources": [
+        "vtMSD",
+        "vtALS25"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Mechanism of symptoms"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "pathophysiology",
+      "heading": "Recurrence after conversion and the underlying substrate",
+      "text": "Termination of a VT episode may restore circulation without eliminating the trigger or arrhythmogenic substrate. Electrolyte abnormalities, acute ischaemia, drug toxicity or structural disease may persist and provoke further episodes; recurrent arrhythmia can lead to repeated shocks, shock-related distress and worsening perfusion. Obtain post-conversion rhythm and clinical data, review reversible causes and obtain appropriate specialist evaluation. The transition from perfusing VT to pulseless VT changes the emergency pathway immediately; continue monitoring after apparent conversion.",
+      "sources": [
+        "vtALS25",
+        "vtMSD"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Bedside assessment during and after an episode",
+      "text": "Palpitations, breathlessness, chest symptoms, light-headedness, syncope and altered consciousness may occur, but the ability to speak does not guarantee stability. Correlate the rhythm with blood pressure, signs of perfusion, mental state and trajectory. Obtain information about prior ECG, defibrillator, infarction, medication changes and family history when feasible, but do not delay emergency treatment to complete history. Retain tracings if safe before and after termination; post-event evaluation helps determine mechanism and recurrence risk.",
+      "sources": [
+        "vtMSD",
+        "vtAHA"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Wide-complex tachycardia: distinguish electrical possibilities",
+      "text": "Wide complexes can arise from ventricular origin, supraventricular rhythm with preexisting or rate-related bundle branch block, conduction through an accessory pathway, or ventricular pacing. AV dissociation, capture and fusion findings favour VT, but absence is not exclusion. Consider an irregular wide rhythm and polymorphic VT separately from regular monomorphic tachycardia because unsafe AV nodal drug selection is possible. Compare earlier ECG and seek expertise; in uncertain concerning presentations use appropriate monitored wide-complex management rather than assuming a benign supraventricular mechanism.",
+      "sources": [
+        "vtALS25",
+        "vtMSD"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Risk depends on immediate physiology and later substrate",
+      "text": "The adult acute pathway asks whether persistent tachyarrhythmia is causing low pressure, confusion, shock, ischaemic symptoms or acute heart failure; absence of a pulse redirects to arrest care. In stable WCT, the ECG and history guide diagnosis and supervised therapy. Once circulation is secure, assess prior infarction, ventricular function, recurrent episodes and potentially reversible causes. No single QRS morphology or numeric rate alone quantifies the short-term risk for all patients; separate urgent stabilization from longer-term risk assessment.",
+      "sources": [
+        "vtAHA",
+        "vtALS25",
+        "vtMSD"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Immediate and treatment-related effects",
+      "text": "Prolonged VT may produce myocardial ischaemia, shock, syncope with injury, acute heart failure or progression to pulseless arrest. Treatments also carry risks: antiarrhythmic infusion may cause hypotension, conduction slowing or proarrhythmia, and electrical therapy requires safe equipment use, rhythm selection and continued monitoring. Reassess after conversion for persistent instability or recurrent rhythm; symptoms should not be dismissed as simply recovery from shock. Evaluate medication, electrolyte and structural contributors with expert support as part of complication prevention.",
+      "sources": [
+        "vtAHA",
+        "vtALS25",
+        "vtMSD"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Treatment-related complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "prognosis",
+      "heading": "Secondary prevention after stabilization",
+      "text": "After sustained VT review whether a reversible cause fully accounts for the event and whether structural or inherited arrhythmic vulnerability persists. Assess cardiac structure and function, evidence of ischaemia and medication exposure as clinically appropriate. Specialist assessment determines whether an implanted defibrillator, ablation or selected medical therapy is indicated; these decisions are not automatic after every recorded run. Arrange appropriate follow-up and monitor symptoms and device function if relevant. Clarify that acute conversion does not itself establish a low recurrence risk.",
+      "sources": [
+        "vtMSD",
+        "vtALS25"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "13.Indications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevent recurrence and support the patient after discharge",
+      "text": "Treat the underlying cardiac condition, review potentially proarrhythmic medicines and identify electrolyte or drug-related triggers; coordinate medication changes with the clinician. Explain symptoms requiring emergency assessment such as syncope, sustained palpitations with chest pain, or severe breathlessness. Patients with an implanted device need their prescribed device checks and advice about shocks, activity and driving restrictions according to local regulation and specialist assessment. Avoid giving universal restrictions or reassurance without considering the rhythm, cause, treatment and individual risk.",
+      "sources": [
+        "vtMSD",
+        "vtALS25"
+      ],
+      "fields": [
+        "12.Prevention",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
       "reviewStatus": "source-reviewed"
     }
   ]
