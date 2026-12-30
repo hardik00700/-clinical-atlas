@@ -1,0 +1,579 @@
+{
+  "id": 619,
+  "title": "Acute pancreatitis — adult clinical reasoning, acute care and PG revision",
+  "related": [
+    114,
+    1050,
+    1087,
+    1088,
+    1089,
+    1090,
+    1119,
+    1308,
+    1309,
+    160
+  ],
+  "refs": {
+    "apAtlanta": [
+      "Revised Atlanta classification, international consensus, Gut 2013; definitions and Boxes 1–3",
+      "https://gut.bmj.com/content/62/1/102"
+    ],
+    "apACG": [
+      "ACG guideline highlights, 2024 acute pancreatitis (official society summary)",
+      "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf"
+    ],
+    "apACGFull": [
+      "ACG Clinical Guideline 2024, bibliographic record and abstract",
+      "https://pubmed.ncbi.nlm.nih.gov/38857482/"
+    ],
+    "apIAP": [
+      "IAP revised international guideline 2025, indexed Table 1 recommendations; full text not independently retrieved",
+      "https://www.sciencedirect.com/science/article/pii/S1424390325000857"
+    ],
+    "apIAPAbstract": [
+      "IAP 2025 revised guideline, PubMed abstract (endorsed by Indian Pancreas Club and other societies)",
+      "https://pubmed.ncbi.nlm.nih.gov/40651900/"
+    ],
+    "apAGA": [
+      "AGA clinical practice update on pancreatic necrosis, 2020, best practice advice",
+      "https://pubmed.ncbi.nlm.nih.gov/31479658/"
+    ],
+    "apWater": [
+      "WATERFALL randomized trial 2022, abstract and interim results",
+      "https://www.nejm.org/doi/10.1056/NEJMoa2202884"
+    ],
+    "apMSD": [
+      "MSD Manual Professional, acute pancreatitis",
+      "https://www.msdmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis"
+    ],
+    "apNIDDK": [
+      "NIDDK: symptoms and causes of pancreatitis",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/symptoms-causes"
+    ],
+    "apNutrition": [
+      "NIDDK: treatment of pancreatitis",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/treatment"
+    ],
+    "apIndia": [
+      "Indian Ministry of Health and Family Welfare standard treatment guideline, older edition, BISAP p8",
+      "https://www.clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/2101.pdf#page=8"
+    ],
+    "apEPICAP": [
+      "EPICAP Indian multicentre surveillance study protocol, 2024 (not prevalence results)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11667431/"
+    ],
+    "apEpi": [
+      "Xiao et al., global incidence and mortality of pancreatic diseases, 2016 meta-analysis",
+      "https://pubmed.ncbi.nlm.nih.gov/28404111/"
+    ],
+    "apRecurrence": [
+      "Epidemiology of acute and chronic pancreatitis, 2019 review",
+      "https://www.nature.com/articles/s41575-018-0087-5"
+    ],
+    "apPeds": [
+      "NASPGHAN pediatric acute pancreatitis clinical report, 2018",
+      "https://naspghan.org/files/Management_of_Acute_Pancreatitis_in_the_Pediatric.33.pdf"
+    ],
+    "apSigns": [
+      "NCBI Bookshelf educational review, Grey Turner sign and differential",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK534296/"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Acute pancreatic inflammation: diagnosis, morphology and severity",
+      "text": "Acute pancreatitis is a sudden inflammatory injury of the pancreas, with illness ranging from localized oedema to overwhelming systemic inflammation and organ dysfunction. Unlike chronic pancreatitis, one acute attack does not by itself establish permanent fibro-inflammatory damage. The Revised Atlanta framework distinguishes interstitial oedematous pancreatitis (inflamed swollen gland with preserved enhancement) from necrotizing pancreatitis (nonviable pancreatic tissue, peripancreatic tissue or both). The anatomic appearance and clinical severity are related but not interchangeable: a patient can have consequential organ dysfunction before necrosis is evident.\n\nThe diagnostic threshold is at least two of three: characteristic acute persistent upper-abdominal pain, serum lipase or amylase at least three times the laboratory upper limit of normal, or compatible imaging. Do not require all three; characteristic pain and diagnostic enzyme elevation usually suffice. A modest enzyme elevation alone is not diagnostic. Mild, moderately severe and severe disease are clinical strata based on organ failure and complications, not the enzyme peak. Persistent organ failure beyond 48 hours defines severe disease; transient organ failure resolving within 48 hours or local/systemic complications without persistent organ failure defines moderately severe disease. Mild disease has neither organ failure nor local/systemic complications. Reassess classification as events unfold.",
+      "sources": [
+        "apAtlanta",
+        "apACG",
+        "apIAP"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Epidemiology, population context and Indian evidence gaps",
+      "text": "Acute pancreatitis is a frequent reason for acute gastroenterology admission internationally. The global population-based meta-analysis by Xiao and colleagues reported a pooled acute pancreatitis incidence of approximately 34 per 100,000 person-years, with substantial variation by region and study. This is an aggregate estimate, not a contemporary Indian incidence figure. Etiology and recurrence vary with gallstone prevalence, alcohol exposure, metabolic conditions, genetics, referral patterns and access to imaging. A referral-centre case mix enriched for severe pancreatitis cannot establish population risk.\n\nFor Indian clinical practice, both biliary and alcohol-associated disease deserve deliberate evaluation, rather than attributing an attack to alcohol based only on a reported exposure. EPICAP, a multicentre Indian surveillance protocol published in 2024, aims to address population evidence gaps; its protocol describes methodology, not completed national incidence or mortality estimates. The 2025 international guideline includes Indian Pancreas Club endorsement, but individual hospitals still differ in availability of round-the-clock ERCP, critical care, interventional radiology and endoscopic necrosis management. Early recognition of high-risk patients and timely transfer planning matter when these services are limited. No single reliable national incidence or etiologic percentage is asserted here.",
+      "sources": [
+        "apEpi",
+        "apEPICAP",
+        "apIAPAbstract",
+        "apACG"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Etiology: establish the cause rather than stopping at the diagnosis",
+      "text": "A small gallstone or sludge may pass through the ampulla, temporarily obstructing pancreatic drainage; patients can have biliary pancreatitis even when a duct stone is no longer visible. History of alcohol exposure may indicate susceptibility, but coexistence of gallstones is possible. Ask about previous episodes, biliary colic, jaundice, medications and recent procedures including ERCP. Assess serum triglycerides early and calcium, together with liver biochemical tests and transabdominal ultrasound. Marked hypertriglyceridaemia, particularly levels above 1,000 mg/dL in the absence of another convincing cause, supports a metabolic etiology. Interpret calcium in context: low calcium can accompany severe disease, whereas pre-existing hypercalcaemia may predispose to it.\n\nLess common contributors include trauma, duct obstruction, autoimmune or hereditary disease, and adverse drug reactions. A temporal association with a drug is insufficient to establish causation; review alternatives and specialist advice before permanent changes to essential treatment. Recurrent or unexplained pancreatitis warrants repeat assessment, often repeat ultrasound, endoscopic ultrasound or MRI/MRCP as appropriate. In an adult over 40 with no identified cause, consider an underlying pancreatic lesion; do not assume every unexplained first attack is benign. Selected younger or recurrent cases may need genetic evaluation. Establishing the cause changes secondary prevention, not just nomenclature.",
+      "sources": [
+        "apACG",
+        "apIAP",
+        "apNIDDK",
+        "apMSD"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Mechanism: acinar injury, inflammation and microvascular dysfunction",
+      "text": "The exocrine pancreas normally synthesizes digestive enzyme precursors, sequesters them within acinar cells and releases them into ducts. Acinar injury and abnormal intracellular activation of proteases, traditionally illustrated by premature trypsinogen activation, can initiate local injury. Other enzymes and inflammatory pathways participate; pancreatitis is not merely uncomplicated autodigestion. Injured cells release inflammatory mediators, recruiting leukocytes, increasing endothelial permeability and altering microcirculatory perfusion. Interstitial oedema and fat necrosis then contribute to pain and inflammatory burden.\n\nSystemic consequences explain bedside findings. Plasma leaves the vascular compartment through permeable vessels, reducing effective circulating volume despite swollen tissues. Pulmonary capillary leak may compromise oxygenation, renal hypoperfusion and inflammatory injury may impair kidney function, and severe disease may cause distributive features alongside hypovolaemia. The therapeutic challenge is therefore to restore perfusion while avoiding excessive oedema from indiscriminate fluid loading. Local tissue necrosis can be sterile initially; disrupted barriers and bacterial translocation may contribute to later infection. Calcium disturbances may accompany severe disease, including binding of calcium in damaged fat, but serum calcium also reflects other processes and cannot diagnose severity alone. Lipase reflects enzyme leakage into blood, not the amount of failing organ tissue.",
+      "sources": [
+        "apMSD",
+        "apAtlanta",
+        "apWater",
+        "apAGA"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Disease trajectory: early systemic phase and later local complications",
+      "text": "In the first days of an episode, pancreatic injury and the host inflammatory response can create rapid shifts in circulation, respiration and renal function. Severe inflammation may be evident before cross-sectional imaging accurately delineates necrosis. The early phase is dominated by systemic physiology; arrange serial bedside assessment rather than waiting for a dramatic CT finding. Many cases of interstitial pancreatitis improve with supportive care over several days, but newly developing tachypnoea, hypotension, oliguria or altered mentation should trigger a fresh evaluation.\n\nIn patients who fail to improve, local collections or necrosis become increasingly relevant over the following days and weeks. The Revised Atlanta terminology separates collections by underlying morphology, content and maturation: early uncomplicated fluid collections lack a defined wall, whereas later organized collections may develop one; necrotic collections contain devitalized material. Infection is possible, especially with necrotic tissue, but neither fever nor CT evidence of necrosis proves infection alone. A clinically improving early sterile collection often needs no intervention. The boundary around four weeks describes typical maturation, not an exact deadline. Recovery may be incomplete after a significant attack: persistent pain, recurrence, nutritional problems and diabetes merit a forward plan.",
+      "sources": [
+        "apAtlanta",
+        "apIAP",
+        "apAGA",
+        "apMSD"
+      ],
+      "fields": [
+        "1.Natural history",
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "History and bedside signs: classic picture, warning signs and atypical cases",
+      "text": "Typical pain is persistent and severe in the epigastrium or upper abdomen, often spreading toward the back. Nausea and vomiting are common; food, alcohol history and prior biliary symptoms help organize the history but cannot identify the cause by themselves. A sick patient may have abdominal tenderness, distension and reduced bowel activity. Assess jaundice and fever, which warrant attention to biliary obstruction or cholangitis. Record vital signs, oxygen saturation, mental status, perfusion and urine output; examine the chest for respiratory impairment and the abdomen for rigidity or disproportionate pain that suggests another emergency.\n\nClassic examination teaching describes Cullen sign (periumbilical bruising) and Grey Turner sign (flank bruising) in severe intra-abdominal or retroperitoneal haemorrhage. These are uncommon, neither sensitive nor specific for pancreatitis, and their absence cannot reassure a deteriorating patient. Hypotension, confusion, dyspnoea, oliguria and escalating oxygen requirements are more actionable danger signals. Older people, patients with communication difficulties or coexisting illness may have less typical histories. In acute epigastric pain, consider cardiac ischaemia where appropriate even when pancreatic causes seem plausible; an ECG to investigate cardiac symptoms is not a diagnostic test for pancreatitis. A pregnancy-related emergency must also remain in consideration where relevant.",
+      "sources": [
+        "apMSD",
+        "apNIDDK",
+        "apSigns",
+        "apAtlanta"
+      ],
+      "fields": [
+        "3.Symptoms",
+        "4.Clinical assessment",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Diagnostic pathway: enzymes, cause-directed tests and selective imaging",
+      "text": "Document two of the three Atlanta diagnostic criteria. Lipase is generally preferred clinically; interpret its result with symptom timing, laboratory range and competing explanations such as renal dysfunction. Serial enzyme levels are not the principal guide to severity, fluid treatment, discharge or oral feeding. Initial tests should also evaluate organ function and etiology: blood counts and haematocrit, BUN/creatinine, electrolytes, glucose, liver biochemical tests, triglycerides and calcium; tailor additional tests to the differential. Blood gas or lactate testing can inform urgent assessment when perfusion or respiration is concerning.\n\nUse abdominal ultrasound to assess for gallstones and biliary dilation; bowel gas can obscure pancreas or duct stones. An early contrast CT is not routine when the clinical diagnosis is already established; it is useful when the diagnosis remains uncertain or the patient does not improve over roughly 48–72 hours. Suspected alternative emergencies may require earlier diagnostic imaging. Evaluate kidney function, allergy history, pregnancy and the urgency of imaging before choosing contrast. Detecting necrosis too early may underestimate the final burden. MRCP or endoscopic ultrasound can investigate occult duct stones or unexplained cases; ERCP is primarily a therapeutic intervention when indicated, not a default diagnostic test for every patient with gallstones.",
+      "sources": [
+        "apAtlanta",
+        "apACG",
+        "apIAP",
+        "apMSD"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Diagnostic criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Differentiate epigastric pain from high-risk mimics",
+      "text": "The clinical task is not simply identifying a raised lipase: several urgent abdominal and extra-abdominal conditions overlap with acute pancreatitis. Biliary colic usually reflects transient obstruction and may resolve; acute cholecystitis tends to produce sustained right upper quadrant inflammation, local tenderness and ultrasound changes. Cholangitis is infection in an obstructed biliary system and can coexist with pancreatitis; fever, jaundice and evidence of duct obstruction raise suspicion, and severe sepsis requires prompt decompression assessment. A patient with sudden severe pain, guarding or rigidity may have perforation. Abdominal aortic catastrophe and mesenteric ischaemia require urgent consideration when risk factors, haemodynamic instability or disproportionate pain suggest them.\n\nMyocardial ischaemia may present with epigastric discomfort, sweating or vomiting; evaluate with ECG and appropriate cardiac testing instead of attributing symptoms immediately to indigestion or pancreatitis. Diabetic ketoacidosis can cause abdominal pain and nonspecific pancreatic enzyme elevation; assess glucose, ketones and acid–base status and recognize that the disorders may coexist. Renal dysfunction can affect enzyme clearance. In reproductive-age patients, consider ectopic pregnancy or other pregnancy-related conditions where clinically relevant. Reconcile laboratory and imaging evidence with physiology; urgent competing diagnoses should not be delayed while trying to satisfy pancreatitis criteria.",
+      "sources": [
+        "apMSD",
+        "apAtlanta",
+        "apACG",
+        "apSigns"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Risk assessment: BISAP, SIRS and Revised Atlanta organ failure",
+      "text": "The purpose of risk assessment is selecting the monitoring environment and recognizing deterioration early. The older Indian Ministry of Health guideline presents BISAP as a practical first-day bedside tool. Each of the five items scores one point: BUN above 25 mg/dL, impaired mental status (GCS below 15), systemic inflammatory response syndrome, age above 60 years and evidence of pleural effusion. A score of at least three is a signal for higher-risk review, not an absolute directive or substitute for clinical judgement. BUN and haematocrit trends can support assessment of volume status, but kidney disease, bleeding and prior fluids complicate their interpretation.\n\nThe Revised Atlanta classification grades organ failure using the modified Marshall framework (respiratory, cardiovascular and renal domains; score at least two in any domain establishes failure). Mild disease has no organ failure or local/systemic complication. Moderately severe disease includes transient failure or local/systemic complications without persistent failure. Severe disease is persistent organ failure over 48 hours, single or multiple organs. SIRS on admission and persisting inflammatory response should raise concern. Reassess oxygen requirement, blood pressure, mentation, renal function and urine output as illness evolves; a deceptively low initial score must not delay escalation for a visibly unstable patient.",
+      "sources": [
+        "apIndia",
+        "apAtlanta",
+        "apIAP",
+        "apACG"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Initial treatment: goal-directed fluids, analgesia, nutrition and etiology",
+      "text": "Supportive treatment begins with monitored resuscitation, pain relief, antiemetic therapy where needed and frequent reassessment. Lactated Ringer solution is preferred in the ACG 2024 highlights; fluid requirements must be individualized. In the WATERFALL trial, the moderate strategy used 1.5 mL/kg/hour and a 10 mL/kg bolus only if hypovolaemic, with subsequent adjustments. The trial stopped early after 249 participants: fluid overload occurred in 20.5% versus 6.3% with aggressive and moderate strategies, respectively, without a significant clinical severity benefit. These are trial strategies, not automatic orders for shock, cardiac or renal dysfunction, pregnancy or children. Early reassessment of circulation, BUN/haematocrit, urine output, oxygenation and signs of congestion guides adjustment. Pain control and antiemetics require individualized drug choice, route and dose accounting for airway, renal/hepatic function and interacting medicines; this chapter does not present an unverified universal regimen.\n\nOffer early oral feeding, often a low-fat solid diet within 24–48 hours in mild disease if tolerated; do not wait for enzyme normalization. If oral intake is not tolerated in significant disease, enteral tube feeding is generally preferred to routine parenteral nutrition. Do not give prophylactic antibiotics for sterile pancreatitis or necrosis. Suspected infection requires source evaluation and local antimicrobial guidance. Biliary pancreatitis with cholangitis warrants early therapeutic ERCP, generally within 24 hours; uncomplicated biliary attacks without cholangitis do not require universal early ERCP. Mild gallstone pancreatitis generally warrants cholecystectomy before discharge when appropriate. Significant necrosis or collections need multidisciplinary timing decisions.",
+      "sources": [
+        "apACG",
+        "apWater",
+        "apIAP",
+        "apAGA",
+        "apPeds"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Treatment escalation",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Emergency escalation: organ failure, sepsis and specialist transfer",
+      "text": "Identify a deteriorating patient by physiological change rather than the level of pancreatic enzymes: hypotension, poor peripheral perfusion, altered mental status, oliguria, rising oxygen requirements or respiratory distress signal urgent review. Start an ABC-oriented assessment, obtain monitored vascular access as appropriate, support oxygenation and circulation, and call the senior acute-care or critical-care team. Look for shock mechanisms, including inflammatory vasodilatation, volume loss, bleeding or infection; each needs appropriate targeted management. Give individualized fluid resuscitation with frequent reassessment; persistent shock or respiratory failure requires critical-care support, not repeated blind fluid boluses.\n\nA suspected infected obstructed biliary system is a time-sensitive source-control problem. Arrange prompt antibiotics according to infection pathway and local susceptibility guidance and urgent therapeutic biliary drainage assessment for cholangitis. New or progressive sepsis in patients with necrotic collections may suggest infected necrosis; assess imaging, cultures as clinically appropriate and clinical deterioration. Stable patients benefit from delayed intervention when feasible, while unstable patients may require earlier specialist drainage and source control. Transfer to a unit with critical care, gastroenterology, endoscopy, surgery and interventional radiology where needed; do not wait for the 48-hour classification time point to seek help. Separate pathways apply to children and pregnancy. Repeated assessment is more important than any single score.",
+      "sources": [
+        "apIAP",
+        "apACG",
+        "apAGA",
+        "apAtlanta",
+        "apWater",
+        "apPeds"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "8.Emergency management",
+        "11.Immediate interventions",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Four pancreatic collection types and key systemic complications",
+      "text": "The Atlanta collection terminology helps decide whether observation, drainage or debridement may be appropriate. In interstitial oedematous pancreatitis, an acute peripancreatic fluid collection (APFC) usually appears within the first four weeks, consisting of fluid without an organized wall. A pancreatic pseudocyst is an organized, usually later fluid collection without solid necrotic debris. Necrotizing pancreatitis instead produces an acute necrotic collection (ANC), with variable solid devitalized tissue and fluid before a mature wall forms. Walled-off necrosis (WON) is an encapsulated necrotic collection, typically after roughly four weeks. A walled collection does not automatically mean pseudocyst: solid debris and prior morphology distinguish WON.\n\nObserve uncomplicated asymptomatic collections when appropriate. Do not drain solely because a lesion is large or at four weeks. Infected necrosis or selected symptomatic sterile necrosis may require intervention. Suspicion rises with gas within necrosis (consider prior procedures), bacteraemia, sepsis or clinical deterioration. Use multidisciplinary step-up care: antibiotics when infection is suspected or confirmed, catheter or endoscopic drainage when indicated, followed by minimally invasive debridement if required. Avoid early debridement when possible; prefer delay until organized in stable patients, with individualized earlier drainage for uncontrolled illness. Other complications include respiratory and kidney failure, circulatory shock, bleeding and later endocrine or exocrine dysfunction. Monitor organ physiology and symptoms, not collection size alone.",
+      "sources": [
+        "apAtlanta",
+        "apAGA",
+        "apIAP",
+        "apMSD"
+      ],
+      "fields": [
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Recovery, recurrence and pancreatic endocrine/exocrine follow-up",
+      "text": "Recovery depends on the severity of organ dysfunction, presence and infection of necrosis, underlying cause, baseline reserve and complications. Recurrent disease is not inevitable, but recurrent attacks increase the risk of chronic pancreatitis. The cited epidemiologic review estimates that about one fifth of patients with an acute episode experience recurrence across included studies; the figure varies by population, etiology and follow-up. Do not convert this pooled estimate into an individual prediction. Patients recovering from severe or necrotizing illness may need extended nutritional and functional rehabilitation.\n\nBefore discharge, reassess pain control, oral intake, hydration, absence of evolving organ failure and the plan for definitive cause management; pancreatic enzyme normalization is not a universal discharge requirement. Arrange indicated cholecystectomy, metabolic assessment, alcohol support or unexplained-disease work-up. Return precautions include recurrent severe pain, persistent vomiting, jaundice, fever, breathlessness or inability to maintain hydration. The indexed 2025 IAP follow-up recommendations support assessment for post-pancreatitis diabetes, including glucose/HbA1c after recovery (starting 3–6 months, then annually). Steatorrhoea, ongoing weight loss or undernutrition warrant assessment for exocrine insufficiency, including fecal elastase when indicated and consideration of pancreatic enzyme replacement with specialist review. This follow-up is particularly important after substantial necrosis and recurrent attacks; full guideline context and patient-specific decisions remain necessary.",
+      "sources": [
+        "apIAP",
+        "apRecurrence",
+        "apACG",
+        "apNutrition"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Secondary prevention: remove the trigger and address recurrence risks",
+      "text": "Cause-directed prevention reduces future attacks. In eligible patients with mild biliary pancreatitis, same-admission cholecystectomy prevents recurrent gallstone-related events; severe pancreatitis with necrotic collections or other operative risks may require an individualized later plan. A patient who has undergone ERCP for cholangitis may still need gallbladder management. Do not substitute dietary advice for indicated definitive treatment. For alcohol-associated pancreatitis, offer nonjudgmental support for abstinence, assessment of dependence and clinically supervised withdrawal management if necessary rather than simple instructions to stop abruptly without considering risk. Encourage smoking cessation; smoking is associated with pancreatic disease and recurrent/chronic injury.\n\nFor severe hypertriglyceridaemia, address underlying diabetes, medicines, lifestyle and familial lipid disorders through a supervised metabolic plan. Persistent hypercalcaemia deserves investigation for its cause. Review suspected causative drugs carefully, avoiding unnecessary rechallenge or unsupported attribution. In unexplained episodes, repeat biliary imaging and consider EUS or MRCP according to specialist pathways, especially recurrent disease or an older patient in whom an obstructing lesion is plausible. Clinical follow-up should also address adequate nutrition, glycaemic screening and exocrine symptoms. Prevention depends on diagnosis of the cause and realistic access to definitive care, not routine surveillance CT or nonspecific supplements.",
+      "sources": [
+        "apACG",
+        "apIAP",
+        "apNutrition",
+        "apNIDDK",
+        "apRecurrence"
+      ],
+      "fields": [
+        "12.Prevention"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Evidence map: classification, current treatment and limits of source access",
+      "text": "Use the Revised Atlanta international consensus for definitions of diagnostic criteria, organ failure and complication terminology; this is a classification framework, not a modern fluid dosing protocol. ACG 2024 society highlights provide accessible recommendations on cause evaluation, selective CT, reassessed fluids, early nutrition, biliary intervention and avoiding prophylactic antibiotics. The WATERFALL randomized trial provides the empirical rationale for avoiding routine aggressive hydration in its studied population. The AGA pancreatic necrosis practice update gives the conceptual timing and intervention approach for multidisciplinary teams.\n\nThe 2025 international IAP revision was endorsed by the Indian Pancreas Club and other societies and is especially relevant to current learning. The bibliographic record and indexed Table 1 excerpts were inspected for selected diagnostic, etiologic, infected-necrosis and follow-up claims; complete publisher full text was not accessible in this session. Treat those as limited checks, not a full guideline appraisal. The older Indian Ministry guideline supports the BISAP teaching point but is not the primary authority for newer fluids or interventions. EPICAP is a study protocol, not national results. Pediatric NASPGHAN guidance is a separate pathway; adult fluid strategies must not be automatically transferred. Source links and dates support further reading; medication-level renal/hepatic decisions, individual indications and all clinical implementation still need professional review.",
+      "sources": [
+        "apAtlanta",
+        "apACG",
+        "apACGFull",
+        "apWater",
+        "apAGA",
+        "apIAP",
+        "apIAPAbstract",
+        "apIndia",
+        "apEPICAP",
+        "apPeds"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Guideline comparison",
+        "18.Indian guidelines"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Original MCQ: 619 case 1",
+      "text": "An adult has classic pain and lipase 5 times ULN. Which statement is correct?\nA. Both findings satisfy the diagnostic framework\nB. CT must always be positive first\nC. Severity is determined by lipase\nD. Three criteria are universally mandatory\nAnswer: A. Two of three suffice; imaging is selective.",
+      "sources": [
+        "apAtlanta",
+        "apACG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Original MCQ: 619 case 2",
+      "text": "A patient has acute pancreatitis, no alcohol exposure and triglycerides 1,500 mg/dL. What is an important etiologic consideration?\nA. Hypertriglyceridaemia\nB. Biliary infection is proven\nC. Low calcium is always causal\nD. No cause assessment is needed\nAnswer: A. Marked triglyceride elevation supports this etiology; assess other causes too.",
+      "sources": [
+        "apACG",
+        "apIAP"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Original MCQ: 619 case 3",
+      "text": "A patient with epigastric pain and diaphoresis has only modest lipase elevation. What is the safest principle?\nA. Automatically diagnose mild pancreatitis\nB. Exclude cardiac ischaemia if clinically indicated\nC. No examination is needed\nD. Lipase determines perfusion\nAnswer: B. Competing dangerous diagnoses require timely investigation.",
+      "sources": [
+        "apMSD",
+        "apAtlanta"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 619 case 4",
+      "text": "An adult with established pancreatitis improves over one day. What imaging strategy is appropriate?\nA. Daily contrast CT\nB. Ultrasound for biliary cause and reserve CT for indications\nC. ERCP in every patient\nD. Repeat CT until lipase normalizes\nAnswer: B. Routine early CT does not guide uncomplicated cases.",
+      "sources": [
+        "apACG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Original MCQ: 619 case 5",
+      "text": "A patient has renal organ failure lasting 60 hours. Under Atlanta, what severity is this?\nA. Mild\nB. Moderately severe\nC. Severe\nD. Determined only by CT\nAnswer: C. Persistent organ failure beyond 48 hours defines severe disease.",
+      "sources": [
+        "apAtlanta"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: 619 case 6",
+      "text": "Which strategy is best supported by WATERFALL and ACG guidance?\nA. Indiscriminate aggressive fluids for everyone\nB. Moderate, reassessed fluids tailored to physiology\nC. No fluids in hypovolaemia\nD. Lipase-driven fluids alone\nAnswer: B. Excess fluid increases overload risk; individualize treatment.",
+      "sources": [
+        "apWater",
+        "apACG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: 619 case 7",
+      "text": "A stable patient with mild pancreatitis is hungry and nausea has improved. What is the preferred approach?\nA. Wait for normal lipase\nB. Start tolerated early oral feeding\nC. Routine total parenteral nutrition\nD. Prolong fasting to prevent recurrence\nAnswer: B. Early feeding when tolerated is supported; enzyme normalization is unnecessary.",
+      "sources": [
+        "apACG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: 619 case 8",
+      "text": "Biliary pancreatitis is accompanied by clinically established cholangitis. Which intervention merits urgent specialist assessment?\nA. Therapeutic ERCP\nB. Prophylactic antibiotics for every sterile collection\nC. CT only after one month\nD. Postpone any source control until pain stops\nAnswer: A. Cholangitis requires prompt antimicrobial and biliary source-control assessment, generally early ERCP.",
+      "sources": [
+        "apACG",
+        "apIAP"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Original MCQ: 619 case 9",
+      "text": "Five weeks after necrotizing pancreatitis, imaging shows an organized encapsulated lesion with solid debris. Which term is best?\nA. APFC\nB. Pseudocyst\nC. ANC\nD. Walled-off necrosis\nAnswer: D. Encapsulated necrotic contents, not simply collection age, distinguish WON.",
+      "sources": [
+        "apAtlanta"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Original MCQ: 619 case 10",
+      "text": "A clinically improving patient has sterile necrosis. Which is appropriate?\nA. Routine prophylactic antibiotics\nB. Immediate open debridement for all\nC. Monitor; intervene only for appropriate indications\nD. Drain any collection at four weeks\nAnswer: C. Stable sterile necrosis generally does not itself mandate antibiotics or drainage.",
+      "sources": [
+        "apAGA",
+        "apACG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Original MCQ: 619 case 11",
+      "text": "A patient recovered from severe pancreatitis and later develops steatorrhoea and weight loss. What should be investigated?\nA. Pancreatic exocrine insufficiency\nB. Enzyme elevation as the only severity score\nC. Routine repeat ERCP\nD. Nothing as the acute illness is over\nAnswer: A. Evaluate nutritional and exocrine consequences; diabetes surveillance also matters.",
+      "sources": [
+        "apIAP",
+        "apNutrition"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Original MCQ: 619 case 12",
+      "text": "Mild gallstone pancreatitis resolves and the patient is suitable for surgery. Which plan reduces recurrence?\nA. Same-admission cholecystectomy when appropriate\nB. Antibiotics indefinitely\nC. Repeat lipase every day lifelong\nD. No cause-directed care\nAnswer: A. Definitive biliary management helps prevent further attacks.",
+      "sources": [
+        "apACG"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

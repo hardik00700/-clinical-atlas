@@ -50,6 +50,15 @@ async function smoke(browser,url,variant,width){
   await page.getByRole('button',{name:'Detailed study',exact:true}).click();const theme=await page.locator('.reader8').getAttribute('data-theme');if(theme!=='dark')await page.getByRole('button',{name:'Dark mode',exact:true}).click();assert.equal(await page.locator('.reader8').getAttribute('data-theme'),'dark');await noOverflow(page,variant+' dark '+width)
   if(width===820){await page.locator('.reader8').scrollIntoViewIfNeeded();await capture(page,`${variant}-${width}-reader-dark`)}
   await page.getByRole('button',{name:'Light mode',exact:true}).click();assert.notEqual(await page.locator('.reader8').getAttribute('data-theme'),'dark')
+  // Pancreatitis: genuine chapter integration, visual links and study emphasis at each width.
+  await page.evaluate(()=>go(619));await page.getByRole('button',{name:'Detailed study',exact:true}).click()
+  assert.match(await page.locator('#detail h2').first().innerText(),/acute pancreatitis/i)
+  assert.equal(await page.locator('[data-visual]').count(),9)
+  assert(await page.locator('.studyFocusMark8').count()>0)
+  const collection=page.locator('[data-visual="ap-collection-comparison"]')
+  assert(await collection.isVisible());await collection.scrollIntoViewIfNeeded()
+  assert.match(await collection.innerText(),/WON/);await noOverflow(page,variant+' pancreatitis '+width)
+  if(variant==='standalone'&&width===390)await capture(page,'standalone-390-pancreatitis-collections')
   // Capture actual new clinical visuals in the same offline synthetic session.
   if((variant==='standalone'&&width===390)||(variant==='desktop'&&width===820)||(variant==='standalone'&&width===1366)){
    const [id,visual]=width===390?[218,'hypothyroid-patterns']:width===820?[100,'stemi-st-schematic']:[645,'anaphylaxis-abc-map'];

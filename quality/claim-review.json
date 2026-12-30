@@ -5695,6 +5695,292 @@
       "checkedOn": "2026-12-30",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Acute pancreatic inflammation: diagnosis, morphology and severity",
+      "scope": "Two of three; ≥3× ULN; morphology and clinical severity",
+      "sources": [
+        {
+          "url": "https://gut.bmj.com/content/62/1/102",
+          "locator": "Box 1; severity classification definitions",
+          "access": "Consensus full-page indexed content inspected"
+        }
+      ],
+      "finding": "Diagnostic and severity thresholds match the consensus; not approval of all prose.",
+      "rowDigest": "82fecd60ce22701fa9773fdec03cd602500fac8fdcb8fabc25fb6e3c11fe56a4",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Epidemiology, population context and Indian evidence gaps",
+      "scope": "Global estimate versus Indian protocol",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28404111/",
+          "locator": "Pooled incidence in abstract",
+          "access": "Indexed abstract inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11667431/",
+          "locator": "Protocol abstract, design",
+          "access": "Indexed article excerpt inspected"
+        }
+      ],
+      "finding": "Global estimate distinguished from Indian protocol; no completed national incidence inferred.",
+      "rowDigest": "a0ddb15928c0de778646a7e0e67eec809167e3f7f95281d4fae34c92689462b1",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Etiology: establish the cause rather than stopping at the diagnosis",
+      "scope": "Etiology work-up, TG >1000 mg/dL, age >40 unexplained",
+      "sources": [
+        {
+          "url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf",
+          "locator": "Etiology highlights",
+          "access": "Official society highlights PDF inspected"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1424390325000857",
+          "locator": "Table 1 etiology recommendations",
+          "access": "Indexed primary guideline excerpt; full text not retrieved"
+        }
+      ],
+      "finding": "Cause-directed investigations and TG threshold align with identified guidance.",
+      "rowDigest": "09ac6d2c9fb826ab4463a1b4281ade9f54482a9b7cf15c0c9fbef960959e0023",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Disease trajectory: early systemic phase and later local complications",
+      "scope": "Early and late phase, typical maturation",
+      "sources": [
+        {
+          "url": "https://gut.bmj.com/content/62/1/102",
+          "locator": "Early and late phases; collection definitions",
+          "access": "Consensus page excerpt inspected"
+        }
+      ],
+      "finding": "Timeline is descriptive, not fixed intervention timing.",
+      "rowDigest": "0170188a745a381ad2ff9140d6c0d2c9df7dbead8b65ada138115d26e59e9769",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "History and bedside signs: classic picture, warning signs and atypical cases",
+      "scope": "Cullen and Grey Turner signs are uncommon and not specific",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534296/",
+          "locator": "Introduction and differential",
+          "access": "Indexed educational review inspected"
+        }
+      ],
+      "finding": "Signs contextualized as suggestive of haemorrhage, not severity test.",
+      "rowDigest": "f6051d4eaff72babc09d4d8331b9bfcb40b66052c6b05b2ab3d7f47e1a05da3d",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Diagnostic pathway: enzymes, cause-directed tests and selective imaging",
+      "scope": "Two criteria, ultrasound, selective CT around 48–72h",
+      "sources": [
+        {
+          "url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf",
+          "locator": "Diagnosis, imaging highlights",
+          "access": "Official highlights PDF inspected"
+        },
+        {
+          "url": "https://gut.bmj.com/content/62/1/102",
+          "locator": "Box 1",
+          "access": "Consensus excerpt inspected"
+        }
+      ],
+      "finding": "Selective imaging and diagnosis matched; differential-specific imaging still clinical judgement.",
+      "rowDigest": "c21794a94a5bb2554e8a0f0ee8d2a4bf01a557eacc9225b4d74defe892b7e9b8",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Risk assessment: BISAP, SIRS and Revised Atlanta organ failure",
+      "scope": "BISAP features and persistent organ failure definition",
+      "sources": [
+        {
+          "url": "https://www.clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/2101.pdf#page=8",
+          "locator": "BISAP p8",
+          "access": "Indexed official guideline PDF table excerpt inspected"
+        },
+        {
+          "url": "https://gut.bmj.com/content/62/1/102",
+          "locator": "Organ failure and severity definitions",
+          "access": "Consensus page excerpt inspected"
+        }
+      ],
+      "finding": "BISAP presented for risk, not diagnosis; Atlanta criteria match.",
+      "rowDigest": "a14bb4598ca32da0fadf24e17700e25dfb37a638143b6312904b3fb7a66f47dc",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Initial treatment: goal-directed fluids, analgesia, nutrition and etiology",
+      "scope": "Moderate vs aggressive fluids; feeding, antibiotics, ERCP and cholecystectomy",
+      "sources": [
+        {
+          "url": "https://www.nejm.org/doi/10.1056/NEJMoa2202884",
+          "locator": "Abstract, results and protocol",
+          "access": "Indexed trial abstract and results inspected"
+        },
+        {
+          "url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf",
+          "locator": "Initial management, nutrition and biliary recommendations",
+          "access": "Official society highlights PDF inspected"
+        }
+      ],
+      "finding": "Trial outcomes and selected treatment recommendations checked; individual rate and drug orders not approved.",
+      "rowDigest": "3a7586855166ced247fb84c1be52a2c8486820e3d761321ac389db9483e9be5e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Emergency escalation: organ failure, sepsis and specialist transfer",
+      "scope": "Cholangitis urgent care; evolving organ failure; necrosis escalation",
+      "sources": [
+        {
+          "url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf",
+          "locator": "ERCP and early care highlights",
+          "access": "Official society highlights PDF inspected"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1424390325000857",
+          "locator": "Table 1 selected organ failure and infected necrosis recommendations",
+          "access": "Indexed primary guideline excerpts, full text unavailable"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31479658/",
+          "locator": "Best practice advice 1–8",
+          "access": "Indexed practice update abstract inspected"
+        }
+      ],
+      "finding": "Emergency escalation and source-control principles checked; not a validated emergency order set.",
+      "rowDigest": "18a99894396656e30af6d816650d8d9902313b4e4cc3be232601a88c98b8e3a9",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Four pancreatic collection types and key systemic complications",
+      "scope": "Four collection types; delayed step-up and no prophylaxis for sterile necrosis",
+      "sources": [
+        {
+          "url": "https://gut.bmj.com/content/62/1/102",
+          "locator": "Pancreatic collections definitions",
+          "access": "Consensus page excerpt inspected"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31479658/",
+          "locator": "Best practice advice on necrosis and intervention",
+          "access": "Indexed practice update abstract inspected"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1424390325000857",
+          "locator": "Table 1 infected necrosis recommendations",
+          "access": "Indexed excerpts; full text unavailable"
+        }
+      ],
+      "finding": "Content and maturity distinctions match Atlanta; selected step-up and timing statements match sources.",
+      "rowDigest": "40bea1925824ab7fdf45cf60076e343d1253e4722bdf5d7b9d225706e3885fe6",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Recovery, recurrence and pancreatic endocrine/exocrine follow-up",
+      "scope": "Recurrence and diabetes/exocrine follow-up",
+      "sources": [
+        {
+          "url": "https://www.nature.com/articles/s41575-018-0087-5",
+          "locator": "Recurrence discussion",
+          "access": "Indexed review excerpt inspected"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1424390325000857",
+          "locator": "Table 1 recommendations 87–90",
+          "access": "Indexed primary guideline excerpts; full text unavailable"
+        }
+      ],
+      "finding": "Approximate recurrence estimate and glucose surveillance principle checked; verify full follow-up recommendations for individual care.",
+      "rowDigest": "aade6a578e7dc4ed61f049293079934d389ca2c7e11cfc75e13afbb9c5a03fc3",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Secondary prevention: remove the trigger and address recurrence risks",
+      "scope": "Cause-directed recurrence prevention and cholecystectomy",
+      "sources": [
+        {
+          "url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf",
+          "locator": "Mild biliary pancreatitis surgical recommendation",
+          "access": "Official society highlights PDF inspected"
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/treatment",
+          "locator": "Cause-directed treatment and prevention",
+          "access": "Indexed NIDDK excerpt inspected"
+        }
+      ],
+      "finding": "Definitive treatment of eligible mild biliary pancreatitis and cause-directed prevention supported.",
+      "rowDigest": "6fef305d0c4983852c9892f32d4bfe07f9a3b1262dca19821eb0949381790453",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 619,
+      "heading": "Evidence map: classification, current treatment and limits of source access",
+      "scope": "Source hierarchy and limits",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40651900/",
+          "locator": "Bibliographic record and endorsement",
+          "access": "PubMed indexed abstract inspected"
+        },
+        {
+          "url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf",
+          "locator": "2024 society highlights",
+          "access": "Official PDF inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11667431/",
+          "locator": "Protocol design",
+          "access": "Indexed article excerpt inspected"
+        }
+      ],
+      "finding": "Explicit source-access limitations and role distinctions recorded.",
+      "rowDigest": "d9f93be03add409f16e81740952e4b5fac024a246c222f0872521430f066a84e",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }

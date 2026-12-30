@@ -2163,5 +2163,244 @@
         "detail": "Repeat glucose checks and address underlying cause or recurrence risk."
       }
     ]
+  },
+  {
+    "id": "ap-mechanism",
+    "topic": 619,
+    "outline": 4,
+    "kind": "flow",
+    "title": "From acinar injury to organ dysfunction",
+    "caption": "Original educational schematic from cited guidance; not a patient-specific treatment protocol.",
+    "sources": [
+      "apMSD",
+      "apAtlanta",
+      "apWater"
+    ],
+    "steps": [
+      {
+        "label": "Acinar injury",
+        "detail": "Aberrant enzyme activation and inflammatory signalling."
+      },
+      {
+        "label": "Local inflammation",
+        "detail": "Oedema, fatty tissue injury and impaired microcirculation."
+      },
+      {
+        "label": "Systemic endothelial leak",
+        "detail": "Effective intravascular volume may fall despite tissue oedema."
+      },
+      {
+        "label": "Organ complications",
+        "detail": "Respiratory, renal and circulatory dysfunction; reassess frequently."
+      }
+    ]
+  },
+  {
+    "id": "ap-diagnostic-two-three",
+    "topic": 619,
+    "outline": 7,
+    "kind": "map",
+    "title": "Diagnosis: any two of these three findings",
+    "caption": "Original educational schematic from cited guidance; not a patient-specific treatment protocol.",
+    "sources": [
+      "apAtlanta",
+      "apACG"
+    ],
+    "steps": [
+      {
+        "label": "Characteristic pain",
+        "detail": "Persistent severe upper abdominal pain, often into the back."
+      },
+      {
+        "label": "Enzyme threshold",
+        "detail": "Lipase or amylase at least 3× laboratory upper limit."
+      },
+      {
+        "label": "Compatible imaging",
+        "detail": "Imaging findings consistent with acute pancreatitis; not always required."
+      }
+    ]
+  },
+  {
+    "id": "ap-atlanta-severity",
+    "topic": 619,
+    "outline": 9,
+    "kind": "map",
+    "title": "Atlanta severity categories",
+    "caption": "Original educational schematic from cited guidance; not a patient-specific treatment protocol.",
+    "sources": [
+      "apAtlanta"
+    ],
+    "steps": [
+      {
+        "label": "Mild",
+        "detail": "No organ failure and no local or systemic complications."
+      },
+      {
+        "label": "Moderately severe",
+        "detail": "Transient organ failure (resolves within 48h) or local/systemic complication without persistent failure."
+      },
+      {
+        "label": "Severe",
+        "detail": "Persistent failure of one or more organs beyond 48h."
+      }
+    ]
+  },
+  {
+    "id": "ap-reassess-fluid",
+    "topic": 619,
+    "outline": 10,
+    "kind": "flow",
+    "title": "Goal-directed fluids: reassessment loop",
+    "caption": "Original educational schematic from cited guidance; not a patient-specific treatment protocol.",
+    "sources": [
+      "apACG",
+      "apWater"
+    ],
+    "steps": [
+      {
+        "label": "Assess baseline",
+        "detail": "Perfusion, organ function, oxygenation and volume status."
+      },
+      {
+        "label": "Individualize fluids",
+        "detail": "Prefer LR when appropriate; avoid routine aggressive hydration."
+      },
+      {
+        "label": "Reassess early",
+        "detail": "Clinical perfusion, BUN/haematocrit trend, urine output and congestion."
+      },
+      {
+        "label": "Adapt or escalate",
+        "detail": "Adjust with physiology; critical-care review for continuing shock or respiratory failure."
+      }
+    ]
+  },
+  {
+    "id": "ap-biliary-pathway",
+    "topic": 619,
+    "outline": 10,
+    "kind": "map",
+    "title": "Biliary pancreatitis: three different decisions",
+    "caption": "Original educational schematic from cited guidance; not a patient-specific treatment protocol.",
+    "sources": [
+      "apACG",
+      "apIAP"
+    ],
+    "steps": [
+      {
+        "label": "Cholangitis",
+        "detail": "Urgent infection management and ERCP assessment."
+      },
+      {
+        "label": "No cholangitis",
+        "detail": "Early ERCP is not universal; assess persisting obstruction if suspected."
+      },
+      {
+        "label": "Mild biliary disease",
+        "detail": "Definitive gallbladder management during the same admission when suitable."
+      }
+    ]
+  },
+  {
+    "id": "ap-collection-comparison",
+    "topic": 619,
+    "outline": 12,
+    "kind": "map",
+    "title": "Four collections: contents and maturation",
+    "caption": "Original summary of Atlanta terminology. Four weeks is a typical maturation interval, not an absolute cutoff.",
+    "sources": [
+      "apAtlanta"
+    ],
+    "steps": [
+      {
+        "label": "APFC • interstitial, early",
+        "detail": "Fluid alone, no organized wall."
+      },
+      {
+        "label": "Pseudocyst • interstitial, usually later",
+        "detail": "Encapsulated fluid without necrotic debris."
+      },
+      {
+        "label": "ANC • necrotizing, early",
+        "detail": "Fluid plus devitalized tissue, no mature wall."
+      },
+      {
+        "label": "WON • necrotizing, usually later",
+        "detail": "Encapsulated necrotic tissue and fluid."
+      }
+    ]
+  },
+  {
+    "id": "ap-necrosis-step-up",
+    "topic": 619,
+    "outline": 12,
+    "kind": "flow",
+    "title": "Necrosis: indication-driven step-up management",
+    "caption": "Original educational schematic from cited guidance; not a patient-specific treatment protocol.",
+    "sources": [
+      "apAGA",
+      "apIAP"
+    ],
+    "steps": [
+      {
+        "label": "Assess",
+        "detail": "Sterile or infected? Clinical deterioration, sepsis, symptoms and anatomy."
+      },
+      {
+        "label": "Stable without indication",
+        "detail": "Observe; prophylactic antibiotics not recommended for sterile necrosis."
+      },
+      {
+        "label": "Infection or selected symptoms",
+        "detail": "Specialist care; indicated antibiotics and drainage, usually delay intervention if stable."
+      },
+      {
+        "label": "Persistent problem",
+        "detail": "Consider minimally invasive debridement with multidisciplinary review."
+      }
+    ]
+  },
+  {
+    "id": "ap-cullen-photo",
+    "topic": 619,
+    "outline": 6,
+    "kind": "media",
+    "title": "Clinical photograph: Cullen sign",
+    "caption": "Periumbilical bruising in a published pancreatitis case; uncommon and nonspecific. Original linked for educational observation only.",
+    "sources": [
+      "apSigns",
+      "apMSD"
+    ],
+    "media": {
+      "creator": "Herbert L. Fred, MD and Hendrik A. van Dijk",
+      "title": "Cullen%27s_sign.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Cullen%27s_sign.jpg",
+      "checkedOn": "2026-12-30",
+      "access": "external link only; original unchanged"
+    }
+  },
+  {
+    "id": "ap-interstitial-ct",
+    "topic": 619,
+    "outline": 7,
+    "kind": "media",
+    "title": "Source CT: acute exudative pancreatitis",
+    "caption": "Axial CT showing peripancreatic fluid; source description reports no reduced pancreatic enhancement. Original linked; not a substitute for diagnostic interpretation.",
+    "sources": [
+      "apAtlanta",
+      "apACG"
+    ],
+    "media": {
+      "creator": "Hellerhoff",
+      "title": "Pankreatitis_exsudativ_CT_axial.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Pankreatitis_exsudativ_CT_axial.jpg",
+      "checkedOn": "2026-12-30",
+      "access": "external link only; original unchanged"
+    }
   }
 ]
