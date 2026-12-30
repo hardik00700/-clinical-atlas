@@ -3585,6 +3585,142 @@
       "checkedOn": "2026-12-30",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 101,
+      "heading": "Definition and guideline-specific classification",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170714_cardiologyall.pdf#page=14",
+          "locator": "ICMR May 2026, classification and diagnosis",
+          "access": "Retrieved guideline or indexed primary evidence excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Office categories and confirmation thresholds use higher measured component; 140/90 at two visits, 160/100 at one",
+      "rowDigest": "db1eac3b6f487790e3c7e8cce44f2c4286a6e1a43921ad000bd7bdfc2fc2d0ee",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 101,
+      "heading": "Epidemiology and Indian context",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37301218/",
+          "locator": "ICMR-INDIAB-17 PubMed abstract results",
+          "access": "Retrieved guideline or indexed primary evidence excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Weighted hypertension prevalence 35.5% (95% CI 33.8–37.3) in survey, not current prevalence",
+      "rowDigest": "e76fbb73c0aaf1cd03d3a64894372d7711b6ae3df39cebb86664843d25626691",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 101,
+      "heading": "Treatment selection and escalation",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170714_cardiologyall.pdf#page=14",
+          "locator": "ICMR May 2026, pharmacological strategy and BP control targets",
+          "access": "Retrieved guideline or indexed primary evidence excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Two complementary drugs for most; age ≥80, low-risk grade 1 or frailty may favor monotherapy; distinct targets",
+      "rowDigest": "cd2d41891b3d77a391507976f0ee4dc9fdb548e1d18e48243b0155b6b74f6d76",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 101,
+      "heading": "Illustrative ICMR stable outpatient medication protocol",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170714_cardiologyall.pdf#page=14",
+          "locator": "ICMR May 2026, dose table and protocol no. 1 ATTACC",
+          "access": "Retrieved guideline or indexed primary evidence excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Example amlodipine 5–10 mg, telmisartan 40–80 mg, chlorthalidone 12.5 mg; staged reassessment four weeks",
+      "rowDigest": "4015aa174c313f09de1d5f509799adecebb4ffaf123247d881a0e7760578c6f0",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 101,
+      "heading": "Severe pressure and acute target organ injury",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170714_cardiologyall.pdf#page=14",
+          "locator": "ICMR May 2026, hypertension urgency and red flags",
+          "access": "Retrieved guideline or indexed primary evidence excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Without acute damage: oral therapy and gradual correction 24–48 h, follow-up within one week; suspected injury requires urgent referral",
+      "rowDigest": "5f67806958f99315a556cd3933926c0c610d00b8369249a005fd9cf3d45c5b47",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 101,
+      "heading": "Prognosis, monitoring and treatment continuity",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=44",
+          "locator": "KDIGO 2024 practice points 3.6.2 and 3.6.4",
+          "access": "Retrieved guideline or indexed primary evidence excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Monitor BP/creatinine/K within 2–4 weeks; evaluate creatinine rise >30% within four weeks",
+      "rowDigest": "9b85a4cf178bbc6c7c2d1a76356bc395d6145b586d0f7b9afa5e5f81a27a20fa",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 101,
+      "heading": "Confirm or challenge the diagnosis",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations",
+          "locator": "NICE NG136 recommendations 1.2.3–1.2.8",
+          "access": "Retrieved guideline or indexed primary evidence excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Clinic 140/90 to below 180/120, confirm using ABPM or HBPM and threshold 135/85; specified home averaging",
+      "rowDigest": "fc47a4b785b023f6a6adc8483c18cc2783ac69bdebc12b6225611f584584e09d",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 101,
+      "heading": "Primary and secondary causes",
+      "scope": "Selected clinical or epidemiological claim checked against linked source",
+      "sources": [
+        {
+          "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2",
+          "locator": "Endocrine Society 2025 recommendation 1 and technical remarks",
+          "access": "Retrieved guideline or indexed primary evidence excerpt on 2026-12-30"
+        }
+      ],
+      "finding": "Conditional expanded screening, aldosterone and renin testing; normokalaemia does not exclude",
+      "rowDigest": "c588b0304b4b8addd4a4aa6cdcbe257cde915d4be175cbb9166f87694bf5500d",
+      "checkedOn": "2026-12-30",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }

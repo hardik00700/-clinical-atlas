@@ -1,0 +1,622 @@
+{
+  "id": 101,
+  "title": "Hypertension in nonpregnant adults",
+  "related": [
+    115,
+    1113,
+    214,
+    127,
+    97
+  ],
+  "refs": {
+    "htnWHO25": [
+      "WHO Hypertension fact sheet, 2025 (2024 estimates)",
+      "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+    ],
+    "htnINDIAB": [
+      "Anjana et al. ICMR-INDIAB-17, Lancet Diabetes Endocrinol 2023 (abstract)",
+      "https://pubmed.ncbi.nlm.nih.gov/37301218/"
+    ],
+    "htnACC25": [
+      "ACC 2025 AHA/ACC blood pressure clinical guidance",
+      "https://www.acc.org/Latest-in-Cardiology/Articles/2025/10/01/01/New-in-Clinical-Guidance-HBP"
+    ],
+    "htnAHA25": [
+      "AHA/ACC 2025 high blood pressure guideline",
+      "https://www.ahajournals.org/doi/pdf/10.1161/HYP.0000000000000249#page=33"
+    ],
+    "htnESC24": [
+      "ESC 2024 hypertension essential messages",
+      "https://dam-assets.escardio.org/download/154ad256d04b11f0abd17a0f277af501#page=4"
+    ],
+    "htnPA25": [
+      "Endocrine Society 2025 primary aldosteronism guideline",
+      "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2"
+    ],
+    "htnSecondary": [
+      "StatPearls Secondary Hypertension, NCBI Bookshelf",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK544305/"
+    ],
+    "htnRAAS": [
+      "StatPearls Physiology Renin Angiotensin System, NCBI Bookshelf",
+      "https://www.ncbi.nlm.nih.gov/books/NBK470410/"
+    ],
+    "htnKD44": [
+      "KDIGO 2024 CKD guideline, RAS blockade practice points",
+      "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=44"
+    ],
+    "india": [
+      "ICMR • Hypertension, May 2026",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170714_cardiologyall.pdf#page=14"
+    ],
+    "bp": [
+      "NICE NG136 • England",
+      "https://www.nice.org.uk/guidance/ng136/chapter/Recommendations"
+    ],
+    "kd": [
+      "KDIGO CKD 2024",
+      "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+    ],
+    "whoBP": [
+      "WHO • Hypertension",
+      "https://cdn.who.int/media/docs/default-source/searo/ncd/ncd-flip-charts/3.-hypertension-24-04-19.pdf#page=10"
+    ],
+    "htnCatalog": [
+      "Existing catalog reference for adult hypertension",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf"
+    ]
+  },
+  "rows": [
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Definition and guideline-specific classification",
+      "text": "Hypertension is sustained elevation of systemic arterial pressure, not a single abnormal reading under stress. Systolic pressure reflects peak pressure during ventricular ejection; diastolic pressure reflects the lower arterial pressure between beats. Either can be persistently high. Primary hypertension arises from interacting susceptibility, renal sodium handling, vascular regulation and environmental exposure. Secondary hypertension has an identifiable underlying cause or exposure, and recognising it may change therapy.\n\nFor nonpregnant adults, ICMR May 2026 defines clinic hypertension at systolic ≥140 or diastolic ≥90 mmHg, subject to confirmation requirements. Elevated pressure is 120–139 or 80–89; grade 1 is 140–159 or 90–99; grade 2 is 160–179 or 100–109; grade 3 is ≥180 or ≥110. Grade by the higher component. Isolated systolic hypertension is particularly important in people with arterial stiffness. A lower diastolic pressure does not make a high systolic pressure benign.\n\nThe US 2025 AHA/ACC framework defines hypertension at ≥130/80; NICE uses ≥140/90 clinic pressure plus confirmation in the applicable range. They differ in treatment initiation and targets; do not combine thresholds from different systems. Classification does not by itself diagnose acute organ injury or determine the appropriate setting of care. Pregnancy, paediatric disease, stroke and other emergencies require their separate pathways. Use the pressure method and guideline version when documenting the diagnosis.",
+      "sources": [
+        "india",
+        "bp",
+        "htnACC25",
+        "htnSecondary"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Epidemiology and Indian context",
+      "text": "WHO estimates 1.4 billion adults aged 30–79 years had hypertension in 2024, approximately one-third of that age group globally. The condition is often asymptomatic, so its burden cannot be estimated merely from prescriptions or registered clinic attendance. Population detection, access to treatment and sustained control are distinct outcomes. The ICMR-INDIAB-17 cross-sectional national study published in 2023 included over 113,000 adults and reported a weighted hypertension prevalence of 35.5% (95% CI 33.8–37.3). The survey phases spanned 2008–2020. This is an important Indian baseline, not a real-time estimate, and the age-specific global and national denominators should not be used interchangeably.\n\nIncreasing age is associated with arterial and renal changes and cumulative exposures. Dietary environments, inactivity, adiposity, access to measurement and continuity of affordable care influence burden. Regional variation makes national averages inappropriate for an individual's estimated risk. Rural residence is not protective. Hypertension is consequential even in younger patients with years of exposure ahead of them. Interpret quoted epidemiology with the year, population, definition and measurement method.\n\nFor clinical practice, measure pressure opportunistically in appropriate patients even if they present for an unrelated complaint. Confirm abnormal readings, establish a follow-up route, and assess treatment access rather than counting a screening visit as successful control. Patient education and regular follow-up are central to population-level risk reduction.",
+      "sources": [
+        "htnWHO25",
+        "htnINDIAB",
+        "india"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "1.Demographics"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Primary and secondary causes",
+      "text": "Primary hypertension usually reflects overlapping inherited and environmental influences rather than one reversible lesion. Age, family history, excess dietary sodium, inactivity, adiposity and excessive alcohol exposure increase likelihood. Tobacco greatly magnifies vascular risk. These factors do not exclude secondary hypertension.\n\nRenal parenchymal disease can impair sodium excretion and alter vasoactive signalling; renovascular disease may produce a related but distinct mechanism. Primary aldosteronism involves inappropriate mineralocorticoid activity, frequently without obvious hypokalaemia. Sleep-disordered breathing, endocrine disorders and medication/substance effects are additional possibilities. Ask specifically about NSAIDs, oral glucocorticoids, sympathomimetic decongestants, stimulants, hormonal agents and unregulated supplements. A chronology of exposure and pressure changes may guide the appropriate investigation.\n\nSecondary causes warrant particular consideration with very early onset, abrupt deterioration, persistent uncontrolled pressure on an appropriate verified regimen, or unexpected electrolyte or renal abnormalities. Endocrine Society 2025 conditionally suggests wider screening for primary aldosteronism in people with hypertension; normal potassium does not rule it out. Serum aldosterone and renin testing requires proper preparation and interpretation of medication and assay influences. The practical approach also depends on available resources and the ability to pursue confirmatory and definitive care. Do not order indiscriminate imaging on every patient. First establish sustained hypertension, review medications and evaluate clinically meaningful clues; then select cause-directed investigations with potential to change treatment.",
+      "sources": [
+        "htnSecondary",
+        "htnPA25",
+        "india",
+        "bp"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors",
+        "4.Drug history",
+        "4.Family history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Renal regulation, resistance and remodelling",
+      "text": "Mean arterial pressure depends on cardiac output and systemic vascular resistance; output reflects heart rate and stroke volume. Arterioles adjust vascular resistance, while renal sodium and water handling helps determine long-term circulatory volume. An increased vascular resistance need not produce elevated resting output or obvious symptoms. Conversely, subtle sodium retention may occur without visible oedema.\n\nReduced renal perfusion, reduced sodium delivery to the distal nephron and sympathetic stimulation promote renin release. Angiotensin II increases vascular tone and stimulates aldosterone secretion; aldosterone promotes sodium retention, influencing water balance. These mechanisms preserve perfusion during volume depletion but may support hypertension when activated inappropriately. In renal disease, impaired excretion and altered neurohormonal regulation may form a feedback loop: elevated pressure injures renal vasculature and glomeruli, further limiting regulation.\n\nPersistent pressure changes vascular and myocardial structure. Small-vessel remodelling and impaired endothelial relaxation can increase resistance; large-artery stiffness particularly increases systolic pressure and pulse pressure. Higher left ventricular afterload stimulates hypertrophy. Initially adaptive changes may compromise relaxation and increase oxygen demand, contributing to heart failure. Therapeutic classes act on different components: dihydropyridine calcium-channel blockers reduce vascular tone, RAS inhibition modifies hormonal signalling and thiazide-type diuretics influence sodium balance. Complementary effects explain why combination treatment is useful but do not guarantee individual response. Disease-specific contraindications and monitoring remain essential.",
+      "sources": [
+        "htnRAAS",
+        "htnSecondary",
+        "kd",
+        "india"
+      ],
+      "fields": [
+        "2.Normal physiology",
+        "2.Pathophysiology",
+        "2.Mechanism of complications",
+        "2.Mechanism of treatment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Natural history and progression",
+      "text": "Early sustained hypertension may cause no obvious complaint or examination abnormality. Normal exercise tolerance, absence of headache and apparently normal creatinine do not establish low risk. Conversely, a painful or stressful encounter with a single high measurement cannot establish persistent disease. Repeated measured pressure and evidence of cumulative injury are more informative than symptom intensity.\n\nAs arterial stiffness and resistance increase, pressure patterns can change; older patients may develop isolated systolic elevation. Prolonged ventricular afterload promotes hypertrophy and impaired relaxation, while glomerular injury may first be reflected by urine albumin leakage. Renal dysfunction can also increase pressure. Progression varies across patients: diabetes, dyslipidaemia, smoking and existing vascular disease alter the absolute probability of complications. Organ damage is not inevitable, and individual markers do not change in parallel.\n\nSustained treatment and risk-factor reduction alter the trajectory. Patients who were controlled can become uncontrolled with interrupted refills, medication changes, adverse effects, worsening kidney disease or new exposures. Do not assume that loss of control is always due to nonadherence or simply increase doses without assessment. Follow serial measurements, relevant laboratory markers, symptoms of postural hypotension and interval cardiovascular events. Acute neurological change, chest pain, pulmonary oedema, acute kidney injury or other emergency clues represent a change from routine follow-up; evaluate in the appropriate urgent pathway rather than waiting for the next outpatient visit.",
+      "sources": [
+        "htnWHO25",
+        "htnSecondary",
+        "kd",
+        "india"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Disease progression",
+        "2.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Clinical history and examination",
+      "text": "Most adults with hypertension have no specific symptoms. Headache, dizziness, fatigue or palpitations may accompany many conditions, so neither their presence nor absence reliably identifies hypertension or its severity. Establish onset, prior readings, past cardiovascular and renal disease, family history, medication regimen and actual use, adverse effects, access to prescriptions, sleep symptoms and substance exposures. Consider pregnancy potential in people who could become pregnant before prescribing drugs unsuitable in pregnancy.\n\nRepeat pressure accurately and assess pulse, general appearance and stability. Examine rhythm, heart sounds, lungs, peripheral perfusion, pulses and volume status. Neurological assessment is urgent if weakness, speech change, confusion or acute visual symptoms occur. Fundoscopy may demonstrate hypertensive retinal injury; interpret findings with the clinical context rather than assuming all retinal changes are due to BP. A normal retina cannot exclude kidney, cardiac or neurological injury.\n\nICMR 2026 advises an orthostatic pressure assessment at every visit in adults aged 65 and above. Also assess postural pressure when diabetes or symptoms make it relevant. Treatment intolerance may occur despite an acceptable seated reading. Differences between arms, poor cuff fit or irregular rhythm may require extra attention before interpreting inconsistent results. A secondary cause becomes more plausible with directed historical clues or unexpected examination or biochemical findings. Acute confusion, new focal signs, severe chest or back pain, breathlessness, kidney injury or concerning retinal findings warrant urgent assessment, even when the pressure is below a commonly quoted crisis threshold. These are syndrome-specific pathways, not routine hypertension follow-up.",
+      "sources": [
+        "bp",
+        "india",
+        "htnSecondary"
+      ],
+      "fields": [
+        "3.Asymptomatic disease",
+        "3.Symptoms",
+        "3.Red flags",
+        "4.Vital signs",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Confirmation, organ assessment and cause-directed tests",
+      "text": "Correct measurement is the first investigation. Use a validated upper-arm device and correct cuff; allow rest with feet and back supported and arm at heart level. Repeat an abnormal measurement. NICE checks both arms, repeats a difference greater than 15 mmHg and uses the higher arm if the difference persists. In patients with office pressure 140/90 to below 180/120, it favours ambulatory confirmation; home or daytime ambulatory average ≥135/85 is its confirmatory threshold. Home readings should be properly scheduled and averaged rather than selectively reported. ICMR 2026 uses ≥140 systolic or ≥90 diastolic on two clinic visits, permitting diagnosis from one visit at ≥160 systolic or ≥100 diastolic. Do not confuse out-of-office thresholds with the Indian office categories.\n\nThree questions guide investigations: is hypertension persistent; has the patient developed organ disease or increased cardiovascular risk; is there a particular underlying cause? Depending on clinical context, assess renal function, electrolytes, urine ACR and dipstick, glycaemia/HbA1c, lipids, ECG and retinal findings. Urine ACR and estimated filtration provide complementary information. ECG can reveal rhythm, conduction or suggest structural changes but may not detect all hypertensive heart disease; select echocardiography when clinically indicated. Abnormal results require interpretation and follow-through, not merely completing a checklist. Investigations for cause should respond to plausible clues and be planned with subsequent care in mind. Suspected acute organ injury supersedes this routine work-up.",
+      "sources": [
+        "india",
+        "bp",
+        "kd",
+        "htnSecondary"
+      ],
+      "fields": [
+        "5.Diagnostic criteria",
+        "4.Vital signs"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Sustained hypertension versus misleading measurements",
+      "text": "White-coat hypertension is a high clinic pressure with non-elevated out-of-office measurements under the relevant definitions; masked hypertension is the reverse. Neither can be established from how anxious a patient appears. Use properly obtained repeated home or ambulatory pressure where feasible. Check cuff size, device validation, positioning, medication access and whether adequate exposure to the current therapy has occurred. Apparent resistance can result from these issues rather than true resistance.\n\nA temporary rise associated with pain, distress, an acute illness, a new drug or withdrawal may be reactive. Address the underlying situation and re-evaluate persistent pressure without dismissing possible concomitant hypertension. Severe pressure with acute organ injury is distinct from severe elevation without acute injury; both require appropriate assessment but treatment setting and urgency differ. Pregnancy-related hypertensive disease requires its own pathways.\n\nDifferential diagnosis of persistent disease includes renal parenchymal disease, renovascular disease, primary aldosteronism, sleep apnoea, endocrine causes and drug-induced hypertension. Hypokalaemia is a clue, not a prerequisite, for aldosteronism. Episodic autonomic symptoms warrant focused assessment rather than diagnosis by a symptom triad alone. A specific biochemical or imaging test has limits related to pre-test probability, medications and technical method; consider further testing where results could alter management. Once sustained hypertension is established, do not use a presumed primary diagnosis as justification to ignore new clues that suggest a secondary disorder.",
+      "sources": [
+        "bp",
+        "india",
+        "htnSecondary",
+        "htnPA25"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation",
+        "6.Diagnostic pitfalls",
+        "6.Mimicking conditions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "definition",
+      "heading": "Pressure category, overall risk and organ injury",
+      "text": "Severity of measured BP is not identical to absolute risk of vascular events. A patient with diabetes, kidney disease or established cardiovascular disease can face greater absolute risk at a lower pressure than a younger person without known organ injury. Consider age, tobacco exposure, glycaemia, lipids, chronic kidney disease, previous vascular events and objective organ injury. Use an applicable validated risk tool rather than symptoms or a pressure category alone.\n\nAHA/ACC 2025 incorporates PREVENT ten-year cardiovascular risk for US primary prevention. An estimated risk of at least 7.5% helps guide pharmacologic treatment at lower pressure thresholds. This is a named US approach; calibration and implementation may differ in India, and it should not be interpreted as an Indian personal risk estimate without appropriate validation. Established clinical cardiovascular disease is not the same decision context as a calculation in primary prevention. ICMR recommends comorbidity-sensitive targets, while KDIGO GFR and urine albumin classification adds kidney-specific prognostic information.\n\nNo hypertension score permits a clinician to disregard acute organ injury. Severe sustained elevation needs a structured examination and follow-up even if acute injury is absent; a new serious symptom can change urgency at lower numbers. Document the measurement method and framework used. When reassessing control, balance potential benefit against standing symptoms, renal function, electrolyte disturbances and treatment burden. The classification helps organise care rather than replacing judgement.",
+      "sources": [
+        "india",
+        "htnAHA25",
+        "htnACC25",
+        "kd",
+        "bp"
+      ],
+      "fields": [
+        "1.Disease staging",
+        "7.Risk stratification",
+        "7.Grading systems",
+        "7.Limitations"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Treatment selection and escalation",
+      "text": "Begin with a feasible plan based on confirmed pressure, comorbidities, age, standing symptoms, medication access, kidney function and pregnancy potential. Lifestyle change accompanies drug therapy where indicated; do not defer needed treatment simply because lifestyle counselling has begun. ICMR May 2026 favours initial two-drug therapy for most adults requiring treatment, preferably a suitable combination tablet. Low-risk grade 1 disease, frailty or age 80 years and above may favour one agent. Pair an ACE inhibitor OR an ARB with a dihydropyridine calcium-channel blocker or thiazide-type agent. Consult the current local formulary, relevant disease guideline and renal parameters to select an individual agent and dose.\n\nRAS blockers can raise potassium or alter creatinine and are unsuitable in pregnancy; avoid ACE inhibitor plus ARB. ACE inhibitors may cause cough or angioedema. Dihydropyridines can cause ankle oedema. Thiazide-type drugs can disturb sodium and potassium and affect urate. Beta blockers may be appropriate for specific coronary disease or heart failure indications. When pressure remains high, first check technique, missed doses, cost, adverse effects and interfering medications; then optimise complementary therapy and assess possible secondary causes as appropriate.\n\nICMR general target is below 140/90; below 130/80 is an optimal target if tolerated for diabetes, CKD or established cardiovascular disease, and age ≥80 has a target below 150/90. AHA/ACC 2025 generally aims below 130/80 and specifies risk-based initiation; lower-risk adults remaining ≥130/80 after 3–6 months of lifestyle changes may qualify for medication. Use each guideline in its own context. In CKD, KDIGO recommends checking pressure, creatinine and potassium within 2–4 weeks of starting or increasing RAS blockade, adapted to baseline risk. Tolerability and clinically significant renal changes matter alongside numeric control.",
+      "sources": [
+        "india",
+        "bp",
+        "htnACC25",
+        "htnAHA25",
+        "htnKD44"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "9.Mechanism of action",
+        "8.Goals of treatment",
+        "8.Management algorithm",
+        "8.Refractory disease",
+        "9.Pregnancy considerations",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "pharmacology",
+      "heading": "Illustrative ICMR stable outpatient medication protocol",
+      "text": "ICMR May 2026 presents two example stepwise protocols beginning with oral amlodipine 5 mg once daily, although its general strategy favors two-drug initiation for most eligible adults. In the first example, after four weeks of inadequate control add telmisartan 40 mg once daily; if still above target at subsequent four-week checks, increase telmisartan to 80 mg, then amlodipine to 10 mg, then add chlorthalidone 12.5 mg once daily. The second example first increases amlodipine and then adds and titrates telmisartan before adding chlorthalidone. These are educational examples, not an instruction to automatically escalate regardless of symptoms, organ function or pregnancy potential. Amlodipine may cause peripheral oedema. Check potassium and renal function before and after RAS inhibition, avoid dual ACEi-ARB blockade, and consider bilateral renal artery stenosis, pregnancy and hyperkalaemia. Chlorthalidone requires electrolyte and volume assessment; consider sodium, potassium and gout risk. At each return visit check actual medicine use, out-of-office readings and tolerability. Persistently elevated BP on suitable triple therapy requires assessment for apparent versus true resistance and secondary causes rather than automatic indefinite titration. Spironolactone can be considered in appropriately assessed resistant disease, but potassium and kidney function are important safety constraints. Use local formulary and qualified clinical supervision; none of these stable outpatient examples applies to a suspected hypertensive emergency.",
+      "sources": [
+        "india",
+        "htnKD44",
+        "bp"
+      ],
+      "fields": [
+        "9.Generic name",
+        "9.Drug class",
+        "9.Adult dosage",
+        "9.Route of administration",
+        "9.Frequency",
+        "9.Adverse effects",
+        "9.Contraindications",
+        "9.Monitoring parameters",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Severe pressure and acute target organ injury",
+      "text": "In patients with severely elevated BP, prioritise the patient's stability and evidence suggesting acute organ injury. New focal neurological deficit, altered consciousness, acute chest or tearing back pain, severe dyspnoea or pulmonary oedema, evolving kidney injury and concerning retinal changes require urgent emergency evaluation. Repeat BP with a proper cuff where feasible without delaying acute care. Acute organ injury may be present below conventionally quoted crisis thresholds; absence of symptoms alone cannot prove safety.\n\nHypertensive emergency requires the applicable syndrome-specific pathway, monitored care and titratable therapy where indicated. Do not apply a universal BP reduction target to acute stroke, aortic dissection, pregnancy-related emergencies or other specific settings. Abrupt uncontrolled lowering may impair organ perfusion in patients with chronic hypertension. When severe elevation is found without acute injury after appropriate clinical evaluation, ICMR describes gradual reduction with oral therapy over 24–48 hours and close review rather than routine intravenous correction. NICE calls for same-day assessment at ≥180 systolic or ≥120 diastolic with concerning findings; when there are no acute warning findings, assess for target organ damage promptly. If no injury is identified, confirmation and clinical review within seven days is required under NICE.\n\nDocument serial pressure, symptoms, examination, suspected injury, relevant drugs and investigations. Complete reassessment and communicate transfer plans; do not borrow routine clinic targets as an acute management goal.",
+      "sources": [
+        "india",
+        "bp",
+        "htnAHA25"
+      ],
+      "fields": [
+        "3.Red flags",
+        "11.Emergency recognition",
+        "11.Referral criteria",
+        "11.Immediate interventions",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Cardiovascular, renal, neurological and retinal injury",
+      "text": "Longstanding pressure load can promote left ventricular hypertrophy and dysfunction while increased vascular risk contributes to coronary disease and heart failure. Reduced exercise tolerance, orthopnoea, chest discomfort, oedema or an abnormal ECG should be evaluated for their own mechanisms; no single finding quantifies cumulative injury. Acute pulmonary oedema or suspected myocardial ischaemia changes the urgency.\n\nHypertension is an important modifiable risk factor for both ischaemic and haemorrhagic stroke. A new focal deficit requires urgent stroke assessment rather than taking an extra outpatient tablet. Chronic small-vessel disease may accumulate even without a recognised stroke. In kidney disease, elevated pressure and impaired renal regulation can reinforce each other. Urine albumin leakage can precede significant loss of filtration; investigate unexpected deterioration and avoid treating hypertension plus elevated creatinine alone as proof of pressure-mediated renal pathology.\n\nRetinal vascular abnormalities can reflect chronic disease; severe retinal findings with the clinical picture may signal an acute emergency. A fundus photograph is a learning example, not a substitute for an eye examination and differential diagnosis. Other vascular territories may also be affected. Review the overall cardiovascular risk and appropriate related chapter. Surveillance may include kidney function, urine testing, lipid and glycaemic assessment, ECG or further investigations where indicated, with reasonable individualized frequency. Prevention of complications relies on sustained control and addressing relevant comorbidity, not just occasional satisfactory measurements.",
+      "sources": [
+        "htnWHO25",
+        "india",
+        "bp",
+        "kd"
+      ],
+      "fields": [
+        "2.Mechanism of complications",
+        "12.Chronic complications",
+        "12.Systemic complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Prognosis, monitoring and treatment continuity",
+      "text": "At review compare standardized clinic and valid out-of-office readings when available. Ask about missed doses, cost, side effects, new drugs and changing health. Pressure above target soon after treatment initiation may reflect an incomplete trial rather than definitive failure. Confirm the actual regimen and method of measurement before escalating; when apparently resistant, review interfering exposures and consider cause-directed assessment. Standing symptoms may indicate an unsafe seated target for that patient.\n\nReview renal function and electrolytes according to treatment and disease, especially with RAS blockade or a diuretic. KDIGO 2024 advises checking pressure, creatinine and potassium within 2–4 weeks after initiating or increasing RAS inhibition in CKD. It generally recommends continuation unless creatinine rises by more than 30% within four weeks; important deterioration, uncontrolled hyperkalaemia or symptomatic hypotension require clinical assessment. A creatinine change should not be interpreted in isolation from volume status, concomitant medicines and disease. Avoid dual ACE inhibitor and ARB treatment.\n\nPrognosis depends on cumulative pressure, organ injury, coexisting disease and consistency of prevention. The patient who feels well still needs a follow-up route. Review practical lifestyle changes without blame, explain adverse effects and urgent warning symptoms, and agree on the next BP and laboratory review. Follow-up becomes more frequent after medication changes, severe elevation, poor tolerability or recent complicated disease. Stable control still requires continuity and periodic risk review; ensure the person can obtain prescriptions without unnecessary interruptions. ICMR 2026 includes BP at every clinical visit, periodic diabetes assessment and annual creatinine, urine tests, lipids and fundoscopy, with ECG or echocardiography when required; individualize frequency to clinical risk and treatment.",
+      "sources": [
+        "india",
+        "bp",
+        "htnKD44",
+        "htnWHO25"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "9.Monitoring parameters",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention and population screening",
+      "text": "Detect elevated BP before complications occur. ICMR recommends opportunistic screening in adults aged 30 years and older; evaluate younger people when clinically indicated. A screening measurement is not automatically a diagnosis. Use appropriate technique, confirm increases, and establish a follow-up route. Accessible measurement devices, personnel trained to measure correctly and clear referral arrangements improve the value of screening beyond counting the number of people measured.\n\nReduce excess dietary sodium through feasible changes in usual meals, including attention to packaged, preserved and salty foods; ICMR recommends limiting dietary salt to less than 5 g per day. This is salt, not elemental sodium. Encourage a balanced diet, appropriate activity, tobacco cessation and avoidance of excessive alcohol. Weight-related counselling should fit individual health status, including frailty and undernutrition. Avoid suggesting that hypertension is the patient's fault or that lifestyle changes always replace medication. Potassium-containing salt substitutes require attention to kidney disease, potassium values and medicines that affect potassium.\n\nPreventing cardiovascular and renal events also involves assessing diabetes and lipid risk, following relevant treatment pathways and preserving access to affordable refills. Teach correct home measurement and the value of a record, rather than self-adjusting medicines after isolated readings. Patients without symptoms still need treatment adherence and regular follow-up. Screening detects previously unrecognized disease; follow-up identifies inadequate control and treatment-related harm in patients already diagnosed. Tailor prevention to available primary care, local protocols, patient preferences and the particular risk factors found during assessment.",
+      "sources": [
+        "india",
+        "htnWHO25",
+        "bp",
+        "kd"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Screening recommendations",
+        "14.Lifestyle modifications"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Evidence map and how to reconcile guidance",
+      "text": "ICMR May 2026 is the primary Indian outpatient workflow used for office categories, confirmation requirements, comorbidity targets, treatment classes and referral decisions. NICE NG136 is a UK source for carefully conducted measurements, ambulatory and home confirmation and severe-pressure triage. Its resource assumptions and targets should not be silently imported into Indian practice.\n\nAHA/ACC 2025 adult hypertension guidance uses lower diagnostic thresholds and risk-based treatment initiation; ESC 2024 essential messages also emphasize intensive treatment if tolerated, with individualized exceptions. Keep each framework identifiable, especially when teaching an examination threshold versus using a local clinical protocol. For CKD, KDIGO 2024 provides disease-specific advice on renal protection and safe RAS inhibition; albuminuria and filtration provide useful context. For primary aldosteronism the 2025 Endocrine Society guideline describes broader screening and subsequent specialized interpretation, taking account of sampling conditions and assay or medication effects.\n\nWHO's 2025 fact sheet and the ICMR-INDIAB-17 primary epidemiological study inform disease burden; neither is an individual prescribing protocol. NCBI Bookshelf physiology and secondary-hypertension chapters explain mechanisms, rather than replacing current clinical recommendations. Direct links are retained with relevant passages. The accessible material is paraphrased originally; unavailable textbook chapters or pages are not claimed as sources. This chapter is a structured educational synthesis with selected evidence checks, not independent clinician approval or a substitute for patient-specific judgment. Confirm local implementation and any updates before clinical use.",
+      "sources": [
+        "india",
+        "bp",
+        "htnACC25",
+        "htnESC24",
+        "htnPA25",
+        "htnKD44",
+        "htnINDIAB",
+        "htnWHO25",
+        "htnSecondary",
+        "htnRAAS"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Guideline comparison",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Triage before staging",
+      "text": "Repeat a very high reading with an appropriate cuff after rest while looking for acute injury. New confusion, focal signs, chest or tearing back pain, acute breathlessness, acute kidney injury, retinal bleeding or papilloedema require urgent emergency assessment. NICE calls for same-day assessment at ≥180 systolic or ≥120 diastolic with dangerous features. Acute injury can occur below this. Pregnancy and stroke have separate pathways.",
+      "sources": [
+        "bp",
+        "india"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Establish the usual pressure",
+      "text": "Increased resistance raises left ventricular afterload and promotes vascular and renal remodelling. Check both arms, repeat a persistent difference above 15 mmHg and use the higher arm. Use a supported arm, seated rest and a validated cuff. Check standing BP in older people, diabetes or dizziness. A fall of ≥20 systolic or ≥10 diastolic after standing for at least a minute warrants review of causes and medicines.",
+      "sources": [
+        "bp"
+      ],
+      "fields": [
+        "4.Vital signs",
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Confirm or challenge the diagnosis",
+      "text": "For office BP 140/90 to below 180/120, NICE favours ambulatory confirmation. The daytime or home average threshold is 135/85. At home take two readings at least a minute apart morning and evening for 4–7 days, discard day one and average the remainder. A discordant office and home pattern suggests white-coat or masked hypertension. Check technique before escalating.",
+      "sources": [
+        "bp"
+      ],
+      "fields": [
+        "5.Confirmatory test",
+        "6.Diagnostic pitfalls"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Map risk and secondary causes",
+      "text": "Obtain urine ACR and dipstick for blood, electrolytes, creatinine/eGFR, HbA1c, lipids, ECG and fundoscopy. Ask about NSAIDs, oral steroids, alcohol, sleep apnoea and adherence. Early onset, severe resistance, low potassium or episodic headache with sweating and palpitations warrant directed assessment. Normal potassium alone cannot exclude primary aldosteronism.",
+      "sources": [
+        "india",
+        "bp"
+      ],
+      "fields": [
+        "5.Laboratory investigations",
+        "5.ECG findings",
+        "7.Risk stratification",
+        "4.Drug history"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "India • selecting a regimen",
+      "text": "Reduce dietary salt, address tobacco, alcohol and weight, and agree on sustainable activity. ICMR May 2026 favours two complementary agents for most adults requiring drugs, preferably one tablet. Pair an ACE inhibitor OR ARB with a dihydropyridine calcium antagonist or thiazide-type agent. Low-risk grade 1 disease, frailty or age ≥80 may favour one drug. Avoid dual renin–angiotensin blockade. Check pregnancy potential first.",
+      "sources": [
+        "india"
+      ],
+      "fields": [
+        "8.First-line treatment",
+        "8.Non-pharmacological treatment"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Escalation and follow-up",
+      "text": "Check missed doses, cost, adverse effects and out-of-office readings before adding a third class. Confirm resistance on tolerated triple treatment and assess potassium, renal function and standing pressure before specialist-guided escalation. NICE general clinic goals are below 140/90 under age 80 and below 150/90 from 80, individualized for frailty and comorbidity. CKD-specific targets depend on measurement method. Do not apply these UK targets to a hypertensive emergency.",
+      "sources": [
+        "india",
+        "bp",
+        "kd"
+      ],
+      "fields": [
+        "8.Treatment escalation",
+        "14.Prognosis",
+        "9.Monitoring parameters"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Complications and related conditions",
+      "text": "Stroke — New focal deficits require an emergency stroke pathway. Routine outpatient pressure targets do not apply.\nHeart failure — Chronic afterload promotes remodelling. New orthopnoea or pulmonary oedema warrants urgent assessment.\nChronic Kidney Disease(CKD) — Albumin leakage can precede a substantial fall in filtration. Check both urine ACR and eGFR.",
+      "sources": [
+        "whoBP",
+        "bp"
+      ],
+      "fields": [
+        "12.Chronic complications",
+        "12.Systemic complications",
+        "12.Early recognition"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "What if BP is 188/122 without symptoms?",
+      "text": "Look for organ damage now. Symptoms alone cannot exclude it. In the absence of injury NICE requires confirmation and clinical review within seven days. Evidence of acute damage changes the setting and urgency. Avoid rapid unmonitored correction.",
+      "sources": [
+        "bp"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria",
+        "11.Follow-up instructions"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Original MCQ: confirmation",
+      "text": "A 46-year-old has repeated clinic BP of 152/94 but a valid home average of 124/77. What is the most appropriate interpretation? A. Possible white-coat pattern; review measurement and confirmation B. Confirmed hypertensive emergency C. Confirmed resistant hypertension D. Masked hypertension. Answer: A. Clinic–home discordance suggests a white-coat pattern; assess technique and use appropriate confirmation.",
+      "sources": [
+        "bp"
+      ],
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Original MCQ: mechanism",
+      "text": "A patient has hypertension, suppressed renin and unexplained hypokalaemia. Which secondary condition warrants particular consideration? A. Primary aldosteronism B. Central diabetes insipidus C. Iron deficiency D. Hyperparathyroidism without other findings. Answer: A. Sodium retention and renal potassium loss are compatible with mineralocorticoid excess. Normal potassium does not exclude this condition either.",
+      "sources": [
+        "htnPA25"
+      ],
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Original MCQ: renal assessment",
+      "text": "Which pair provides complementary information about renal injury and risk in hypertension? A. Urine ACR and eGFR B. Bilirubin and amylase C. Haemoglobin and platelet count only D. Serum calcium and troponin only. Answer: A. Albuminuria may precede a detectable reduction in filtration; both axes are informative.",
+      "sources": [
+        "kd"
+      ],
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Original MCQ: severe pressure",
+      "text": "A person has BP 184/116 and acute focal neurological weakness. Which principle is most important? A. Wait for a routine clinic repeat B. Apply standard outpatient targets immediately C. Activate urgent stroke assessment D. Diagnose severe hypertension without injury because DBP is below 120. Answer: C. Acute target organ injury is time-sensitive and syndrome-specific; the numeric threshold alone must not delay stroke assessment.",
+      "sources": [
+        "bp"
+      ],
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 15,
+      "section": "references",
+      "heading": "Original MCQ: drug safety",
+      "text": "A patient with CKD begins an ARB. Which monitoring is particularly relevant after starting or increasing the dose? A. Creatinine and potassium B. Bilirubin only C. Spirometry D. Retinal photography alone. Answer: A. RAS blockade may alter renal function and potassium; use KDIGO and individual risk to determine monitoring.",
+      "sources": [
+        "htnKD44"
+      ],
+      "fields": [
+        "15.Practice MCQs"
+      ],
+      "verifiedOn": "2026-12-30",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
