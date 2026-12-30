@@ -3,8 +3,8 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const {loadVisuals,patchVisuals}=require('../tools/apply-clinical-visuals.cjs')
 const {root,snapshot}=require('../tools/catalog.cjs')
 const list=loadVisuals(snapshot())
-assert(list.length>=11)
-assert(new Set(list.map(v=>v.topic)).size>=7)
+assert(list.length>=81)
+const explicit=snapshot().topics.filter(t=>require('../tools/content-depth.cjs').assess(t).outline===15);assert(explicit.every(t=>list.some(v=>v.topic===t.id)),'Every explicit 15-section chapter must have a source-linked visual, unless genuinely inapplicable and documented');assert(explicit.length>=29)
 for(const f of ['index.html','standalone.html']){
  const h=fs.readFileSync(path.join(root,f),'utf8')
  assert.equal(patchVisuals(h,list),h,'Visuals missing or stale: '+f)

@@ -92,3 +92,6 @@ actual clinical authoring/review workflow only after primary evidence is checked
 Run the Windows-local Ollama/evidence screening commands described above when
 available. This cloud environment cannot operate a PC's separate Ollama instance
 or guarantee a worker will survive the chat.
+
+### Study emphasis and visual navigation
+Expanded chapters now show automatic contextual sentence emphasis by default, including original negations and qualifiers. **Study highlights** toggles the styling, not the content; emphasis is a study aid rather than manual annotation, an evidence grade or approval. Exam questions and answer explanations are deliberately unmarked. **Diagrams (count)** opens a chapter-local index that jumps to the corresponding educational figure. Diagrams appear at the start of the relevant section. Original, explicitly uncalibrated ECG shapes demonstrate morphology only; externally licensed clinical images remain clearly attributed links. No medical source prose is rewritten by either feature.

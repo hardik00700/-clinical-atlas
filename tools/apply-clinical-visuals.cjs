@@ -9,7 +9,7 @@ function loadVisuals(s=snapshot()){
   if(!/^[a-z][a-z0-9-]+$/.test(v.id)||ids.has(v.id)||!Number.isInteger(v.outline)||v.outline<1||v.outline>15||!v.title||!v.caption||!v.sources?.length||!v.sources.every(k=>keys.has(k)&&s.refs[k])||!t?.chapter?.rows.some((r,j)=>readerSection8(t.chapter.sectionMeta?.[j]||{},r[0])+1===v.outline))throw Error('Invalid or orphan visual: '+v.id)
   ids.add(v.id)
   if(['flow','map'].includes(v.kind)){if(v.steps?.length<2||v.steps?.length>6||!v.steps?.every(n=>typeof n.label==='string'&&n.label&&typeof n.detail==='string'&&n.detail))throw Error('Invalid steps '+v.id)}
-  else if(v.kind==='ecg'){if(!['vf','chb','hyperk-peaked'].includes(v.trace)||!/schematic/i.test(v.caption)||!/(not a patient ECG|not a calibrated strip)/i.test(v.caption))throw Error('Missing ECG safeguards '+v.id)}
+  else if(v.kind==='ecg'){if(!['vf','chb','hyperk-peaked','sinus-brady','st-elevation','vt-wide'].includes(v.trace)||!/schematic/i.test(v.caption)||!/(not a patient ECG|not a calibrated strip)/i.test(v.caption))throw Error('Missing ECG safeguards '+v.id)}
   else if(v.kind==='media'){const m=v.media;if(!m?.creator||!m.title||!m.license||!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(m.page)||!/^https:\/\/creativecommons\.org\/licenses\/(by|by-sa)\/[\d.]+\/$/.test(m.licenseUrl)||!/^\d{4}-\d{2}-\d{2}$/.test(m.checkedOn)||m.access!=='external link only; original unchanged')throw Error('Unverified media metadata '+v.id)}
   else throw Error('Unsupported visual kind '+v.id)
  }
@@ -22,8 +22,11 @@ function patchVisuals(h,list){
  const anchor='function renderReader8(i){'
  if(re.test(h))h=h.replace(re,()=>code);else if(h.includes(anchor))h=h.replace(anchor,()=>code+anchor);else throw Error('Missing reader anchor')
  const hook='if(!words.length)appendClinicalVisuals8(section,i,n+1);'
- const before='if(isRefs)section.append(refList());'
- if(!h.includes(hook)){if(!h.includes(before))throw Error('Missing clinical visual placement anchor');h=h.replace(before,()=>hook+before)}
+ const before='for(const r of items)section.append(passage(r));'
+ // Move figures in front of the prose so learners see the relevant visual when entering a section.
+ if(h.includes(hook))h=h.replace(hook,'')
+ if(!h.includes(before))throw Error('Missing clinical visual placement anchor')
+ h=h.replace(before,()=>hook+before)
  return h
 }
 if(require.main===module){

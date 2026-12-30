@@ -39,6 +39,13 @@ function appendClinicalVisuals8(section,topic,outline){
      }
     }
     points.push([600,90])
+   }else if(v.trace==='sinus-brady'||v.trace==='st-elevation'||v.trace==='vt-wide'){
+    // Original illustrative shapes, not adapted from clinical recordings or calibrated to time/amplitude.
+    const morphology=v.trace==='sinus-brady'?[[0,85],[22,85],[32,75],[42,85],[65,85],[70,91],[75,28],[81,108],[87,85],[116,85],[132,65],[148,85],[180,85]]
+     :v.trace==='st-elevation'?[[0,85],[11,85],[20,76],[28,85],[43,85],[48,94],[53,25],[59,107],[65,54],[80,51],[96,49],[113,43],[128,85],[145,85]]
+     :[[0,85],[8,85],[20,101],[31,28],[48,51],[63,108],[76,85],[88,85]]
+    const interval=v.trace==='sinus-brady'?200:v.trace==='st-elevation'?150:92
+    for(let base=0;base<600;base+=interval)for(const [x,y] of morphology)if(base+x<=600)points.push([base+x,y])
    }else{
     // Stable independent schematic atrial and ventricular rhythms (not a calibrated strip).
     for(let x=0;x<=600;x+=2){let y=83;for(let p=31;p<615;p+=77){const d=x-p;if(Math.abs(d)<12)y-=9*Math.cos(d/12*Math.PI/2)}for(let q=86;q<620;q+=218){const d=x-q;if(d>-12&&d<-5)y+=7;else if(d>=-5&&d<0)y-=44*(d+5)/5;else if(d>=0&&d<6)y-=44-(64*d/6);else if(d>=6&&d<15)y+=20*(15-d)/9;const t=d-42;if(Math.abs(t)<19)y-=12*Math.cos(t/19*Math.PI/2)}points.push([x,y])}

@@ -1204,5 +1204,964 @@
       "checkedOn": "2026-12-30",
       "access": "external link only; original unchanged"
     }
+  },
+  {
+    "id": "brady-conduction",
+    "topic": 96,
+    "outline": 4,
+    "kind": "flow",
+    "title": "Follow the cardiac impulse",
+    "caption": "Original teaching schematic summarizing the cited chapter. Not a clinical protocol.",
+    "sources": [
+      "br2018"
+    ],
+    "steps": [
+      {
+        "label": "Sinus node",
+        "detail": "Initiates atrial depolarisation."
+      },
+      {
+        "label": "AV node",
+        "detail": "Delays conduction between atria and ventricles."
+      },
+      {
+        "label": "His–Purkinje network",
+        "detail": "Carries activation through the ventricular myocardium."
+      },
+      {
+        "label": "Failure and escape",
+        "detail": "Slower impulse formation or impaired conduction can reduce cardiac output."
+      }
+    ]
+  },
+  {
+    "id": "brady-sinus-ecg",
+    "topic": 96,
+    "outline": 7,
+    "kind": "ecg",
+    "title": "Sinus bradycardia: illustrative rhythm",
+    "caption": "Original schematic, not a calibrated strip or patient ECG. Regular separated sinus P–QRS–T complexes; assess an actual 12-lead, rate, conduction and perfusion.",
+    "sources": [
+      "br2018"
+    ],
+    "trace": "sinus-brady"
+  },
+  {
+    "id": "stemi-coronary-territories",
+    "topic": 100,
+    "outline": 4,
+    "kind": "map",
+    "title": "Coronary artery territories",
+    "caption": "Common anatomic distribution only; individual dominance and culprit anatomy vary.",
+    "sources": [
+      "stESC"
+    ],
+    "steps": [
+      {
+        "label": "LAD",
+        "detail": "Anterior wall and septum."
+      },
+      {
+        "label": "Circumflex",
+        "detail": "Lateral wall, depending on branches and dominance."
+      },
+      {
+        "label": "RCA",
+        "detail": "Often inferior wall and right ventricle with right dominance."
+      },
+      {
+        "label": "Clinical context",
+        "detail": "Correlate changes in contiguous leads with symptoms, imaging and angiography."
+      }
+    ]
+  },
+  {
+    "id": "stemi-st-schematic",
+    "topic": 100,
+    "outline": 7,
+    "kind": "ecg",
+    "title": "ST-segment elevation: illustrative shape",
+    "caption": "Original schematic, not a calibrated strip or patient ECG. An elevated ST segment is one morphology; real STEMI diagnosis requires contiguous lead findings, appropriate thresholds and clinical assessment.",
+    "sources": [
+      "stAHA",
+      "stESC"
+    ],
+    "trace": "st-elevation"
+  },
+  {
+    "id": "pph-four-causes",
+    "topic": 135,
+    "outline": 10,
+    "kind": "map",
+    "title": "Postpartum haemorrhage: four cause groups",
+    "caption": "Memory aid for evaluating ongoing bleeding, not a complete obstetric response bundle. Multiple causes may coexist.",
+    "sources": [
+      "ppIN",
+      "ppWHO"
+    ],
+    "steps": [
+      {
+        "label": "Tone",
+        "detail": "Uterine atony: inadequate contraction/compression of vessels."
+      },
+      {
+        "label": "Trauma",
+        "detail": "Genital tract injury or uterine rupture."
+      },
+      {
+        "label": "Tissue",
+        "detail": "Retained placenta or placental tissue."
+      },
+      {
+        "label": "Thrombin",
+        "detail": "Coagulopathy and impaired haemostasis."
+      }
+    ]
+  },
+  {
+    "id": "pph-compromise-flow",
+    "topic": 135,
+    "outline": 11,
+    "kind": "flow",
+    "title": "From blood loss to maternal compromise",
+    "caption": "Conceptual physiology; act on clinical signs and quantified bleeding promptly under the obstetric pathway.",
+    "sources": [
+      "ppIN",
+      "ppDx"
+    ],
+    "steps": [
+      {
+        "label": "Ongoing loss",
+        "detail": "External or concealed bleeding, not reliably estimated by appearance alone."
+      },
+      {
+        "label": "Compensation",
+        "detail": "Rising pulse and signs of poor perfusion can precede hypotension."
+      },
+      {
+        "label": "Decompensation",
+        "detail": "Worsening consciousness, low pressure, oliguria or coagulopathy."
+      },
+      {
+        "label": "Escalation",
+        "detail": "Activate the obstetric emergency team and treat both loss and its cause."
+      }
+    ]
+  },
+  {
+    "id": "urticaria-mediator-map",
+    "topic": 208,
+    "outline": 4,
+    "kind": "map",
+    "title": "Histamine versus bradykinin",
+    "caption": "Original teaching schematic summarizing the cited chapter. Not a clinical protocol.",
+    "sources": [
+      "urt2026",
+      "hae2025"
+    ],
+    "steps": [
+      {
+        "label": "Mast-cell mediators",
+        "detail": "Pruritus, wheals and sometimes angioedema from vascular permeability."
+      },
+      {
+        "label": "Bradykinin mediated",
+        "detail": "Swelling without typical itchy wheals; consider hereditary or drug-related causes."
+      },
+      {
+        "label": "Overlap and urgent risk",
+        "detail": "Airway symptoms require urgent assessment regardless of mechanism."
+      }
+    ]
+  },
+  {
+    "id": "urticaria-escalation",
+    "topic": 208,
+    "outline": 11,
+    "kind": "flow",
+    "title": "Angioedema: identify airway danger",
+    "caption": "Educational triage concepts, not a complete treatment pathway.",
+    "sources": [
+      "ana2024",
+      "hae2025",
+      "urt2026"
+    ],
+    "steps": [
+      {
+        "label": "Recognize swelling",
+        "detail": "Check tongue, throat, voice change, stridor and breathing."
+      },
+      {
+        "label": "Look for systemic warning signs",
+        "detail": "Wheeze, syncope or circulatory compromise raise concern for anaphylaxis."
+      },
+      {
+        "label": "Escalate immediately when unsafe",
+        "detail": "Emergency airway and resuscitation assessment; mechanism-specific treatment is separate."
+      }
+    ]
+  },
+  {
+    "id": "dka-metabolic-cascade",
+    "topic": 215,
+    "outline": 4,
+    "kind": "flow",
+    "title": "Why insulin deficiency causes DKA",
+    "caption": "Original teaching schematic summarizing the cited chapter. Not a clinical protocol.",
+    "sources": [
+      "dk2024",
+      "dkPDF"
+    ],
+    "steps": [
+      {
+        "label": "Low effective insulin",
+        "detail": "Counterregulatory hormones increase glucose output and lipolysis."
+      },
+      {
+        "label": "Ketone accumulation",
+        "detail": "Hepatic ketogenesis contributes to metabolic acidosis."
+      },
+      {
+        "label": "Hyperglycaemia",
+        "detail": "Osmotic diuresis contributes to fluid and electrolyte loss."
+      },
+      {
+        "label": "Clinical deterioration",
+        "detail": "Dehydration and acidosis threaten circulation and consciousness."
+      }
+    ]
+  },
+  {
+    "id": "dka-three-components",
+    "topic": 215,
+    "outline": 7,
+    "kind": "map",
+    "title": "Three diagnostic components in adult DKA",
+    "caption": "Concept map from adult consensus. Refer to the full chapter for diagnostic thresholds and special presentations.",
+    "sources": [
+      "dkPDF",
+      "dk2026"
+    ],
+    "steps": [
+      {
+        "label": "D · Diabetes or hyperglycaemia",
+        "detail": "A known diabetes history can fulfil the diabetes/glucose component."
+      },
+      {
+        "label": "K · Ketosis",
+        "detail": "Measure blood beta-hydroxybutyrate where available."
+      },
+      {
+        "label": "A · Acidosis",
+        "detail": "Interpret pH and bicarbonate; evaluate concurrent causes."
+      },
+      {
+        "label": "All components matter",
+        "detail": "Do not rule out DKA just because glucose is not markedly elevated."
+      }
+    ]
+  },
+  {
+    "id": "thyroid-axis-flow",
+    "topic": 218,
+    "outline": 4,
+    "kind": "flow",
+    "title": "Hypothalamus–pituitary–thyroid axis",
+    "caption": "Conceptual endocrine feedback; axis defects lead to different test patterns.",
+    "sources": [
+      "thyATA14"
+    ],
+    "steps": [
+      {
+        "label": "Hypothalamus",
+        "detail": "TRH stimulates pituitary TSH secretion."
+      },
+      {
+        "label": "Pituitary",
+        "detail": "TSH drives thyroid hormone production."
+      },
+      {
+        "label": "Thyroid and tissues",
+        "detail": "T4 is converted to active T3 in peripheral tissues."
+      },
+      {
+        "label": "Feedback",
+        "detail": "Circulating hormone normally suppresses TRH/TSH."
+      }
+    ]
+  },
+  {
+    "id": "hypothyroid-patterns",
+    "topic": 218,
+    "outline": 7,
+    "kind": "map",
+    "title": "Interpret TSH and free T4",
+    "caption": "Common patterns; assay interference, medication and intercurrent illness may alter results.",
+    "sources": [
+      "thyNICE",
+      "thyATA14"
+    ],
+    "steps": [
+      {
+        "label": "Overt primary",
+        "detail": "Elevated TSH and reduced FT4."
+      },
+      {
+        "label": "Subclinical primary",
+        "detail": "Elevated TSH with FT4 in range; confirm as appropriate."
+      },
+      {
+        "label": "Central",
+        "detail": "Low FT4 with an inappropriately low or normal TSH; evaluate pituitary cause."
+      }
+    ]
+  },
+  {
+    "id": "cap-gas-exchange",
+    "topic": 613,
+    "outline": 4,
+    "kind": "flow",
+    "title": "Why pneumonia impairs oxygenation",
+    "caption": "Original teaching schematic summarizing the cited chapter. Not a clinical protocol.",
+    "sources": [
+      "capMSD",
+      "capATS19"
+    ],
+    "steps": [
+      {
+        "label": "Lower airway infection",
+        "detail": "Inhalation or aspiration and impaired host defences."
+      },
+      {
+        "label": "Alveolar inflammation",
+        "detail": "Inflammatory cells and fluid fill air spaces."
+      },
+      {
+        "label": "Impaired gas exchange",
+        "detail": "Ventilation–perfusion mismatch contributes to hypoxaemia."
+      },
+      {
+        "label": "Complications",
+        "detail": "Extensive disease or severe systemic response may cause respiratory or organ failure."
+      }
+    ]
+  },
+  {
+    "id": "cap-clinical-assessment",
+    "topic": 613,
+    "outline": 7,
+    "kind": "map",
+    "title": "Pneumonia investigations in context",
+    "caption": "Teaching map; appropriate diagnosis and site of care depend on the clinical presentation.",
+    "sources": [
+      "capATS25",
+      "capMSD",
+      "capNICE"
+    ],
+    "steps": [
+      {
+        "label": "Symptoms and examination",
+        "detail": "Fever, cough, dyspnoea, focal signs and relevant risk factors."
+      },
+      {
+        "label": "Oxygenation",
+        "detail": "Assess respiratory effort and saturation."
+      },
+      {
+        "label": "Imaging",
+        "detail": "Chest radiography helps establish infiltrate or complication; interpret with clinical suspicion."
+      }
+    ]
+  },
+  {
+    "id": "gerd-barrier-map",
+    "topic": 618,
+    "outline": 4,
+    "kind": "map",
+    "title": "The antireflux barrier",
+    "caption": "Original teaching schematic summarizing the cited chapter. Not a clinical protocol.",
+    "sources": [
+      "gerdMSD",
+      "gerdACG"
+    ],
+    "steps": [
+      {
+        "label": "Lower oesophageal sphincter",
+        "detail": "Relaxation allows refluxate to reach the oesophagus."
+      },
+      {
+        "label": "Crural diaphragm",
+        "detail": "Contributes to antireflux barrier, especially around the hiatus."
+      },
+      {
+        "label": "Clearance and mucosal defence",
+        "detail": "Exposure duration and tissue susceptibility influence symptoms and injury."
+      }
+    ]
+  },
+  {
+    "id": "gerd-alarm-triage",
+    "topic": 618,
+    "outline": 7,
+    "kind": "map",
+    "title": "Typical reflux versus alarm features",
+    "caption": "Educational distinction only. Chest pain may need cardiac evaluation rather than presumptive reflux treatment.",
+    "sources": [
+      "gerdACG",
+      "gerdIndia",
+      "gerdMSD"
+    ],
+    "steps": [
+      {
+        "label": "Typical symptoms",
+        "detail": "Heartburn/regurgitation without warning features; discuss empirical therapy when appropriate."
+      },
+      {
+        "label": "Alarm symptoms",
+        "detail": "Dysphagia, bleeding, weight loss or persistent vomiting require appropriate investigation."
+      },
+      {
+        "label": "Acute concerning chest pain",
+        "detail": "Urgent cardiac/emergency assessment, not a trial of acid suppression."
+      }
+    ]
+  },
+  {
+    "id": "preeclampsia-placenta-flow",
+    "topic": 631,
+    "outline": 4,
+    "kind": "flow",
+    "title": "Placenta to maternal organ dysfunction",
+    "caption": "Original teaching schematic summarizing the cited chapter. Not a clinical protocol.",
+    "sources": [
+      "ob24pe"
+    ],
+    "steps": [
+      {
+        "label": "Abnormal placental adaptation",
+        "detail": "Impaired vascular remodeling and placental stress."
+      },
+      {
+        "label": "Maternal endothelial dysfunction",
+        "detail": "Vasoconstriction and endothelial injury."
+      },
+      {
+        "label": "Clinical effects",
+        "detail": "Hypertension and possible renal, hepatic, cerebral or pulmonary involvement."
+      },
+      {
+        "label": "Risk after birth",
+        "detail": "Complications may occur or persist postpartum."
+      }
+    ]
+  },
+  {
+    "id": "preeclampsia-severe-features",
+    "topic": 631,
+    "outline": 9,
+    "kind": "map",
+    "title": "Look for maternal severe features",
+    "caption": "Severe maternal findings warrant urgent obstetric assessment. This is not a scoring tool.",
+    "sources": [
+      "ob26niceScore",
+      "ob26fogsi"
+    ],
+    "steps": [
+      {
+        "label": "Neurological",
+        "detail": "Persistent severe headache, visual symptoms, seizures."
+      },
+      {
+        "label": "Respiratory",
+        "detail": "Dyspnoea or pulmonary oedema."
+      },
+      {
+        "label": "Hepatic and haematological",
+        "detail": "Upper abdominal pain, abnormal liver tests or thrombocytopenia."
+      },
+      {
+        "label": "Renal and circulation",
+        "detail": "Renal dysfunction or severe hypertension."
+      }
+    ]
+  },
+  {
+    "id": "anaphylaxis-mediator-flow",
+    "topic": 645,
+    "outline": 4,
+    "kind": "flow",
+    "title": "Systemic mediator effects",
+    "caption": "Original teaching schematic summarizing the cited chapter. Not a clinical protocol.",
+    "sources": [
+      "anaMSD",
+      "anaWAO"
+    ],
+    "steps": [
+      {
+        "label": "Trigger",
+        "detail": "IgE-mediated or other activation of mast cells and basophils."
+      },
+      {
+        "label": "Mediator release",
+        "detail": "Histamine and lipid mediators alter vascular permeability, tone and smooth muscle."
+      },
+      {
+        "label": "Systemic phenotype",
+        "detail": "Airway swelling, bronchospasm, hypotension and skin or mucosal findings may occur."
+      }
+    ]
+  },
+  {
+    "id": "anaphylaxis-abc-map",
+    "topic": 645,
+    "outline": 11,
+    "kind": "map",
+    "title": "Anaphylaxis: recognize and respond",
+    "caption": "Emergency teaching summary, not a complete medication or resuscitation algorithm.",
+    "sources": [
+      "anaRCUK",
+      "anaWAO"
+    ],
+    "steps": [
+      {
+        "label": "Airway and breathing",
+        "detail": "Hoarseness, stridor, wheeze or respiratory distress."
+      },
+      {
+        "label": "Circulation",
+        "detail": "Hypotension, collapse or altered consciousness."
+      },
+      {
+        "label": "First-line emergency treatment",
+        "detail": "Prompt intramuscular adrenaline by trained responders; call emergency help."
+      },
+      {
+        "label": "Reassessment",
+        "detail": "Positioning, respiratory/circulatory support, monitoring and escalation are important."
+      }
+    ]
+  },
+  {
+    "id": "vt-monomorphic-ecg",
+    "topic": 1043,
+    "outline": 7,
+    "kind": "ecg",
+    "title": "Monomorphic wide-complex tachycardia: schematic",
+    "caption": "Original schematic, not a calibrated strip or patient ECG. Repeated broad similar complexes illustrate morphology, not proof of VT; assess a real 12-lead and clinical state.",
+    "sources": [
+      "vtMSD",
+      "vfALS"
+    ],
+    "trace": "vt-wide"
+  },
+  {
+    "id": "vt-perfusion-branches",
+    "topic": 1043,
+    "outline": 9,
+    "kind": "map",
+    "title": "VT: pulse and clinical stability",
+    "caption": "Adult educational map of distinct urgency categories; not a shock-energy or medication protocol.",
+    "sources": [
+      "vtAHA",
+      "vtShock",
+      "vfALS"
+    ],
+    "steps": [
+      {
+        "label": "No pulse",
+        "detail": "Shockable cardiac arrest pathway; emergency resuscitation."
+      },
+      {
+        "label": "Pulse, unstable",
+        "detail": "Urgent electrical therapy according to rhythm and specialist pathway."
+      },
+      {
+        "label": "Pulse, stable",
+        "detail": "Monitor, obtain ECG when safe and seek expert therapy."
+      },
+      {
+        "label": "Polymorphic morphology",
+        "detail": "Requires a different electrical approach; do not assume synchronisation is feasible."
+      }
+    ]
+  },
+  {
+    "id": "snd-rhythm-patterns",
+    "topic": 1047,
+    "outline": 7,
+    "kind": "map",
+    "title": "Sinus node dysfunction: rhythm patterns",
+    "caption": "Examples of rhythm findings, not a patient tracing. Establish symptom–rhythm correlation.",
+    "sources": [
+      "sndMSD",
+      "sndACC"
+    ],
+    "steps": [
+      {
+        "label": "Sinus bradycardia",
+        "detail": "Slow sinus impulses with generally preserved AV conduction."
+      },
+      {
+        "label": "Sinus pause or arrest",
+        "detail": "Unexpected absence of sinus atrial activation."
+      },
+      {
+        "label": "Tachy–brady pattern",
+        "detail": "Atrial tachyarrhythmia alternating with slow rhythm or pauses."
+      }
+    ]
+  },
+  {
+    "id": "snd-evaluation",
+    "topic": 1047,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Symptoms guide pacing assessment",
+    "caption": "Educational sequence; permanent pacing decisions require specialist review.",
+    "sources": [
+      "sndACC",
+      "sndESC",
+      "sndIndia"
+    ],
+    "steps": [
+      {
+        "label": "Identify symptoms",
+        "detail": "Syncope, fatigue or chronotropic limitation."
+      },
+      {
+        "label": "Document rhythm",
+        "detail": "Correlate symptoms with ECG or appropriate monitoring."
+      },
+      {
+        "label": "Address reversible causes",
+        "detail": "Review medicines and metabolic/other contributors."
+      },
+      {
+        "label": "Assess ongoing impairment",
+        "detail": "Discuss pacing when indicated; a single rate or pause is not a universal criterion."
+      }
+    ]
+  },
+  {
+    "id": "barrett-progression",
+    "topic": 1066,
+    "outline": 5,
+    "kind": "flow",
+    "title": "Metaplasia and possible dysplasia",
+    "caption": "Conceptual sequence only; progression is not inevitable and may be interrupted by treatment or surveillance.",
+    "sources": [
+      "beACG",
+      "beESGE",
+      "beAGA"
+    ],
+    "steps": [
+      {
+        "label": "Reflux injury",
+        "detail": "Repeated exposure can injure distal squamous mucosa."
+      },
+      {
+        "label": "Intestinal metaplasia",
+        "detail": "Barrett mucosal change diagnosed by appropriate endoscopy and histology."
+      },
+      {
+        "label": "Dysplasia",
+        "detail": "A subset progresses; expert pathology is required."
+      },
+      {
+        "label": "Adenocarcinoma risk",
+        "detail": "Risk is variable and depends on histology and other factors."
+      }
+    ]
+  },
+  {
+    "id": "barrett-pathology-review",
+    "topic": 1066,
+    "outline": 7,
+    "kind": "map",
+    "title": "What endoscopy and histology contribute",
+    "caption": "Diagnostic teaching map, not a surveillance schedule.",
+    "sources": [
+      "beACG",
+      "beESGE"
+    ],
+    "steps": [
+      {
+        "label": "Landmarks",
+        "detail": "Identify gastro-oesophageal junction and extent of columnar lining."
+      },
+      {
+        "label": "Prague description",
+        "detail": "Describe circumferential and maximal length."
+      },
+      {
+        "label": "Biopsy",
+        "detail": "Sample appropriately; assess intestinal metaplasia and dysplasia."
+      },
+      {
+        "label": "Confirm dysplasia",
+        "detail": "Expert pathological review guides further management."
+      }
+    ]
+  },
+  {
+    "id": "snakebite-venom-syndromes",
+    "topic": 1305,
+    "outline": 4,
+    "kind": "map",
+    "title": "Venom injury by syndrome",
+    "caption": "Venom effects vary by species and region; syndromes can overlap.",
+    "sources": [
+      "sbWHO",
+      "sbSTG",
+      "sbNAP"
+    ],
+    "steps": [
+      {
+        "label": "Neurotoxicity",
+        "detail": "Neuromuscular transmission impairment may cause ptosis, weakness and respiratory failure."
+      },
+      {
+        "label": "Haemotoxicity",
+        "detail": "Coagulation derangement and bleeding."
+      },
+      {
+        "label": "Local tissue injury",
+        "detail": "Swelling, necrosis or secondary infection."
+      },
+      {
+        "label": "Renal injury",
+        "detail": "Multiple mechanisms including shock, pigment injury and direct venom effects."
+      }
+    ]
+  },
+  {
+    "id": "snakebite-transfer",
+    "topic": 1305,
+    "outline": 11,
+    "kind": "flow",
+    "title": "Safe initial transfer after snakebite",
+    "caption": "First aid teaching; urgent hospital evaluation is essential even if early symptoms are mild.",
+    "sources": [
+      "sbFirst",
+      "sbNAP"
+    ],
+    "steps": [
+      {
+        "label": "Move to safety",
+        "detail": "Avoid further contact, reassure and minimize unnecessary movement."
+      },
+      {
+        "label": "Protect the limb",
+        "detail": "Immobilize gently, remove constricting objects."
+      },
+      {
+        "label": "Avoid harmful measures",
+        "detail": "No incision, suction or tight tourniquet."
+      },
+      {
+        "label": "Transfer without delay",
+        "detail": "Monitor airway and breathing; trained facility determines antivenom and support."
+      }
+    ]
+  },
+  {
+    "id": "sepsis-endothelial-cascade",
+    "topic": 1309,
+    "outline": 4,
+    "kind": "flow",
+    "title": "From infection to circulatory failure",
+    "caption": "Original teaching schematic summarizing the cited chapter. Not a clinical protocol.",
+    "sources": [
+      "ssDef",
+      "ss2026",
+      "ssMSD"
+    ],
+    "steps": [
+      {
+        "label": "Infection and host response",
+        "detail": "Microbial and inflammatory signals activate immune pathways."
+      },
+      {
+        "label": "Endothelial dysfunction",
+        "detail": "Vasodilation, permeability and coagulation abnormalities."
+      },
+      {
+        "label": "Impaired tissue perfusion",
+        "detail": "Relative hypovolaemia and altered microcirculation."
+      },
+      {
+        "label": "Organ dysfunction",
+        "detail": "Renal, respiratory, circulatory and neurological impairment can evolve."
+      }
+    ]
+  },
+  {
+    "id": "septic-shock-parallel-priorities",
+    "topic": 1309,
+    "outline": 11,
+    "kind": "map",
+    "title": "Septic shock: parallel initial priorities",
+    "caption": "Teaching summary only; interventions are concurrent and patient-specific under an emergency/critical-care protocol.",
+    "sources": [
+      "ss2026",
+      "ssTime"
+    ],
+    "steps": [
+      {
+        "label": "Recognize and stabilize",
+        "detail": "Assess circulation, oxygenation, access and monitoring."
+      },
+      {
+        "label": "Identify infection",
+        "detail": "Cultures and relevant source tests when feasible without dangerous delay."
+      },
+      {
+        "label": "Early treatment",
+        "detail": "Timely appropriate antimicrobials and source control."
+      },
+      {
+        "label": "Reassess perfusion",
+        "detail": "Track clinical response, lactate and fluid/vasopressor needs according to protocol."
+      }
+    ]
+  },
+  {
+    "id": "ckd-progression-map",
+    "topic": 115,
+    "outline": 4,
+    "kind": "flow",
+    "title": "Nephron loss and progressive injury",
+    "caption": "Original teaching schematic summarizing the cited chapter. Not a clinical protocol.",
+    "sources": [
+      "kd",
+      "ckSummary"
+    ],
+    "steps": [
+      {
+        "label": "Nephron loss",
+        "detail": "Remaining nephrons compensate to maintain filtration."
+      },
+      {
+        "label": "Glomerular stress",
+        "detail": "Hyperfiltration and injury may contribute to albumin leakage."
+      },
+      {
+        "label": "Progression",
+        "detail": "Declining functional reserve and filtration; monitor trajectory."
+      }
+    ]
+  },
+  {
+    "id": "stroke-urgent-assessment",
+    "topic": 127,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Acute focal deficit: early assessment",
+    "caption": "Educational sequence, not a thrombolysis eligibility checklist.",
+    "sources": [
+      "icmrNeuro127",
+      "sAIS"
+    ],
+    "steps": [
+      {
+        "label": "Recognize deficit",
+        "detail": "Abrupt focal change; establish last-known-well and escalate."
+      },
+      {
+        "label": "Bedside assessment",
+        "detail": "Stabilize and check glucose promptly."
+      },
+      {
+        "label": "Urgent neuroimaging",
+        "detail": "Distinguish haemorrhage from suspected ischaemic injury."
+      },
+      {
+        "label": "Specialist decision",
+        "detail": "Consider reperfusion or haemorrhage-specific care based on imaging, timing and safety."
+      }
+    ]
+  },
+  {
+    "id": "asthma-obstruction-map",
+    "topic": 158,
+    "outline": 4,
+    "kind": "map",
+    "title": "Four contributors to airflow obstruction",
+    "caption": "Original teaching schematic summarizing the cited chapter. Not a clinical protocol.",
+    "sources": [
+      "asthmaGINA26"
+    ],
+    "steps": [
+      {
+        "label": "Bronchospasm",
+        "detail": "Smooth-muscle constriction."
+      },
+      {
+        "label": "Inflammation",
+        "detail": "Mucosal oedema and inflammatory cells."
+      },
+      {
+        "label": "Mucus",
+        "detail": "Secretions can further narrow the lumen."
+      },
+      {
+        "label": "Expiratory limitation",
+        "detail": "Air trapping and prolonged expiration may follow."
+      }
+    ]
+  },
+  {
+    "id": "chb-perfusion-map",
+    "topic": 1048,
+    "outline": 9,
+    "kind": "map",
+    "title": "Complete heart block: assess risk",
+    "caption": "Urgent monitored clinical assessment; not a pacing decision tool.",
+    "sources": [
+      "chbALS",
+      "chbACC",
+      "chbICMR"
+    ],
+    "steps": [
+      {
+        "label": "Electrical findings",
+        "detail": "Atrial–ventricular dissociation and escape rhythm."
+      },
+      {
+        "label": "Perfusion",
+        "detail": "Shock, altered mentation, syncope or acute failure indicate compromise."
+      },
+      {
+        "label": "Reversible cause and pacing",
+        "detail": "Investigate contributors with ready access to specialist pacing."
+      }
+    ]
+  },
+  {
+    "id": "hypo-safe-swallow-map",
+    "topic": 1116,
+    "outline": 11,
+    "kind": "map",
+    "title": "Hypoglycaemia: swallowing safety",
+    "caption": "Distinguish emergency pathways; never give oral glucose when swallowing is unsafe.",
+    "sources": [
+      "hyADA",
+      "hyJBDS",
+      "vfBLS"
+    ],
+    "steps": [
+      {
+        "label": "Alert and able to swallow",
+        "detail": "Oral rapid glucose may be appropriate using the clinical pathway."
+      },
+      {
+        "label": "Unsafe swallowing or seizure",
+        "detail": "Emergency assistance; do not give anything orally."
+      },
+      {
+        "label": "Reassessment",
+        "detail": "Repeat glucose checks and address underlying cause or recurrence risk."
+      }
+    ]
   }
 ]

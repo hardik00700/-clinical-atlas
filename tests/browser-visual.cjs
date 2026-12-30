@@ -45,10 +45,11 @@ async function smoke(browser,url,variant,width){
   await page.getByRole('button',{name:'Light mode',exact:true}).click();assert.notEqual(await page.locator('.reader8').getAttribute('data-theme'),'dark')
   // Capture actual new clinical visuals in the same offline synthetic session.
   if((variant==='standalone'&&width===390)||(variant==='desktop'&&width===820)||(variant==='standalone'&&width===1366)){
-   const [id,visual]=width===390?[213,'t1dm-stage-map']:width===820?[249,'neo-sepsis-assessment']:[214,'t2dm-therapy-map'];
+   const [id,visual]=width===390?[218,'hypothyroid-patterns']:width===820?[100,'stemi-st-schematic']:[645,'anaphylaxis-abc-map'];
    await page.evaluate(id=>go(id),id);await page.getByRole('button',{name:'Detailed study',exact:true}).click()
    const figure=page.locator('[data-visual="'+visual+'"]');assert(await figure.isVisible());await figure.scrollIntoViewIfNeeded();await noOverflow(page,variant+' '+visual+' '+width);
    await capture(page,variant+'-'+width+'-'+visual)
+   if(width===390){const emphasized=page.locator('.studyFocusMark8').first();assert(await emphasized.isVisible());await emphasized.scrollIntoViewIfNeeded();await capture(page,'standalone-390-study-highlights')}
   }
   await page.locator('#find').fill('anaphylaxis')
   await page.getByRole('button',{name:'Clinical reference',exact:true}).click()
