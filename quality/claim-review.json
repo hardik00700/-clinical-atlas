@@ -5981,6 +5981,424 @@
       "checkedOn": "2026-12-30",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 0,
+      "heading": "Modern classification: clinical likelihood, warning signs and severe dengue",
+      "scope": "Classification and severity terminology",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/dengue/hcp/clinical-signs/index.html",
+          "locator": "WHO 2009 classification section",
+          "access": "CDC indexed page lines 35–39 inspected"
+        },
+        {
+          "url": "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf#page=42",
+          "locator": "Chapter 4 p42",
+          "access": "Indian primary PDF indexed excerpt inspected"
+        }
+      ],
+      "finding": "Severity is based on leakage, bleeding or organ impairment; Indian disposition groups contextualized.",
+      "rowDigest": "cbd55bcbb09dc5ef718def2da182bc7b049b1bc2a43ac3ec3fa826803e595a7a",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 0,
+      "heading": "Transmission burden: Indian notifications versus population estimates",
+      "scope": "Reported 2024 count for India and global context",
+      "sources": [
+        {
+          "url": "https://www.who.int/publications/i/item/who-wer10052-665-678",
+          "locator": "Global epidemiological overview and Table 1 narrative",
+          "access": "Official WHO overview inspected"
+        }
+      ],
+      "finding": "India 232,425 reported cases in 2024 matches the dated WHO publication; not personal risk or actual incidence.",
+      "rowDigest": "b32f5ddf8d9b64fce2ef72e05da52aa725c06d23d5583462022c7d6353ee98ff",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 0,
+      "heading": "Virology, vector and risk factors for severe disease",
+      "scope": "Serotypes, prior exposure, high-risk factors",
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue/",
+          "locator": "Transmission and prevention",
+          "access": "WHO fact sheet excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/dengue/hcp/clinical-signs/index.html",
+          "locator": "Serotype-specific immunity",
+          "access": "CDC page excerpt inspected"
+        },
+        {
+          "url": "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf#page=42",
+          "locator": "Group A1/A2",
+          "access": "NCVBDC indexed PDF excerpt inspected"
+        }
+      ],
+      "finding": "Serotype and contextual risk distinctions align, not a prediction tool.",
+      "rowDigest": "7bb1a8757f86ef4bb4a272d92d26b334f4657b3fe177174ff5a2b65f492af3ba",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 0,
+      "heading": "Why haematocrit rises: immune injury, transient leak and thrombocytopenia",
+      "scope": "ADE hypothesis; vascular permeability and platelet mechanisms",
+      "sources": [
+        {
+          "url": "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf#page=30",
+          "locator": "Chapter 3 pathophysiology",
+          "access": "Indian PDF indexed excerpt inspected"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK616311/",
+          "locator": "5.5.3 practical info",
+          "access": "WHO indexed chapter excerpt inspected"
+        }
+      ],
+      "finding": "Mechanisms qualified; not proof of prognostic accuracy.",
+      "rowDigest": "ec822a87d237584ff6102fde84f3ab9d431ad3c39c40e0aa0c91b59ce3367db8",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 0,
+      "heading": "Febrile, critical and recovery phases: the important transition",
+      "scope": "Febrile 2–7 days, critical 24–48 hours; fluid reabsorption",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/dengue/hcp/clinical-signs/index.html",
+          "locator": "Febrile, critical, recovery phases",
+          "access": "CDC page lines 19–33 inspected"
+        }
+      ],
+      "finding": "Typical duration and dynamic recovery consistent; clock not treatment rule.",
+      "rowDigest": "dd10834ed8be4a8294a62d6b71606400a40cbc4fd0277f6d1f49edef4eff237c",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 0,
+      "heading": "Laboratory decision-making: direct tests, serology and serial physiology",
+      "scope": "NS1 false negatives in secondary infection; paired serology",
+      "sources": [
+        {
+          "url": "https://iris.who.int/bitstream/handle/10665/381187/B09394-eng.pdf?sequence=1#page=16",
+          "locator": "pp16–17 diagnostic algorithm and footnotes",
+          "access": "WHO primary PDF indexed excerpts inspected"
+        }
+      ],
+      "finding": "Appropriate timing and limitations checked; local test selection pending.",
+      "rowDigest": "84edfb1981c285fdb4b7601fbb21f0dce4c9267f966f44125ea2446da571bacc",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 0,
+      "heading": "Risk and severity: warning signs versus actual organ failure",
+      "scope": "Warning signs, severe criteria, AST/ALT threshold, pulse pressure",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/dengue/hcp/clinical-signs/index.html",
+          "locator": "WHO 2009 classification and critical phase",
+          "access": "CDC indexed page lines 24–39 inspected"
+        },
+        {
+          "url": "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf#page=42",
+          "locator": "Groups A/B/C",
+          "access": "NCVBDC indexed excerpt inspected"
+        }
+      ],
+      "finding": "Selected severity categories match; no automated classification.",
+      "rowDigest": "6a9000a0221cc8ef8bb0ff7fa333c05874709db77d3a229e3c7fe7b53f7e29a1",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 0,
+      "heading": "2025 international evidence: fluid choice and transfusion decisions",
+      "scope": "Crystalloid preference, refill, prophylactic platelet recommendation and exceptions",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK616311/",
+          "locator": "5.1, 5.2.2, 5.5",
+          "access": "WHO indexed primary chapter excerpts inspected"
+        },
+        {
+          "url": "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf#page=56",
+          "locator": "7.2 clinical management",
+          "access": "India indexed PDF p56 inspected"
+        }
+      ],
+      "finding": "WHO recommendations and conditional limitations explicitly stated; no individualized volume/rate or transfusion order.",
+      "rowDigest": "62e4d0e6e65355ee23bd14e5955a9a6d92b88a031cb6773058ddf50373ca1f0a",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 0,
+      "heading": "Emergency reasoning: interpret haematocrit with perfusion",
+      "scope": "Fluid reassessment, persistent shock and falling Hct, escalation",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/dengue/hcp/clinical-care/",
+          "locator": "Severe dengue management and blood transfusion",
+          "access": "CDC indexed primary page inspected"
+        },
+        {
+          "url": "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf#page=62",
+          "locator": "Shock pathways (prior source retained)",
+          "access": "Existing source locator; newly checked CDC comparison"
+        }
+      ],
+      "finding": "Falling Hct with continuing instability and adequate fluid may suggest bleeding; no automatic rule.",
+      "rowDigest": "20d3e406d25cd2396183e32c669ad9ec832cc35c7c4f9a3866757068a7cdc08b",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 0,
+      "heading": "Prevention: integrated vector management and vaccine context",
+      "scope": "TAK-003 ages 6–16, high transmission, two doses 3 months apart",
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/questions-and-answers/item/dengue-vaccines",
+          "locator": "WHO Q&A 10 April 2025",
+          "access": "WHO indexed page inspected"
+        }
+      ],
+      "finding": "WHO recommendation and setting match; local availability and eligibility not established.",
+      "rowDigest": "fb90ed880a87ba78fe28fb63d27f7d757d2b384baf09780b50c8bad55fec00bd",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1,
+      "heading": "Four human species and zoonotic malaria: classify clinical severity first",
+      "scope": "Life-cycle species and severe regardless of species",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/dpdx/malaria/",
+          "locator": "Malaria causal agents and lifecycle",
+          "access": "CDC indexed page inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/iv-artesunate-us.html",
+          "locator": "Treatment of severe malaria",
+          "access": "CDC August 2026 indexed page inspected"
+        }
+      ],
+      "finding": "Distinction of species and severe treatment priority supported.",
+      "rowDigest": "9fe37b70623ca6cf504db708f8eda8ee560eed97200be673c768997bd3870b44",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1,
+      "heading": "Epidemiology: global estimates, Indian progress and heterogeneous risk",
+      "scope": "WHO 2026 global 2025 estimate; 2023 Indian regional burden",
+      "sources": [
+        {
+          "url": "https://www.who.int/publications/i/item/9789240127111",
+          "locator": "Overview 2025 estimated cases",
+          "access": "WHO report landing page inspected"
+        },
+        {
+          "url": "https://www.who.int/docs/default-source/malaria/world-malaria-reports/world-malaria-report-2024.pdf#page=42",
+          "locator": "Section 2.6 p42",
+          "access": "WHO primary report PDF excerpt inspected"
+        },
+        {
+          "url": "https://www.who.int/publications/m/item/malaria-2025-india-country-profile",
+          "locator": "Overview, 2025 country profile",
+          "access": "WHO landing page inspected"
+        }
+      ],
+      "finding": "Distinguishes global estimates, dated regional share and country reporting.",
+      "rowDigest": "3856103da9b1eee48946885aca3d8d1e31a728f2392524cdf59b42c5bb71235a",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1,
+      "heading": "Life cycle, red-cell destruction and sequestration",
+      "scope": "Lifecycle, hepatic persistence and blood stage manifestations",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/dpdx/malaria/",
+          "locator": "Lifecycle and blood stage",
+          "access": "CDC DPDx indexed page inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/malaria/hcp/clinical-features/",
+          "locator": "Clinical presentation",
+          "access": "CDC indexed page inspected"
+        }
+      ],
+      "finding": "Lifecycle checked; molecular sequestration details need independent clinical review.",
+      "rowDigest": "b8978978f787bcbf7c62e354f1b18eec82daa533355490f6ba23f812b646d804",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1,
+      "heading": "Microscopy and rapid tests: why a negative result may need follow-up",
+      "scope": "Parasitaemia calculation, gametocytes, HRP2/3, microscopy vs RDT",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/evaluation-diagnosis.html",
+          "locator": "Thick/thin and rapid diagnostic tests",
+          "access": "CDC indexed page lines 44–56 inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/dpdx/malaria/",
+          "locator": "Morphology table",
+          "access": "CDC DPDx indexed table inspected"
+        }
+      ],
+      "finding": "Selected interpretation claims match; not diagnostic validation.",
+      "rowDigest": "72d8a49ab01418d7b82725bbde782bedda3e84a2d7b2fc3a5edfca52544bc0e6",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1,
+      "heading": "Severity criteria are clinical and population-specific",
+      "scope": "US ≥5% density and Hb <7, organ dysfunction and local threshold limits",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/evaluation-diagnosis.html",
+          "locator": "Disease classification",
+          "access": "CDC Aug 2026 indexed primary text inspected"
+        }
+      ],
+      "finding": "US specific threshold and organ criteria matched; not universal WHO threshold.",
+      "rowDigest": "913fd8181c8d6fa1cbc705a2ec92170be9b05b1d5a1aa8c225ff8427a2103c55",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1,
+      "heading": "Regional uncomplicated therapy, pregnancy caveat and distinct relapse decisions",
+      "scope": "2025 Indian programme tables, WHO pregnancy review and stated 2026 edition updates",
+      "sources": [
+        {
+          "url": "https://ncvbdc.mohfw.gov.in/Doc/Malaria-Training-Module-ASHA-2025.pdf#page=21",
+          "locator": "Table 1 p21 and footnotes",
+          "access": "NCVBDC 2025 ASHA PDF indexed table inspected"
+        },
+        {
+          "url": "https://www.who.int/publications/i/item/9789240069404",
+          "locator": "WHO review overview",
+          "access": "WHO indexed primary page inspected"
+        },
+        {
+          "url": "https://www.who.int/publications/i/item/guidelines-for-malaria",
+          "locator": "2026 edition overview",
+          "access": "WHO landing page inspected; full text not retrieved"
+        }
+      ],
+      "finding": "Regional programme distinction and pregnancy discrepancy checked; current individualized Indian orders not approved.",
+      "rowDigest": "78400fe5c436ba98202795fa52b58eaa6bbd508b2499783f4a23b0fb99d3f426",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1,
+      "heading": "Emergency treatment pathway: severe disease regardless of species",
+      "scope": "Urgent parenteral therapy, 2025 WHO and CDC 2026 differences",
+      "sources": [
+        {
+          "url": "https://iris.who.int/bitstream/handle/10665/382254/B09514-eng.pdf#page=21",
+          "locator": "Severe malaria section 5.2.2 p21",
+          "access": "WHO 2025 PDF indexed excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/iv-artesunate-us.html",
+          "locator": "Severe malaria, weight and follow-on",
+          "access": "CDC Aug 2026 indexed page inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/appendix-a-treatment-tables.html",
+          "locator": "Table 5",
+          "access": "CDC indexed table inspected"
+        }
+      ],
+      "finding": "WHO older weight distinction and current US pathway kept separate; latest WHO chapter-specific dosing unverified.",
+      "rowDigest": "b4b387d4716f6b4f1d56ce06cf3b516d313e6bc75d9dc07996e32c34f7675b45",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1,
+      "heading": "Recovery, repeat testing and delayed haemolysis",
+      "scope": "Weekly monitoring up to 4 weeks after IV artesunate",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/iv-artesunate-us.html",
+          "locator": "Post-artesunate delayed haemolysis",
+          "access": "CDC August 2026 indexed page inspected"
+        }
+      ],
+      "finding": "Follow-up interval and adverse effect checked against CDC source; individual follow-up per clinician.",
+      "rowDigest": "fd2b4bccaf4d439f91bd868d56b12bccf54828135bca15cc36c7da4d95111857",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 1,
+      "heading": "Current and legacy sources: reconcile before using a regimen",
+      "scope": "Current edition scope and Indian/WHO first trimester conflict",
+      "sources": [
+        {
+          "url": "https://www.who.int/publications/i/item/guidelines-for-malaria",
+          "locator": "2026 edition release overview",
+          "access": "WHO landing page inspected"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK626005/",
+          "locator": "Bibliographic record",
+          "access": "Indexed record; direct access challenge"
+        },
+        {
+          "url": "https://ncvbdc.mohfw.gov.in/Doc/Malaria-Training-Module-ASHA-2025.pdf#page=21",
+          "locator": "Table 1 footnote",
+          "access": "2025 training PDF indexed excerpt inspected"
+        },
+        {
+          "url": "https://www.who.int/publications/i/item/9789240069404",
+          "locator": "Evidence-review overview",
+          "access": "WHO landing page inspected"
+        }
+      ],
+      "finding": "Limitations explicitly recorded without claiming full latest guideline review.",
+      "rowDigest": "9b01787066755f0edb619c6fd4932580b6c07b1242621ac75c4885a99586926f",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }

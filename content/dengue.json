@@ -48,6 +48,34 @@
     "dengPublic": [
       "WHO • Dengue and severe dengue",
       "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    ],
+    "dengWHO25severe": [
+      "WHO 2025 arboviral disease guideline, chapter 5, severe disease",
+      "https://www.ncbi.nlm.nih.gov/books/NBK616311/"
+    ],
+    "dengWHO25lab": [
+      "WHO dengue laboratory testing interim guidance, April 2025, pp16–17",
+      "https://iris.who.int/bitstream/handle/10665/381187/B09394-eng.pdf?sequence=1#page=16"
+    ],
+    "dengWER24": [
+      "WHO Weekly Epidemiological Record 26 Dec 2025: dengue surveillance, 2024 update",
+      "https://www.who.int/publications/i/item/who-wer10052-665-678"
+    ],
+    "dengIndiaMechanism": [
+      "NCVBDC national dengue guidelines 2023, chapter 3 pathophysiology",
+      "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf#page=30"
+    ],
+    "dengIndiaClasses": [
+      "NCVBDC 2023 chapter 4, clinical classification",
+      "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf#page=42"
+    ],
+    "dengIndiaCare": [
+      "NCVBDC 2023 chapter 7, management and triage",
+      "https://ncvbdc.mohfw.gov.in/Doc/National%20Guidelines%20for%20Clinical%20Management%20of%20Dengue%20Fever%202023.pdf#page=56"
+    ],
+    "dengVax25": [
+      "WHO dengue vaccine Q&A, April 2025",
+      "https://www.who.int/news-room/questions-and-answers/item/dengue-vaccines"
     ]
   },
   "rows": [
@@ -64,22 +92,96 @@
       "fields": [
         "1.Definition"
       ],
-      "group": 1
+      "group": 1,
+      "outline": 1
     },
     {
-      "section": "presentation",
-      "heading": "Clinical presentation and bedside assessment",
-      "text": "After an incubation period of roughly 4–10 days, symptomatic illness commonly features abrupt fever, headache, pain behind the eyes, myalgia, nausea and rash. Record the day of illness, drinking, urine output, bleeding and previous dengue. Examine perfusion, hydration, respiratory effort, abdomen and mental state; assess pulse and blood pressure together. A new fall in temperature is not proof of recovery.",
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Modern classification: clinical likelihood, warning signs and severe dengue",
+      "text": "Dengue virus has four serotypes, DENV-1 through DENV-4, and belongs to the orthoflaviviruses. Infection can be silent, an uncomplicated febrile syndrome or an illness with potentially severe vascular leakage, bleeding or organ impairment. A suggestive epidemiological history and compatible findings establish clinical suspicion, not laboratory confirmation. The WHO 2009 classification still used in the referenced clinical guidance separates dengue without warning signs, with warning signs, and severe dengue. India's 2023 A/B/C grouping additionally addresses disposition and high-risk comorbidity. The older dengue haemorrhagic fever/dengue shock syndrome terminology may appear in examinations; do not require overt haemorrhage for severe disease. Clinically important leakage and organ involvement may occur without substantial visible bleeding. Every new encounter should reassess both diagnosis and severity.",
+      "sources": [
+        "dengWHO",
+        "dengCDCfeatures",
+        "dengIndiaClasses"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Original MCQ: 0 case 1",
+      "text": "Which finding defines severe dengue when attributable to dengue?\nA. Isolated low platelets\nB. Fever alone\nC. Plasma leakage causing shock\nD. Positive antibody alone\nAnswer: C. Organ compromise, major bleeding or severe leakage define severe disease.",
+      "sources": [
+        "dengCDCfeatures"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Transmission burden: Indian notifications versus population estimates",
+      "text": "Dengue transmission occurs in tropical and subtropical settings, particularly where domestic water storage and urban breeding sites support Aedes mosquitoes. The burden changes by season, geography, population immunity, vector density and surveillance coverage. The WHO Weekly Epidemiological Record published in December 2025 reported more than 14 million dengue cases worldwide for 2024, including 232,425 reported cases in India. These are surveillance counts in a specific retrospective publication; they are not actual infection incidence, personal risk or a live 2026 count. Many infections never reach laboratory confirmation, and reporting completeness differs across jurisdictions. Other WHO summaries may give somewhat different totals due to reporting dates and definitions. Indian outbreak seasons often coincide with monsoon-related transmission; cases may still occur outside that window, so season alone cannot exclude it. During outbreaks, health services should plan for repeated assessment of febrile patients, timely laboratory access, referral and safe fluid monitoring rather than focusing exclusively on platelet product availability.",
+      "sources": [
+        "dengWER24",
+        "dengWHO",
+        "indiaDeng"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Virology, vector and risk factors for severe disease",
+      "text": "Female Aedes mosquitoes, particularly Aedes aegypti and also Aedes albopictus, are the principal vectors. Their breeding sites often include water-holding containers near dwellings. Mosquito exposure can occur in daytime; overnight nets alone are not a complete prevention strategy. Following infection with one serotype, long-lasting serotype-specific protection is usual, but durable protection against all four does not follow. Secondary infection with a different serotype increases the probability of severe illness in some patients; first infections can also become severe. Pregnancy, extremes of age, comorbid cardiac or renal disease and inability to obtain timely reassessment complicate clinical management. Risk is not identical to disease severity: a patient with comorbidity but no current shock may need observation, while a previously healthy adult can deteriorate rapidly. Document previous dengue, local circulation, medications that affect bleeding, fluid tolerance and practical access to hospital care. No single risk factor is a deterministic predictor of severe disease.",
+      "sources": [
+        "dengWHO",
+        "dengCDCfeatures",
+        "dengIndiaClasses",
+        "dengCDCcare"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Original MCQ: 0 case 2",
+      "text": "Why can a patient get dengue more than once?\nA. One episode always protects against all serotypes\nB. Four serotypes exist and cross-protection is limited\nC. Mosquitoes cannot transmit dengue twice\nD. Previous fever proves immunity\nAnswer: B. Serotype-specific immunity does not guarantee durable protection against all serotypes.",
       "sources": [
         "dengWHO",
         "dengCDCfeatures"
       ],
-      "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed",
       "fields": [
-        "3.Incubation period"
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
       ],
-      "group": 3
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "pathophysiology",
@@ -94,7 +196,113 @@
       "fields": [
         "2.Pathophysiology"
       ],
-      "group": 2
+      "group": 4,
+      "outline": 4
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Why haematocrit rises: immune injury, transient leak and thrombocytopenia",
+      "text": "The host response to dengue can alter endothelial barrier function and increase vascular permeability. Previous non-neutralizing or insufficiently neutralizing antibodies may facilitate infection of Fc-receptor-bearing cells (antibody-dependent enhancement); this is an important proposed contributor to secondary severe dengue, not the sole explanation or an inevitable outcome. Inflammatory mediators, viral proteins and host factors participate. Plasma loss into tissue spaces may produce hemoconcentration, narrowing effective circulating volume even if fluid is accumulating around lungs or in the abdomen. Platelet decline reflects several mechanisms, including altered production and clearance; platelet count alone does not measure leakage or predict bleeding. Liver dysfunction and prolonged shock can compound coagulation disturbances. These mechanisms explain why a trend in haematocrit interpreted with perfusion is more informative than a fixed isolated threshold.",
+      "sources": [
+        "dengIndiaMechanism",
+        "dengWHO25severe",
+        "dengCDCfeatures"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Febrile, critical and recovery phases: the important transition",
+      "text": "In the febrile phase, fever, myalgia and nausea predominate, often with evolving leukopenia and thrombocytopenia. The typical febrile interval is roughly two to seven days. In patients who develop clinically important plasma leakage, the critical phase frequently begins as temperature returns toward normal and lasts approximately 24–48 hours. Not every patient has a clinically severe critical phase. This is a practical reason to re-examine a patient whose fever has settled but whose pain, vomiting, thirst, restlessness or breathing has worsened. Do not equate resolution of fever with improvement in circulation. When permeability normalizes, interstitial fluid is reabsorbed and urine output may recover; excess administered fluid can now create pulmonary or systemic congestion. Haematocrit may fall with dilution; platelets often recover after the white count. The timetable is approximate and depends on actual physiology, not on the day of admission or a laboratory count alone.",
+      "sources": [
+        "dengCDCfeatures",
+        "dengIndiaCare",
+        "dengWHO"
+      ],
+      "fields": [
+        "1.Natural history",
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Original MCQ: 0 case 3",
+      "text": "On day five, temperature falls but abdominal pain and drowsiness increase. Best interpretation?\nA. Recovery is assured\nB. Possible critical phase; assess immediately\nC. Stop follow-up\nD. Only repeat IgG\nAnswer: B. Defervescence may coincide with clinically important leakage.",
+      "sources": [
+        "dengCDCfeatures",
+        "dengCDCcare"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Clinical presentation and bedside assessment",
+      "text": "After an incubation period of roughly 4–10 days, symptomatic illness commonly features abrupt fever, headache, pain behind the eyes, myalgia, nausea and rash. Record the day of illness, drinking, urine output, bleeding and previous dengue. Examine perfusion, hydration, respiratory effort, abdomen and mental state; assess pulse and blood pressure together. A new fall in temperature is not proof of recovery.",
+      "sources": [
+        "dengWHO",
+        "dengCDCfeatures"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "3.Incubation period"
+      ],
+      "group": 6,
+      "outline": 6
+    },
+    {
+      "section": "presentation",
+      "heading": "Examine again when fever settles",
+      "text": "Ask about persistent vomiting, severe abdominal pain and mucosal bleeding. Check for tenderness, liver enlargement, fluid accumulation and a change in behaviour. Compare serial haematocrit measurements. A patient returning drowsy after defervescence needs immediate reassessment even if the platelet count has barely changed.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "4.Systemic examination",
+        "3.Red flags",
+        "4.History of presenting illness"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 6
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Focused examination: bleeding, volume status and organ function",
+      "text": "Compare current and prior vital signs, including respiratory rate, pulse pressure, temperature, capillary refill and oxygenation. Look for mucosal bleeding, rash or petechiae, abdominal tenderness, enlarged liver, pleural or peritoneal fluid and altered behaviour. A tourniquet test can support the clinical picture in its proper context but cannot establish dengue and a negative result does not exclude it. Assess whether intake and output are changing and whether apparently stable blood pressure masks poor perfusion. Clinical examination is repeated through the illness; trends are more useful than a single reassuring appearance.",
+      "sources": [
+        "dengCDCfeatures",
+        "dengIndiaClasses",
+        "dengWHO25severe"
+      ],
+      "fields": [
+        "4.Clinical assessment",
+        "3.Symptoms",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "investigations",
@@ -109,7 +317,76 @@
       "fields": [
         "5.Diagnostic approach"
       ],
-      "group": 5
+      "group": 7,
+      "outline": 7
+    },
+    {
+      "section": "investigations",
+      "heading": "A negative NS1 on day three",
+      "text": "CDC recommends serum NAAT plus IgM or NS1 plus IgM during days 0–7. A positive NAAT or NS1 establishes acute infection. A negative direct test cannot exclude dengue. If initial testing is negative but suspicion persists, obtain convalescent serum. After day seven IgM becomes the primary test. Continue clinical monitoring during the workup.",
+      "sources": [
+        "dengCDCtest"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "5.Confirmatory test",
+        "5.Diagnostic approach"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 7
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Laboratory decision-making: direct tests, serology and serial physiology",
+      "text": "The WHO 2025 laboratory algorithm emphasizes selecting a sample and method by time since symptom onset, prior exposure, local epidemiology and test performance. RNA detection and antigen detection are useful early; low antigen levels in secondary infections can yield a false-negative NS1. If initial direct tests are negative and suspicion persists, choose further testing according to timing and access. Paired sera can assist when antibody results are ambiguous; other orthoflavivirus exposures and vaccination may create cross-reactivity. Never delay triage of a clinically unwell patient while seeking laboratory confirmation. Trend haematocrit in context of prior fluids and bleeding, and check renal, liver and coagulation measures when clinically indicated.",
+      "sources": [
+        "dengWHO25lab",
+        "dengCDCtest",
+        "dengCDCcare"
+      ],
+      "fields": [
+        "5.Diagnostic criteria",
+        "5.Laboratory investigations"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "Original MCQ • day nine",
+      "text": "A patient first presents on day nine. Choose A IgM, B isolated IgG, or C exclude dengue if NS1 is negative. Answer A. IgM is the preferred initial marker after day seven. A single IgG can reflect remote infection and a late negative antigen test cannot rule out disease. Interpret IgM in light of flavivirus cross-reactivity.",
+      "sources": [
+        "dengCDCtest"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Integrated questions"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 7
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 0 case 4",
+      "text": "Early NS1 is negative in a clinically suspicious secondary infection. Which principle applies?\nA. Exclude dengue\nB. Consider timing-appropriate NAAT or follow-up testing while monitoring\nC. Single IgG proves acute infection\nD. No need for clinical review\nAnswer: B. Antigen sensitivity can vary with timing and prior infection.",
+      "sources": [
+        "dengWHO25lab",
+        "dengCDCtest"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "differential",
@@ -124,7 +401,95 @@
       "fields": [
         "6.Common differential diagnoses"
       ],
-      "group": 5
+      "group": 8,
+      "outline": 8
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Avoid diagnostic anchoring in acute undifferentiated fever",
+      "text": "A febrile patient with thrombocytopenia may have malaria, dengue, scrub typhus, leptospirosis, enteric fever, chikungunya or bacterial sepsis; assess exposure, examination and tests rather than treating the blood count as a pathogen identification. Prominent persistent arthralgia may suggest chikungunya, travel or residence in malaria transmission areas warrants prompt malaria testing, and relevant animal or floodwater exposure may suggest leptospirosis. An eschar can support scrub typhus but is not required. Organ injury, shock or confusion needs parallel evaluation for treatable alternative diagnoses, not delayed until dengue results return. Co-infection may occur. When liver enzymes are elevated, distinguish ordinary dengue-associated injury from severe hepatic involvement and consider other causes. Clinical pattern and chronology guide targeted microbiology; antipyretic response does not distinguish these disorders.",
+      "sources": [
+        "indiaDeng",
+        "dengCDCfeatures",
+        "dengWHO25lab"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "Measure pulse pressure in context",
+      "text": "Compare a prior BP of 110/70 mmHg with 100/85 mmHg. Pulse pressure has narrowed from 40 to 15 mmHg. Check capillary refill, alertness and urine output immediately. A relatively preserved systolic pressure can conceal deteriorating perfusion. Recheck the measurement and escalate suspected shock promptly.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "4.Vital signs",
+        "4.General physical examination",
+        "4.Clinical assessment"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 9
+    },
+    {
+      "section": "management",
+      "heading": "Disposition without warning signs",
+      "text": "CDC recommends inpatient care for pregnancy, acute renal failure, coagulopathy or inability to tolerate fluids. Chronic kidney disease, anticoagulation, age over 65 and poor access to transport also influence admission decisions. Distinguish chronic renal disease from an acute fall in output. Document the decision and route back to care.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "10.Pregnancy",
+        "10.Renal impairment",
+        "11.Admission criteria",
+        "10.Elderly patients"
+      ],
+      "group": 9,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 9
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Risk and severity: warning signs versus actual organ failure",
+      "text": "Warning signs reflect a higher likelihood of deterioration: significant abdominal pain or tenderness, persistent vomiting, mucosal bleeding, clinical fluid accumulation, lethargy or restlessness, hepatomegaly and a rising haematocrit in the appropriate context. Severe dengue is a separate state characterized by any of profound plasma leakage causing circulatory shock or respiratory distress, clinically severe bleeding, or major organ impairment (for example transaminases at least 1,000 IU/L, impaired consciousness or cardiac involvement in the cited classification). Assess trends, not platelet count in isolation. A narrowing pulse pressure may precede low systolic pressure, so early compensated shock can be missed by a blood pressure-only rule. Do not wait for all criteria to appear.",
+      "sources": [
+        "dengCDCfeatures",
+        "dengIndiaClasses",
+        "dengCDCcare"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Original MCQ: 0 case 5",
+      "text": "BP changes to 100/85 mmHg with delayed refill. Which finding is notable?\nA. Pulse pressure 40\nB. Pulse pressure 15 with possible compensated shock\nC. Normal perfusion is proven\nD. Platelet count is required to assess perfusion\nAnswer: B. Narrow pulse pressure and refill raise concern despite preserved systolic pressure.",
+      "sources": [
+        "dengCDCfeatures",
+        "dengCDCcare"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "management",
@@ -140,7 +505,8 @@
       "fields": [
         "8.Management algorithm"
       ],
-      "group": 6
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "pharmacology",
@@ -155,7 +521,8 @@
       "fields": [
         "8.Supportive management"
       ],
-      "group": 7
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "contraindications",
@@ -170,7 +537,8 @@
       "fields": [
         "9.Contraindications"
       ],
-      "group": 7
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "dose_adjustments",
@@ -186,7 +554,8 @@
       "fields": [
         "9.Hepatic dose adjustment"
       ],
-      "group": 8
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "interactions",
@@ -201,7 +570,166 @@
       "fields": [
         "4.Drug history"
       ],
-      "group": 7
+      "group": 10,
+      "outline": 10
+    },
+    {
+      "section": "management",
+      "heading": "Ward monitoring with warning signs",
+      "text": "Admit and establish a baseline for pulse, pressure, intake, urine output and haematocrit. CDC advises reassessment every 4–6 hours or sooner if the condition changes. Escalate immediately for worsening perfusion, respiratory distress, substantial bleeding or organ dysfunction. A scheduled blood count must never delay reassessment.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "11.Ward management",
+        "11.Monitoring frequency",
+        "11.Deterioration criteria"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "section": "pharmacology",
+      "heading": "The packet may set a lower limit",
+      "text": "The cited US 500 mg acetaminophen gelcap label permits at most six gelcaps in 24 hours without medical direction. That is 3 g. A higher general adult ceiling in a guideline does not override product instructions. Check every product and withhold further self-dosing if the total is uncertain. Suspected excess warrants urgent assessment.",
+      "sources": [
+        "dengLabel",
+        "indiaDeng"
+      ],
+      "fields": [
+        "9.Maximum dose",
+        "9.Patient counselling",
+        "9.Withholding criteria"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "2025 international evidence: fluid choice and transfusion decisions",
+      "text": "WHO 2025 chapter 5 conditionally favours crystalloid over colloid for hospitalized severe arboviral disease requiring IV fluid, and recommends capillary refill as an adjunct to usual fluid assessment. The evidence certainty is low; this is not a universal volume or rate. Follow India's severity-specific monitored pathway and individualize to weight, haemodynamics, comorbidities and response. WHO conditionally recommends against prophylactic platelets in severe suspected or confirmed arboviral disease with counts below 50,000 per microlitre when there is no active bleeding, acknowledging exceptions such as an invasive procedure or anticoagulation. Clinically consequential bleeding, coagulopathy and shock require specialist blood-product decisions rather than treating a count. The prior paracetamol ceilings in this chapter are source- and product-specific, not universal dose targets.",
+      "sources": [
+        "dengWHO25severe",
+        "dengIndiaCare",
+        "dengCDCcare"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "9.Monitoring parameters",
+        "8.Treatment escalation"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: 0 case 6",
+      "text": "Severe dengue without active bleeding and platelets 35,000/uL. Which statement reflects WHO 2025?\nA. Prophylactic platelets mandatory\nB. Routine prophylactic transfusion discouraged; consider special circumstances\nC. Ignore all bleeding risks\nD. Use aspirin\nAnswer: B. Conditional recommendation against routine prophylaxis, with individual exceptions.",
+      "sources": [
+        "dengWHO25severe"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Shock • reassess after each intervention",
+      "text": "Activate the emergency team and use the NCVBDC compensated or decompensated shock pathway as appropriate. Start isotonic crystalloid under the applicable protocol. Reassess pulse pressure, refill, mentation, output, breathing and haematocrit after intervention. Severe cases need critical care capacity. CDC calls for continuous or at least 1–2 hourly vital signs in the critical phase, with immediate reassessment during instability.",
+      "sources": [
+        "dengCDCcare",
+        "dengShockIN"
+      ],
+      "fields": [
+        "11.ICU admission criteria",
+        "11.Resuscitation",
+        "11.Fluid management"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 11
+    },
+    {
+      "section": "differential",
+      "heading": "Select the next chapter by physiology",
+      "text": "For narrowing pulse pressure and poor refill open Hypovolaemic shock, then return to dengue-specific fluid guidance. For reduced urine review Acute Kidney Injury. For a child, switch to Dengue in children before selecting fluid or dose tables. These branches address different decisions in the same patient.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "17.Emergency conditions",
+        "17.Complications",
+        "17.Related diseases"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 11
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Emergency reasoning: interpret haematocrit with perfusion",
+      "text": "Suspected compensated or decompensated shock, respiratory distress, significant bleeding or a new neurological change requires immediate clinical escalation. Examine perfusion, oxygenation, urine output and mental state; obtain vascular access and urgent serial laboratory assessment while following the appropriate hospital dengue resuscitation pathway. A rising haematocrit alongside ongoing hypoperfusion can suggest continuing plasma leakage; falling haematocrit with persistent instability despite replacement raises concern for concealed haemorrhage, whereas falling haematocrit with stable improving perfusion may reflect recovery or dilution. These patterns are clues, not automatic decisions. Consider other causes of shock, concurrent infection and over-resuscitation. Do not delay specialist referral while waiting for a platelet count or laboratory confirmation. Frequent reassessment is essential, particularly around defervescence.",
+      "sources": [
+        "dengIndiaCare",
+        "dengShockIN",
+        "dengCDCcare",
+        "dengWHO25severe"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Immediate interventions",
+        "11.Referral criteria"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Original MCQ • two falling values",
+      "text": "After adequate fluid replacement a patient remains shocked and haematocrit falls. Choose A assume recovery, B urgently evaluate occult haemorrhage and prepare for blood transfusion, or C give prophylactic platelets. Answer B. Dilution can lower haematocrit, but continuing shock makes concealed blood loss dangerous to miss. Prophylactic platelets cannot substitute for haemorrhage management.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Common examination traps"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 11
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: 0 case 7",
+      "text": "Persistent shock after adequate fluid and a falling haematocrit: priority?\nA. Assume recovery\nB. Evaluate urgently for bleeding and competing causes\nC. Routine platelets only\nD. Discharge\nAnswer: B. Possible occult haemorrhage requires emergency assessment.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "complications",
@@ -216,7 +744,60 @@
       "fields": [
         "3.Red flags"
       ],
-      "group": 10
+      "group": 12,
+      "outline": 12
+    },
+    {
+      "section": "complications",
+      "heading": "A rising respiratory rate after resuscitation",
+      "text": "Reassess perfusion and examine for fluid accumulation. Leakage can cause respiratory distress, but excessive replacement can also worsen fluid overload as permeability normalises. Review cumulative fluid balance. Reduce IV rates progressively with stabilisation and recovery, often around 48 hours after defervescence. The clock alone cannot determine the rate.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "12.Iatrogenic complications",
+        "12.Prevention",
+        "8.Treatment de-escalation"
+      ],
+      "group": 12,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 12
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Complications: leak, bleeding, organ impairment and fluid overload",
+      "text": "Plasma leakage can cause hypovolaemic shock even without external haemorrhage, and can accumulate in thorax or abdomen. Prolonged shock may further worsen tissue oxygenation and coagulation. Major gastrointestinal or other bleeding, hepatic dysfunction, neurological impairment, myocarditis and acute kidney injury can complicate the illness. Distinguish leakage-related respiratory compromise from iatrogenic overload and other pulmonary disease; both can coexist. A new oxygen need is not a benign sign. Serial respiratory assessment and fluid balance are needed when transitioning out of the critical phase.",
+      "sources": [
+        "dengCDCfeatures",
+        "dengCDCcare",
+        "dengWHO25severe"
+      ],
+      "fields": [
+        "17.Complications",
+        "12.Life-threatening complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Original MCQ: 0 case 8",
+      "text": "A recovering patient becomes breathless after prolonged IV fluids. Best mechanism to consider?\nA. Fluid reabsorption plus excess administration may cause overload\nB. Fever resolution eliminates risk\nC. Platelet count determines oxygenation\nD. No reassessment needed\nAnswer: A. Assess congestion, respiratory status and other causes urgently.",
+      "sources": [
+        "dengCDCfeatures",
+        "dengCDCcare"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "prognosis",
@@ -232,7 +813,44 @@
       "fields": [
         "14.Prognosis"
       ],
-      "group": 11
+      "group": 13,
+      "outline": 13
+    },
+    {
+      "section": "follow_up",
+      "heading": "Outpatient safety plan",
+      "text": "Arrange regular review, ideally daily during the risk period, with CBC daily or as indicated. Ask the family to track intake, urine and behaviour. Return immediately for persistent vomiting, severe abdominal pain, bleeding, drowsiness, breathlessness or worsening as fever resolves. Confirm that transport is available.",
+      "sources": [
+        "dengCDCcare"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Return precautions",
+        "14.Monitoring targets"
+      ],
+      "group": 13,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 13
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Recovery: discharge is a clinical decision, not a platelet target",
+      "text": "Before discharge consider stable vital signs without escalating support, improved intake and urine output, absence of important ongoing bleeding or evolving organ dysfunction, and a reassuring clinical trajectory. Reassess the transition into recovery; ensure family members know which symptoms warrant immediate return and have a practical means of obtaining care. Fatigue may persist after the acute illness. Laboratory review is tailored to the severity, organ injury, comorbidity and trajectory. A rising platelet count can support recovery but never replaces examination. Encourage mosquito avoidance during illness to reduce onward vector-mediated transmission.",
+      "sources": [
+        "dengCDCcare",
+        "dengCDCfeatures",
+        "dengWHO"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Prognosis",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "follow_up",
@@ -248,7 +866,42 @@
       "fields": [
         "11.Follow-up instructions"
       ],
-      "group": 12
+      "group": 14,
+      "outline": 14
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention: integrated vector management and vaccine context",
+      "text": "Community prevention targets domestic vector breeding sites: empty or cover water containers, remove discarded water-holding items and follow municipal vector control advice. Individual protection includes suitable repellent, clothing and screened living spaces, especially when Aedes mosquitoes bite during the day. Protection of febrile patients from mosquito bites also helps limit onward transmission. WHO's April 2025 vaccine advice recommends TAK-003 in children aged 6–16 years where dengue transmission intensity is high, as two doses three months apart. This is a selected public health recommendation, not a blanket Indian immunization schedule or evidence of current local availability. Live vaccine contraindications, age, exposure, regulatory authorization and national programme guidance matter. Vaccination does not replace vector control or early recognition of warning signs. Follow current Indian and state guidance for public health reporting, outbreak response and vaccine eligibility.",
+      "sources": [
+        "dengWHO",
+        "dengVax25",
+        "indiaDeng"
+      ],
+      "fields": [
+        "12.Prevention",
+        "14.Primary prevention"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Original MCQ: 0 case 9",
+      "text": "Which is accurate about the WHO TAK-003 recommendation?\nA. Universal recommendation for all adults in India\nB. Selected children aged 6–16 in high-transmission settings\nC. Replaces vector control\nD. Established availability in every clinic\nAnswer: B. The WHO programme recommendation is setting-specific; local policy differs.",
+      "sources": [
+        "dengVax25"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "references",
@@ -265,200 +918,29 @@
       "fields": [
         "18.Clinical limitations"
       ],
-      "group": 14
-    },
-    {
-      "section": "presentation",
-      "heading": "Measure pulse pressure in context",
-      "text": "Compare a prior BP of 110/70 mmHg with 100/85 mmHg. Pulse pressure has narrowed from 40 to 15 mmHg. Check capillary refill, alertness and urine output immediately. A relatively preserved systolic pressure can conceal deteriorating perfusion. Recheck the measurement and escalate suspected shock promptly.",
-      "sources": [
-        "dengCDCcare"
-      ],
-      "fields": [
-        "4.Vital signs",
-        "4.General physical examination",
-        "4.Clinical assessment"
-      ],
-      "group": 4,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "presentation",
-      "heading": "Examine again when fever settles",
-      "text": "Ask about persistent vomiting, severe abdominal pain and mucosal bleeding. Check for tenderness, liver enlargement, fluid accumulation and a change in behaviour. Compare serial haematocrit measurements. A patient returning drowsy after defervescence needs immediate reassessment even if the platelet count has barely changed.",
-      "sources": [
-        "dengCDCcare"
-      ],
-      "fields": [
-        "4.Systemic examination",
-        "3.Red flags",
-        "4.History of presenting illness"
-      ],
-      "group": 4,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "investigations",
-      "heading": "A negative NS1 on day three",
-      "text": "CDC recommends serum NAAT plus IgM or NS1 plus IgM during days 0–7. A positive NAAT or NS1 establishes acute infection. A negative direct test cannot exclude dengue. If initial testing is negative but suspicion persists, obtain convalescent serum. After day seven IgM becomes the primary test. Continue clinical monitoring during the workup.",
-      "sources": [
-        "dengCDCtest"
-      ],
-      "fields": [
-        "5.Initial investigation",
-        "5.Confirmatory test",
-        "5.Diagnostic approach"
-      ],
-      "group": 5,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "management",
-      "heading": "Disposition without warning signs",
-      "text": "CDC recommends inpatient care for pregnancy, acute renal failure, coagulopathy or inability to tolerate fluids. Chronic kidney disease, anticoagulation, age over 65 and poor access to transport also influence admission decisions. Distinguish chronic renal disease from an acute fall in output. Document the decision and route back to care.",
-      "sources": [
-        "dengCDCcare"
-      ],
-      "fields": [
-        "10.Pregnancy",
-        "10.Renal impairment",
-        "11.Admission criteria",
-        "10.Elderly patients"
-      ],
-      "group": 8,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "management",
-      "heading": "Ward monitoring with warning signs",
-      "text": "Admit and establish a baseline for pulse, pressure, intake, urine output and haematocrit. CDC advises reassessment every 4–6 hours or sooner if the condition changes. Escalate immediately for worsening perfusion, respiratory distress, substantial bleeding or organ dysfunction. A scheduled blood count must never delay reassessment.",
-      "sources": [
-        "dengCDCcare"
-      ],
-      "fields": [
-        "11.Ward management",
-        "11.Monitoring frequency",
-        "11.Deterioration criteria"
-      ],
-      "group": 9,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "management",
-      "heading": "Shock • reassess after each intervention",
-      "text": "Activate the emergency team and use the NCVBDC compensated or decompensated shock pathway as appropriate. Start isotonic crystalloid under the applicable protocol. Reassess pulse pressure, refill, mentation, output, breathing and haematocrit after intervention. Severe cases need critical care capacity. CDC calls for continuous or at least 1–2 hourly vital signs in the critical phase, with immediate reassessment during instability.",
-      "sources": [
-        "dengCDCcare",
-        "dengShockIN"
-      ],
-      "fields": [
-        "11.ICU admission criteria",
-        "11.Resuscitation",
-        "11.Fluid management"
-      ],
-      "group": 9,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "complications",
-      "heading": "A rising respiratory rate after resuscitation",
-      "text": "Reassess perfusion and examine for fluid accumulation. Leakage can cause respiratory distress, but excessive replacement can also worsen fluid overload as permeability normalises. Review cumulative fluid balance. Reduce IV rates progressively with stabilisation and recovery, often around 48 hours after defervescence. The clock alone cannot determine the rate.",
-      "sources": [
-        "dengCDCcare"
-      ],
-      "fields": [
-        "12.Iatrogenic complications",
-        "12.Prevention",
-        "8.Treatment de-escalation"
-      ],
-      "group": 10,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "pharmacology",
-      "heading": "The packet may set a lower limit",
-      "text": "The cited US 500 mg acetaminophen gelcap label permits at most six gelcaps in 24 hours without medical direction. That is 3 g. A higher general adult ceiling in a guideline does not override product instructions. Check every product and withhold further self-dosing if the total is uncertain. Suspected excess warrants urgent assessment.",
-      "sources": [
-        "dengLabel",
-        "indiaDeng"
-      ],
-      "fields": [
-        "9.Maximum dose",
-        "9.Patient counselling",
-        "9.Withholding criteria"
-      ],
-      "group": 7,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "follow_up",
-      "heading": "Outpatient safety plan",
-      "text": "Arrange regular review, ideally daily during the risk period, with CBC daily or as indicated. Ask the family to track intake, urine and behaviour. Return immediately for persistent vomiting, severe abdominal pain, bleeding, drowsiness, breathlessness or worsening as fever resolves. Confirm that transport is available.",
-      "sources": [
-        "dengCDCcare"
-      ],
-      "fields": [
-        "14.Follow-up schedule",
-        "14.Return precautions",
-        "14.Monitoring targets"
-      ],
-      "group": 11,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "management",
-      "heading": "Original MCQ • two falling values",
-      "text": "After adequate fluid replacement a patient remains shocked and haematocrit falls. Choose A assume recovery, B urgently evaluate occult haemorrhage and prepare for blood transfusion, or C give prophylactic platelets. Answer B. Dilution can lower haematocrit, but continuing shock makes concealed blood loss dangerous to miss. Prophylactic platelets cannot substitute for haemorrhage management.",
-      "sources": [
-        "dengCDCcare"
-      ],
-      "fields": [
-        "15.Clinical case scenarios",
-        "15.Practice MCQs",
-        "15.Common examination traps"
-      ],
-      "group": 13,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "investigations",
-      "heading": "Original MCQ • day nine",
-      "text": "A patient first presents on day nine. Choose A IgM, B isolated IgG, or C exclude dengue if NS1 is negative. Answer A. IgM is the preferred initial marker after day seven. A single IgG can reflect remote infection and a late negative antigen test cannot rule out disease. Interpret IgM in light of flavivirus cross-reactivity.",
-      "sources": [
-        "dengCDCtest"
-      ],
-      "fields": [
-        "15.Practice MCQs",
-        "15.Integrated questions"
-      ],
-      "group": 13,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "differential",
-      "heading": "Select the next chapter by physiology",
-      "text": "For narrowing pulse pressure and poor refill open Hypovolaemic shock, then return to dengue-specific fluid guidance. For reduced urine review Acute Kidney Injury. For a child, switch to Dengue in children before selecting fluid or dose tables. These branches address different decisions in the same patient.",
-      "sources": [
-        "dengCDCcare"
-      ],
-      "fields": [
-        "17.Emergency conditions",
-        "17.Complications",
-        "17.Related diseases"
-      ],
       "group": 15,
-      "verifiedOn": "2026-12-20",
+      "outline": 15
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Reading map: national clinical pathway and newer WHO documents",
+      "text": "The NCVBDC 2023 clinical guideline remains the reference for Indian triage and severity-specific care pathways. WHO's 2025 integrated arboviral clinical guideline adds a distinct evidence assessment of hospitalized severe disease, including fluid type, capillary refill monitoring and platelets; its recommendations should be applied with the local hospital pathway. The April 2025 WHO laboratory guidance is a separate document addressing test timing and limitations. CDC pages provide updated clinical classification, direct test and IgM combinations and follow-up principles for their jurisdiction. The WHO Weekly Epidemiological Record provides a dated surveillance sample, not actual infection incidence. Vaccine recommendations are for settings identified by WHO; programme availability must be verified locally. The older passages' dates remain as originally recorded; the new selected claims were checked against indexed primary excerpts on 31 December 2026. Full individualized order sets and independent professional review remain pending.",
+      "sources": [
+        "indiaDeng",
+        "dengWHO25severe",
+        "dengWHO25lab",
+        "dengCDCfeatures",
+        "dengWER24",
+        "dengVax25"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     }
   ]

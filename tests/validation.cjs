@@ -5,7 +5,7 @@ assert.deepEqual(s,t,'Both builds must expose identical medical content')
 const r=validate(s);assert.equal(r.errors.length,0)
 assert.equal(r.summary.topics,565);assert(r.summary.expanded>=88)
 assert.equal(r.coverage.find(t=>t.id===0).missing.length,0,'Structured metadata should cover each field')
-assert.equal(s.topics.find(t=>t.id===0).chapter.rows.length,26)
+for(const id of [0,1]){const t=s.topics.find(t=>t.id===id),d=require('../tools/content-depth.cjs').assess(t);assert(t.chapter.rows.length>=(id===0?26:28));assert.equal(d.outline,15);assert.equal(d.depthGaps.length,0);assert(d.examQuestions>=10)}
 assert.equal(r.coverage.find(t=>t.id===1).missing.length,0)
 const ef=require('../content/enteric-fever.json')
 assert.deepEqual(s.topics.find(x=>x.id===3).chapter.rows,ef.rows.map(x=>[x.heading,x.text,x.sources]))

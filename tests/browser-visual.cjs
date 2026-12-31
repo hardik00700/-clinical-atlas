@@ -59,6 +59,14 @@ async function smoke(browser,url,variant,width){
   assert(await collection.isVisible());await collection.scrollIntoViewIfNeeded()
   assert.match(await collection.innerText(),/WON/);await noOverflow(page,variant+' pancreatitis '+width)
   if(variant==='standalone'&&width===390)await capture(page,'standalone-390-pancreatitis-collections')
+  // Expanded tropical infections: verify visuals, licensed-link fallback, emphasis and no overflow.
+  for(const [id,visual,count,mediaId] of [[0,'deng-phases',6,'deng-rash-photo'],[1,'mal-life-cycle',7,'mal-rings-micrograph']]){
+   await page.evaluate(id=>go(id),id);await page.getByRole('button',{name:'Detailed study',exact:true}).click()
+   assert.equal(await page.locator('[data-visual]').count(),count);assert(await page.locator('.studyFocusMark8').count()>0)
+   assert.match(await page.locator('[data-visual="'+mediaId+'"] .visualMediaLink8').getAttribute('href'),/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/)
+   const fig=page.locator('[data-visual="'+visual+'"]');assert(await fig.isVisible());await fig.scrollIntoViewIfNeeded();await noOverflow(page,variant+' '+visual+' '+width)
+   if(variant==='standalone'&&width===390)await capture(page,'standalone-390-'+visual)
+  }
   // Capture actual new clinical visuals in the same offline synthetic session.
   if((variant==='standalone'&&width===390)||(variant==='desktop'&&width===820)||(variant==='standalone'&&width===1366)){
    const [id,visual]=width===390?[218,'hypothyroid-patterns']:width===820?[100,'stemi-st-schematic']:[645,'anaphylaxis-abc-map'];

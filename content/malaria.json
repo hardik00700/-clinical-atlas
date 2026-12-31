@@ -51,6 +51,46 @@
     "malPublic": [
       "WHO • Malaria fact sheet",
       "https://www.who.int/news-room/fact-sheets/detail/malaria"
+    ],
+    "malWHO26": [
+      "WHO guidelines for malaria, 10 September 2026; edition overview (newest guidance, full chapter excerpts pending)",
+      "https://www.who.int/publications/i/item/guidelines-for-malaria"
+    ],
+    "malWHO26mirror": [
+      "WHO 2026 malaria guidelines on NCBI; bibliographic record",
+      "https://www.ncbi.nlm.nih.gov/books/NBK626005/"
+    ],
+    "malWMR26": [
+      "WHO World malaria report 2026, global 2025 estimates",
+      "https://www.who.int/publications/i/item/9789240127111"
+    ],
+    "malIndiaProfile": [
+      "WHO World malaria report 2025 India country profile (country-reported data)",
+      "https://www.who.int/publications/m/item/malaria-2025-india-country-profile"
+    ],
+    "malWHO2024region": [
+      "WHO World malaria report 2024, Southeast Asia 2023 estimates p42",
+      "https://www.who.int/docs/default-source/malaria/world-malaria-reports/world-malaria-report-2024.pdf#page=42"
+    ],
+    "malDPDx": [
+      "CDC DPDx malaria life cycle and laboratory morphology",
+      "https://www.cdc.gov/dpdx/malaria/"
+    ],
+    "malFeatures": [
+      "CDC clinical features of malaria",
+      "https://www.cdc.gov/malaria/hcp/clinical-features/"
+    ],
+    "malCDC26diag": [
+      "CDC evaluation and diagnosis August 2026",
+      "https://www.cdc.gov/malaria/hcp/clinical-guidance/evaluation-diagnosis.html"
+    ],
+    "malWHOearlyPreg": [
+      "WHO evidence review on artemisinin and non-artemisinin agents in first-trimester pregnancy",
+      "https://www.who.int/publications/i/item/9789240069404"
+    ],
+    "malCDC26tables": [
+      "CDC August 2026 US malaria treatment tables",
+      "https://www.cdc.gov/malaria/hcp/clinical-guidance/appendix-a-treatment-tables.html"
     ]
   },
   "rows": [
@@ -68,23 +108,81 @@
       "fields": [
         "1.Definition"
       ],
-      "group": 1
+      "group": 1,
+      "outline": 1
     },
     {
-      "section": "presentation",
-      "heading": "History and physical examination",
-      "text": "Ask about residence and travel, symptom onset, prophylaxis, partial treatment, previous malaria, pregnancy and ability to take fluids. Fever, headache and chills may initially resemble other infections. Do not wait for a periodic pattern. Check mentation, respiratory effort, perfusion, temperature, pallor, jaundice and urine output. Confusion, seizures, respiratory distress, shock or dark urine require urgent assessment.",
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Four human species and zoonotic malaria: classify clinical severity first",
+      "text": "Malaria results from infection with protozoan parasites of the genus Plasmodium. The four traditionally taught human species are P. falciparum, P. vivax, P. malariae and P. ovale (two related ovale species); P. knowlesi can cause zoonotic malaria in parts of Southeast Asia. Distinguish an uncomplicated infection from severe disease with organ compromise or a high parasite burden according to applicable criteria. Mixed infections may require both falciparum-effective blood-stage treatment and an assessment for relapse prevention. Falciparum is a major cause of rapidly severe illness, but do not assume vivax is always harmless. The laboratory species informs drug selection and prevention of recurrence; it must not delay emergency response when severe malaria is suspected.",
       "sources": [
         "mal3",
-        "mal4",
-        "mal2"
+        "malDPDx",
+        "malFeatures",
+        "malCDC26diag"
       ],
-      "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed",
       "fields": [
-        "4.Travel and exposure history"
+        "1.Definition",
+        "1.Classification"
       ],
-      "group": 4
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 1,
+      "outline": 1,
+      "section": "definition",
+      "heading": "Original MCQ: 1 case 1",
+      "text": "A patient with confirmed vivax malaria has shock. Which statement is correct?\nA. Vivax excludes severe disease\nB. Severe disease requires emergency assessment regardless of species\nC. Oral regimen before assessing severity\nD. Defer care until repeat fever\nAnswer: B. Severe malaria can occur with any species; physiology takes priority.",
+      "sources": [
+        "mal2",
+        "malCDC26diag"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 2,
+      "outline": 2,
+      "section": "definition",
+      "heading": "Epidemiology: global estimates, Indian progress and heterogeneous risk",
+      "text": "The WHO World malaria report 2026 estimates 287 million malaria cases across the world in 2025, rather than reporting only positive diagnoses recorded by national systems. Geographic concentration is highly uneven, and infection risk depends on local transmission, species, vector control, immunity, seasonal ecology and access to testing. The World malaria report 2024 estimated that India accounted for about half of the estimated cases in the WHO Southeast Asia region in 2023, with substantial regional reductions from 2000. This is dated regional context, not a current Indian nationwide count or an individual risk estimate. Country-reported programme data and modeled WHO estimates should not be interchanged; the India country profile based on the 2025 report is a separate public data source. Within India species distribution and resistance differ by state and district, so confirm where an infection was acquired before selecting therapy. Elimination progress does not remove the need for prompt diagnosis of an individual febrile patient.",
+      "sources": [
+        "malWMR26",
+        "malIndiaProfile",
+        "malWHO2024region",
+        "mal3"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 3,
+      "outline": 3,
+      "section": "definition",
+      "heading": "Exposure and biological risk: from mosquitoes to a susceptible host",
+      "text": "An infectious female Anopheles mosquito inoculates sporozoites when it feeds. Transmission varies with local vector species, human behaviour and availability of prevention. Rare transmission can occur through infected blood products, congenital infection or other exposure to infected blood. A patient may develop malaria despite using prophylaxis because no preventive measure is completely protective and adherence, absorption and resistance vary. Patients without acquired immunity, young children, pregnant people and those with delayed access to care deserve particularly careful assessment. Infection history matters: a patient with prior vivax or ovale infection may develop relapse from dormant hepatic stages without a recent new mosquito bite. Ask about country and district, travel dates, partial courses of antimalarial medicines, previous malaria and possible blood exposure without assuming that any particular history proves the diagnosis. Prompt laboratory confirmation and severity assessment are the actionable next steps.",
+      "sources": [
+        "mal3",
+        "malDPDx",
+        "malCDC26diag"
+      ],
+      "fields": [
+        "1.Etiology",
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "pathophysiology",
@@ -100,7 +198,167 @@
       "fields": [
         "2.Pathogenesis"
       ],
-      "group": 2
+      "group": 4,
+      "outline": 4
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Life cycle, red-cell destruction and sequestration",
+      "text": "In humans, sporozoites first enter hepatocytes, multiply, then release merozoites which invade erythrocytes. Maturation through ring, trophozoite and schizont stages and release of further merozoites sustain blood-stage infection; some parasites differentiate into gametocytes, which are taken up by mosquitoes. The blood stage causes most clinical symptoms. Red-cell destruction and altered erythrocyte clearance cause anaemia, while inflammation contributes to fever. In falciparum malaria, mature infected erythrocytes can adhere to microvascular endothelium and sequester in tissues; peripheral parasitaemia may underestimate tissue burden. Vivax and ovale can retain dormant liver forms that require distinct anti-relapse therapy when eligible.",
+      "sources": [
+        "malDPDx",
+        "malFeatures",
+        "malCDC26diag"
+      ],
+      "fields": [
+        "2.Pathophysiology",
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 4,
+      "outline": 4,
+      "section": "pathophysiology",
+      "heading": "Original MCQ: 1 case 2",
+      "text": "Which parasite form explains relapse after blood-stage treatment of vivax?\nA. Gametocyte in mosquito\nB. Dormant hepatic hypnozoite\nC. Free haemozoin\nD. Erythrocyte membrane alone\nAnswer: B. Hepatic hypnozoites explain true relapse and require separate prevention when eligible.",
+      "sources": [
+        "malDPDx"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "heading": "Risk and recovery",
+      "text": "Untreated falciparum malaria may progress rapidly to fatal illness. Young children, pregnant patients and travellers without acquired immunity warrant a low threshold for escalation. Reassess ongoing fever, impaired intake or clinical deterioration for poor absorption, incomplete treatment, resistance, complications or a second diagnosis.",
+      "sources": [
+        "mal3",
+        "mal0"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ],
+      "group": 5,
+      "outline": 5
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Trajectory: incubation, blood-stage progression and recurrence",
+      "text": "Fever generally starts only after liver-stage parasites have entered the blood. A predictable textbook periodicity need not appear early and may be absent, especially in falciparum infection or after partial treatment. Untreated symptomatic malaria can develop progressive anaemia, altered consciousness, acidosis, renal impairment or respiratory distress. In early or treated infection, a single measurement of parasite density may not capture the entire course. After apparent recovery, recurrent parasitaemia can represent a newly acquired infection, insufficient clearance of blood stages (recrudescence), or relapse from hepatic hypnozoites of vivax or ovale. These are biologically different, require different prevention decisions, and may not be distinguishable by timing alone. Reassessment after a recurrent fever should include treatment history, travel, repeat diagnosis and consideration of competing disease.",
+      "sources": [
+        "malDPDx",
+        "malFeatures",
+        "malCDC26diag",
+        "mal3"
+      ],
+      "fields": [
+        "1.Natural history",
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 5,
+      "outline": 5,
+      "section": "prognosis",
+      "heading": "Original MCQ: 1 case 3",
+      "text": "What distinguishes relapse from recrudescence?\nA. Relapse derives from hepatic dormant stages; recrudescence from surviving blood-stage parasites\nB. Both always require new mosquito bites\nC. All fever after therapy is relapse\nD. No distinction matters\nAnswer: A. The source of recurrent infection affects follow-up and management.",
+      "sources": [
+        "malDPDx",
+        "malFeatures"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "heading": "History and physical examination",
+      "text": "Ask about residence and travel, symptom onset, prophylaxis, partial treatment, previous malaria, pregnancy and ability to take fluids. Fever, headache and chills may initially resemble other infections. Do not wait for a periodic pattern. Check mentation, respiratory effort, perfusion, temperature, pallor, jaundice and urine output. Confusion, seizures, respiratory distress, shock or dark urine require urgent assessment.",
+      "sources": [
+        "mal3",
+        "mal4",
+        "mal2"
+      ],
+      "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Travel and exposure history"
+      ],
+      "group": 6,
+      "outline": 6
+    },
+    {
+      "section": "presentation",
+      "heading": "Do not wait for periodic fever",
+      "text": "Ask about fever, headache and chills after exposure. Impaired consciousness, repeated convulsions, extreme weakness, dark urine, jaundice, bleeding or laboured breathing demand urgent assessment. Do not wait for the next fever spike to sample blood. Determine severity while the species is being identified.",
+      "sources": [
+        "malPublic",
+        "mal2"
+      ],
+      "fields": [
+        "3.Red flags",
+        "3.Systemic manifestations",
+        "10.Critically ill patients"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 6
+    },
+    {
+      "section": "presentation",
+      "heading": "Reconstruct the treatment history",
+      "text": "Record place and dates of exposure, previous episodes, preventive medicines and the exact tablets already taken. Ask when food was tolerated and when vomiting occurred relative to each dose. Document pregnancy and current tuberculosis or seizure treatment. Distinguish an incomplete course from a recurrence after observed treatment.",
+      "sources": [
+        "mal4",
+        "malPublic",
+        "mal5"
+      ],
+      "fields": [
+        "4.Travel and exposure history",
+        "4.Drug history",
+        "4.Past medical history"
+      ],
+      "group": 6,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 6
+    },
+    {
+      "group": 6,
+      "outline": 6,
+      "section": "presentation",
+      "heading": "Examination: identify physiological compromise early",
+      "text": "An initial presentation may look like a routine viral illness: fever, chills, headache, malaise and gastrointestinal symptoms. Assess mental state, capillary refill, respiratory rate and effort, blood pressure, hydration, jaundice, pallor, splenic enlargement and urine output. Hypoglycaemia may mimic or aggravate cerebral manifestations; check glucose urgently if consciousness is impaired. Record the measured weight for any later dose decision. Classic fever cycles are learning aids, not necessary criteria. Clinical severity may change quickly after presentation, so repeat examination in suspected or confirmed cases.",
+      "sources": [
+        "malFeatures",
+        "malCDC26diag",
+        "mal2"
+      ],
+      "fields": [
+        "4.Clinical assessment",
+        "3.Symptoms",
+        "3.Red flags"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "investigations",
@@ -115,7 +373,93 @@
       "fields": [
         "5.Initial investigation"
       ],
-      "group": 5
+      "group": 7,
+      "outline": 7
+    },
+    {
+      "section": "investigations",
+      "heading": "What each slide contributes",
+      "text": "A thick film concentrates a larger blood volume for detection. The thin film preserves red-cell morphology for species identification and quantification. Ask the laboratory for both, including a parasite estimate. A rapid antigen result alone cannot provide the density needed for serial assessment.",
+      "sources": [
+        "mal4"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Laboratory investigations",
+        "16.Microbiology"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 7
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Microscopy and rapid tests: why a negative result may need follow-up",
+      "text": "The updated CDC diagnostic page emphasizes thick and thin films for detection and species/parasitaemia assessment. In thin films, count each infected erythrocyte once even if multiple asexual parasites are present; gametocytes do not contribute to the asexual percentage. Diagnostic morphology helps distinguish species; falciparum may show multiple delicate rings or crescent-shaped gametocytes, whereas vivax often enlarges the infected red cell and may show Schüffner stippling. Antigen tests can remain positive after treatment; HRP2/3 deletion may cause false-negative HRP-based results in some settings. Rapid tests do not quantify parasite burden or serial clearance. Recheck smear or validated molecular testing as clinically indicated and never delay emergency therapy in strongly suspected severe disease.",
+      "sources": [
+        "malDPDx",
+        "malCDC26diag",
+        "mal2"
+      ],
+      "fields": [
+        "5.Diagnostic criteria",
+        "5.Laboratory investigations"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "heading": "When the first film is negative",
+      "text": "For persistent suspicion in a stable patient, CDC recommends repeat microscopy every 12–24 hours for three sets in total. Low initial density can escape detection. Continue looking for competing diagnoses. Suspected severe malaria requires emergency action without waiting for the third film.",
+      "sources": [
+        "mal4",
+        "mal2"
+      ],
+      "fields": [
+        "5.Initial investigation",
+        "15.Common examination traps"
+      ],
+      "group": 7,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 7
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 1 case 4",
+      "text": "Which test is useful for estimating asexual parasitaemia?\nA. Thin blood film\nB. Persistent HRP signal alone\nC. IgG alone\nD. Fever curve\nAnswer: A. Thin film permits species and parasite percentage assessment.",
+      "sources": [
+        "malCDC26diag"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 7,
+      "outline": 7,
+      "section": "investigations",
+      "heading": "Original MCQ: 1 case 5",
+      "text": "A febrile patient with high suspicion has one negative film. Best principle?\nA. Exclusion is absolute\nB. Repeat appropriate testing and assess alternative disease; act immediately for suspected severe malaria\nC. Wait until classic fever spikes\nD. Use serology alone\nAnswer: B. Low parasite density may escape initial detection; severe illness cannot wait.",
+      "sources": [
+        "malCDC26diag",
+        "mal2"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "differential",
@@ -131,7 +475,60 @@
       "fields": [
         "6.Clinical differentiation"
       ],
-      "group": 5
+      "group": 8,
+      "outline": 8
+    },
+    {
+      "group": 8,
+      "outline": 8,
+      "section": "differential",
+      "heading": "Acute fever in India: compare physiological and epidemiologic clues",
+      "text": "A positive malaria test may coexist with another cause of illness; persistent shock, altered consciousness or fever despite treatment requires reassessment for other infection, organ failure or treatment failure. Dengue may feature worsening around defervescence with haemoconcentration and leakage, while malaria may show anaemia, jaundice or visible blood-stage parasites; neither pattern is exclusive. Consider leptospirosis when exposure and renal/hepatic findings support it, scrub typhus with compatible exposure or an eschar, and enteric fever or bacterial sepsis as appropriate. A patient with altered consciousness requires prompt glucose evaluation and assessment for neurological infection, metabolic disturbance and cerebral malaria. Distinguish haemolysis from hepatic dysfunction when investigating jaundice. Clinical and microbiological testing should proceed in parallel rather than wait for classical periodic fever.",
+      "sources": [
+        "mal8",
+        "malFeatures",
+        "malCDC26diag"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Severity criteria are clinical and population-specific",
+      "text": "Severe malaria is an emergency in any species. Important manifestations include impaired consciousness, prostration, repeated seizures, respiratory compromise, shock, acidosis, severe anaemia, renal dysfunction, hypoglycaemia, significant bleeding or other organ injury. In the August 2026 US CDC diagnostic pathway, parasite density at or above 5% is itself a severe criterion and haemoglobin below 7 g/dL is one listed severe manifestation. These numerical thresholds are explicitly US criteria; WHO and national criteria may use different definitions and thresholds by age, transmission and population. Do not apply the US parasitaemia cutoff universally or wait until it is reached; organ failure can be present with a lower measured count. Evaluate physiology, glucose, full blood count, kidney/liver function, acid-base status and serial asexual parasitaemia in the clinical setting, and escalate promptly if severe disease is suspected.",
+      "sources": [
+        "malCDC26diag",
+        "mal2",
+        "malFeatures"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 9,
+      "outline": 9,
+      "section": "investigations",
+      "heading": "Original MCQ: 1 case 6",
+      "text": "A patient with parasitaemia below 5% is obtunded and hypoglycaemic. Best interpretation?\nA. Severe malaria excluded by low count\nB. Emergency assessment for severe disease and correct physiological compromise\nC. Wait for a 5% count\nD. Outpatient observation only\nAnswer: B. Major organ manifestations can establish severity regardless of measured parasite density.",
+      "sources": [
+        "malCDC26diag",
+        "mal2"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "management",
@@ -147,7 +544,8 @@
       "fields": [
         "8.Emergency management"
       ],
-      "group": 6
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "pharmacology",
@@ -163,7 +561,8 @@
       "fields": [
         "18.Indian guidelines"
       ],
-      "group": 7
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "contraindications",
@@ -178,7 +577,8 @@
       "fields": [
         "9.Adverse effects"
       ],
-      "group": 7
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "dose_adjustments",
@@ -193,7 +593,8 @@
       "fields": [
         "9.Pediatric dosage"
       ],
-      "group": 8
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "interactions",
@@ -207,7 +608,208 @@
       "fields": [
         "9.Drug interactions"
       ],
-      "group": 7
+      "group": 10,
+      "outline": 10
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Uncomplicated falciparum • six-dose label example",
+      "text": "For eligible patients selected for oral artemether–lumefantrine 20/120 mg tablets, the US Coartem label gives tablets per dose by weight. From 5 to under 15 kg give one, 15 to under 25 kg two, 25 to under 35 kg three, and at least 35 kg four. Give the first dose, repeat after eight hours, then morning and evening for two more days with food. This example excludes severe malaria and its follow-on course.",
+      "sources": [
+        "mal5",
+        "indiaMal1"
+      ],
+      "fields": [
+        "9.Adult dosage",
+        "9.Pediatric dosage",
+        "9.Frequency",
+        "9.Duration of treatment"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "section": "interactions",
+      "heading": "Vomiting and enzyme induction",
+      "text": "Food improves absorption. The Coartem label directs a repeat dose for vomiting within one to two hours and an alternative antimalarial if that repeat is vomited. Rifampicin, carbamazepine and phenytoin induce CYP3A4 and can markedly reduce exposure. Concomitant use is contraindicated. Seek another appropriate regimen and reassess severity.",
+      "sources": [
+        "mal5"
+      ],
+      "fields": [
+        "9.Food interactions",
+        "9.Drug interactions",
+        "9.Contraindications",
+        "9.Patient counselling"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "section": "dose_adjustments",
+      "heading": "Organ impairment and route",
+      "text": "The Coartem label requires no adjustment for mild or moderate hepatic impairment and advises caution with severe renal or hepatic impairment because experience is limited. First determine whether the patient now has severe malaria. Acute organ failure may change the entire treatment pathway, making an oral dose adjustment the wrong question.",
+      "sources": [
+        "mal5",
+        "mal2"
+      ],
+      "fields": [
+        "10.Renal impairment",
+        "10.Hepatic impairment",
+        "9.Hepatic dose adjustment"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Regional uncomplicated therapy, pregnancy caveat and distinct relapse decisions",
+      "text": "India's NCVBDC 2025 frontline table describes a three-day ACT for falciparum, with artemether-lumefantrine in northeastern states and artesunate–sulfadoxine-pyrimethamine elsewhere, and a different relapse prevention plan for mixed infections. The vivax table describes chloroquine for three days with a 14-day primaquine course for eligible patients. These are programme teaching examples rather than universal prescriptions; verify contemporary state policy and resistance. The same frontline document retains an older first-trimester ACT restriction. WHO's 2022 evidence review instead recommends artemether-lumefantrine as preferred for uncomplicated falciparum in the first trimester. This is a meaningful guideline difference, not a dose instruction; pregnancy needs current local specialist review. Separate the anti-relapse decision, including G6PD activity and pregnancy/lactation exclusions, from urgent blood-stage treatment. The September 2026 WHO edition includes updates involving transmission-blocking single-dose primaquine and a new AL formulation for children below 5 kg; do not extrapolate older doses without checking the current specific recommendations.",
+      "sources": [
+        "indiaMal1",
+        "indiaMal7",
+        "malWHOearlyPreg",
+        "malWHO26",
+        "mal6"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "18.Guideline comparison",
+        "9.Contraindications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pharmacology",
+      "heading": "Original MCQ • the boundary weight",
+      "text": "A 25 kg child with uncomplicated falciparum malaria is eligible for the cited 20/120 mg formulation. How many tablets for the full course? A 12, B 18, C 24. Answer B. Exactly 25 kg enters the three-tablet band. Three tablets multiplied by six doses gives 18. The lower band ends before 25 kg.",
+      "sources": [
+        "mal5"
+      ],
+      "fields": [
+        "15.Clinical case scenarios",
+        "15.Practice MCQs",
+        "15.Integrated questions"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "section": "investigations",
+      "heading": "Original MCQ • preventing relapse",
+      "text": "A patient recovering from vivax malaria is being assessed for primaquine radical cure under CDC guidance. Choose A platelet count, B quantitative G6PD activity, or C a negative film as the specific safety check. Answer B. Oxidative haemolysis risk depends on enzyme activity. A clear film neither measures G6PD nor excludes dormant liver forms. Other eligibility restrictions still apply.",
+      "sources": [
+        "mal6"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios",
+        "15.Common examination traps"
+      ],
+      "group": 10,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 10
+    },
+    {
+      "group": 10,
+      "outline": 10,
+      "section": "management",
+      "heading": "Original MCQ: 1 case 7",
+      "text": "WHO evidence review for uncomplicated falciparum in first trimester differs from older guidance in what way?\nA. It prefers artemether-lumefantrine\nB. It forbids all treatment\nC. Primaquine is universally safe\nD. Severity is irrelevant\nAnswer: A. WHO changed its preferred approach; confirm current local pregnancy guidance.",
+      "sources": [
+        "malWHOearlyPreg"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "heading": "Emergency handover",
+      "text": "Record consciousness, breathing, circulation, glucose, urine output, measured weight and pregnancy status. Send urgent films. Start parenteral treatment promptly for severe malaria regardless of species and arrange higher-level support where needed. Hand over actual dose times, pending results and complications so that transfer does not interrupt treatment.",
+      "sources": [
+        "mal2",
+        "mal4"
+      ],
+      "fields": [
+        "11.Immediate interventions",
+        "11.Referral criteria",
+        "11.Emergency medications"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 11
+    },
+    {
+      "section": "management",
+      "heading": "US severe-malaria pathway • August 2026",
+      "text": "CDC uses IV artesunate 2.4 mg/kg per dose at 0, 12 and 24 hours. Assess a thin film at least four hours after dose three. If parasitaemia exceeds 1% or oral medication cannot be tolerated, continue the same IV dose daily with daily reassessment, up to seven total IV days. Once at or below 1% and tolerating oral therapy, complete the follow-on regimen. Keep this US pathway separate from WHO weight bands.",
+      "sources": [
+        "mal2"
+      ],
+      "fields": [
+        "9.Frequency",
+        "9.Maintenance dose",
+        "8.Treatment endpoints",
+        "18.International guidelines"
+      ],
+      "group": 11,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 11
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Emergency treatment pathway: severe disease regardless of species",
+      "text": "Start emergency assessment and obtain urgent blood films and glucose, but do not wait for reliable laboratory confirmation if severe malaria is strongly suspected and diagnosis is delayed. Prompt parenteral artesunate is recommended in WHO guidance and in the US pathway. The WHO August 2025 recommendation uses the weight-dependent dosing distinction described above and at least 24 hours of parenteral therapy followed by a full effective ACT when oral treatment is tolerated. CDC August 2026 uses a separate US dose and transition protocol with a 1% parasitaemia threshold and the indication-specific extended AL course for severe falciparum. Do not blend these regimens or assume the latest US recommendation has been adopted in India. Monitor neurological status, airway/oxygenation, perfusion, glucose, renal function and serial parasitaemia; use urgent critical-care and infectious-disease support. Transfer with dose times and pending results documented.",
+      "sources": [
+        "mal0",
+        "mal2",
+        "malCDC26tables",
+        "malWHO26"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Immediate interventions",
+        "11.Referral criteria"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 11,
+      "outline": 11,
+      "section": "management",
+      "heading": "Original MCQ: 1 case 8",
+      "text": "Why must WHO and CDC artesunate pathways not be mixed?\nA. They are identical at every weight and indication\nB. Weight bands and follow-on protocols differ by guideline jurisdiction\nC. Severe malaria never needs oral follow-on\nD. Dose selection depends only on fever\nAnswer: B. Use the applicable complete protocol rather than combining isolated recommendations.",
+      "sources": [
+        "mal0",
+        "mal2",
+        "malCDC26tables"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "complications",
@@ -222,22 +824,45 @@
       "fields": [
         "12.Life-threatening complications"
       ],
-      "group": 10
+      "group": 12,
+      "outline": 12
     },
     {
-      "section": "prognosis",
-      "heading": "Risk and recovery",
-      "text": "Untreated falciparum malaria may progress rapidly to fatal illness. Young children, pregnant patients and travellers without acquired immunity warrant a low threshold for escalation. Reassess ongoing fever, impaired intake or clinical deterioration for poor absorption, incomplete treatment, resistance, complications or a second diagnosis.",
+      "section": "complications",
+      "heading": "Link the finding to the next decision",
+      "text": "With altered consciousness check glucose promptly and review Hypoglycaemia alongside cerebral malaria. Falling urine output directs attention to Acute Kidney Injury. After treatment, new pallor merits evaluation for anaemia and haemolysis. Review G6PD deficiency separately before radical cure. Delayed haemolysis after artesunate and oxidant injury from primaquine have different exposure histories.",
       "sources": [
-        "mal3",
-        "mal0"
+        "mal2",
+        "mal6",
+        "malPublic"
       ],
-      "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed",
       "fields": [
-        "1.Natural history"
+        "17.Complications",
+        "17.Relevant investigations",
+        "17.Related diseases"
       ],
-      "group": 11
+      "group": 12,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 12
+    },
+    {
+      "group": 12,
+      "outline": 12,
+      "section": "complications",
+      "heading": "Why treatment response and organ recovery are different",
+      "text": "Cerebral malaria, severe anaemia, acute kidney injury, acidosis, hypoglycaemia, pulmonary oedema/ARDS and shock can evolve despite initial treatment. Sequestration and inflammatory injury help explain why apparent peripheral parasite clearance is not equivalent to complete physiological recovery. Review blood glucose in impaired consciousness, fluid balance in respiratory compromise and urine output and creatinine in suspected renal injury. Treatment-related haemolysis can occur after improvement, notably after parenteral artesunate; oxidative haemolysis with primaquine in G6PD deficiency is a distinct mechanism. Reassess complications in the context of chronological exposure and current results.",
+      "sources": [
+        "malFeatures",
+        "mal2",
+        "malCDC26diag"
+      ],
+      "fields": [
+        "17.Complications",
+        "12.Life-threatening complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "follow_up",
@@ -252,7 +877,95 @@
       "fields": [
         "11.Follow-up instructions"
       ],
-      "group": 11
+      "group": 13,
+      "outline": 13
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Recovery, repeat testing and delayed haemolysis",
+      "text": "Clinical improvement should include stable perfusion, cognition, respiratory status, effective intake and recovery of affected organ function. Confirm the entire prescribed oral follow-on course and any eligible anti-relapse plan. The current CDC severe-malaria page recommends weekly evaluation for delayed haemolytic anaemia up to four weeks after starting IV artesunate, with haemoglobin and haemolysis evaluation as appropriate. Recurrent fever, new pallor, jaundice, fatigue, breathlessness or dark urine merits prompt reassessment. A persistent antigen signal after treatment does not alone establish failure; use appropriate repeat microscopy and investigate competing explanations. Document the specific local follow-up plan, not simply the last parasite count.",
+      "sources": [
+        "mal2",
+        "malCDC26diag",
+        "malFeatures"
+      ],
+      "fields": [
+        "14.Follow-up schedule",
+        "14.Prognosis",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 13,
+      "outline": 13,
+      "section": "follow_up",
+      "heading": "Original MCQ: 1 case 9",
+      "text": "Two weeks after IV artesunate, a recovering patient develops fatigue and jaundice. Priority?\nA. No follow-up necessary\nB. Evaluate delayed haemolysis and other causes\nC. RDT alone identifies haemolysis\nD. Assume inevitable reinfection\nAnswer: B. Delayed haemolytic anaemia is a recognized complication requiring follow-up.",
+      "sources": [
+        "mal2"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "heading": "Prevention during and after travel",
+      "text": "Use insecticide-treated nets and appropriate mosquito repellents. Before further travel obtain destination-specific prophylaxis advice. Fever despite precautions still warrants prompt testing. Give the clinician the itinerary and dates because species and resistance patterns influence treatment.",
+      "sources": [
+        "malPublic"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "group": 14,
+      "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 14
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Prevention: vector control, travel protection and elimination",
+      "text": "Malaria prevention uses insecticide-treated bed nets, appropriate repellents, screened environments and vector control such as indoor residual spraying where locally indicated. Chemoprophylaxis for travel must be selected by destination, susceptibility, contraindications, age, pregnancy, interactions and itinerary, rather than a universal preventive pill. Prevention includes early diagnosis and complete effective treatment to reduce the duration of illness and onward transmission, together with public health case surveillance and targeted response. WHO has recommended malaria vaccines for eligible children in specified falciparum-endemic settings; the September 2026 guideline overview records an update on three- versus four-dose schedules in perennial transmission settings. This is not evidence of routine availability or universal recommendation in India. Seek current programme guidance for local implementation. Fever during or after travel remains important even when preventive measures were used.",
+      "sources": [
+        "mal3",
+        "malWHO26",
+        "malWMR26"
+      ],
+      "fields": [
+        "12.Prevention",
+        "14.Primary prevention"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "group": 14,
+      "outline": 14,
+      "section": "follow_up",
+      "heading": "Original MCQ: 1 case 10",
+      "text": "What is true about travel chemoprophylaxis?\nA. Identical for every destination and patient\nB. It is destination- and patient-specific; fever still warrants testing\nC. Guarantees no malaria\nD. Eliminates mosquito prevention\nAnswer: B. No intervention is completely protective.",
+      "sources": [
+        "mal3",
+        "malCDC26diag"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
     },
     {
       "section": "references",
@@ -270,126 +983,8 @@
       "fields": [
         "18.Clinical limitations"
       ],
-      "group": 14
-    },
-    {
-      "section": "presentation",
-      "heading": "Do not wait for periodic fever",
-      "text": "Ask about fever, headache and chills after exposure. Impaired consciousness, repeated convulsions, extreme weakness, dark urine, jaundice, bleeding or laboured breathing demand urgent assessment. Do not wait for the next fever spike to sample blood. Determine severity while the species is being identified.",
-      "sources": [
-        "malPublic",
-        "mal2"
-      ],
-      "fields": [
-        "3.Red flags",
-        "3.Systemic manifestations",
-        "10.Critically ill patients"
-      ],
-      "group": 3,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "presentation",
-      "heading": "Reconstruct the treatment history",
-      "text": "Record place and dates of exposure, previous episodes, preventive medicines and the exact tablets already taken. Ask when food was tolerated and when vomiting occurred relative to each dose. Document pregnancy and current tuberculosis or seizure treatment. Distinguish an incomplete course from a recurrence after observed treatment.",
-      "sources": [
-        "mal4",
-        "malPublic",
-        "mal5"
-      ],
-      "fields": [
-        "4.Travel and exposure history",
-        "4.Drug history",
-        "4.Past medical history"
-      ],
-      "group": 4,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "investigations",
-      "heading": "What each slide contributes",
-      "text": "A thick film concentrates a larger blood volume for detection. The thin film preserves red-cell morphology for species identification and quantification. Ask the laboratory for both, including a parasite estimate. A rapid antigen result alone cannot provide the density needed for serial assessment.",
-      "sources": [
-        "mal4"
-      ],
-      "fields": [
-        "5.Diagnostic approach",
-        "5.Laboratory investigations",
-        "16.Microbiology"
-      ],
-      "group": 5,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "investigations",
-      "heading": "When the first film is negative",
-      "text": "For persistent suspicion in a stable patient, CDC recommends repeat microscopy every 12–24 hours for three sets in total. Low initial density can escape detection. Continue looking for competing diagnoses. Suspected severe malaria requires emergency action without waiting for the third film.",
-      "sources": [
-        "mal4",
-        "mal2"
-      ],
-      "fields": [
-        "5.Initial investigation",
-        "15.Common examination traps"
-      ],
-      "group": 5,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "management",
-      "heading": "Emergency handover",
-      "text": "Record consciousness, breathing, circulation, glucose, urine output, measured weight and pregnancy status. Send urgent films. Start parenteral treatment promptly for severe malaria regardless of species and arrange higher-level support where needed. Hand over actual dose times, pending results and complications so that transfer does not interrupt treatment.",
-      "sources": [
-        "mal2",
-        "mal4"
-      ],
-      "fields": [
-        "11.Immediate interventions",
-        "11.Referral criteria",
-        "11.Emergency medications"
-      ],
-      "group": 9,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "management",
-      "heading": "US severe-malaria pathway • August 2026",
-      "text": "CDC uses IV artesunate 2.4 mg/kg per dose at 0, 12 and 24 hours. Assess a thin film at least four hours after dose three. If parasitaemia exceeds 1% or oral medication cannot be tolerated, continue the same IV dose daily with daily reassessment, up to seven total IV days. Once at or below 1% and tolerating oral therapy, complete the follow-on regimen. Keep this US pathway separate from WHO weight bands.",
-      "sources": [
-        "mal2"
-      ],
-      "fields": [
-        "9.Frequency",
-        "9.Maintenance dose",
-        "8.Treatment endpoints",
-        "18.International guidelines"
-      ],
-      "group": 9,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "pharmacology",
-      "heading": "Uncomplicated falciparum • six-dose label example",
-      "text": "For eligible patients selected for oral artemether–lumefantrine 20/120 mg tablets, the US Coartem label gives tablets per dose by weight. From 5 to under 15 kg give one, 15 to under 25 kg two, 25 to under 35 kg three, and at least 35 kg four. Give the first dose, repeat after eight hours, then morning and evening for two more days with food. This example excludes severe malaria and its follow-on course.",
-      "sources": [
-        "mal5",
-        "indiaMal1"
-      ],
-      "fields": [
-        "9.Adult dosage",
-        "9.Pediatric dosage",
-        "9.Frequency",
-        "9.Duration of treatment"
-      ],
-      "group": 7,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "group": 15,
+      "outline": 15
     },
     {
       "section": "references",
@@ -405,108 +1000,34 @@
         "18.Clinical limitations",
         "18.Recent advances"
       ],
-      "group": 14,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "interactions",
-      "heading": "Vomiting and enzyme induction",
-      "text": "Food improves absorption. The Coartem label directs a repeat dose for vomiting within one to two hours and an alternative antimalarial if that repeat is vomited. Rifampicin, carbamazepine and phenytoin induce CYP3A4 and can markedly reduce exposure. Concomitant use is contraindicated. Seek another appropriate regimen and reassess severity.",
-      "sources": [
-        "mal5"
-      ],
-      "fields": [
-        "9.Food interactions",
-        "9.Drug interactions",
-        "9.Contraindications",
-        "9.Patient counselling"
-      ],
-      "group": 7,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "dose_adjustments",
-      "heading": "Organ impairment and route",
-      "text": "The Coartem label requires no adjustment for mild or moderate hepatic impairment and advises caution with severe renal or hepatic impairment because experience is limited. First determine whether the patient now has severe malaria. Acute organ failure may change the entire treatment pathway, making an oral dose adjustment the wrong question.",
-      "sources": [
-        "mal5",
-        "mal2"
-      ],
-      "fields": [
-        "10.Renal impairment",
-        "10.Hepatic impairment",
-        "9.Hepatic dose adjustment"
-      ],
-      "group": 8,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "follow_up",
-      "heading": "Prevention during and after travel",
-      "text": "Use insecticide-treated nets and appropriate mosquito repellents. Before further travel obtain destination-specific prophylaxis advice. Fever despite precautions still warrants prompt testing. Give the clinician the itinerary and dates because species and resistance patterns influence treatment.",
-      "sources": [
-        "malPublic"
-      ],
-      "fields": [
-        "14.Primary prevention",
-        "14.Patient education",
-        "16.PSM"
-      ],
-      "group": 12,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "pharmacology",
-      "heading": "Original MCQ • the boundary weight",
-      "text": "A 25 kg child with uncomplicated falciparum malaria is eligible for the cited 20/120 mg formulation. How many tablets for the full course? A 12, B 18, C 24. Answer B. Exactly 25 kg enters the three-tablet band. Three tablets multiplied by six doses gives 18. The lower band ends before 25 kg.",
-      "sources": [
-        "mal5"
-      ],
-      "fields": [
-        "15.Clinical case scenarios",
-        "15.Practice MCQs",
-        "15.Integrated questions"
-      ],
-      "group": 13,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "investigations",
-      "heading": "Original MCQ • preventing relapse",
-      "text": "A patient recovering from vivax malaria is being assessed for primaquine radical cure under CDC guidance. Choose A platelet count, B quantitative G6PD activity, or C a negative film as the specific safety check. Answer B. Oxidative haemolysis risk depends on enzyme activity. A clear film neither measures G6PD nor excludes dormant liver forms. Other eligibility restrictions still apply.",
-      "sources": [
-        "mal6"
-      ],
-      "fields": [
-        "15.Practice MCQs",
-        "15.Clinical case scenarios",
-        "15.Common examination traps"
-      ],
-      "group": 13,
-      "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
-    },
-    {
-      "section": "complications",
-      "heading": "Link the finding to the next decision",
-      "text": "With altered consciousness check glucose promptly and review Hypoglycaemia alongside cerebral malaria. Falling urine output directs attention to Acute Kidney Injury. After treatment, new pallor merits evaluation for anaemia and haemolysis. Review G6PD deficiency separately before radical cure. Delayed haemolysis after artesunate and oxidant injury from primaquine have different exposure histories.",
-      "sources": [
-        "mal2",
-        "mal6",
-        "malPublic"
-      ],
-      "fields": [
-        "17.Complications",
-        "17.Relevant investigations",
-        "17.Related diseases"
-      ],
       "group": 15,
       "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "group": 15,
+      "outline": 15,
+      "section": "references",
+      "heading": "Current and legacy sources: reconcile before using a regimen",
+      "text": "The WHO consolidated guideline dated September 2026 supersedes the August 2025 edition. Its official edition overview and bibliographic record were checked, including the four listed update areas; the complete updated chapter-specific dosing text was not accessible in this session. Older WHO severe-malaria weight bands are explicitly identified as from the August 2025 source, with the distinction independently confirmed by CDC 2026. India's 2025 frontline training material provides region-specific programme regimens but retains older pregnancy wording that differs from WHO's 2022 recommendation. Confirm current Indian/state guidance and treatment context before using it clinically. The CDC severe malaria document and treatment tables dated August 2026 describe US-specific transition decisions and extended AL follow-on treatment. The cited product label covers the specified formulation and indication. WHO surveillance reports support dated epidemiology, not individual diagnosis. Selected claims were checked on 31 December 2026; independent clinician review and full local regimen reconciliation remain pending.",
+      "sources": [
+        "malWHO26",
+        "malWHO26mirror",
+        "mal0",
+        "indiaMal1",
+        "indiaMal7",
+        "malWHOearlyPreg",
+        "mal2",
+        "malCDC26tables",
+        "malWMR26"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     }
   ]

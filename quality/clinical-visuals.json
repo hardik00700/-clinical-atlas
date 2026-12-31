@@ -2402,5 +2402,348 @@
       "checkedOn": "2026-12-30",
       "access": "external link only; original unchanged"
     }
+  },
+  {
+    "id": "deng-phases",
+    "topic": 0,
+    "outline": 5,
+    "kind": "flow",
+    "title": "The 3 phases: clinical changes around defervescence",
+    "caption": "Original qualitative timeline, not a fixed day-by-day prediction or fluid prescription.",
+    "sources": [
+      "dengCDCfeatures",
+      "dengIndiaCare"
+    ],
+    "steps": [
+      {
+        "label": "Febrile phase",
+        "detail": "Fever, pain and nausea; monitor for changing perfusion and warning signs."
+      },
+      {
+        "label": "Critical phase",
+        "detail": "Near defervescence, often 24–48 hours; leakage may lead to shock or respiratory distress."
+      },
+      {
+        "label": "Recovery phase",
+        "detail": "Reabsorption, improving perfusion and diuresis; monitor for fluid overload."
+      }
+    ]
+  },
+  {
+    "id": "deng-leak-mechanism",
+    "topic": 0,
+    "outline": 4,
+    "kind": "flow",
+    "title": "Why plasma leakage causes shock",
+    "caption": "Original educational schematic from the cited sources; not a patient-specific protocol.",
+    "sources": [
+      "dengIndiaMechanism",
+      "dengCDCfeatures"
+    ],
+    "steps": [
+      {
+        "label": "Host response",
+        "detail": "Inflammation and vascular barrier dysfunction."
+      },
+      {
+        "label": "Plasma moves out of vessels",
+        "detail": "Haemoconcentration and extravascular effusions may develop."
+      },
+      {
+        "label": "Circulating volume declines",
+        "detail": "Narrow pulse pressure and impaired perfusion can precede hypotension."
+      },
+      {
+        "label": "Recovery",
+        "detail": "Fluid returns to circulation; prior IV fluid can contribute to overload."
+      }
+    ]
+  },
+  {
+    "id": "deng-tests-timing",
+    "topic": 0,
+    "outline": 7,
+    "kind": "map",
+    "title": "Choose dengue testing by day of illness",
+    "caption": "Original educational schematic from the cited sources; not a patient-specific protocol.",
+    "sources": [
+      "dengWHO25lab",
+      "dengCDCtest"
+    ],
+    "steps": [
+      {
+        "label": "Days 0–7",
+        "detail": "Direct detection with NAAT or NS1; CDC uses direct test plus IgM."
+      },
+      {
+        "label": "After day 7",
+        "detail": "IgM becomes the main initial assay; interpret cross-reactivity."
+      },
+      {
+        "label": "Negative or ambiguous",
+        "detail": "Further testing per timing and local protocol; monitor clinical course."
+      }
+    ]
+  },
+  {
+    "id": "deng-triage",
+    "topic": 0,
+    "outline": 9,
+    "kind": "map",
+    "title": "Risk categories: not a platelet-count rule",
+    "caption": "Original educational schematic from the cited sources; not a patient-specific protocol.",
+    "sources": [
+      "dengIndiaClasses",
+      "dengCDCfeatures"
+    ],
+    "steps": [
+      {
+        "label": "No warning signs",
+        "detail": "Assess intake, comorbidity, safe follow-up and access to care."
+      },
+      {
+        "label": "Warning signs",
+        "detail": "Close observation or hospital assessment; reassess repeatedly."
+      },
+      {
+        "label": "Severe dengue",
+        "detail": "Severe leakage, major bleeding or organ impairment: urgent emergency care."
+      }
+    ]
+  },
+  {
+    "id": "deng-hct-perfusion",
+    "topic": 0,
+    "outline": 11,
+    "kind": "map",
+    "title": "Haematocrit and perfusion: interpret them together",
+    "caption": "Educational comparisons, not automatic treatment rules; trends need bedside interpretation.",
+    "sources": [
+      "dengCDCcare",
+      "dengWHO25severe"
+    ],
+    "steps": [
+      {
+        "label": "Rising Hct + poor perfusion",
+        "detail": "Consider continuing plasma leakage and other contributors."
+      },
+      {
+        "label": "Falling Hct + continuing shock",
+        "detail": "Urgent evaluation for occult bleeding after adequate replacement."
+      },
+      {
+        "label": "Falling Hct + improving perfusion",
+        "detail": "May reflect dilution/reabsorption; reassess fluid need."
+      },
+      {
+        "label": "New breathing difficulty",
+        "detail": "Evaluate leakage, fluid overload and competing causes."
+      }
+    ]
+  },
+  {
+    "id": "deng-rash-photo",
+    "topic": 0,
+    "outline": 6,
+    "kind": "media",
+    "title": "Clinical photograph: erythema, petechiae and islands of sparing",
+    "caption": "Published dengue skin findings; this pattern does not establish diagnosis. The original is linked with attribution.",
+    "sources": [
+      "dengCDCfeatures"
+    ],
+    "media": {
+      "creator": "Emy Abi Thomas, Mary John and Bimal Kanish",
+      "title": "Erythema with petechiae on patient with dengue fever.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Erythema_with_petechiae_on_patient_with_dengue_fever.jpg",
+      "checkedOn": "2026-12-31",
+      "access": "external link only; original unchanged"
+    }
+  },
+  {
+    "id": "mal-life-cycle",
+    "topic": 1,
+    "outline": 4,
+    "kind": "flow",
+    "title": "Plasmodium life cycle: liver, blood and mosquito",
+    "caption": "Original educational schematic from the cited sources; not a patient-specific protocol.",
+    "sources": [
+      "malDPDx"
+    ],
+    "steps": [
+      {
+        "label": "Mosquito inoculates sporozoites",
+        "detail": "Enter hepatocytes; multiply."
+      },
+      {
+        "label": "Liver stage",
+        "detail": "Merozoites released; vivax/ovale may retain dormant hypnozoites."
+      },
+      {
+        "label": "Erythrocytic cycle",
+        "detail": "Ring → trophozoite → schizont → further merozoites; clinical symptoms arise from blood stages."
+      },
+      {
+        "label": "Gametocytes",
+        "detail": "Taken up during mosquito blood meal; development in vector completes cycle."
+      }
+    ]
+  },
+  {
+    "id": "mal-recurrence",
+    "topic": 1,
+    "outline": 5,
+    "kind": "map",
+    "title": "Relapse, recrudescence and reinfection",
+    "caption": "Mechanistic comparison; timing alone does not distinguish them.",
+    "sources": [
+      "malDPDx",
+      "malFeatures"
+    ],
+    "steps": [
+      {
+        "label": "Relapse",
+        "detail": "Hypnozoite activation in vivax/ovale."
+      },
+      {
+        "label": "Recrudescence",
+        "detail": "Surviving blood-stage parasites after insufficient clearance."
+      },
+      {
+        "label": "Reinfection",
+        "detail": "New inoculation after another infectious exposure."
+      }
+    ]
+  },
+  {
+    "id": "mal-smear-tests",
+    "topic": 1,
+    "outline": 7,
+    "kind": "map",
+    "title": "What each malaria test contributes",
+    "caption": "Original educational schematic from the cited sources; not a patient-specific protocol.",
+    "sources": [
+      "malDPDx",
+      "malCDC26diag"
+    ],
+    "steps": [
+      {
+        "label": "Thick film",
+        "detail": "Concentrates blood for sensitive parasite detection."
+      },
+      {
+        "label": "Thin film",
+        "detail": "Preserves morphology; species and asexual parasite percentage."
+      },
+      {
+        "label": "RDT",
+        "detail": "Rapid antigen detection; neither serial asexual burden nor full species characterization."
+      },
+      {
+        "label": "Negative test with ongoing suspicion",
+        "detail": "Repeat appropriate testing; urgent action for suspected severe disease."
+      }
+    ]
+  },
+  {
+    "id": "mal-severity",
+    "topic": 1,
+    "outline": 9,
+    "kind": "map",
+    "title": "Severe malaria: assess organs, not only parasitaemia",
+    "caption": "Original educational schematic from the cited sources; not a patient-specific protocol.",
+    "sources": [
+      "malCDC26diag",
+      "mal2"
+    ],
+    "steps": [
+      {
+        "label": "Neurological",
+        "detail": "Impaired consciousness, seizures or prostration."
+      },
+      {
+        "label": "Respiratory/circulatory",
+        "detail": "Pulmonary oedema, respiratory compromise, shock or acidosis."
+      },
+      {
+        "label": "Metabolic/renal/haematologic",
+        "detail": "Hypoglycaemia, AKI, severe anaemia, bleeding or jaundice."
+      },
+      {
+        "label": "High burden",
+        "detail": "Parasitaemia thresholds vary by guideline; organ failure can occur below them."
+      }
+    ]
+  },
+  {
+    "id": "mal-treatment-decisions",
+    "topic": 1,
+    "outline": 10,
+    "kind": "flow",
+    "title": "Three decisions in malaria treatment",
+    "caption": "Original educational schematic from the cited sources; not a patient-specific protocol.",
+    "sources": [
+      "mal0",
+      "mal2",
+      "indiaMal7",
+      "malWHO26"
+    ],
+    "steps": [
+      {
+        "label": "Assess severity first",
+        "detail": "Severe disease needs urgent parenteral therapy and organ support."
+      },
+      {
+        "label": "Confirm species and place of acquisition",
+        "detail": "Select appropriate effective blood-stage regimen using current local policy."
+      },
+      {
+        "label": "Determine radical cure eligibility",
+        "detail": "Vivax/ovale: G6PD and population restrictions; avoid mixing treatment protocols."
+      }
+    ]
+  },
+  {
+    "id": "mal-rings-micrograph",
+    "topic": 1,
+    "outline": 7,
+    "kind": "media",
+    "title": "Microscopy: falciparum ring-form trophozoites",
+    "caption": "Original thin-film micrograph acquired by the OpenFlexure Project. Interpret with laboratory guidance; not a diagnostic classifier.",
+    "sources": [
+      "malDPDx",
+      "malCDC26diag"
+    ],
+    "media": {
+      "creator": "OpenFlexure Project",
+      "title": "Micrograph-thin-blood-smear-with-parasites.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Micrograph-thin-blood-smear-with-parasites.jpg",
+      "checkedOn": "2026-12-31",
+      "access": "external link only; original unchanged"
+    }
+  },
+  {
+    "id": "mal-gametocyte-micrograph",
+    "topic": 1,
+    "outline": 7,
+    "kind": "media",
+    "title": "Microscopy: falciparum gametocyte",
+    "caption": "Published peripheral blood smear of the distinctive sexual form. Gametocytes are excluded from asexual parasite percentage.",
+    "sources": [
+      "malDPDx",
+      "malCDC26diag"
+    ],
+    "media": {
+      "creator": "Microrao",
+      "title": "Plasmodium falciparum gametocyte.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_gametocyte.jpg",
+      "checkedOn": "2026-12-31",
+      "access": "external link only; original unchanged"
+    }
   }
 ]
