@@ -1,0 +1,397 @@
+{
+  "id": 368,
+  "title": "Cataract — lens opacity and surgery decisions",
+  "related": [],
+  "refs": {
+    "icmrBatch368": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569103_cataract.pdf"
+    ],
+    "catMSD": [
+      "MSD Professional cataract",
+      "https://www.msdmanuals.com/professional/eye-disorders/cataract/cataract"
+    ],
+    "catNICE": [
+      "NICE NG77 cataracts in adults",
+      "https://www.nice.org.uk/guidance/ng77/chapter/Recommendations"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Definition and anatomical types",
+      "text": "A cataract is opacity of the crystalline lens that can impair vision. Nuclear, cortical and posterior subcapsular opacities have different typical symptoms according to their location. Cataract may be age-related, congenital, traumatic, metabolic or medication-associated. Visible opacity is not always the major reason for decreased vision, so correlate the lens findings with acuity, functional symptoms and other ocular examination findings. Congenital cataract requires a distinct pediatric pathway.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Epidemiology and burden",
+      "text": "Cataract is a leading cause of avoidable visual impairment worldwide, and age-related lens opacity is common in older people. The degree of disability depends on both eyes, occupation, lighting and access to surgery. In India, timely identification and access to quality cataract services are important. Prevalence estimates depend on age and definition. Assess function rather than assuming all lens opacities need immediate surgery.",
+      "sources": [
+        "catMSD",
+        "catNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Etiology and risk factors",
+      "text": "Aging is the major risk factor; others include diabetes, trauma, smoking, ultraviolet exposure, uveitis and glucocorticoid exposure. Some congenital cataracts have genetic or systemic associations. Ask about onset, previous injury, medications and other ocular disease. Unilateral opacity after trauma requires examination for additional ocular injury. Do not automatically stop necessary steroids without consulting the prescribing clinician. Risk factors can guide evaluation but do not establish the visual cause.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Optical mechanism",
+      "text": "Transparency of the lens depends on ordered structure and optical properties. Opacification scatters light, reduces contrast and degrades the retinal image. Nuclear sclerosis can shift refraction toward myopia, producing temporary improvement in near reading in some presbyopic patients. Posterior subcapsular changes near the visual axis often cause disproportionate glare and difficulty in bright light. Visual symptoms depend on opacity location, extent and pupil size.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Progression and function",
+      "text": "Age-related cataract typically progresses gradually and painlessly. The progression rate varies; lens changes may remain mild for years or increasingly impair tasks such as reading and travel. A patient may report glare despite relatively good high-contrast acuity. Cataract surgery can improve vision when the lens opacity contributes meaningfully to impairment, but coexisting macular disease or glaucoma may limit recovery. Sudden painful visual loss is not the usual course.",
+      "sources": [
+        "catMSD",
+        "catNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical features and examination",
+      "text": "Ask about gradual blur, glare from lights, reduced contrast, difficulty reading or driving, changing spectacle prescription and whether one or both eyes are affected. Measure visual acuity with correction and pinhole as appropriate. Inspect red reflex, pupils and lens with slit lamp; assess the fundus when possible. Severe pain, redness, abrupt loss of vision or new field defects require alternative urgent diagnosis rather than attributing symptoms to cataract.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Diagnostic assessment and preoperative tests",
+      "text": "A clinical ophthalmic examination with lens assessment confirms cataract and helps rule out other causes. Evaluate cornea, intraocular pressure, optic nerve and retina as feasible. For surgery, ocular biometry and keratometry assist intraocular lens power calculation. Review comorbidities, medications and any previous refractive or ocular surgery. Discuss refractive goals and limitations. When dense opacity obscures the fundus, further appropriate specialist testing may be necessary.",
+      "sources": [
+        "catMSD",
+        "catNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnoses",
+      "text": "Gradual painless blur may also result from refractive error, macular degeneration, diabetic retinal disease, corneal opacity, glaucoma or optic neuropathy. Cataract and these disorders can coexist. Contrast loss and glare suggest lens opacity but are not exclusive. A normal lens examination directs attention to other causes. Abrupt visual change, flashes, floaters, a curtain-like field defect or painful red eye should prompt urgent evaluation rather than routine cataract referral.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and indications for referral",
+      "text": "Consider impact on daily tasks, independence, employment, reading and night vision, and compare the two eyes. Discuss benefits, harms and expectations of surgery and the person's preference. NICE advises against restricting access solely by a visual acuity threshold. Surgical risks may be higher in some eyes with trauma, prior procedures or complex disease. Do not assume a small opacity warrants surgery without evidence that it affects function.",
+      "sources": [
+        "catNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Definitive treatment and preparation",
+      "text": "Spectacle adjustment and improved lighting may help mild symptoms. Definitive treatment is surgical removal of the opacified lens and implantation of an intraocular lens when appropriate. Phacoemulsification is widely used; technique depends on patient and surgical factors. Discuss lens selection, refractive goal, anaesthesia, alternatives and realistic visual prognosis. Optimize relevant ocular and medical conditions under the treating service. There is no proven routine eye drop that dissolves age-related cataract.",
+      "sources": [
+        "catMSD",
+        "catNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Urgent ocular warnings",
+      "text": "New severe pain, red eye, sudden visual loss or a fixed pupil is not typical uncomplicated cataract and requires urgent ophthalmic assessment. After surgery, increasing pain, worsening vision, marked redness or discharge may indicate serious complications including infection. Prompt assessment is also required for possible lens-related acute pressure elevation or retinal detachment symptoms. Avoid assuming postoperative deterioration is a normal recovery response.",
+      "sources": [
+        "catMSD",
+        "catNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and surgery risks",
+      "text": "Untreated visually significant cataract can impair independence, mobility and function. Surgical complications may include posterior capsule rupture, infection, inflammation, pressure changes, macular oedema or retinal complications. Posterior capsule opacification after otherwise successful surgery can cause later blur and may be treated with laser in appropriate cases. Preexisting retinal or optic nerve disease limits expected improvement. Discuss risks in relation to the individual eye.",
+      "sources": [
+        "catMSD",
+        "catNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Recovery and follow-up",
+      "text": "Provide postoperative medication and activity instructions from the surgical team, review vision and refractive outcome and arrange additional visits according to risk and symptoms. Explain emergency contact access for increasing pain or visual decline. Assess the second eye when relevant and consider surgery based on function and preference. New spectacles may be prescribed once refraction is stable. Persistent blur merits assessment of refractive, retinal, corneal and other causes.",
+      "sources": [
+        "catNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and education",
+      "text": "Age-related cataract cannot be reliably prevented. Avoid tobacco, use appropriate UV eye protection, manage diabetes and avoid preventable ocular trauma. Review chronic medication risks with the prescribing clinician. Encourage regular eye examination and timely referral for meaningful visual impairment. No nutritional supplement has established ability to reverse existing lens opacity. Educate that cataract is usually gradual and painless, so new acute symptoms need separate evaluation.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Guideline scope",
+      "text": "NICE NG77 provides guidance on adult cataract referral, surgical planning, information and care. MSD Professional explains types, risk factors and clinical signs. The ICMR workflow remains a linked Indian resource. Pediatric cataract, traumatic lens dislocation and complex surgical situations require specialist pathways. The choice of intraocular lens and procedural details requires an individualized ophthalmic examination. This is an educational first-pass chapter without independent clinical approval.",
+      "sources": [
+        "catNICE",
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Original MCQ — Lens anatomy",
+      "text": "A central lens opacity is commonly called A Nuclear cataract. B Retinal detachment. C Uveitis. D Corneal ulcer. Answer A.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Second sight",
+      "text": "Temporary improvement in near vision with nuclear sclerosis reflects A Myopic refractive shift. B Macular cure. C Optic nerve recovery. D Retinal tear. Answer A.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Glare",
+      "text": "Which opacity can cause marked glare in bright light? A Posterior subcapsular. B No lens opacity does. C Optic disc only. D Eyelid lesion. Answer A.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Referral",
+      "text": "Surgery access should be based on A Functional impact and discussion, not acuity alone. B A single rigid acuity cutoff universally. C Age alone. D Sex alone. Answer A.",
+      "sources": [
+        "catNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Definitive therapy",
+      "text": "Visually significant cataract definitive treatment is typically A Lens removal with IOL when appropriate. B Antibiotics. C Laser retinal photocoagulation. D No treatment ever. Answer A.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Biometry",
+      "text": "Preoperative ocular biometry helps determine A IOL power. B Blood group. C Lung function. D Hemoglobin genotype. Answer A.",
+      "sources": [
+        "catNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Postoperative pain",
+      "text": "Worsening pain and vision after surgery. A Urgent ophthalmic review. B Normal recovery always. C Wait months. D Ignore. Answer A.",
+      "sources": [
+        "catNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Original MCQ — Late blur",
+      "text": "Later blur after successful lens surgery may reflect A Posterior capsule opacification. B New natural lens always. C No ocular cause. D Appendicitis. Answer A.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Original MCQ — Red painful eye",
+      "text": "Sudden painful red eye with vision loss. A Consider other urgent eye pathology. B Typical routine cataract. C Delay. D No exam. Answer A.",
+      "sources": [
+        "catMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "id": 369,
+  "title": "Diabetic retinopathy — screening, staging and vision preservation",
+  "related": [
+    1266,
+    370,
+    1113,
+    101
+  ],
+  "refs": {
+    "icmrBatch369": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_diabetic_retinopathy.pdf"
+    ],
+    "drADA26": [
+      "ADA Standards of Care 2026: retinopathy, neuropathy and foot care",
+      "https://diabetesjournals.org/care/article/49/Supplement_1/S261/163919/12-Retinopathy-Neuropathy-and-Foot-Care-Standards"
+    ],
+    "drADAlegacy": [
+      "ADA 2027 §12 (existing catalogue source)",
+      "https://doi.org/10.2337/dc27-S012"
+    ],
+    "a12": [
+      "ADA 2027 §12",
+      "https://doi.org/10.2337/dc27-S012"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Retinal microvascular disease",
+      "text": "Diabetic retinopathy is a microvascular complication of diabetes. Nonproliferative disease is characterized by retinal microvascular abnormalities without pathological new vessels; proliferative disease is defined by neovascularization. Diabetic macular oedema may occur at any stage and threatens central vision. Clinical urgency depends on severity, macular involvement and visual symptoms, not simply on the duration of diabetes. A normal visual acuity test does not exclude sight-threatening retinopathy.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Population burden",
+      "text": "Retinopathy is a major preventable cause of visual impairment in adults with diabetes. Its prevalence and severity depend on diabetes duration, metabolic control, comorbidity and access to screening. Many people have no visual complaint before significant disease is detected. In settings with limited eye care access, reliable referral and follow-up are essential parts of screening. Do not infer local prevalence from tertiary clinic data.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Risk factors",
+      "text": "Longer diabetes duration, chronic hyperglycaemia, hypertension, dyslipidaemia and nephropathy are associated with risk. Pregnancy in someone with pre-existing diabetes can change progression risk and requires a separate monitoring pathway. A rapidly improving glycaemic profile may be associated with early worsening in susceptible patients; coordinate metabolic and eye care rather than withholding necessary diabetes treatment. Assess prior laser or injection history and barriers to eye reviews.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Microvascular mechanism",
+      "text": "Chronic metabolic injury damages retinal microvessels, leading to leakage, microaneurysms, hemorrhages and capillary closure. Ischaemic retina can stimulate VEGF-associated neovascularization, creating fragile abnormal vessels that may bleed or contract. Breakdown of the blood-retinal barrier allows fluid accumulation at the macula and impairs central vision. This explains why anti-VEGF therapy, retinal laser and systemic risk management address different aspects of disease.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Course and progression",
+      "text": "Early nonproliferative disease often causes no symptoms. Increasing vascular damage can progress to severe nonproliferative and proliferative disease. Macular oedema can occur before proliferation and may affect vision even with less extensive peripheral lesions. Proliferative retinopathy increases risk of vitreous hemorrhage, tractional retinal detachment and visual loss. Disease may stabilize with appropriate systemic and ophthalmic care but requires surveillance even after intervention.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "History and examination",
+      "text": "Ask about reduced central vision, distortion, sudden floaters, visual field loss, duration of diabetes, glycaemic control, kidney disease, blood pressure and prior ocular therapy. Measure acuity and arrange retinal assessment with appropriate dilation and imaging by trained personnel. Microaneurysms and dot-blot hemorrhages can occur in nonproliferative disease; new vessels suggest proliferative disease. Sudden visual symptoms warrant urgent eye assessment and should not wait for routine screening.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Screening and diagnostic assessment",
+      "text": "ADA 2026 recommends initial comprehensive dilated examination at diagnosis for type 2 diabetes and five years after onset for adults with type 1 diabetes. Validated retinal photography with an effective referral pathway can support screening. Optical coherence tomography helps characterize macular oedema; specialist imaging may further assess leakage and perfusion. Screen children and pregnant patients using relevant population-specific guidance. Normal acuity or an ungradable photograph cannot be recorded as a normal retinal examination.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnoses",
+      "text": "Visual loss in diabetes may also be caused by cataract, refractive fluctuation, glaucoma, age-related macular disease, retinal vascular occlusion or retinal detachment. Retinal hemorrhages are not unique to diabetes, and abrupt symptoms need cause-specific assessment. Macular oedema affects central vision, whereas peripheral retinopathy may be asymptomatic. Correlate examination and imaging with symptoms rather than assume every visual change is diabetic retinopathy.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and referral",
+      "text": "Assess nonproliferative versus proliferative disease, progression, macular involvement and visual acuity. Sight-threatening findings such as proliferative disease or clinically important macular oedema require timely ophthalmology referral; advancing disease warrants more frequent review. Pregnancy, prior treatment and ability to return affect monitoring. Retinal photographs that cannot be graded require appropriate further examination. Sudden floaters, curtain-like field loss or rapid visual decline require urgent assessment.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Ophthalmic and systemic treatment",
+      "text": "Optimize glycaemia, blood pressure and lipid management with the diabetes team. Ophthalmologists select treatment according to disease stage and macular involvement. Intravitreal anti-VEGF therapy is important for eligible center-involved macular oedema with visual impairment and some proliferative disease; panretinal photocoagulation is an established treatment for selected proliferative disease. Vitrectomy may be needed for certain nonclearing hemorrhages or tractional complications. Choice depends on ocular findings, follow-up reliability and patient factors.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency visual symptoms",
+      "text": "A sudden shower of floaters, substantial visual loss or a new field defect may indicate hemorrhage, retinal detachment or another urgent ocular condition. Arrange prompt ophthalmic evaluation rather than attributing symptoms to glucose variation alone. Painful red eye with visual loss raises concern for other urgent pathology, including neovascular glaucoma. A person already receiving retinal treatment still requires assessment of new symptoms and should not wait for the next scheduled visit.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications",
+      "text": "Potential complications include macular oedema, vitreous hemorrhage, tractional detachment, neovascular glaucoma and permanent visual impairment. Cataract and glaucoma also occur in people with diabetes and need separate assessment. Treatment can preserve or improve vision but does not reverse all established retinal injury. Monitor post-procedure symptoms and seek urgent advice for pain, marked vision loss or redness following intravitreal treatment. Systemic microvascular disease may coexist.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Follow-up and monitoring",
+      "text": "ADA allows consideration of screening every one to two years after normal examinations with glycaemia within goal; any retinopathy warrants at least annual dilated examination and progressing or sight-threatening disease needs more frequent specialist reviews. Monitor prior interventions, OCT findings and retinal stage according to the eye team's plan. Arrange continuity through changes in diabetes therapy, pregnancy and transitions of care. Verify that screening referrals result in completed examinations.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and screening continuity",
+      "text": "Early and sustained metabolic risk management reduces onset or progression of retinopathy. Support blood pressure, glycaemia and lipid control, smoking cessation where relevant and regular retinal screening. Screening is useful only if abnormal or ungradable results trigger evaluation and treatment access. Explain that diabetic retinopathy may be silent and regular review matters even when vision is good. Avoid recommending discontinuation of medically indicated aspirin solely because retinopathy exists; review individual indications with the treating team.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Clinical references and limits",
+      "text": "ADA Standards of Care 2026 section 12 provides screening, referral, systemic risk and retinal treatment guidance. The original Indian ICMR catalogue workflow remains linked. Treatment thresholds, retinal classification and procedure details require formal ophthalmic assessment; children and pregnancy use their respective recommendations. This chapter is a first-pass educational resource rather than proof of independent clinical approval. The original legacy material is preserved below as draft context.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Original MCQ — Proliferation",
+      "text": "What defines proliferative retinopathy? A Neovascularization. B Cataract. C Simple refractive error. D All microaneurysms. Answer A.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Type 2 screening",
+      "text": "When is initial eye assessment recommended in type 2 diabetes? A At diagnosis. B Only when vision lost. C Never. D After 20 years universally. Answer A.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Macular oedema",
+      "text": "Can diabetic macular oedema occur without proliferative disease? A Yes. B Never. C Only after detachment. D No risk. Answer A.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Sudden floaters",
+      "text": "Sudden floaters and vision decrease. A Prompt ocular assessment. B Routine annual visit only. C No concern. D Always refractive. Answer A.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Proliferative treatment",
+      "text": "Which is established for selected proliferative disease? A Panretinal photocoagulation. B Antibiotics always. C Cataract surgery only. D No intervention. Answer A.",
+      "sources": [
+        "drADA26"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Mechanism and staging",
+      "text": "Capillary wall injury produces microaneurysms, leakage and dot-blot haemorrhages. Capillary closure causes retinal ischaemia, cotton-wool spots and venous abnormalities. VEGF-driven new vessels define proliferative disease. Fragile vessels can bleed and contracting fibrovascular membranes can cause tractional retinal detachment. Macular oedema may occur at any stage.",
+      "sources": [
+        "a12"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Screen before vision changes",
+      "text": "Arrange a dilated comprehensive assessment at type 2 diagnosis and within five years of type 1 onset in adults. With repeated normal examinations and controlled glycaemia, 1–2 year intervals may be considered. Retinopathy needs at least annual review and more frequent review when progressing or threatening sight. Ungradable screening photographs require an eye examination.",
+      "sources": [
+        "a12"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Escalation and imaging",
+      "text": "Abrupt visual loss, new floaters, flashes or a curtain-like field loss needs urgent eye assessment. Record visual acuity separately. Fundus examination evaluates neovascularization and haemorrhage. Optical coherence tomography defines macular thickening and centre involvement. Promptly refer macular oedema, moderate or worse nonproliferative disease or any proliferative disease to an experienced ophthalmologist.",
+      "sources": [
+        "a12"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Ophthalmic treatment",
+      "text": "Intravitreal anti-VEGF therapy is usually first line for centre-involving diabetic macular oedema with impaired acuity. Panretinal photocoagulation reduces severe visual loss in high-risk proliferative disease. Anti-VEGF is an alternative for selected proliferative cases when follow-up is reliable. Persistent vitreous haemorrhage or traction threatening the macula may require vitreoretinal surgery.",
+      "sources": [
+        "a12"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Systemic care and pregnancy",
+      "text": "Review glucose, BP, kidney and lipid risk. A rapid improvement in glycaemia may temporarily worsen established disease, so coordinate eye follow-up when intensifying treatment. Pre-existing diabetes warrants review before pregnancy and in the first trimester, with surveillance during pregnancy and postpartum based on severity. Pregnancy changes ocular drug decisions.",
+      "sources": [
+        "a12"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and related conditions",
+      "text": "Retinal detachment — Contracting fibrovascular membranes can pull the retina away from underlying tissue. Sudden field loss or visual decline needs emergency eye assessment.\nHypertension in Adults — A modifiable contributor to progression. Coordinate vascular risk control with eye follow-up.",
+      "sources": [
+        "a12"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Should aspirin be stopped automatically?",
+      "text": "Retinopathy alone is not a contraindication to aspirin for a valid cardiovascular indication. Acute bleeding, planned procedures and competing risks still require individualized review with the treating teams.",
+      "sources": [
+        "a12"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    }
+  ]
+}

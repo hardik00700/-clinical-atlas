@@ -1,0 +1,399 @@
+{
+  "id": 252,
+  "title": "Breast cancer — diagnosis, biomarkers and multidisciplinary treatment",
+  "related": [],
+  "refs": {
+    "icmrBatch252": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf"
+    ],
+    "bcWHO": [
+      "WHO breast cancer fact sheet",
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer"
+    ],
+    "bcNICE": [
+      "NICE NG101 early and locally advanced breast cancer",
+      "https://www.nice.org.uk/guidance/ng101/chapter/Recommendations"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Breast malignancy and classification",
+      "text": "Breast cancer comprises malignant epithelial tumors of the breast, classified by histology, invasiveness, stage and molecular features. Ductal carcinoma in situ is confined within ducts and differs from invasive carcinoma with potential for nodal or distant spread. Invasive carcinoma of no special type and invasive lobular carcinoma are important categories. ER, PR and HER2 testing informs treatment. Breast cancer predominantly affects women but also occurs in men.",
+      "sources": [
+        "bcWHO",
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Epidemiology and access",
+      "text": "Breast cancer is among the most commonly diagnosed cancers worldwide and a major cause of cancer mortality. Outcomes depend on stage, tumor biology and timely access to effective treatment. In India, delays in assessment and barriers to specialized treatment can affect outcome; no unverified national estimate is provided. Recognize symptomatic breast disease promptly and separate this from organized screening of asymptomatic people.",
+      "sources": [
+        "bcWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Risk factors and genetics",
+      "text": "Increasing age, inherited variants including BRCA1, BRCA2 and PALB2, family history, previous chest radiation and reproductive or hormonal factors influence risk. Most patients do not have a known family history, so absence of family history does not exclude cancer. Obtain a family pedigree where indicated, including relevant ovarian or other cancers, and arrange genetic counselling based on criteria. Address modifiable risks without suggesting that patients caused their disease.",
+      "sources": [
+        "bcWHO",
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Tumor biology and spread",
+      "text": "Malignant breast cells acquire invasive and metastatic potential. Local growth can distort skin or nipple; lymphatic involvement can affect regional nodes and contribute to peau d'orange. Distant metastases may involve bone, lung, liver or brain. Hormone receptor positive disease may respond to endocrine treatment; HER2-positive disease may respond to appropriate HER2-directed therapy. Triple-negative disease lacks ER, PR and HER2 expression and requires a distinct systemic treatment strategy.",
+      "sources": [
+        "bcWHO",
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Course and stage",
+      "text": "Breast cancer may present as a localized tumor, locally advanced disease or metastatic disease. Progression is heterogeneous and depends on the biology and treatment response. Early-stage disease is often approached with curative intent, whereas metastatic management focuses on disease control, symptom relief and individualized goals. Relapse may occur after initial treatment, sometimes years later. Staging and biomarker information are necessary before predicting outcome or selecting systemic therapy.",
+      "sources": [
+        "bcWHO",
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "History and examination",
+      "text": "Ask about a new breast or axillary lump, nipple inversion or discharge, skin dimpling, persistent unilateral nipple change, pain, duration and prior breast procedures. Perform respectful breast and nodal examination with consent and appropriate chaperoning. Note size, location, mobility, fixation, skin changes and regional lymph nodes. A painless lump can be malignant. Rapid erythema or swelling without response to initial infection treatment warrants reassessment. Symptoms in men require appropriate evaluation too.",
+      "sources": [
+        "bcWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Triple assessment and biomarkers",
+      "text": "Investigate suspicious symptoms through clinical assessment, appropriate breast imaging and tissue sampling. Mammography and ultrasound are complementary; MRI has selective indications, including some cases with unclear extent. Image-guided core biopsy generally provides histologic diagnosis and tissue for biomarkers. NICE recommends ER, PR and HER2 testing at initial diagnosis of invasive cancer. Evaluate axillary nodes and staging investigations according to the clinical presentation and multidisciplinary protocol.",
+      "sources": [
+        "bcNICE",
+        "bcWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnosis",
+      "text": "Benign conditions include fibroadenoma, cysts, fibrocystic change, fat necrosis and infection. A hard irregular lump, suspicious skin or nipple changes, abnormal nodes or imaging findings require timely assessment, but benign and malignant appearances can overlap. Inflammatory breast cancer may mimic mastitis. Persistent unilateral nipple eczema can be associated with Paget disease. Do not dismiss a suspicious persistent lump because the patient is young or has pain.",
+      "sources": [
+        "bcWHO",
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Stage and treatment planning",
+      "text": "TNM staging describes primary tumor extent, regional lymph nodes and distant metastasis; tumor grade and receptor profile contribute additional prognostic and therapeutic information. Multidisciplinary review integrates imaging, histology, biomarkers, fitness and patient preferences. A clinically node-negative invasive cancer may be staged with sentinel lymph node biopsy under the appropriate pathway rather than routine axillary clearance. DCIS and invasive disease require different axillary decisions.",
+      "sources": [
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Multidisciplinary treatment",
+      "text": "Treatment of early disease may include breast-conserving surgery with radiotherapy or mastectomy, nodal management and systemic therapy based on recurrence risk and subtype. Neoadjuvant treatment may be used in selected tumors before surgery. Endocrine agents, HER2-directed therapies, chemotherapy and other targeted or immunotherapies have specific indications. Discuss reconstruction, fertility, comorbidities, treatment adverse effects and patient choices. Detailed regimen selection must be individualized by oncology specialists.",
+      "sources": [
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Urgent presentations and treatment emergencies",
+      "text": "A new suspicious breast lump needs prompt cancer-pathway assessment, not delayed observation without a plan. Systemic complications such as fever during cytotoxic treatment, new neurological deficit, severe breathlessness or severe bone pain with weakness require urgent evaluation. Suspected spinal cord compression or treatment-related sepsis is an emergency. Acute symptoms can arise from cancer, treatment or an unrelated cause; coordinate appropriate emergency and oncology care.",
+      "sources": [
+        "bcWHO",
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and adverse effects",
+      "text": "Disease can cause local skin breakdown, nodal or distant metastases and pain. Treatment can cause lymphoedema, shoulder restriction, neuropathy, menopausal symptoms, infection, cardiotoxicity or other regimen-specific harms. Axillary surgery and radiotherapy can contribute to arm symptoms; prompt assessment and rehabilitation are important. Explain warning symptoms and provide access to supportive care. Quality of life, sexuality, body image and psychological wellbeing are part of management.",
+      "sources": [
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Prognosis and follow-up",
+      "text": "Prognosis depends on stage, molecular subtype, grade, response and access to treatment; avoid offering a universal survival percentage. Arrange a follow-up plan for clinical review, appropriate breast imaging and monitoring of ongoing systemic treatment. New persistent symptoms should be investigated on clinical grounds. Support rehabilitation, lymphoedema recognition, endocrine adherence if indicated and survivorship needs. Follow-up recommendations differ after breast conservation, mastectomy and metastatic treatment.",
+      "sources": [
+        "bcNICE",
+        "bcWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Early detection and prevention",
+      "text": "Encourage prompt clinical assessment of new breast changes and discuss risk-appropriate screening using local age- and risk-based programs. Breast awareness is complementary to, not a substitute for, diagnostic imaging or organized screening. Genetic counselling and risk-reduction strategies are appropriate for selected high-risk individuals. Support reduced harmful alcohol use, physical activity and general health without promising prevention. A symptomatic patient needs assessment even after a recent normal screening test.",
+      "sources": [
+        "bcWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Reference scope",
+      "text": "NICE NG101 covers early and locally advanced breast cancer assessment, biomarkers, surgery, systemic treatments, radiotherapy and follow-up. WHO provides epidemiologic and early-detection context. The Indian ICMR catalogue source remains available for local workflow. Metastatic disease, pregnancy-associated cancer, inherited syndromes and exact drug regimens require additional specialist pathways. This chapter is source-linked study content, not independent clinical approval.",
+      "sources": [
+        "bcNICE",
+        "bcWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Triple assessment",
+      "text": "Suspicious breast lump. A Clinical examination, appropriate imaging and tissue diagnosis. B Palpation only. C Reassurance without assessment. D Antibiotics always. Answer A.",
+      "sources": [
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Biomarkers",
+      "text": "Which markers are routinely assessed in invasive cancer? A ER, PR and HER2. B Troponin only. C TSH only. D None. Answer A.",
+      "sources": [
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Node-negative axilla",
+      "text": "Which procedure can stage a clinically node-negative invasive cancer? A Sentinel lymph node biopsy in appropriate cases. B Routine full clearance always. C No staging. D Appendectomy. Answer A.",
+      "sources": [
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Original MCQ — Paget disease",
+      "text": "Persistent unilateral nipple eczema raises suspicion of A Paget disease. B Always benign dermatitis. C Cataract. D No assessment. Answer A.",
+      "sources": [
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Receptor therapy",
+      "text": "ER-positive cancer may benefit from A Endocrine therapy. B Insulin only. C Antibiotics only. D No therapy. Answer A.",
+      "sources": [
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Fever on chemotherapy",
+      "text": "A patient on cytotoxic therapy develops fever. A Urgent assessment for treatment-related infection. B Wait routinely. C Ignore. D No testing. Answer A.",
+      "sources": [
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Original MCQ — Family history",
+      "text": "No breast cancer family history. A Cancer still possible. B Cancer impossible. C No screening ever. D Ignore lump. Answer A.",
+      "sources": [
+        "bcWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Original MCQ — DCIS",
+      "text": "DCIS is A In situ ductal neoplasia, distinct from invasive carcinoma. B Distant metastasis always. C Benign cyst. D A lung tumor. Answer A.",
+      "sources": [
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Original MCQ — Arm swelling",
+      "text": "New arm swelling after axillary treatment. A Evaluate lymphoedema and other causes. B Always normal. C No review. D Ignore. Answer A.",
+      "sources": [
+        "bcNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "id": 370,
+  "title": "Glaucoma — chronic optic neuropathy and acute angle closure",
+  "related": [],
+  "refs": {
+    "icmrBatch370": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_glaucoma.pdf"
+    ],
+    "glauNICE": [
+      "NICE NG81 glaucoma diagnosis and management",
+      "https://www.nice.org.uk/guidance/ng81/chapter/Recommendations"
+    ],
+    "glauAngle": [
+      "MSD Professional angle closure glaucoma",
+      "https://www.msdmanuals.com/professional/eye-disorders/glaucoma/angle-closure-glaucoma"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Optic neuropathy and major types",
+      "text": "Glaucoma comprises progressive optic neuropathies characterized by structural optic nerve damage and corresponding functional visual field loss. Primary open-angle glaucoma has an open drainage angle; angle-closure disease involves obstruction of the anterior chamber angle. Secondary glaucomas have underlying ocular or systemic causes. Ocular hypertension denotes increased intraocular pressure without established glaucomatous damage. Normal-tension glaucoma illustrates that elevated pressure alone is neither necessary nor sufficient for diagnosis.",
+      "sources": [
+        "glauNICE",
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Population and visual burden",
+      "text": "Glaucoma is an important cause of irreversible vision loss. Chronic open-angle disease may remain asymptomatic until significant field damage occurs, making early detection valuable. Primary angle-closure risk varies with anatomy and population. The proportion of glaucoma subtypes observed in eye clinics depends on referral, screening and demographic factors. A family history or other risk factor can help identify people needing appropriate eye evaluation.",
+      "sources": [
+        "glauNICE",
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Risk factors and mechanisms of secondary disease",
+      "text": "Age, family history, intraocular pressure, corneal thickness and optic nerve findings affect clinical risk assessment. Narrow anterior chamber anatomy predisposes to angle closure in susceptible eyes. Steroid exposure, uveitis, trauma and disease-associated neovascularization can contribute to secondary pressure elevation or glaucoma. Ask about prior eye surgery, medication use and family history. A risk factor does not establish glaucomatous damage, and a normal pressure measurement does not exclude it.",
+      "sources": [
+        "glauNICE",
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Aqueous flow and optic nerve injury",
+      "text": "Aqueous humor is produced by the ciliary body, passes through the pupil into the anterior chamber and drains primarily through the trabecular pathway with an additional uveoscleral route. Outflow resistance can elevate intraocular pressure. In pupillary block, posterior-to-anterior pressure difference may bow the iris forward and close the angle. Progressive retinal ganglion cell and optic nerve injury results in field defects. Treatment lowers pressure to reduce risk of further damage, not to regenerate lost axons.",
+      "sources": [
+        "glauNICE",
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Chronic progression and acute deterioration",
+      "text": "Open-angle glaucoma usually progresses slowly and painlessly, often with peripheral visual field loss before central function is affected. Clinical progression varies; treatment aims to slow or prevent further loss. Angle closure can develop chronically or suddenly with marked pressure elevation and rapid vision threat. An isolated high pressure reading without damage is a distinct condition that requires risk assessment. Ongoing monitoring is important even when symptoms are absent and pressure appears controlled.",
+      "sources": [
+        "glauNICE",
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical findings",
+      "text": "Ask about gradual field difficulty, family history, medication use and previous ocular diagnoses. Chronic open-angle disease may produce no obvious symptom. Examine visual acuity, pupils, optic nerve appearance and visual fields with appropriate tools. Increased cup-to-disc ratio or asymmetry can raise suspicion but requires contextual interpretation. Acute angle closure can present with severe ocular pain, redness, blurred vision, halos, headache, nausea and a hazy cornea; assess this urgently.",
+      "sources": [
+        "glauNICE",
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Confirm diagnosis",
+      "text": "NICE recommends standard automated perimetry, optic nerve and fundus examination, Goldmann applanation tonometry, gonioscopy and central corneal thickness measurement in assessment of chronic open-angle glaucoma and related conditions. Obtain baseline optic nerve imaging such as OCT when appropriate. Gonioscopy distinguishes angle anatomy; tonometry alone does not diagnose glaucoma. Repeat unreliable fields and interpret results alongside structural findings. Acute angle-closure diagnosis requires urgent evaluation and should not await routine chronic field testing.",
+      "sources": [
+        "glauNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnoses",
+      "text": "Distinguish ocular hypertension, physiological optic disc cupping, optic neuropathies from other causes and retinal visual field abnormalities. Painful red eye with decreased vision may reflect acute angle closure, keratitis, uveitis or other serious disease. Chronic optic nerve damage with unexpectedly severe acuity loss or atypical fields needs reassessment for alternative pathology. In a patient with sudden headache and vomiting, inspect the eyes and consider acute angle closure among urgent possibilities.",
+      "sources": [
+        "glauNICE",
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and target pressure",
+      "text": "Determine severity and risk through visual field damage, optic nerve structure, intraocular pressure, progression rate, corneal thickness and patient circumstances. Target pressure and follow-up interval are individualized rather than a fixed value for all eyes. Advanced damage or rapid progression requires prompt specialist care. Normal-tension disease can still progress and may benefit from pressure reduction. Distinguish the chronic disease assessment from acute angle-closure triage.",
+      "sources": [
+        "glauNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Treatment of chronic disease",
+      "text": "Pressure lowering may use laser trabeculoplasty, topical medication or surgery according to diagnosis, disease severity, risk and patient preference. NICE recommends offering 360-degree selective laser trabeculoplasty for suitable newly diagnosed nonadvanced open-angle glaucoma patients, with alternatives when it is unsuitable or declined. Medication classes differ in mechanism, contraindications and adverse effects. Discuss adherence, instillation technique and monitoring. Advanced or uncontrolled disease may need surgery under specialist care.",
+      "sources": [
+        "glauNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Acute angle-closure emergency",
+      "text": "Severe painful red eye, halos, decreased vision, nausea or vomiting with a hazy cornea or fixed mid-dilated pupil suggests acute angle closure. Arrange immediate ophthalmic emergency assessment and pressure-lowering treatment under supervision; treatment choice depends on the mechanism and contraindications. Definitive laser iridotomy is important for suitable pupillary-block cases, with assessment of the fellow eye. Do not administer routine dilating drops when acute closure is suspected or delay referral for chronic clinic testing.",
+      "sources": [
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and harm prevention",
+      "text": "Progressive glaucoma may cause irreversible peripheral and central vision loss, impaired mobility and reduced independence. Acute angle closure may cause permanent optic nerve injury rapidly. Treatment can produce ocular surface symptoms, systemic drug effects, pressure complications or procedure-related harms. Monitor relevant contraindications and adherence, especially with long-term eye drops. New painful vision loss, particularly after ocular intervention, requires reassessment rather than assuming normal glaucoma progression.",
+      "sources": [
+        "glauNICE",
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Long-term monitoring",
+      "text": "Repeat tonometry, optic nerve assessment and automated fields according to clinical risk, treatment and evidence of progression. Structural and functional tests complement each other; verify unreliable results before making irreversible management decisions. Review medication tolerance and technique, adherence and access to prescriptions. Reassess if pressure exceeds the individualized target or damage progresses. Specialist follow-up remains necessary even without symptoms.",
+      "sources": [
+        "glauNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and case finding",
+      "text": "There is no universal measure that prevents all glaucoma. Risk-based eye examinations, prompt recognition of symptoms and continuity of pressure-lowering treatment can reduce avoidable vision loss. Patients with a family history may benefit from advice about appropriate eye assessment. Those with known narrow angles need individualized counselling about risk and indicated preventive treatment. Explain the urgency of sudden painful red eye and visual changes and avoid self-directed medication changes.",
+      "sources": [
+        "glauNICE",
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Guidelines and clinical boundaries",
+      "text": "NICE NG81 covers chronic open-angle glaucoma and ocular hypertension diagnosis, laser, medication and monitoring. MSD Professional describes acute and chronic angle-closure recognition and management concepts. The ICMR Indian workflow is retained as a separate source. Acute angle closure, secondary glaucoma and pediatric glaucoma require their respective specialist pathways. Specific drug regimens and target pressures require clinical examination. This educational chapter is not independent clinician approval.",
+      "sources": [
+        "glauNICE",
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Original MCQ — Normal pressure",
+      "text": "Can glaucoma occur at IOP within the usual range? A Yes. B Never. C Only cataract. D No optic nerve damage. Answer A.",
+      "sources": [
+        "glauNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Angle assessment",
+      "text": "Which test examines the anterior chamber angle? A Gonioscopy. B Spirometry. C ECG. D Audiometry. Answer A.",
+      "sources": [
+        "glauNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Functional test",
+      "text": "Which assesses glaucomatous field loss? A Automated perimetry. B Tonometry alone. C Chest X-ray. D HbA1c. Answer A.",
+      "sources": [
+        "glauNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Acute symptoms",
+      "text": "Painful red eye, halos and vomiting. A Suspect acute angle closure and refer immediately. B Routine glasses. C Wait. D Dilate without assessment. Answer A.",
+      "sources": [
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Chronic disease",
+      "text": "Open-angle glaucoma is often A Asymptomatic early. B Always acutely painful. C Always red. D Always sudden. Answer A.",
+      "sources": [
+        "glauNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Drainage",
+      "text": "Pupillary block can cause A Iris bowing and angle closure. B Lens opacity only. C Retinal tear always. D No pressure rise. Answer A.",
+      "sources": [
+        "glauAngle"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Laser",
+      "text": "A suitable newly diagnosed nonadvanced open-angle case may be offered A Selective laser trabeculoplasty. B Routine iridotomy for all. C Antibiotics only. D No treatment. Answer A.",
+      "sources": [
+        "glauNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Target pressure",
+      "text": "How is target IOP chosen? A Individualized to risk and progression. B Same for all. C Based only on age. D No monitoring. Answer A.",
+      "sources": [
+        "glauNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Original MCQ — Vision recovery",
+      "text": "Pressure lowering generally aims to A Prevent or slow further optic nerve injury. B Restore all established axons. C Cure cataract. D Eliminate every eye disease. Answer A.",
+      "sources": [
+        "glauNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}

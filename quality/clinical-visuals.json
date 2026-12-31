@@ -3698,5 +3698,155 @@
         "detail": "Phototherapy/urgent escalation if indicated, feeding support and defined follow-up."
       }
     ]
+  },
+  {
+    "id": "core369-batch5",
+    "topic": 369,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Stage and identify vision-threatening disease",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "drADA26"
+    ],
+    "steps": [
+      {
+        "label": "Screen",
+        "detail": "Dilated examination or validated retinal screening."
+      },
+      {
+        "label": "Stage",
+        "detail": "Nonproliferative versus proliferative; assess macula."
+      },
+      {
+        "label": "Refer",
+        "detail": "Progressing or sight-threatening disease needs specialist evaluation."
+      },
+      {
+        "label": "Follow",
+        "detail": "Regular imaging/examination and systemic risk management."
+      }
+    ]
+  },
+  {
+    "id": "core633-batch5",
+    "topic": 633,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Low placenta: stability, localization and birth planning",
+    "caption": "Original educational flow; active bleeding requires prompt obstetric assessment.",
+    "sources": [
+      "ob24prev",
+      "ob24rc",
+      "ob24inprev"
+    ],
+    "steps": [
+      {
+        "label": "Assess active bleed",
+        "detail": "Maternal stability, fetal status and immediate referral."
+      },
+      {
+        "label": "Locate placenta",
+        "detail": "Appropriate ultrasound; avoid unsafe digital examination."
+      },
+      {
+        "label": "Assess PAS risk",
+        "detail": "Previous uterine surgery and sonographic findings."
+      },
+      {
+        "label": "Plan birth setting",
+        "detail": "Specialist team, blood products, operative and neonatal resources."
+      }
+    ]
+  },
+  {
+    "id": "core252-batch5",
+    "topic": 252,
+    "outline": 7,
+    "kind": "flow",
+    "title": "From breast symptom to treatment profile",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "bcNICE",
+      "bcWHO"
+    ],
+    "steps": [
+      {
+        "label": "Clinical assessment",
+        "detail": "Breast and regional nodes; promptly evaluate suspicious findings."
+      },
+      {
+        "label": "Imaging",
+        "detail": "Appropriate mammography, ultrasound or selected additional imaging."
+      },
+      {
+        "label": "Tissue diagnosis",
+        "detail": "Core biopsy and histologic characterization."
+      },
+      {
+        "label": "Multidisciplinary plan",
+        "detail": "Stage, ER/PR/HER2, fitness and patient preferences."
+      }
+    ]
+  },
+  {
+    "id": "core368-batch5",
+    "topic": 368,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Is cataract the cause of functional vision loss?",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "catNICE",
+      "catMSD"
+    ],
+    "steps": [
+      {
+        "label": "Measure",
+        "detail": "Symptoms, acuity and daily functional impact."
+      },
+      {
+        "label": "Examine",
+        "detail": "Lens, cornea, retina and optic nerve."
+      },
+      {
+        "label": "Discuss",
+        "detail": "Benefits, risks, expectations and refractive goals."
+      },
+      {
+        "label": "Plan",
+        "detail": "Observation or appropriate surgical referral."
+      }
+    ]
+  },
+  {
+    "id": "core370-batch5",
+    "topic": 370,
+    "outline": 11,
+    "kind": "flow",
+    "title": "Distinguish chronic glaucoma from acute closure",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "glauNICE",
+      "glauAngle"
+    ],
+    "steps": [
+      {
+        "label": "Gradual/asymptomatic",
+        "detail": "Assess nerve, field, IOP and angle."
+      },
+      {
+        "label": "Painful red eye with halos/nausea",
+        "detail": "Suspect acute angle closure and refer immediately."
+      },
+      {
+        "label": "Chronic confirmed disease",
+        "detail": "Individualize pressure reduction and monitoring."
+      },
+      {
+        "label": "Acute closure confirmed",
+        "detail": "Urgent supervised pressure control and definitive mechanism-directed care."
+      }
+    ]
   }
 ]
