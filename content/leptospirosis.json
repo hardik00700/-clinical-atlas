@@ -35,6 +35,30 @@
     "lepFlow": [
       "NCDC India • referral and treatment algorithm, p. 17",
       "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/File558.pdf#page=17"
+    ],
+    "l4NCDC15": [
+      "NCDC India, National Guidelines: Diagnosis, Case Management, Prevention and Control of Leptospirosis (2015)",
+      "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf"
+    ],
+    "l4Program": [
+      "NCDC India, Programme for Prevention and Control of Leptospirosis, technical guidelines and surveillance",
+      "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/leptospirosis.php"
+    ],
+    "l4Renal": [
+      "Leptospirosis kidney disease: Evolution from acute to chronic kidney disease (2023)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10345244/"
+    ],
+    "l4Path": [
+      "Pathology and pathogenesis of human leptospirosis: a commented review (2018)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5975557/"
+    ],
+    "l4Clinical": [
+      "Leptospirosis: clinical aspects (2022), Clin Med (Lond)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813018/"
+    ],
+    "l4MSF": [
+      "MSF Medical Guidelines: Leptospirosis, treatment and laboratory findings",
+      "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html"
     ]
   },
   "rows": [
@@ -54,7 +78,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 1
+      "group": 3,
+      "outline": 3
     },
     {
       "section": "pathophysiology",
@@ -70,7 +95,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 2
+      "group": 5,
+      "outline": 5
     },
     {
       "section": "presentation",
@@ -86,7 +112,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 3
+      "group": 6,
+      "outline": 6
     },
     {
       "section": "presentation",
@@ -103,7 +130,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 3
+      "group": 11,
+      "outline": 11
     },
     {
       "section": "investigations",
@@ -118,7 +146,8 @@
         "5.Initial investigation",
         "5.Microbiological investigations"
       ],
-      "group": 5
+      "group": 7,
+      "outline": 7
     },
     {
       "section": "investigations",
@@ -133,7 +162,8 @@
         "5.Serology",
         "5.Confirmatory test"
       ],
-      "group": 5
+      "group": 7,
+      "outline": 7
     },
     {
       "section": "investigations",
@@ -148,7 +178,8 @@
       "fields": [
         "18.Indian guidelines"
       ],
-      "group": 5
+      "group": 7,
+      "outline": 7
     },
     {
       "section": "differential",
@@ -164,7 +195,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 5
+      "group": 8,
+      "outline": 8
     },
     {
       "section": "management",
@@ -184,7 +216,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 6
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "management",
@@ -201,7 +234,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 6
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "pharmacology",
@@ -216,7 +250,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 7
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "contraindications",
@@ -233,7 +268,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 8
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "dose_adjustments",
@@ -249,7 +285,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 8
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "interactions",
@@ -265,7 +302,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 7
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "complications",
@@ -280,7 +318,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 10
+      "group": 12,
+      "outline": 12
     },
     {
       "section": "prognosis",
@@ -295,7 +334,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 11
+      "group": 13,
+      "outline": 13
     },
     {
       "section": "follow_up",
@@ -312,7 +352,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 12
+      "group": 13,
+      "outline": 13
     },
     {
       "section": "investigations",
@@ -327,7 +368,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 13
+      "group": 7,
+      "outline": 7
     },
     {
       "section": "references",
@@ -342,7 +384,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 14
+      "group": 15,
+      "outline": 15
     },
     {
       "section": "presentation",
@@ -357,9 +400,10 @@
         "4.General physical examination",
         "4.Systemic examination"
       ],
-      "group": 4,
+      "group": 6,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
       "section": "pathophysiology",
@@ -374,9 +418,10 @@
         "12.Mechanism of complications",
         "16.Pathology"
       ],
-      "group": 2,
+      "group": 4,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
       "section": "management",
@@ -391,9 +436,10 @@
         "11.Referral criteria",
         "11.Immediate interventions"
       ],
-      "group": 9,
+      "group": 11,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "section": "management",
@@ -408,9 +454,10 @@
         "11.Electrolyte correction",
         "10.Critically ill patients"
       ],
-      "group": 9,
+      "group": 11,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "section": "contraindications",
@@ -427,9 +474,10 @@
         "10.Pediatric patients",
         "18.Guideline comparison"
       ],
-      "group": 8,
+      "group": 10,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "section": "pharmacology",
@@ -445,9 +493,10 @@
         "9.Route of administration",
         "8.First-line treatment"
       ],
-      "group": 7,
+      "group": 10,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "section": "interactions",
@@ -461,9 +510,10 @@
         "9.Drug interactions",
         "9.Patient counselling"
       ],
-      "group": 7,
+      "group": 10,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "section": "prognosis",
@@ -476,9 +526,10 @@
         "14.Poor prognostic factors",
         "14.Mortality"
       ],
-      "group": 11,
+      "group": 13,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
       "section": "investigations",
@@ -493,9 +544,10 @@
         "15.Clinical case scenarios",
         "15.Common examination traps"
       ],
-      "group": 13,
+      "group": 11,
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
       "section": "differential",
@@ -510,8 +562,422 @@
         "17.Emergency conditions",
         "17.Relevant investigations"
       ],
-      "group": 15,
+      "group": 8,
       "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 8
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Recognise the zoonosis and separate disease phenotype from certainty",
+      "text": "Leptospirosis is a systemic bacterial infection acquired classically from an animal reservoir rather than from an ill household contact. Pathogenic members of the Leptospira genus, which are slender motile spirochaetes, can reach people through environmental exposure. Organisms persist outside the host in suitable moist conditions, so contact with contaminated freshwater, soil or animal urine is relevant even if no animal has been seen. Species and antigen-based serovars describe microbiology and epidemiology; they are not equivalent classifications, and neither tells the clinician how sick this individual is. The clinical spectrum includes inapparent infection, a relatively mild febrile illness and potentially fatal systemic disease. Anicteric illness means no clinical jaundice; it does not exclude important renal, respiratory or neurological injury. The traditional term Weil syndrome refers to the combination of liver and kidney failure. Pulmonary bleeding or circulatory failure can be severe without that classical combination. In examination questions the exposure, calf tenderness and red eyes form a valuable clue, while in actual practice laboratory evidence and organ assessment must be considered independently. NCDC's suspected, probable and confirmed categories represent degrees of diagnostic evidence, not a severity scale. Keep these distinctions when recording the diagnosis: suspected leptospirosis with shock is urgent even before specific confirmation, whereas a positive test in a clinically stable person still requires interpretation in the context of illness and exposure.",
+      "sources": [
+        "feverDx4",
+        "lepCDC",
+        "l4NCDC15"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Etiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Indian monsoon exposure, surveillance and burden",
+      "text": "The infection occurs across climates, but warm, wet environments and inadequate sanitation create more opportunities for human contact with urine-contaminated soil and water. Flooding can connect animal habitats, drains, farms, homes and water supplies that would usually be separate. Cases in India may cluster around rainy periods and in communities doing agricultural, sanitation or animal-related work. Travel history is useful, but residence in a city is not protection: urban waterlogging, cleanup operations and rodent infestation can produce exposure. NCDC's national prevention programme uses clinical recognition, laboratory capacity, surveillance and coordination with the animal and environmental sectors. Its reporting improvements can increase recorded diagnoses without demonstrating an equivalent rise in underlying incidence. CDC estimates about one million infections causing illness each year worldwide and nearly sixty thousand deaths; these are approximate burden estimates, not a count for India, Uttar Pradesh or a particular hospital. Actual incidence is difficult to measure because mild illness may never reach a clinic and specific tests may not be available. Avoid inferring an individual's probability from national statistics. A clinician should ask about the patient's precise activities, seasonal context, local outbreak information, and alternative endemic infections. No contemporary district-specific incidence or serovar distribution is established in this chapter; obtain surveillance data from the local health authority instead.",
+      "sources": [
+        "l4Program",
+        "l4NCDC15",
+        "feverDx4",
+        "lepCDC"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "1.Demographics"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Exposure reconstruction and the reservoir-host-environment cycle",
+      "text": "Renal colonisation in infected animals permits environmental contamination by urine. Rodents are an important reservoir; livestock and domestic animals may also transmit the organism. The key history is contact with freshwater, mud, animal tissues or urine rather than a generic question about pets. Leptospires can enter through abrasions, softened skin exposed to water and mucosal surfaces, including the conjunctiva. A person wearing ordinary footwear may still be exposed if floodwater enters it or if a splash reaches the eyes. Activities matter more than job labels: a farmer working in flooded fields, a sewer worker removing blockages, a person rescuing others after a flood, and a recreational freshwater swimmer share a potential route despite different occupations. In the clinical interview establish the date and duration of exposure, water source, contact with livestock or rodents, protective measures and skin breaks, then compare the exposure with the timing of fever. Repeated exposures mean that one exact infection date may be impossible to assign. The most plausible exposure should guide testing but not become proof of the diagnosis. Discuss practical preventive changes that the person can realistically implement. For instance, improving footwear alone does not address drinking water contamination, and advising avoidance may be unrealistic if the livelihood depends on working in wet environments.",
+      "sources": [
+        "feverDx4",
+        "l4NCDC15",
+        "lepCDC"
+      ],
+      "fields": [
+        "1.Risk factors",
+        "1.Predisposing factors",
+        "4.Travel and exposure history"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Why renal tubular dysfunction and lung haemorrhage are distinctive",
+      "text": "After entry, organisms disseminate and can involve multiple organs during the systemic illness. Inflammatory injury, tissue invasion and host vascular responses contribute to the heterogeneous manifestations. The kidney illustrates why disease-specific mechanisms matter. Acute tubulointerstitial injury may disrupt sodium reabsorption and urinary concentration, with increased electrolyte loss; a patient may develop a rise in creatinine while continuing to pass urine and even develop hypokalaemia. This contrasts with the assumption that all acute kidney injury causes oliguria and high potassium. In a severely ill patient, however, circulatory failure, tubular necrosis or other injury can produce oliguria and different electrolyte abnormalities; measure rather than presume. Liver involvement often includes cholestatic dysfunction, so icterus may be striking relative to aminotransferase elevation. That pattern is a clue, not a definitive test. Lung involvement can reflect capillary injury and alveolar bleeding, causing impaired gas exchange and occasionally rapid respiratory deterioration. Cardiac involvement can manifest as myocarditis or rhythm disturbance. The natural history is not fully captured by a single mechanism or single organ. The educational reasoning is to translate mechanisms into bedside surveillance: urine volume and creatinine are complementary; electrolyte disturbances can affect the heartbeat; oxygenation can worsen independently of bilirubin. These older pathology and renal reviews explain the mechanisms but are not protocols for selecting antimicrobial doses.",
+      "sources": [
+        "l4Path",
+        "l4Renal",
+        "feverDx4"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Microbiology",
+        "2.Mechanism of symptoms",
+        "2.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Illness chronology and overlapping microbiological windows",
+      "text": "Incubation precedes the symptomatic illness: the usual interval after exposure is five to fourteen days, with a broader documented range of two to thirty days. At the start of clinical illness fever, headache, pain and nausea may dominate, with no clear organ failure. The conventional first phase is approximately the initial week of illness, when blood may contain the organism and molecular testing of a blood specimen is particularly useful. Later an antibody response develops and urinary shedding can provide another diagnostic opportunity. The two phases are a useful framework rather than two obligatory compartments; a patient may not have any conspicuous period without fever, and severe complications can appear in a variable sequence. The day of symptoms, not the day since contaminated-water exposure, determines how a test fits the clinical course. Thus a negative early antibody test is less reassuring than it might appear if antibodies have not yet developed. Conversely, later antibody detection does not describe current organ function. Obtain a new history of illness progression when reassessing after a few days, rather than treating the initial presentation as fixed. Clinical improvement requires a favourable trajectory of symptoms and organ findings, not merely temporary defervescence. A patient who becomes breathless or has a new fall in urine output during an apparent improvement needs prompt assessment.",
+      "sources": [
+        "feverDx4",
+        "lepCDC"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Incubation period",
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Examination: link visible clues to concealed organ dysfunction",
+      "text": "The classic high-yield symptom pattern is a sudden febrile illness with marked headache, muscular pain (often most prominent in the calves and lumbar region) and conjunctival suffusion. Suffusion describes conjunctival redness and is an important clue, but it is absent in some cases and is not diagnostic in isolation. Photophobia, rigors, vomiting, abdominal discomfort and cough can make the initial picture resemble several other febrile infections. Begin the history with exposure, first symptom, treatments already taken, recent oral intake and the rate of progression. Explicitly ask about new cough, blood in sputum, palpitations, reduced urine, confusion, dark urine or visible bleeding. Document vital signs, oxygen saturation, mental status, hydration, peripheral perfusion and the pulse; examine conjunctivae, sclerae, tender muscle groups, skin and any bleeding sites. Look for respiratory distress and signs of pulmonary disease rather than waiting for the patient to use the word haemoptysis. Examine for meningeal irritation when neurological symptoms justify it and arrange specialist assessment of suspected meningitis. The exam and clinical history must be repeated as severity changes. Record whether urine output is measured or merely recalled and ask whether it has changed compared with the patient's usual output. Neither a normal skin examination nor absence of jaundice makes the patient low risk if abnormal physiology or laboratory trends indicate organ injury.",
+      "sources": [
+        "feverDx4",
+        "l4NCDC15",
+        "l4Clinical"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Clinical assessment",
+        "3.Symptoms",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Choose tests by illness day and measure organ injury in parallel",
+      "text": "Diagnosis needs a compatible syndrome and exposure together with appropriate laboratory testing. In its 2015 framework NCDC classifies symptomatic people with compatible exposure and additional clinical features as suspected cases; presumptive laboratory evidence makes a case probable and confirmatory laboratory evidence establishes a confirmed case. For early illness, blood PCR can identify leptospiral nucleic acid; as the illness advances urine PCR can be useful, particularly after the first week. Collect correctly timed samples with the receiving laboratory's advice. Obtain acute serum and consider a convalescent sample when initial antibody testing is negative or uncertain. Serologic sensitivity tends to rise later; a positive screening IgM is not equivalent to the reference microscopic agglutination test (MAT). A fourfold or greater rise on paired samples or validated organism/DNA detection supports confirmation, while a single titre depends on assay and endemic context. Culture alone is too slow and insensitive for urgent clinical decisions. Never postpone treatment or referral in a high-suspicion deteriorating case simply to obtain confirmation.\n\nAlongside aetiological tests, assess CBC and platelet count, creatinine and urea, electrolytes, bilirubin and aminotransferases, urinalysis and urine output. In sick patients include coagulation assessment, ECG and chest imaging according to the syndrome; measure oxygenation and perfusion, and investigate alternative infections in parallel. CSF PCR can assist with suspected meningitis when lumbar puncture is appropriate and safe. No negative test substitutes for this physiological assessment.",
+      "sources": [
+        "feverDx4",
+        "lepCDC",
+        "l4NCDC15",
+        "l4Clinical"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Confirmatory test",
+        "5.Microbiological investigations",
+        "5.Serology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Acute fever in India: compare several plausible infections",
+      "text": "Fever during the rainy season is a syndrome, not an aetiological diagnosis. Dengue can also cause thrombocytopenia and bleeding; consider the relevant exposure, symptom day and correct dengue tests without dismissing leptospirosis because platelets are low. Malaria may present with fever, jaundice, renal dysfunction and altered consciousness, so obtain appropriate parasite testing for a compatible setting. Scrub typhus also causes tropical febrile illness with organ involvement; an eschar found by a respectful complete examination is a valuable clue, but its absence is not sufficient to rule out disease. A gastrointestinal febrile illness may represent enteric fever; the clinical course and microbiological work-up differ. Marked joint-dominant symptoms prompt consideration of chikungunya. When jaundice is prominent, viral hepatitis and other hepatobiliary causes require assessment; a bilirubin predominance relative to transaminase elevation may favour leptospirosis in a compatible syndrome, but biochemical overlap is substantial. Severe lung manifestations can resemble bacterial pneumonia, sepsis-related ARDS or other pulmonary haemorrhage syndromes. Acute kidney injury by itself does not distinguish these causes. Build a differential that includes urgent treatable alternatives, and select tests according to local prevalence and severity. Coinfection is possible; a positive test for one infectious agent is not proof that every feature arises from it. Revise working diagnoses when objective findings or response are inconsistent.",
+      "sources": [
+        "l4NCDC15",
+        "feverDx4",
+        "l4Clinical"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Assess risk without using a positive test as a severity score",
+      "text": "Severity is determined by physiological impairment, its trajectory and the patient's ability to be managed safely, not by the strength of antibody positivity. At initial assessment group findings around respiratory, circulatory, renal, hepatic, haematological and neurological function. Hypoxaemia, respiratory distress or pulmonary bleeding require immediate hospital evaluation. Hypotension, poor perfusion or an irregular pulse raise concern for circulatory or cardiac complications. Falling urine output, rising creatinine and significant electrolyte abnormalities indicate a worsening renal syndrome. Jaundice is an important warning sign but is not required for severe disease. Abnormal consciousness, substantial bleeding or rapid clinical decline are additional escalation triggers. NCDC's 2015 referral guidance describes specific organ-warning criteria at primary and district care level; importantly, referral applies despite a negative rapid test. Do not wait until all threshold values are crossed if organ dysfunction is already apparent. Record baseline and repeated findings and use the institution's applicable sepsis and organ-failure assessment processes. Numeric scores may support general critical-care assessment, but this chapter does not adopt a specific leptospirosis prediction score with unverified thresholds. A well-looking patient with unreliable follow-up or concerning trends needs a safer plan than a single reassuring vital-sign reading. Identify comorbidities and practical access to reassessment when deciding the care setting; discuss uncertainty with the treating senior clinician.",
+      "sources": [
+        "l4NCDC15",
+        "feverDx4",
+        "l4Clinical"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Early antimicrobials, host-specific selection and organ support",
+      "text": "High clinical suspicion warrants early antimicrobial treatment rather than awaiting confirmatory testing. Choose the care setting first: a reliably monitored adult with mild illness and no evidence of organ dysfunction can be considered for oral therapy by a clinician; suspected severe disease requires inpatient management. CDC's June 2026 overview specifies doxycycline 100 mg by mouth twice daily for seven days for adults with mild disease when suitable. The NCDC 2015 primary-care guidance also lists that adult regimen but uses separate options for pregnancy, lactation and young children. CDC describes other oral agents and permits an age-adjusted paediatric doxycycline regimen, whereas the older Indian document recommends beta-lactams in under-eights. Do not blend these recommendations or extrapolate adult dosing to children. The applicable paediatric or obstetric protocol and prescriber/pharmacist advice determine selection.\n\nFor severe adult disease the CDC overview lists IV penicillin G 1.5 million units every six hours or ceftriaxone 1 g IV every 24 hours, without specifying total IV duration in that page. MSF's separately published inpatient protocol uses ceftriaxone 2 g IV daily for seven days or benzylpenicillin 1–2 million units IV every six hours for seven days. These are source-specific regimens, not interchangeable instructions or an invitation to select doses from different protocols. Use the current local order set and account for allergy, organ function, concomitant medicines and competing diagnoses. Antimicrobial therapy must proceed with the necessary treatment of hypoxia, shock and kidney injury. Review safety and response serially; avoid an automatic repeat course when another cause or complication is plausible.",
+      "sources": [
+        "lepCDC",
+        "feverDx4",
+        "l4NCDC15",
+        "l4MSF"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Empirical treatment",
+        "9.Adult dosage",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency referral: infection treatment alone cannot rescue organ failure",
+      "text": "At a primary-care encounter, sudden breathlessness, haemoptysis, cyanosis, shock, altered consciousness, significant bleeding, markedly reduced urine output or clinically important jaundice should trigger urgent assessment and referral according to local emergency arrangements. Assess airway, breathing and circulation promptly while coordinating hospital-level care; obtain vital signs and oxygen saturation, monitor perfusion and establish access as clinically appropriate. Start indicated empiric antimicrobial therapy under the treating clinician's protocol without delaying necessary transfer or resuscitation for a laboratory answer. The receiving team needs the exposure history, illness onset, investigations, allergies, medicines already given, observed organ dysfunction and vital-sign trajectory.\n\nPulmonary haemorrhage may present with rapidly deteriorating gas exchange and require critical-care respiratory support. Renal involvement requires serial electrolyte and kidney-function assessment, urine-output measurement and evaluation for dialysis indications. Fluid management must respond to measured volume status, oxygenation, perfusion and kidney function; giving repeated fluids simply because urine is low can worsen respiratory problems in susceptible patients. Consider arrhythmia or myocarditis and monitor rhythm when appropriate. After beginning an antibiotic, a febrile inflammatory reaction is possible; do not assume deterioration is a harmless Jarisch-Herxheimer reaction without reassessing for shock, allergy and progressive disease. These teaching priorities do not replace institutional sepsis, respiratory failure and renal replacement protocols. Urgent specialist involvement is a central part of safe management.",
+      "sources": [
+        "l4NCDC15",
+        "feverDx4",
+        "l4MSF",
+        "l4Clinical"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Immediate interventions",
+        "11.Referral criteria"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Organ-specific sequelae, bleeding and treatment-related deterioration",
+      "text": "Acute kidney injury is a prominent complication. Tubular injury can lead to electrolyte losses even with preserved urine formation, whereas shock and severe renal injury may be associated with oliguria or anuria. Assess the actual potassium and magnesium values before correction. Renal injury may coexist with jaundice and haemostatic derangement in systemic disease. Pulmonary involvement ranges from cough to serious haemorrhage and respiratory failure; an initially small amount of visible blood does not measure the severity of alveolar involvement. Cardiac complications include myocardial inflammation and arrhythmias, which can compound perfusion failure and make electrolyte disturbances particularly consequential. Aseptic meningitis and other neurological disturbances can occur; confusion may instead reflect systemic hypoperfusion, biochemical disturbance or another diagnosis, so assess the wider differential. Thrombocytopenia and coagulopathy may worsen bleeding but must be interpreted alongside the clinical situation. A Jarisch-Herxheimer reaction following antimicrobial initiation can cause abrupt fever, shivering and pain, yet severe hypotension, hypoxaemia or an allergic reaction requires urgent assessment rather than reassurance. This distinction is especially important when the underlying illness itself can deteriorate quickly. Use the connected acute kidney injury and respiratory failure chapters to study how organ support is reasoned through, while relying on current supervised protocols for invasive management. Complication surveillance continues during treatment, not only before it.",
+      "sources": [
+        "l4Path",
+        "l4Renal",
+        "feverDx4",
+        "l4Clinical"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Life-threatening complications",
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Recovery, reassessment and the significance of kidney follow-up",
+      "text": "Outcome is variable: many clinical illnesses are mild, but severe presentations have a substantially worse prognosis. The CDC Yellow Book estimates mortality among severe cases at 5–15 percent and describes pulmonary haemorrhage as especially dangerous. These figures reflect populations and severity definitions, not the probability for an individual patient. During treatment, assess symptom trajectory alongside renal function, urine output, electrolytes, breathing, bleeding, circulation and other tests that were abnormal. If a patient is being treated outside hospital, structured clinical reassessment should be arranged; a 2022 clinical review describes review every 48 hours for selected mild patients, not a universal interval overriding local protocols or new symptoms. Provide explicit return precautions for worsening breathing, reduced urine, bleeding, confusion, inability to drink or other deterioration. For those with prior organ dysfunction, discharge planning should identify who will check the resolution of abnormal findings. Kidney function often improves after the acute infection, but published kidney-disease literature describes persistent injury and potential later chronic kidney disease. A patient recovering from AKI needs follow-up appropriate to the severity and residual abnormalities, including repeat creatinine and relevant electrolytes or urine tests according to the treating team. This chapter does not establish a universal post-leptospirosis surveillance schedule or mortality calculator; recovery from fever is not the same as demonstrated recovery from organ injury.",
+      "sources": [
+        "feverDx4",
+        "l4Renal",
+        "l4Clinical"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Follow-up schedule",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention: reduce exposure, not just symptoms",
+      "text": "A practical prevention strategy combines individual protection, safer work arrangements, water sanitation and animal-reservoir management. People should avoid contact with potentially contaminated floodwater or mud when possible, particularly if they have cuts or wounds. When exposure is unavoidable, suitable waterproof protective equipment and covered wounds reduce opportunities for contact; safe drinking water and cleaning after exposure are also important. In communities at risk, environmental measures include drainage, waste management, reduction of conditions favouring rodent infestation, and coordination with veterinary and public-health services. Clinical services should recognise clusters and notify the appropriate surveillance system according to current local requirements. Human vaccine availability is geographically dependent; the CDC statement that there is no human vaccine in the United States must not be generalized to every country.\n\nThe 2015 NCDC document describes targeted weekly doxycycline prophylaxis for specified high-risk occupational groups where cases cluster. The CDC Yellow Book considers limited evidence for selected short-term high-risk adult exposures and the June 2026 clinical overview does not set a standard regimen for asymptomatic individuals exposed to infected animals. These are different situations. Do not offer population-wide or routine self-medication after every flood or animal contact. Eligibility, timing, contraindications and stewardship need local public-health or clinician guidance. CDC does not recommend testing asymptomatic people routinely. Educate exposed individuals to seek care promptly if compatible illness develops, regardless of whether protective equipment was used.",
+      "sources": [
+        "l4NCDC15",
+        "l4Program",
+        "feverDx4",
+        "lepCDC"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Evidence navigation and visible limits of this teaching chapter",
+      "text": "The Indian context is anchored in the NCDC National Guidelines published in 2015, especially clinical types and differential diagnosis in chapter 3, laboratory case confirmation in chapter 4, levels of case management in chapter 5 and prevention in chapter 6. The NCDC programme page documents national prevention, detection and surveillance activity; it also links newer advisories. The older clinical guideline should not be treated as a newly released drug protocol. CDC's clinical overview updated in June 2026 describes current general clinical recognition, antimicrobial choices and testing principles. The 2026 edition Yellow Book chapter published April 2025 gives phase-specific specimen guidance, prognosis and travel-related prevention. MSF's clinical manual provides a distinct treatment regimen including duration, not authority to combine doses with CDC or older Indian recommendations. The renal and pathology reviews explain organ injury and post-AKI concerns; they are not official treatment pathways.\n\nThis chapter's links and selected source checks are educational. No independent clinician has approved it. Local Indian hospital antimicrobial policy, pregnancy and paediatric guidance, renal and hepatic dose adjustment, laboratory capability, and current public-health instructions must be confirmed before clinical use. A new patient presentation may require alternative diagnosis and emergency management. District-specific surveillance estimates, validated local prediction scores, a detailed universal follow-up schedule and current state-specific prophylaxis policies are not verified here. The source date and scope matter more than the number of references.",
+      "sources": [
+        "l4NCDC15",
+        "l4Program",
+        "lepCDC",
+        "feverDx4",
+        "l4Renal",
+        "l4Path",
+        "l4MSF"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ: leptospirosis — Renal pattern",
+      "text": "A farm worker with confirmed infection has rising creatinine, normal-to-high urine volume and low potassium. Which mechanism best fits? A Tubular/interstitial injury with electrolyte wasting. B Absence of renal disease. C Isolated postrenal obstruction. D Hyperaldosteronism proven by potassium alone. Answer A. Nonoliguric AKI and hypokalaemia can accompany leptospiral tubular dysfunction; assess kidney function rather than assuming urine volume excludes injury.",
+      "sources": [
+        "l4Renal"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ: leptospirosis — Early testing",
+      "text": "A patient with calf pain and fever after wading presents on day three of symptoms; IgM screening is negative. Which next laboratory strategy is appropriate? A Exclude the infection. B Consider blood PCR and paired serology; assess clinical risk. C Urine microscopy alone. D Wait for jaundice. Answer B. Timing of sample selection matters; negative early serology does not exclude leptospirosis.",
+      "sources": [
+        "feverDx4"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Original MCQ: leptospirosis — Overlapping fever",
+      "text": "After flooding, a patient has fever, low platelets and jaundice. Which is best? A Low platelets prove dengue. B Jaundice proves hepatitis A. C Assess leptospirosis, malaria and other alternatives in parallel with organ assessment. D One positive screening assay excludes coinfection. Answer C. Several febrile diseases share these features; use targeted tests and clinical context.",
+      "sources": [
+        "l4NCDC15"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ: leptospirosis — Danger without icterus",
+      "text": "A patient with suspected leptospirosis has no jaundice but is becoming hypoxaemic and coughing blood. What is the most important interpretation? A Anicteric illness cannot be severe. B Urgent assessment for respiratory failure and pulmonary haemorrhage. C Wait for MAT before transfer. D Only consider severe disease if oliguria is present. Answer B. Pulmonary involvement can be severe without the classic hepatorenal syndrome.",
+      "sources": [
+        "feverDx4",
+        "l4NCDC15"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ: leptospirosis — Doses and sources",
+      "text": "Two protocols specify different ceftriaxone regimens for severe disease. What should an intern do? A Combine both doses. B Select whichever has fewer digits. C Confirm the applicable local protocol and patient-specific factors with the clinical team. D Use oral therapy despite organ failure. Answer C. Source-specific regimens cannot be assembled into an invented schedule.",
+      "sources": [
+        "lepCDC",
+        "l4MSF"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Original MCQ: leptospirosis — Reaction or progression",
+      "text": "Hours after antibiotic initiation, a patient develops chills followed by hypotension and respiratory distress. What is appropriate? A Reassure without examining. B Urgent reassessment for shock, treatment reaction, allergy and disease progression. C Wait for the next dose. D Assume a new unrelated virus. Answer B. A Jarisch-Herxheimer reaction is possible, but physiological deterioration needs urgent assessment.",
+      "sources": [
+        "feverDx4",
+        "l4MSF"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Original MCQ: leptospirosis — Prevention decision",
+      "text": "A community member asks for antibiotics after every contact with floodwater. Which response is appropriate? A Everyone should receive the same antibiotic indefinitely. B Safe water, protective measures and symptom awareness; discuss prophylaxis only for applicable risk and guidance. C No precautions are needed if there are no rats visible. D Antibiotics replace protective footwear. Answer B. Routine broad prophylaxis is not supported; individual and public-health context matters.",
+      "sources": [
+        "lepCDC",
+        "feverDx4"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     }
   ]

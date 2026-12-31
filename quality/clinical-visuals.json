@@ -2833,5 +2833,95 @@
         "detail": "Urgent surgical review and intra-abdominal infection management."
       }
     ]
+  },
+  {
+    "id": "lepto-reservoir-cycle",
+    "topic": 4,
+    "outline": 3,
+    "kind": "flow",
+    "title": "Animal reservoir to human infection",
+    "caption": "Original educational schematic based on cited sources; not an approved patient-specific protocol.",
+    "sources": [
+      "lepCDC",
+      "feverDx4"
+    ],
+    "steps": [
+      {
+        "label": "Animal renal shedding",
+        "detail": "Contamination with infected animal urine."
+      },
+      {
+        "label": "Environmental exposure",
+        "detail": "Water, wet soil and mud; flood-related contact."
+      },
+      {
+        "label": "Entry",
+        "detail": "Skin breaks or mucosal contact allow infection."
+      },
+      {
+        "label": "Systemic illness",
+        "detail": "Assess both diagnostic evidence and organ function."
+      }
+    ]
+  },
+  {
+    "id": "lepto-diagnostic-windows",
+    "topic": 4,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Match the sample to illness day",
+    "caption": "Original educational schematic based on cited sources; not an approved patient-specific protocol.",
+    "sources": [
+      "feverDx4",
+      "lepCDC"
+    ],
+    "steps": [
+      {
+        "label": "First week",
+        "detail": "Blood PCR may detect the organism; obtain acute serum."
+      },
+      {
+        "label": "After week one",
+        "detail": "Urine PCR can be useful; serology becomes more sensitive."
+      },
+      {
+        "label": "Paired samples",
+        "detail": "Consider convalescent serum and confirm screening results."
+      },
+      {
+        "label": "Any illness day",
+        "detail": "Assess organ dysfunction and treat on high clinical suspicion without delaying urgent care."
+      }
+    ]
+  },
+  {
+    "id": "lepto-severe-disease",
+    "topic": 4,
+    "outline": 11,
+    "kind": "flow",
+    "title": "Recognise organ-dominant severe disease",
+    "caption": "Original educational schematic based on cited sources; not an approved patient-specific protocol.",
+    "sources": [
+      "l4NCDC15",
+      "feverDx4"
+    ],
+    "steps": [
+      {
+        "label": "Respiratory",
+        "detail": "Hypoxaemia, haemoptysis or new distress."
+      },
+      {
+        "label": "Circulation and heart",
+        "detail": "Hypotension, poor perfusion or arrhythmia."
+      },
+      {
+        "label": "Renal, hepatic and neurological",
+        "detail": "Falling urine output, jaundice or altered awareness."
+      },
+      {
+        "label": "Escalate",
+        "detail": "Urgent inpatient assessment and organ support, regardless of pending tests."
+      }
+    ]
   }
 ]

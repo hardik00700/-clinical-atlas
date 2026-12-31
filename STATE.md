@@ -8,28 +8,28 @@ Generated from canonical app data using `node tools/workflow.cjs refresh-state`.
 - coreTopics: 100
 - archiveTopics: 465
 - coreExpanded: 41
-- coreExplicit15: 26
-- coreSubstantiveCandidates: 24
-- explicit15: 33
-- legacyExpanded: 61
+- coreExplicit15: 27
+- coreSubstantiveCandidates: 25
+- explicit15: 34
+- legacyExpanded: 60
 - brief: 471
 - depthReview: 5
-- substantiveCandidates: 28
+- substantiveCandidates: 29
 - expanded: 94
 - structuralErrors: 0
 - legacyWarnings: 344
-- mappedCurriculumLinks: 5514
+- mappedCurriculumLinks: 5539
 - missingSectionTags: 4411
-- limitedCurrentClaimChecks: 334
+- limitedCurrentClaimChecks: 349
 - independentClinicianApprovals: 0
 
 ## Latest checked topic
 
-Topic 3; 2026-12-31; selected claims only, not clinician approval.
+Topic 4; 2026-12-31; selected claims only, not clinician approval.
 
 ## Next action
 
-4 - Leptospirosis
+5 - Scrub typhus
 
 Run `node tools/workflow.cjs next`, then `node tools/workflow.cjs sections` for cached section-specific review packets. Use `prepare` only when the full topic context is needed. Independently verify primary sources before integration. Only the Core 100 are active for routine expansion; the 465 archived topics remain preserved. No parallel chats/subagents, no paid APIs.
 

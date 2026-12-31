@@ -6819,6 +6819,456 @@
       "checkedOn": "2026-12-31",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Recognise the zoonosis and separate disease phenotype from certainty",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Clinical presentation, clinical spectrum and Weil syndrome",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/",
+          "locator": "Overview and Cause",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf",
+          "locator": "§3.1 Clinical types; §3.3 case definition",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "8842a40fdfe27404eb7a3093fc51b4f8bcaa5ccccdb416936497c92a2179f7e7",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Indian monsoon exposure, surveillance and burden",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/leptospirosis.php",
+          "locator": "PPCL surveillance, reporting, technical guidelines and inter-sectoral measures (indexed official text)",
+          "access": "Official indexed programme excerpt inspected; direct page unavailable, no advisory content asserted"
+        },
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf",
+          "locator": "§2 Epidemiology",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Epidemiology and transmission",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/",
+          "locator": "Disease trends",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "9a51e7ced378f8a1fffb984298e38231083e558019981f3831291dfb6fb9d827",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Exposure reconstruction and the reservoir-host-environment cycle",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Transmission and risk",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf",
+          "locator": "§2.2–2.6, risk and transmission",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/",
+          "locator": "Overview and cause",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "a4ef08a7c90d95df1b5885d34a460ca9b065d4d79f450456f1b2ae584bd8819e",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Why renal tubular dysfunction and lung haemorrhage are distinctive",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5975557/",
+          "locator": "Kidney in leptospirosis; organ pathology",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10345244/",
+          "locator": "Leptospirosis AKI",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Clinical presentation and severe disease",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "65b5250e2738d7067b7ca598f657be408a64180252d6e3cd0a360d21efde76cc",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Illness chronology and overlapping microbiological windows",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Clinical presentation, diagnosis",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/",
+          "locator": "Signs and symptoms; testing and diagnosis",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "52a97e20cc8b4f7b55bd08dc9d753433d81f7423e9cae62c088a3a570903b866",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Examination: link visible clues to concealed organ dysfunction",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Clinical presentation",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf",
+          "locator": "§3.1 clinical presentation; §5.1 referral",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813018/",
+          "locator": "Management: clinical features prompting admission",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "f82032461d049e0400896e0b4f4c9444bb53b5a0ad48cfb8185b339564d306aa",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Choose tests by illness day and measure organ injury in parallel",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Diagnosis, timing and specimen selection",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/",
+          "locator": "Testing and diagnosis",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf",
+          "locator": "§3.3 and §4.1 (p.12–13)",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813018/",
+          "locator": "Management: baseline and inpatient investigations",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "de9160e0499eec0205fcb5f85590d5ea051ddf68e78f103fd04a22a564eb49fe",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Acute fever in India: compare several plausible infections",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf",
+          "locator": "§3.2 differential diagnosis (p.11)",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Clinical presentation",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813018/",
+          "locator": "Clinical aspects, organ involvement",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "1de28e7cb13e79ecc04a25b8bdca16d187463953c180f9f92dedd1ab5933d1e1",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Assess risk without using a positive test as a severity score",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf",
+          "locator": "§5.1/5.2 Step 6; case classification §3.3",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Clinical presentation; poor prognostic indicators",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813018/",
+          "locator": "Management: admission and ICU indications",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "7573fd1593e9067802044ccc8d5579ccc4046cc34c669a11e3c4a71e7fbc3fc9",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Early antimicrobials, host-specific selection and organ support",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/",
+          "locator": "June 2, 2026 Treatment: mild and severe presentations",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Treatment and supportive therapy",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf",
+          "locator": "§5.1 and §5.2 (2015) treatment and population distinctions",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+          "locator": "Mild and severe form antibiotic treatment; distinct regimens",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "0d8c3b58c75b60287c7088e7e1934af679c95ac1288fc41deabea5db97afc464",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Emergency referral: infection treatment alone cannot rescue organ failure",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf",
+          "locator": "§5.1–5.3 immediate referral and transfer",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Severe clinical manifestations; treatment and supportive therapy",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+          "locator": "Severe form; treatment-associated reaction",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813018/",
+          "locator": "Management: ICU and inpatient fluid assessment",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "e146eee77a599b860b7083a46028c53bcf9797d54aa4490de412d59e11b34331",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Organ-specific sequelae, bleeding and treatment-related deterioration",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5975557/",
+          "locator": "Organ pathology and renal involvement",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10345244/",
+          "locator": "Leptospirosis AKI",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Clinical presentation and treatment-related febrile reaction",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813018/",
+          "locator": "Management and monitoring",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "865ad9c530cf1bbcd4a87b7371b507622a5689e262324458a42c00588444836e",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Recovery, reassessment and the significance of kidney follow-up",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Clinical presentation; severe-disease fatality and prognostic indicators",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10345244/",
+          "locator": "Evolution from acute to chronic kidney disease",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813018/",
+          "locator": "Management: outpatient review and admission triggers",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "83a1ca08c799985dd68f2f253a495c47e57f7c59889654cea461e6130965dd45",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Prevention: reduce exposure, not just symptoms",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf",
+          "locator": "§6.1–6.7 prevention and control (2015)",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/leptospirosis.php",
+          "locator": "Prevention programme and veterinary coordination (indexed official text)",
+          "access": "Official indexed programme excerpt inspected; direct page unavailable, no advisory content asserted"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "Prevention; limitations of prophylaxis",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/",
+          "locator": "Post-exposure prophylaxis; testing and diagnosis",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "6209154b7668b1172584546d917701cb033a6f2f16e9ed5a341c3c3aafe4abf2",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 4,
+      "heading": "Evidence navigation and visible limits of this teaching chapter",
+      "scope": "Selected current source checks for the new educational passage; clinical interpretation pending independent review",
+      "sources": [
+        {
+          "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/National-Guidelines-Diagnosis-Case-Management-Prevention-control-of-leptospirosis.pdf",
+          "locator": "Contents, §§3–6 (2015 guideline)",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/leptospirosis.php",
+          "locator": "Technical Guidelines and surveillance (indexed official text; new advisory not reviewed)",
+          "access": "Official indexed programme excerpt inspected; direct page unavailable, no advisory content asserted"
+        },
+        {
+          "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/",
+          "locator": "Updated June 2 2026: overview, diagnostic testing and treatment",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html",
+          "locator": "2026 edition, Apr 23 2025: clinical presentation, diagnosis, treatment, prevention",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10345244/",
+          "locator": "AKI and subsequent renal outcomes",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5975557/",
+          "locator": "Kidney and organ pathology",
+          "access": "Public guideline or indexed published excerpt inspected"
+        },
+        {
+          "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/leptospirosis-16689941.html",
+          "locator": "Treatment: mild and severe forms",
+          "access": "Public guideline or indexed published excerpt inspected"
+        }
+      ],
+      "finding": "Selected claims and limits of source applicability checked against the indicated text; not a full medical review.",
+      "rowDigest": "9e376e422432a683913e8d0445aa7550e15139fa14ee9198f8537cacf8bd0bf2",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }
