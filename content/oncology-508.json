@@ -1,0 +1,388 @@
+{
+  "id": 508,
+  "title": "Cervical cancer — HPV, screening, diagnostic pathway and treatment",
+  "related": [
+    670
+  ],
+  "refs": {
+    "icmrBatch508": [
+      "ICMR India • catalogue workflow",
+      "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+    ],
+    "cxWHO": [
+      "WHO cervical cancer fact sheet 2026",
+      "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Definition and disease spectrum",
+      "text": "Cervical cancer is malignant disease of the uterine cervix, most commonly associated with persistent infection by oncogenic HPV. Precancerous changes, such as high-grade cervical intraepithelial neoplasia, differ from invasive cancer that penetrates the basement membrane. Squamous cell carcinoma and adenocarcinoma are important histologic types. Screening detects precancer in people without symptoms; suspicious symptoms require diagnostic assessment regardless of screening status.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Epidemiology and preventable burden",
+      "text": "Cervical cancer remains a major cause of cancer illness and mortality, particularly where vaccination, screening and treatment access are limited. It is highly preventable through HPV vaccination, effective screening and treatment of precancer. Early invasive cancer may be cured with appropriate care. In India, linkage from community screening to diagnostic treatment and accessible gynecologic oncology is essential. Avoid extrapolating one regional screening study to national incidence.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Risk factors and HPV",
+      "text": "Persistent high-risk HPV infection, especially oncogenic types such as HPV 16 and 18, is the principal cause. Immune suppression, including HIV, increases progression risk. Tobacco use and barriers to screening contribute to risk. HPV infection is common and usually resolves; a positive HPV test does not mean cancer. Discuss sexual-health history respectfully, maintain confidentiality and avoid blaming patients. Vaccinated patients still need recommended screening.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Transformation zone and carcinogenesis",
+      "text": "The transformation zone of the cervix is a common site for HPV-associated epithelial change. Persistent oncogenic viral infection can disrupt normal cell-cycle regulation and allow dysplasia to develop. Some precancers regress, while high-grade lesions can progress if untreated. Invasive disease may extend locally to adjacent tissues, regional nodes or distant organs. Screening and treating precancer interrupts this progression before invasion; cancer staging addresses a different clinical question.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Natural history",
+      "text": "Most HPV infections do not progress to malignancy. Persistent high-risk infection may lead to precancer over years, and precancer is often asymptomatic. Invasive cancer can first present with abnormal bleeding or discharge and may progress to pelvic pain, urinary obstruction or distant symptoms. Progression can occur faster in immunocompromised people. A normal past screen does not rule out newly developed symptoms; prompt diagnostic assessment matters.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical features and examination",
+      "text": "Ask about postcoital bleeding, intermenstrual bleeding, postmenopausal bleeding, persistent unusual discharge, pelvic pain, urinary or bowel symptoms and constitutional changes. Take obstetric, screening, vaccination and immunosuppression history with respect for privacy. Speculum examination may reveal a visible irregular or friable lesion, but findings require interpretation and appropriate tissue diagnosis. Use consent and chaperoning. Heavy bleeding, syncope or severe illness needs urgent evaluation.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Screening versus diagnosis",
+      "text": "WHO recommends high-performance HPV-based screening in eligible asymptomatic populations, with triage or screen-and-treat approaches according to program and individual circumstances. Colposcopy and biopsy evaluate suspected precancer or invasive lesions where indicated. A symptomatic suspicious cervical lesion requires diagnostic evaluation and histology rather than routine screening alone. Histologic confirmation and appropriate clinical or imaging staging guide cancer treatment. HPV testing does not establish an invasive cancer diagnosis by itself.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnosis",
+      "text": "Abnormal bleeding may arise from cervicitis, polyps, ectropion, pregnancy-related causes, endometrial pathology, trauma or other malignancies. Persistent postcoital bleeding or a suspicious visible lesion warrants assessment even if infection is suspected. Postmenopausal bleeding needs appropriate gynecologic evaluation including possible uterine causes. A positive HPV test is not synonymous with invasive disease, and a negative prior screen cannot dismiss a suspicious clinical finding.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Stage and risk assessment",
+      "text": "Stage invasive disease using the current applicable FIGO framework, with assessment of local tumor extent, nodes and distant spread. Histopathology, examination and appropriate imaging inform treatment planning. Distinguish preinvasive lesions from invasive disease and early operable cancer from locally advanced or metastatic presentations. Assess renal function, symptoms, fitness and fertility preferences where relevant. A multidisciplinary team should establish stage and goals rather than relying on a screening result.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Treatment of precancer and invasive cancer",
+      "text": "Eligible precancers may be treated by appropriate ablative or excisional methods; suspected invasion requires diagnostic evaluation rather than routine ablation. Invasive cervical cancer treatment depends on stage, histology, health and preferences, with surgery, radiotherapy, concurrent systemic therapy and other options selected by gynecologic oncology. Fertility-sparing care is limited to appropriately selected patients under specialist guidance. Palliative and supportive care are integral when indicated, not a substitute for assessing treatment options.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Urgent clinical presentations",
+      "text": "Heavy vaginal bleeding with dizziness, syncope or instability requires emergency assessment, stabilization and gynecologic involvement. Severe pelvic pain with systemic illness, possible urinary obstruction or renal deterioration also warrants prompt evaluation. New neurological or other severe symptoms in advanced disease may reflect complications requiring urgent care. A suspicious cervix or persistent abnormal bleeding needs expedited diagnostic referral even when the person is haemodynamically stable.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications",
+      "text": "Local progression can cause bleeding, discharge, pelvic pain, urinary tract obstruction and fistula formation in advanced cases. Nodal disease can cause leg swelling, and metastatic spread can create additional symptoms. Treatments may affect fertility, bladder or bowel function, sexual health and quality of life. Monitor for infection, bleeding, pain and therapy-specific adverse effects. Address psychosocial and palliative needs alongside cancer-directed care.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Follow-up and survivorship",
+      "text": "Arrange follow-up after precancer treatment or invasive cancer therapy according to the relevant protocol; surveillance goals differ between these groups. Monitor treatment response, new symptoms, late adverse effects and psychological or sexual-health concerns. Encourage attendance and provide a mechanism for prompt review of recurrent bleeding, pain or urinary symptoms. Continuity between screening, pathology, oncology and primary care prevents loss to follow-up. Individualize fertility and survivorship counselling.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and WHO screening context",
+      "text": "WHO prioritizes HPV vaccination at ages nine to fourteen and high-performance cervical screening starting at age 30, or age 25 in women living with HIV, with intervals according to population and adopted guidelines. National immunization and screening schedules may differ. Vaccination is preventive, not treatment of established invasive cancer. Treat eligible precancer, ensure referral of suspicious findings and encourage prompt evaluation of symptoms even outside screening ages. Screening remains important following vaccination.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Clinical references and scope",
+      "text": "The WHO cervical cancer fact sheet summarizes prevention, HPV vaccination, screening, precancer management and invasive cancer referral. The original ICMR catalogue workflow is linked for Indian practice. Exact screening intervals in India, triage eligibility, histopathology, FIGO staging, surgery and radiotherapy regimens should be checked against the current local specialist protocol. This is an educational first-pass overview without independent clinical approval.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Original MCQ — Principal cause",
+      "text": "Most cervical cancers are associated with A Persistent high-risk HPV infection. B All bacterial vaginosis. C No infectious cause. D Asthma. Answer A.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Original MCQ — Precancer",
+      "text": "Cervical precancer differs from A Invasive cancer that has breached the basement membrane. B Normal vision. C All HPV infection is cancer. D No difference. Answer A.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Warning symptom",
+      "text": "Which symptom warrants evaluation? A Persistent postcoital bleeding. B No symptoms with normal exam always. C Hair growth. D Ear pain only. Answer A.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — HPV detection",
+      "text": "Positive HPV screen means A Requires appropriate triage; not automatically invasive cancer. B Confirmed metastatic cancer. C No follow-up. D All lesions ablate immediately. Answer A.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Suspicion of invasion",
+      "text": "A suspicious invasive-looking lesion needs A Diagnostic assessment and histology. B Routine ablation without evaluation. C Ignore. D Vaccine as treatment. Answer A.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Original MCQ — Vaccination age",
+      "text": "WHO prioritizes HPV vaccination in A Girls 9–14 years. B Only age 80. C Never before infection. D Only after cancer. Answer A.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Severe bleeding",
+      "text": "Heavy bleeding with shock. A Emergency stabilization and gynecology review. B Routine outpatient screen. C Wait. D No intervention. Answer A.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Before treatment",
+      "text": "What guides invasive cancer treatment? A Stage, histology and patient factors. B HPV positivity alone. C Age alone. D No clinical staging. Answer A.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Original MCQ — Vaccination and screening",
+      "text": "Vaccinated individual in screening eligibility group. A Continue recommended screening. B No screen ever. C Cancer impossible. D Ignore symptoms. Answer A.",
+      "sources": [
+        "cxWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}

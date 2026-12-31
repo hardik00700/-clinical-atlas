@@ -1,0 +1,395 @@
+{
+  "id": 378,
+  "title": "Paediatric supracondylar humerus fracture — neurovascular assessment and care",
+  "related": [],
+  "refs": {
+    "icmrBatch378": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474669_supracondylar_fracture.pdf"
+    ],
+    "supraRCH": [
+      "Royal Children’s Hospital Melbourne supracondylar fracture ED guideline",
+      "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Supracondylar_fracture_of_the_humerus_Emergency_Department/"
+    ],
+    "supraCare": [
+      "RCH supracondylar fracture care",
+      "https://www.rch.org.au/kidsinfo/fact_sheets/Fracture_care_supracondylar_elbow/"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Definition and classification",
+      "text": "A supracondylar fracture occurs through the distal humerus above the growth plate. Most paediatric injuries are extension type with posterior displacement; flexion injuries are uncommon. Gartland classification describes displacement of extension-type fractures: type I undisplaced, type II angulated with posterior cortical continuity and type III completely displaced without cortical contact. The classification supports specialist management but never overrides neurovascular findings.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Epidemiology",
+      "text": "This is the commonest elbow fracture of childhood, especially in the first decade, with a typical peak at ages five to eight. Children can sustain it during play or falls. A young child may present with refusal to use the arm rather than a clear history. The important clinical burden is risk of malalignment, neurovascular injury and complications despite generally favorable healing after appropriate care.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Mechanism and associated injuries",
+      "text": "A fall on the outstretched hand often hyperextends the elbow, producing an extension-type injury. Direct impact or a fall on a flexed elbow may produce another pattern. Assess the entire limb for a forearm or wrist fracture, open injury and other trauma. Mechanism and history should be developmentally plausible; safeguarding concerns require an appropriate evaluation. The visible deformity does not identify all associated injuries.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Anatomical structures at risk",
+      "text": "The distal humerus lies close to the brachial artery and median, radial and ulnar nerves. Displacement can injure or compromise these structures. Anterior interosseous nerve dysfunction may affect thumb and index-finger flexion; other nerve lesions can alter finger or wrist movement and sensation. Swelling and vascular injury can impair compartment perfusion. Document findings before and after immobilization or reduction; presence of a pulse does not by itself exclude compartment syndrome.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Course and displacement",
+      "text": "Undisplaced fractures usually heal with appropriate immobilization. Displaced fractures may lose alignment or compromise neurovascular structures and need specialist reduction and fixation decisions. Swelling often evolves after injury, so reassessment is essential even if the first examination is reassuring. After union, temporary elbow stiffness is common, while malunion or persistent nerve deficit may require follow-up. Explain expected recovery and the signs of deterioration.",
+      "sources": [
+        "supraRCH",
+        "supraCare"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "History and examination",
+      "text": "Assess pain, swelling, deformity, bruising, skin puckering or open wounds and motion of the fingers. Document radial pulse, capillary refill, hand color and temperature, plus median, anterior interosseous, radial and ulnar nerve motor and sensory findings as feasible. Compare with the other hand. Avoid repeated painful movement of an unstable elbow. Check for associated forearm injuries, and repeat neurovascular examination after any procedure.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Radiographs and interpretation",
+      "text": "Obtain appropriate AP and true lateral distal humeral radiographs and additional limb views if associated injury is suspected. On lateral view the anterior humeral line normally intersects the middle third of the capitellum in a typical adequately ossified elbow; displacement may move this relationship. A posterior fat pad can indicate an occult intra-articular fracture. Interpret in relation to age and positioning. Imaging should not delay urgent stabilization of an ischaemic limb.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnosis",
+      "text": "Other paediatric elbow injuries include lateral condyle, radial neck, olecranon and physeal fractures, elbow dislocation and pulled elbow in appropriate ages and mechanisms. Apparent dislocation in a young child may actually represent a fracture. Localized tenderness and imaging guide distinction. An associated forearm fracture increases swelling and neurovascular concerns. Do not perform routine reduction maneuvers for presumed pulled elbow if deformity or injury pattern suggests a fracture.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and neurovascular risk",
+      "text": "Classify displacement using Gartland criteria but assess risk independently by perfusion, neurological function, skin integrity, swelling and associated injuries. A pale cool hand or absent pulse, skin puckering, open wound, severe swelling or neurological deficit requires urgent orthopaedic review. A warm pulseless hand also needs urgent specialist evaluation and monitoring rather than reassurance alone. Record examination timing and change after splinting or reduction.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Immobilization and treatment",
+      "text": "Provide suitable analgesia and immobilize safely without forcing the injured elbow into excessive flexion. Undisplaced injuries may be treated with an appropriate backslab or cast and follow-up. Displaced injuries commonly need orthopaedic reduction and may require percutaneous fixation. Open injuries, neurovascular compromise or severe swelling change urgency. Obtain repeat post-treatment neurovascular assessment and confirm alignment according to specialist protocol. Reduction and pinning are supervised procedural care.",
+      "sources": [
+        "supraRCH",
+        "supraCare"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency findings",
+      "text": "A cool pale hand, worsening capillary refill, absent pulse, rapidly increasing swelling, open injury or progressive nerve deficit demands urgent orthopaedic assessment. Increasing pain despite analgesia, pain with passive finger movement or other compartment syndrome concerns require emergency review, even when pulses remain present. Do not delay referral for routine outpatient imaging. Ensure safe immobilization and document serial neurovascular findings as the team prepares definitive management.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications",
+      "text": "Potential complications include brachial artery injury, nerve palsy, compartment syndrome, malunion such as cubitus varus, infection following open injury or fixation, and elbow stiffness. Untreated ischaemia can lead to Volkmann contracture. A nerve deficit may recover but must be documented and followed. Swelling under an immobilization device can compromise the limb; families need explicit warnings about pain, numbness, coolness or finger color change.",
+      "sources": [
+        "supraRCH",
+        "supraCare"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Recovery and follow-up",
+      "text": "Arrange fracture clinic review and radiographs as indicated by fracture type and treatment. Keep cast or backslab care instructions clear and monitor swelling, finger movement and comfort. Return promptly for increasing pain, numbness, pale or cool fingers, cast problems or fever after a procedure. Elbow movement often improves after immobilization ends; physiotherapy or additional specialist care depends on recovery. Avoid return to high-risk activity until clinically cleared.",
+      "sources": [
+        "supraCare",
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and safety",
+      "text": "Supervise age-appropriate play and support safer playground environments, although many falls cannot be prevented. Early evaluation of deformed or painful elbows and clear follow-up reduce avoidable complications. Parents should not attempt reduction or force an injured elbow to move. Advice on activity restriction and immobilization must be tailored to fracture stability and the orthopaedic plan. Document safeguarding concerns and refer through appropriate pathways when clinically indicated.",
+      "sources": [
+        "supraCare"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "References and procedural limits",
+      "text": "The Royal Children’s Hospital emergency guideline supports classification, radiographic assessment and neurovascular triage; its caregiver resource complements recovery education. The original ICMR catalogue source remains linked for Indian care. Exact immobilization positioning, reduction, pin configuration and vascular exploration decisions require appropriate specialist supervision and local protocol. This is a study chapter, not independently clinician-approved clinical instruction.",
+      "sources": [
+        "supraRCH",
+        "supraCare"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Original MCQ — Gartland I",
+      "text": "Which describes type I extension injury? A Undisplaced. B Completely displaced. C Open always. D No fracture. Answer A.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Original MCQ — Extension type",
+      "text": "Distal fragment usually moves A Posteriorly. B Always medially only. C Not at all. D Through the wrist. Answer A.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Examination",
+      "text": "Which must be assessed before and after splinting? A Neurovascular status. B Hair growth. C Only x-ray. D No examination. Answer A.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Lateral line",
+      "text": "Normal anterior humeral line typically crosses A Middle third of capitellum. B Olecranon only. C Radius shaft. D Clavicle. Answer A.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Pale cool hand",
+      "text": "A displaced fracture with pale cool hand. A Urgent orthopedic assessment. B Routine review next week. C Ignore. D No referral. Answer A.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Compartment",
+      "text": "Increasing pain and passive finger stretch pain despite pulse. A Concern for compartment syndrome. B Excluded by pulse. C Always normal. D Wait. Answer A.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Original MCQ — Malunion",
+      "text": "Classical deformity after malunion can be A Cubitus varus. B Genu valgum only. C Pes cavus. D Scoliosis only. Answer A.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Undisplaced",
+      "text": "Gartland I after appropriate assessment is commonly managed with A Immobilization and follow-up. B Mandatory vascular surgery. C No support. D Forced movement. Answer A.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Original MCQ — Associated injury",
+      "text": "What other area should be checked? A Forearm and wrist. B Only unaffected foot. C No other injuries. D Skull only. Answer A.",
+      "sources": [
+        "supraRCH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}

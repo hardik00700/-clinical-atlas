@@ -3848,5 +3848,121 @@
         "detail": "Urgent supervised pressure control and definitive mechanism-directed care."
       }
     ]
+  },
+  {
+    "id": "core378-batch6",
+    "topic": 378,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Neurovascular assessment before and after care",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "supraRCH"
+    ],
+    "steps": [
+      {
+        "label": "Inspect",
+        "detail": "Skin, deformity, swelling and associated injuries."
+      },
+      {
+        "label": "Assess perfusion",
+        "detail": "Pulse, capillary refill, hand color and temperature."
+      },
+      {
+        "label": "Assess nerves",
+        "detail": "Median/AIN, radial and ulnar function."
+      },
+      {
+        "label": "Escalate and repeat",
+        "detail": "Urgent review for red flags; repeat after immobilization/reduction."
+      }
+    ]
+  },
+  {
+    "id": "core434-batch6",
+    "topic": 434,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Confirm fracture and plan definitive care",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "hipNICE"
+    ],
+    "steps": [
+      {
+        "label": "Assess",
+        "detail": "Stability, analgesia, associated injuries and baseline function."
+      },
+      {
+        "label": "Image",
+        "detail": "Radiographs; MRI or appropriate CT if suspicion persists."
+      },
+      {
+        "label": "Classify",
+        "detail": "Intracapsular displacement and individual surgical risk."
+      },
+      {
+        "label": "Treat and rehabilitate",
+        "detail": "Timely specialist surgery, mobility and secondary prevention."
+      }
+    ]
+  },
+  {
+    "id": "core503-batch6",
+    "topic": 503,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Interpret three HBV markers together",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "hbCDC"
+    ],
+    "steps": [
+      {
+        "label": "HBsAg",
+        "detail": "Current infection marker in usual clinical context."
+      },
+      {
+        "label": "Anti-HBs",
+        "detail": "Immunity after recovery or vaccination."
+      },
+      {
+        "label": "Total anti-HBc",
+        "detail": "Prior or ongoing natural infection."
+      },
+      {
+        "label": "Next step",
+        "detail": "Assess patterns, acute IgM when indicated, viral load and liver status."
+      }
+    ]
+  },
+  {
+    "id": "core508-batch6",
+    "topic": 508,
+    "outline": 7,
+    "kind": "flow",
+    "title": "From screening to diagnosis",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "cxWHO"
+    ],
+    "steps": [
+      {
+        "label": "Asymptomatic",
+        "detail": "Use the adopted HPV-based screening and triage pathway."
+      },
+      {
+        "label": "Positive screen",
+        "detail": "Evaluate eligibility for precancer care; exclude suspected invasion."
+      },
+      {
+        "label": "Symptoms or suspicious lesion",
+        "detail": "Diagnostic examination and histology, not screening alone."
+      },
+      {
+        "label": "Confirmed invasion",
+        "detail": "Stage and refer for multidisciplinary treatment."
+      }
+    ]
   }
 ]

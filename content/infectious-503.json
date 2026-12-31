@@ -1,0 +1,410 @@
+{
+  "id": 503,
+  "title": "Hepatitis B — serology, chronic disease and prevention",
+  "related": [
+    623
+  ],
+  "refs": {
+    "icmrBatch503": [
+      "ICMR India • catalogue workflow",
+      "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b"
+    ],
+    "hbWHO": [
+      "WHO hepatitis B fact sheet",
+      "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b"
+    ],
+    "hbGuide24": [
+      "WHO 2024 chronic hepatitis B guidelines",
+      "https://www.who.int/publications/i/item/9789240090903/"
+    ],
+    "hbCDC": [
+      "CDC hepatitis B serology and testing",
+      "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Definition and clinical states",
+      "text": "Hepatitis B is infection with HBV, a DNA virus affecting the liver. Infection may be acute, resolve with immunity or become chronic; persistent HBsAg for at least six months supports chronic infection. Chronic disease ranges from minimal activity to significant fibrosis, cirrhosis and hepatocellular carcinoma. Serologic markers, HBV DNA, liver enzymes and fibrosis assessment characterize different aspects of infection. A positive HBsAg is not alone a measure of liver injury.",
+      "sources": [
+        "hbWHO",
+        "hbCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Epidemiology and burden",
+      "text": "HBV is a major global cause of chronic liver disease and cancer. The burden varies by region, vaccination coverage, perinatal transmission and access to testing and treatment. Many chronically infected people are unaware of their status because liver disease may be silent for years. In India, birth-dose vaccination, safe blood and injection practices, maternal assessment and appropriate linkage to chronic care are important public-health interventions.",
+      "sources": [
+        "hbWHO",
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Transmission and risk factors",
+      "text": "Transmission occurs through infected blood or body fluids, including perinatal exposure, sexual contact and unsafe injection or sharps exposure. Household exposure to blood can be relevant. HBV is not spread by ordinary casual conversation or sharing a room. The probability of chronic infection is higher when acquired in infancy or early childhood than in immunocompetent adulthood. Ask about vaccination, maternal and household infection, occupational exposure and immunosuppression without stigma.",
+      "sources": [
+        "hbWHO",
+        "hbCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Virology and liver injury",
+      "text": "HBV replicates within hepatocytes, with persistent viral genetic templates that make complete eradication difficult. Much hepatic injury reflects immune responses to infected cells rather than simple direct viral cytotoxicity. Chronic inflammation can lead to fibrosis and cirrhosis, and HBV increases hepatocellular carcinoma risk even in some patients without cirrhosis. Antiviral agents suppress viral replication; viral suppression is distinct from elimination of all persistent viral material.",
+      "sources": [
+        "hbWHO",
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Natural history and reactivation",
+      "text": "Acute infection may be asymptomatic or produce hepatitis with jaundice and constitutional symptoms. Chronic infection may evolve through phases of differing viral replication and inflammatory activity rather than a fixed one-way sequence. ALT, HBV DNA and fibrosis findings can change over time. Immunosuppressive therapy may trigger reactivation in people with current or prior infection, so relevant screening before treatment is important. Long-term monitoring remains important even after viral suppression.",
+      "sources": [
+        "hbWHO",
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical assessment",
+      "text": "Ask about fatigue, anorexia, nausea, abdominal discomfort, jaundice, dark urine, exposure and vaccination history. Many individuals with chronic HBV are asymptomatic. Examine for jaundice, hepatomegaly and signs of advanced disease such as ascites, oedema or encephalopathy. Assess alcohol use, metabolic conditions, medication exposure and other viral hepatitis risks. Pregnancy and planned immunosuppression require specific attention. New confusion, major bleeding or severe illness requires urgent evaluation.",
+      "sources": [
+        "hbWHO",
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Serology and staging",
+      "text": "HBsAg indicates current infection in most contexts; anti-HBs indicates immunity after recovery or vaccination; total anti-HBc indicates prior or ongoing natural infection and is not produced by vaccination alone. IgM anti-HBc supports recent acute infection but can occur during severe chronic flares. CDC describes triple-panel testing with HBsAg, anti-HBs and total anti-HBc. Evaluate HBV DNA, ALT, fibrosis, renal function and other relevant infections to guide chronic care; interpret atypical patterns carefully.",
+      "sources": [
+        "hbCDC",
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential and serological pitfalls",
+      "text": "Other causes of hepatitis include acute HAV or HEV, HCV, autoimmune disease, medication-related injury and metabolic or ischaemic disorders. An isolated anti-HBc pattern can have multiple explanations, including resolved infection with waning anti-HBs, false positivity or occult infection. Do not infer one diagnosis without context. An HBsAg-positive patient with jaundice may have a flare, acute infection or another liver insult. Consider hepatitis D testing according to guidance.",
+      "sources": [
+        "hbCDC",
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and treatment eligibility",
+      "text": "Assess evidence of cirrhosis or significant fibrosis, HBV DNA, ALT, coinfections, immunosuppression, family risk and extrahepatic manifestations. WHO 2024 expanded and simplified treatment eligibility for chronic HBV, including adolescents and prevention of mother-to-child transmission. Treatment decisions must use the complete adopted criteria rather than a single DNA or ALT threshold. Decompensated liver disease, suspected liver cancer and clinically severe acute hepatitis require specialist evaluation.",
+      "sources": [
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Treatment",
+      "text": "Uncomplicated acute HBV generally receives supportive care, while severe acute disease or liver failure needs specialist management. Chronic HBV may be treated with potent oral antivirals such as tenofovir or entecavir when indicated. Choice depends on renal and other clinical factors, pregnancy, prior therapy and local recommendations. Antiviral therapy requires adherence and monitoring; stopping without supervision can lead to relapse or flare. Evaluate cirrhosis, coinfection and hepatocellular carcinoma surveillance needs independently.",
+      "sources": [
+        "hbWHO",
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency recognition",
+      "text": "New altered mental status, jaundice with coagulopathy, hypoglycaemia, major gastrointestinal bleeding or rapidly deteriorating clinical condition can signal severe liver disease or acute liver failure. Arrange urgent medical assessment and specialist escalation. A person with chronic HBV and decompensation needs evaluation for precipitating illness or flare. Do not assume every jaundiced patient can be managed as mild self-limited acute hepatitis. Infection control and exposure management should occur alongside clinical care.",
+      "sources": [
+        "hbWHO",
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications",
+      "text": "Chronic HBV can progress to fibrosis, cirrhosis, portal hypertension, liver decompensation and hepatocellular carcinoma. Extrahepatic immune-mediated manifestations occur in some patients. Reactivation during immunosuppression can produce severe hepatitis. Antiviral therapy reduces important risks but does not remove all HCC risk, particularly with established cirrhosis. Monitor relevant renal or other medication effects and ensure follow-up of abnormal findings.",
+      "sources": [
+        "hbWHO",
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Follow-up and surveillance",
+      "text": "Monitor HBV DNA, liver enzymes, adherence, fibrosis status and treatment safety according to the adopted protocol. Assess for hepatocellular carcinoma surveillance in eligible groups, including relevant cirrhosis and risk profiles. Counsel on the importance of continued care even if symptoms resolve or viral replication is suppressed. Screen and vaccinate susceptible household and sexual contacts as appropriate. Plan monitoring before and after immunosuppressive treatment for at-risk patients.",
+      "sources": [
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and vaccination",
+      "text": "HBV vaccination prevents infection; WHO recommends a timely birth dose followed by completion of the vaccination series. Screen pregnant patients according to local programs and provide indicated maternal antiviral prophylaxis and infant immunoprophylaxis under the relevant protocol. Use safe injections, sharps precautions, screened blood and appropriate sexual-health measures. After potential occupational exposure, determine exposure risk and vaccination or immunity status promptly; post-exposure measures depend on local guidance. Avoid stigma and unnecessary social isolation.",
+      "sources": [
+        "hbWHO",
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Clinical references and scope",
+      "text": "WHO 2024 chronic HBV guidance provides simplified diagnostic, treatment and perinatal prevention recommendations. CDC testing guidance explains serological interpretation; WHO's fact sheet covers transmission and epidemiology. The ICMR catalogue resource is linked for local practice. Antiviral selection, dose, HDV testing, pregnancy and monitoring must follow the current adopted protocol. The chapter is source-linked educational content without independent clinical approval.",
+      "sources": [
+        "hbGuide24",
+        "hbWHO",
+        "hbCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Vaccine immunity",
+      "text": "Which pattern suggests immunity from vaccination? A Anti-HBs positive, anti-HBc negative, HBsAg negative. B HBsAg positive always. C IgM anti-HBc positive. D HBV DNA positive. Answer A.",
+      "sources": [
+        "hbCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Acute marker",
+      "text": "Which supports recent acute HBV infection? A IgM anti-HBc. B Anti-HBs alone. C TSH. D Troponin. Answer A.",
+      "sources": [
+        "hbCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Original MCQ — Chronic infection",
+      "text": "HBsAg persisting at least six months suggests A Chronic HBV. B Always vaccination. C No infection possible. D Influenza. Answer A.",
+      "sources": [
+        "hbCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Asymptomatic",
+      "text": "Chronic HBV can be A Asymptomatic. B Always jaundiced. C Always painful. D Never transmissible. Answer A.",
+      "sources": [
+        "hbWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Oral antiviral",
+      "text": "Which is a major oral chronic HBV treatment option? A Tenofovir. B Amoxicillin. C Cetirizine. D Paracetamol alone. Answer A.",
+      "sources": [
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Encephalopathy",
+      "text": "Jaundice with new confusion and coagulopathy. A Urgent liver failure assessment. B Routine check next year. C Ignore. D Vaccine only. Answer A.",
+      "sources": [
+        "hbWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Original MCQ — Immunosuppression",
+      "text": "Past HBV infection before immunosuppression matters because A Reactivation may occur. B No risk. C Always acute infection now. D No screening. Answer A.",
+      "sources": [
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Original MCQ — Perinatal prevention",
+      "text": "A key universal prevention measure is A Timely newborn vaccination. B Delay all vaccines. C Routine antibiotics. D No birth care. Answer A.",
+      "sources": [
+        "hbWHO"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Original MCQ — HCC",
+      "text": "Viral suppression means A HCC risk may persist; surveillance if eligible. B Risk always zero. C Stop all review. D Cure all fibrosis instantly. Answer A.",
+      "sources": [
+        "hbGuide24"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}

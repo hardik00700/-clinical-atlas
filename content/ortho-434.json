@@ -1,0 +1,388 @@
+{
+  "id": 434,
+  "title": "Fracture neck of femur — intracapsular hip fracture pathway",
+  "related": [
+    1158
+  ],
+  "refs": {
+    "icmrBatch434": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645315_4_fracture_neck_of_femur.pdf"
+    ],
+    "hipNICE": [
+      "NICE CG124 hip fracture management",
+      "https://www.nice.org.uk/guidance/cg124/chapter/recommendations"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Definition and fracture categories",
+      "text": "Fracture of the femoral neck is typically an intracapsular hip fracture between the femoral head and trochanteric region. Displaced and undisplaced fractures have different treatment implications. Subcapital, transcervical and basicervical descriptions indicate location; Garden classification describes displacement. Distinguish intracapsular neck fractures from intertrochanteric and subtrochanteric injuries. In older adults low-energy fragility fractures are frequent; younger people may sustain high-energy injuries requiring different decisions.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Epidemiology and clinical burden",
+      "text": "Hip fractures are important causes of acute admission, functional decline and loss of independence, particularly in older adults with osteoporosis and falls. The burden includes delirium, immobility and rehabilitation requirements. Younger patients with high-energy mechanisms may have associated trauma. In hospital, ascertain baseline mobility, cognition and support because subsequent treatment and discharge depend on these factors. Do not assume all older patients have identical functional goals.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Risk factors and mechanisms",
+      "text": "Fragility fractures commonly follow low-energy falls in people with reduced bone strength. Osteoporosis, frailty, balance problems, medication effects, visual impairment and prior falls may contribute. High-energy trauma and stress or pathological fractures are alternative mechanisms. Ask about pain before the fall, medical conditions, anticoagulants and prior hip symptoms. Evaluate the cause of falling where appropriate rather than treating the fracture alone.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Anatomy and perfusion",
+      "text": "Intracapsular fractures can disrupt vessels that supply the femoral head, particularly when displaced. This threatens healing and increases risk of avascular necrosis and nonunion following fixation. Displacement, fracture morphology and patient factors influence whether fixation or arthroplasty is recommended. In a frail older person, the need for early mobilization is important; in younger patients preserving the native hip may be a priority. These are specialist decisions rather than universal age cutoffs.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Disease course",
+      "text": "A hip fracture produces pain and impaired mobility; prolonged bed rest increases complications and can compromise recovery. Occult nondisplaced injury may initially allow limited walking yet still require diagnosis. Untreated fractures can displace or fail to heal. Early appropriate surgery and coordinated rehabilitation support recovery when clinically feasible. Functional improvement may take months, and some patients need new care supports despite technically successful treatment.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical assessment",
+      "text": "A typical patient reports acute hip or groin pain and inability to bear weight after falling. A displaced hip fracture may produce shortening and external rotation. Examine distal neurovascular status, skin, other injuries and pain with cautious movement. Undisplaced fractures may lack dramatic deformity. Assess pain, haemodynamics, cognition, preinjury mobility, comorbidities and cause of fall. Avoid repeatedly testing weight bearing when a fracture is suspected.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Imaging and investigations",
+      "text": "Obtain appropriate pelvis and hip radiographs and evaluate fracture location and displacement. If hip fracture remains clinically suspected despite negative adequate radiographs, NICE recommends MRI; CT is an alternative when MRI is unavailable within the specified timeframe or contraindicated. Assess blood count, renal function, relevant coagulation and medical status for operative planning. Imaging should not replace analgesia and safe handling. Document associated trauma when the mechanism is high energy.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnoses",
+      "text": "Other causes of acute hip pain after a fall include intertrochanteric fracture, pelvic fracture, acetabular fracture, dislocation, soft-tissue injury or acute arthritis. Pathological or stress fractures may occur with little trauma and preceding pain. Hip pathology can refer pain to the knee. Persistent inability to bear weight after negative initial images needs further evaluation. High-energy trauma raises concern for additional injuries and requires an appropriate trauma pathway.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and operative risk",
+      "text": "Determine fracture displacement, preinjury function, frailty, cognitive status, comorbidities and perioperative risks. Assess reversible medical problems rapidly without avoidable delay. NICE recommends surgery on the day of admission or the following day where appropriate. Distinguish young high-energy patients requiring specialist joint-preserving decisions from older adults with fragility fractures. Operation type and anaesthesia should reflect the individual's clinical condition and goals.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Management and definitive surgery",
+      "text": "Provide prompt analgesia, safe handling, pressure-care measures and a coordinated orthogeriatric or trauma pathway. Undisplaced neck fractures may be treated with fixation in selected patients; displaced intracapsular fractures in older adults commonly warrant arthroplasty. Hemiarthroplasty or total hip replacement selection depends on preinjury function, health and other eligibility factors. Younger patients may require reduction and internal fixation to preserve the native hip. Avoid unnecessary surgical delay while addressing correctable comorbidities.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency priorities",
+      "text": "Assess and treat acute physiological compromise, pain, associated trauma, dehydration or other causes of collapse. Severe high-energy injury requires trauma assessment and early orthopaedic involvement. New neurovascular deficit, shock or evidence of another major injury needs urgent escalation. Reassess analgesia and monitor for delirium or deterioration while preparing surgery. A patient unable to bear weight with suspected fracture should not be discharged solely because initial radiographs are normal.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications",
+      "text": "Potential fracture-related complications include nonunion and avascular necrosis after intracapsular injury, as well as malalignment and implant problems. Surgical and immobility complications include infection, venous thromboembolism, pressure injury, delirium, pneumonia and functional decline. Arthroplasty risks include dislocation and periprosthetic fracture. Prevention requires early coordinated care, mobilization when safe and individualized prophylaxis. Investigate new pain, fever, wound concerns or respiratory symptoms promptly.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Rehabilitation and follow-up",
+      "text": "NICE supports early mobilization and regular physiotherapy after surgery unless contraindicated. Coordinate pain control, walking aids, nutritional and medical support, discharge planning and rehabilitation goals. Review baseline function and home supports, and assess falls and bone health. Arrange orthopaedic follow-up appropriate to fixation or replacement. Provide clear guidance on weight-bearing status from the surgeon and symptoms requiring urgent assessment.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Secondary fracture prevention",
+      "text": "A low-trauma hip fracture should trigger assessment of osteoporosis and falls risk. Consider bone-protective therapy, vitamin D or other interventions when indicated by the clinical pathway, and review factors such as gait, vision, home hazards and medications. Support appropriate strength and balance rehabilitation. Prevention also includes ensuring follow-up after discharge and access to the required aids and care. Avoid a one-size-fits-all supplement or medication plan.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "References and scope",
+      "text": "NICE CG124 describes adult hip fracture imaging, timing, arthroplasty selection, analgesia and coordinated rehabilitation. The retained ICMR catalogue reference offers Indian context. A young adult with high-energy femoral neck fracture or a pathological lesion needs a specific specialist pathway. Operative technique, weight bearing and perioperative prescriptions depend on the individual. This first-pass teaching chapter has not received independent clinical review.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Original MCQ — Intracapsular location",
+      "text": "Femoral neck fracture is generally A Intracapsular. B Always subtrochanteric. C A wrist injury. D Always pelvic ring. Answer A.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Head perfusion",
+      "text": "What complication relates to compromised femoral head blood supply? A Avascular necrosis. B Otitis. C Cataract. D Hepatitis. Answer A.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Typical deformity",
+      "text": "Displaced hip fracture may cause A Shortening and external rotation. B Elongation always. C Wrist deviation. D No pain always. Answer A.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Occult fracture",
+      "text": "Pain and inability to bear weight persist after normal x-rays. A MRI when available/appropriate. B Exclude fracture. C Routine discharge. D No evaluation. Answer A.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Displaced in older adult",
+      "text": "Common definitive option is A Arthroplasty when appropriate. B Cast only always. C No treatment. D Elbow pinning. Answer A.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Timing",
+      "text": "NICE favors surgery A Day of or day after admission, if appropriate. B After weeks routinely. C Never. D Only when pain resolves. Answer A.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Original MCQ — Immobility",
+      "text": "Which can follow prolonged immobility? A Pressure injury and VTE. B No risk. C Glaucoma only. D Cure of fracture. Answer A.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Original MCQ — Recovery",
+      "text": "What is part of recovery? A Early coordinated rehabilitation when safe. B Continued bed rest indefinitely. C No pain review. D No mobility assessment. Answer A.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Original MCQ — Fragility fracture",
+      "text": "Low-trauma hip fracture should prompt A Falls and osteoporosis assessment. B No secondary prevention. C Only wound review. D Ignore bone health. Answer A.",
+      "sources": [
+        "hipNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}
