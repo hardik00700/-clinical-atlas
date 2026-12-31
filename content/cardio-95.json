@@ -1,0 +1,439 @@
+{
+  "id": 95,
+  "title": "Atrial fibrillation in adults",
+  "related": [
+    1040,
+    1042,
+    127,
+    97,
+    611
+  ],
+  "refs": {
+    "af7": [
+      "ESC 2024 via ACC",
+      "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/09/17/04/05/2024-ESC-guidelines-for-AF-esc-2024"
+    ],
+    "rh7": [
+      "NICE NG196",
+      "https://www.nice.org.uk/guidance/NG196/chapter/recommendations"
+    ],
+    "wp": [
+      "ACC • pre-excitation",
+      "https://www.acc.org/education-and-meetings/patient-case-quizzes/afib-with-pre-excitation"
+    ],
+    "afnew": [
+      "ESC 2024 key messages",
+      "https://dam-assets.escardio.org/download/c04435fed04a11f0b779fa04290027be#page=5"
+    ],
+    "drug": [
+      "DailyMed • apixaban",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a454cd24-0c6d-46e8-b1e4-197388606175"
+    ],
+    "a95ESC": [
+      "ESC Clinical Practice Guidelines for atrial fibrillation (2024)",
+      "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation"
+    ]
+  },
+  "rows": [
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Mechanism and consequences",
+      "text": "Disorganized atrial activation abolishes coordinated atrial contraction. Irregular conduction through the AV node produces a variable ventricular response. Loss of filling time can cause breathlessness, particularly in a stiff ventricle. Blood stasis in the left atrial appendage favours embolic stroke. Sustained tachycardia can depress ventricular function.",
+      "sources": [
+        "af7",
+        "rh7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "History and examination",
+      "text": "Establish last known sinus rhythm separately from symptom onset. Ask about palpitations, exercise intolerance, syncope, neurological deficits, alcohol, infection, thyroid disease, sleep apnoea, rheumatic disease and previous bleeding. Check pulse deficit, blood pressure, perfusion, murmurs and congestion. Absence of symptoms does not remove embolic risk.",
+      "sources": [
+        "rh7",
+        "af7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Capture the rhythm",
+      "text": "Confirm on ECG. Look for inconsistent RR intervals without reproducible organized P waves. Flutter with variable conduction can look irregular. Frequent premature beats retain recognizable underlying sinus activity. If intermittent, match ambulatory monitoring duration to episode frequency. Evaluate blood count, kidney function, electrolytes, thyroid and structural disease. Echo findings can alter anticoagulant choice.",
+      "sources": [
+        "rh7",
+        "af7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency fork",
+      "text": "Shock, ongoing myocardial ischaemia or pulmonary oedema attributable to AF requires immediate senior resuscitation and synchronized cardioversion. Do not delay life-saving cardioversion to complete elective anticoagulation. An irregular very rapid broad-complex rhythm may be pre-excited AF. Avoid AV nodal blockade including adenosine, digoxin, beta blockers and verapamil in this setting. Obtain emergency specialist help.",
+      "sources": [
+        "wp",
+        "rh7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Prevent stroke",
+      "text": "ESC 2024 uses CHA₂DS₂-VA. Give one point each for heart failure, hypertension, diabetes, vascular disease and age 65–74. Age ≥75 counts two instead of one. Prior stroke, TIA or arterial embolism counts two. Consider anticoagulation at 1 and recommend it at ≥2 in eligible patients. NICE uses a different score incorporating sex. Keep thresholds with their source. Correct bleeding risks and avoid using aspirin as a substitute.",
+      "sources": [
+        "af7",
+        "rh7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Rate and rhythm",
+      "text": "For stable patients without pre-excitation, beta blockers slow nodal conduction. Diltiazem or verapamil require LVEF above 40% under ESC guidance. Digoxin needs renal and interaction review. Assess early rhythm control, ablation and preferences. With duration over 24 hours or uncertain, the ESC elective pathway requires adequate prior anticoagulation, usually ≥3 weeks, or appropriate imaging to exclude thrombus. Continue anticoagulation according to procedural and long-term risk.",
+      "sources": [
+        "afnew",
+        "af7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Drug choice and follow-up",
+      "text": "Prefer a suitable direct oral anticoagulant for eligible patients. Mechanical valves or moderate-to-severe mitral stenosis require a vitamin K antagonist pathway. Review adherence, bleeding, renal clearance, interacting drugs and new risk factors. Reassess blood pressure, weight, sleep apnoea and alcohol intake. Restoration of sinus rhythm alone is not grounds to stop anticoagulation.",
+      "sources": [
+        "af7",
+        "drug"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Exam case · rheumatic mitral stenosis with AF",
+      "text": "The valve lesion changes prevention of embolism. Establish its severity before selecting an anticoagulant. In significant rheumatic stenosis the usual direct oral anticoagulant preference does not apply.",
+      "sources": [
+        "af7"
+      ],
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "AF as an atrial electrical disorder",
+      "text": "Atrial fibrillation is a supraventricular arrhythmia in which organised atrial contraction is replaced by disordered activation, generally producing an irregular ventricular rhythm. The ECG typically lacks consistent discrete P waves and has irregularly spaced ventricular complexes when AV conduction is variable. Distinguish AF from atrial flutter, other irregular tachyarrhythmias and artefact. AF may present as intermittent, persistent or accepted permanent arrhythmia; the temporal pattern is useful for clinical planning, but does not determine stroke prevention on its own. Symptoms can be absent. The ESC AF-CARE approach separates comorbidity management, avoidance of stroke, symptom relief with rate or rhythm control and ongoing evaluation. The rhythm diagnosis is only the beginning of management.",
+      "sources": [
+        "af7",
+        "rh7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "An important age-associated arrhythmia",
+      "text": "AF becomes more common with age and cardiovascular comorbidity. Its diagnosis depends on access to pulse assessment, ECG and ambulatory monitoring, so the number of known cases does not reflect all episodes. Patients may enter healthcare services through palpitations, heart failure, incidental monitoring or acute stroke rather than a rhythm complaint. In India, recognise patients with rheumatic mitral disease as an important clinical population: valve assessment affects anticoagulant selection and cannot be skipped simply because the patient is young. This chapter does not assign a national or district-level prevalence without a directly verified epidemiological dataset. An intern should know which clinical populations merit rhythm assessment and referral and not infer absence from the lack of palpitations.",
+      "sources": [
+        "rh7",
+        "af7",
+        "a95ESC"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Underlying substrate and precipitating conditions",
+      "text": "Hypertension, heart failure, valvular disease, diabetes, obesity and other cardiovascular conditions may predispose to AF. Excess alcohol, acute infection and other physiological stresses can contribute to episodes. Ask about known structural disease, recent illness, prior arrhythmia, medication changes, thyroid symptoms and sleep or breathing problems as appropriate. An episode occurring during acute illness does not make future recurrence or thromboembolic risk irrelevant. The ESC 2024 approach prioritises identifying and addressing comorbidities in addition to treating the rhythm itself. The patient with significant mitral stenosis or a mechanical valve requires a different anticoagulant pathway from most people eligible for direct oral anticoagulants. Do not infer the underlying cause solely from the ventricular rate.",
+      "sources": [
+        "af7",
+        "a95ESC",
+        "rh7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Mechanism: rate irregularity, filling and clot risk",
+      "text": "Disorganised atrial electrical activity produces ineffective coordinated atrial contraction. Variable transmission through the AV node often leads to irregular ventricular intervals; rapid conduction may compromise filling and aggravate heart failure. Loss of organised atrial mechanical activity and structural atrial disease encourage blood stasis, with thrombus formation particularly relevant to embolic stroke risk. This links a symptom that may feel like palpitations to consequences beyond heart rate. Long periods of high ventricular rate can worsen ventricular function in some patients. Restoring sinus rhythm may improve filling and symptoms, but does not automatically remove all thromboembolic risk. Rate control, rhythm control and anticoagulation have different treatment goals and need separate evaluation.",
+      "sources": [
+        "af7",
+        "rh7",
+        "a95ESC"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Course, recurrence and changing risk",
+      "text": "AF can be episodic or become persistent over time. An ECG recorded between episodes can miss intermittent disease and ambulatory rhythm monitoring may be necessary. Symptoms can diminish while AF continues, or the perception of palpitations can change even when rate and rhythm are objectively similar. Long-term rhythm strategies may relieve symptoms and benefit selected groups, but recurrence after cardioversion or ablation remains possible. Comorbidities and stroke and bleeding risk can evolve with age and new disease. Therefore reassess the patient rather than basing permanent treatment on a single old score or a single normal ECG. A successful cardioversion does not by itself justify discontinuing indicated anticoagulation.",
+      "sources": [
+        "af7",
+        "afnew"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Recognise symptoms, stability and the valve history",
+      "text": "AF may produce palpitations, fatigue, exertional breathlessness, lightheadedness or chest discomfort, or be found incidentally. Elicit timing, abruptness, episodes versus continuous symptoms, prior embolic events and anticoagulant use. Examine pulse, blood pressure, breathing, oxygenation, perfusion and signs of heart failure; auscultate for murmurs or evidence of structural heart disease. Ask about syncope and ongoing ischaemic symptoms. The immediate priority is determining whether the arrhythmia is causing instability rather than simply documenting an irregular pulse. Severe symptoms can result from another primary illness, including infection or acute coronary syndrome, with AF as an associated feature. Investigate the precipitant and the rhythm in parallel.",
+      "sources": [
+        "rh7",
+        "af7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Confirm the rhythm and evaluate the heart",
+      "text": "NICE recommends pulse palpation when AF is suspected and a 12-lead ECG when an irregular pulse is found. On ECG assess P waves, the ventricular interval pattern, QRS morphology and rate. In paroxysmal symptoms not captured on the tracing, use suitable ambulatory monitoring guided by symptom frequency. A consumer device notification or pulse irregularity warrants evaluation rather than automatically establishing a confirmed diagnosis. Assess structural and valvular disease with echocardiography when indicated, and obtain relevant electrolytes, kidney function, thyroid evaluation and other tests according to context. Renal function is especially important for safe selection and dosing of anticoagulants. An irregular broad-complex tachycardia may represent pre-excited AF and requires specialist emergency assessment.",
+      "sources": [
+        "rh7",
+        "af7",
+        "a95ESC"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnosis of an irregular pulse",
+      "text": "An irregular pulse can arise from premature beats, atrial flutter with variable conduction, multifocal atrial tachycardia or artefact in addition to AF. Assess the ECG for organised atrial activity and QRS morphology rather than interpreting pulse alone. Sinus arrhythmia has identifiable sinus P waves and a changing cycle; isolated ectopic beats are different from sustained disorganised atrial activity. A broad and irregular tachycardia raises concern for pre-excitation or ventricular arrhythmia; avoid routine AV-nodal rate-control assumptions in that situation. Tachycardia may be a response to sepsis, anaemia, hypoxia or another critical problem. Distinguish myocardial injury caused by rapid rate or systemic illness from primary ACS when troponin is elevated; symptoms and serial assessment determine the differential.",
+      "sources": [
+        "rh7",
+        "af7",
+        "wp"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Stroke risk versus bleeding and acute stability",
+      "text": "First assess haemodynamic stability. For longer-term stroke prevention use a validated tool applicable to the guideline and population. ESC 2024 uses CHA₂DS₂-VA, excluding female sex as a point, and recommends anticoagulation in eligible people with scores at least two while considering it at one. Other guidelines and older exam material may use CHA₂DS₂-VASc. The components overlap but are not identical. Valve disease and other exceptional high-risk groups may require different assessment. Evaluate bleeding risks and modify reversible factors; bleeding-risk assessment is not itself a reason to deny indicated therapy automatically. Review blood pressure, renal and liver function, drug interactions and prior bleeding, and periodically reassess risk. Do not confuse low symptoms or controlled rate with low stroke risk.",
+      "sources": [
+        "af7",
+        "afnew",
+        "a95ESC"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Integrated treatment: three separate goals",
+      "text": "Manage comorbidities and select rate or rhythm control to reduce symptoms and improve function; independently address thromboembolic risk. Beta-blockers and digoxin are rate-control options selected by clinical status, and ESC lists diltiazem or verapamil when LVEF is above 40%; avoid indiscriminate negative inotropes in ventricular dysfunction or instability. Rhythm control can involve cardioversion, antiarrhythmic therapy or ablation in appropriate patients. Consider emergency versus elective context, possible arrhythmia duration and thromboprophylaxis. Direct oral anticoagulants are generally preferred in eligible patients except important exclusions such as mechanical valves and significant mitral stenosis. Use the appropriate locally approved dose criteria, renal function and interaction assessment rather than empiric dose reduction. Exact prescribing and concurrent antithrombotic plans require current protocols and supervision.",
+      "sources": [
+        "af7",
+        "afnew",
+        "a95ESC"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency decision and cardioversion safety",
+      "text": "When AF is causing haemodynamic instability such as shock, acute pulmonary oedema or severe ongoing ischaemia, emergency synchronized electrical cardioversion should be considered through the supervised resuscitation pathway. Monitor and stabilize the patient while addressing reversible causes. A stable patient is managed differently: ascertain arrhythmia duration, stroke risk and anticoagulation before elective rhythm restoration. ESC 2024 advises delaying elective cardioversion and providing at least three weeks of anticoagulation when AF duration exceeds 24 hours, with appropriate alternative strategies under specialist guidance. Avoid blindly administering AV-nodal blockers to irregular broad-complex tachycardia suspicious for pre-excited AF, as accessory-pathway conduction can worsen. Obtain urgent specialist help. Do not delay life-saving treatment for routine outpatient scoring.",
+      "sources": [
+        "afnew",
+        "wp",
+        "af7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and adverse treatment effects",
+      "text": "AF increases the risk of systemic embolism and is associated with heart failure, functional limitation and hospitalisation. A very rapid rate can contribute to ventricular dysfunction; the degree of impairment requires evaluation because structural heart disease may also be a primary driver. Stroke may be the initial manifestation in an otherwise asymptomatic person. Anticoagulation reduces thromboembolic risk in appropriate patients but may produce serious bleeding; new neurological symptoms, major bleeding or syncope are urgent concerns. Rate-control or antiarrhythmic medicines may cause bradycardia, hypotension, interactions or organ-specific toxicity. Review medicines and objective rhythm findings in follow-up. Avoid assuming that apparent rhythm control eliminates all future complications.",
+      "sources": [
+        "af7",
+        "afnew",
+        "rh7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Dynamic follow-up and shared decisions",
+      "text": "Follow-up should ask whether symptoms, daily functioning and quality of life have improved, whether the ventricular rate or rhythm is appropriate and whether treatments are tolerated. Check adherence to anticoagulation, renal function as relevant, medication interactions and interval bleeding or thromboembolic events. Reassess stroke and bleeding risk after new diagnosis of hypertension, diabetes, heart failure or other important changes. Evaluate persistent breathlessness for structural heart disease rather than attributing all symptoms to AF. After ablation or cardioversion, assess recurrence and maintain indicated stroke prevention according to individual risk, not merely a normal rhythm tracing. Arrange review according to treatment strategy and clinical status, with urgent return advice for stroke symptoms, collapse or serious bleeding.",
+      "sources": [
+        "afnew",
+        "af7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Comorbidity management and case detection",
+      "text": "Risk modification includes appropriate blood pressure and diabetes management, heart failure care, review of alcohol use, physical activity and individualized cardiometabolic interventions. Assess relevant sleep-disordered breathing and structural disease. Opportunistic pulse assessment and ECG in people with suspicious symptoms or irregular pulse can improve case detection; ambulatory monitoring may be necessary when episodes are intermittent. Screening devices are not a substitute for clinician interpretation. Teach patients what new neurological symptoms or bleeding warrant urgent care and why stroke prevention is important even without uncomfortable palpitations. Review barriers to medication access and adherence. Prevention of AF complications includes maintaining continuity with care, not only attempting to maintain sinus rhythm.",
+      "sources": [
+        "af7",
+        "rh7",
+        "a95ESC"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Clinical references and scope of guideline differences",
+      "text": "ESC 2024 guidance organizes AF management around AF-CARE, with contemporary recommendations on stroke prevention, rhythm-control timing and dynamic reassessment. The ACC overview summarizes key points; the NICE NG196 guidance provides a practical diagnostic starting point. The ESC essential messages explain cardioversion safety and ongoing anticoagulation decisions. Guidance differs between jurisdictions, including risk-score conventions and cardioversion criteria. Confirm the guideline used in an exam question or treating institution; do not mix thresholds from different pathways. The pre-excitation source is an older educational case illustrating a key emergency pitfall, not a complete contemporary arrhythmia protocol. No independent medical approval, individualized anticoagulant dosing or procedural prescription is supplied here.",
+      "sources": [
+        "a95ESC",
+        "af7",
+        "afnew",
+        "rh7",
+        "wp"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ: AF — confirmation",
+      "text": "An irregular pulse is noted at a routine check. Best next step? A Diagnose by pulse alone. B Obtain 12-lead ECG. C Start anticoagulant without assessment. D Ignore. Answer B.",
+      "sources": [
+        "rh7"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ: AF — score definition",
+      "text": "Which does CHA₂DS₂-VA omit compared with CHA₂DS₂-VASc? A Hypertension. B Age. C Sex category. D Diabetes. Answer C. ESC 2024 uses the sex-free score.",
+      "sources": [
+        "af7"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ: AF — instability",
+      "text": "AF with shock attributable to the arrhythmia. A Routine outpatient follow-up. B Urgent synchronized electrical cardioversion under emergency care. C Wait weeks irrespective of instability. D Ignore. Answer B.",
+      "sources": [
+        "afnew"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ: AF — valve context",
+      "text": "AF with mechanical valve. A Every patient receives a DOAC. B Use the applicable VKA specialist pathway. C Aspirin alone. D No risk assessment. Answer B.",
+      "sources": [
+        "af7"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

@@ -28,6 +28,10 @@
     "ckUpdate": [
       "KDIGO focused update announcement, March 2026",
       "https://kdigo.org/kdigo-announces-update-to-2024-ckd-guideline/"
+    ],
+    "ckICMR26All": [
+      "ICMR Standard Treatment Workflow: CKD, July 2026 (nephrology collection p.7)",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=7"
     ]
   },
   "rows": [
@@ -536,6 +540,161 @@
         "ckSummary"
       ],
       "verifiedOn": "2026-12-28",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Interpret the CKD label in clinical context",
+      "text": "Chronic kidney disease requires evidence of a clinically important abnormality of kidney structure or function lasting at least three months. A single creatinine measurement cannot establish chronicity, especially during acute illness. G1 or G2 kidney filtration categories do not establish CKD without evidence of kidney damage, such as persistent albuminuria or relevant structural abnormality. Conversely, persistent reduced filtration may qualify even when urine albumin is low. Report the cause where known, GFR category and albuminuria category together rather than documenting one undifferentiated stage.",
+      "sources": [
+        "kd",
+        "ckICMR26All"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Detection and underdiagnosis in India",
+      "text": "Symptom-based case detection misses people in early CKD, because significant kidney damage may occur before oedema or uraemic features appear. ICMR’s July 2026 workflow calls attention to longstanding diabetes and hypertension, cardiovascular disease, past AKI, family history, recurrent childhood infections and developmental urinary abnormalities. These clinically selected risk groups are not a population prevalence estimate. Differences in screening and access to creatinine or urine ACR testing affect reported burden; the local epidemiological figures should come from relevant surveillance rather than being inferred from outpatient case-mix.",
+      "sources": [
+        "ckICMR26All",
+        "kd"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Different causes require different evaluation",
+      "text": "Chronic hyperglycaemia and hypertension may be associated with kidney injury, but the presence of one does not prove it is the cause in a particular patient. Ask about repeated AKI, stones, obstruction, recurrent infections, inherited disease, systemic autoimmune symptoms and nephrotoxic medicines or supplements. Haematuria with substantial albuminuria, rapidly changing kidney function or an unusual clinical course may indicate a glomerular or alternative process needing specialist investigation. Identifying an underlying reversible or treatable cause is essential, even after chronicity is documented.",
+      "sources": [
+        "kd",
+        "ckICMR26All"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Progression is not a single creatinine change",
+      "text": "Track comparable measurements over time, accounting for acute illness, fluid status, laboratory variability and medication effects. A patient can develop AKI superimposed on CKD, which demands assessment of reversible causes rather than automatic attribution to natural progression. Albuminuria may change alongside filtration and informs risk even when eGFR is relatively stable. A small anticipated haemodynamic dip after a kidney-protective medicine differs from a large or progressive deterioration; review the clinical context and recommended thresholds. Use serial trajectory and risk to guide monitoring intensity.",
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical examination for both cause and consequences",
+      "text": "Early CKD can be asymptomatic. At later stages ask about nocturia, reduced appetite, nausea, fatigue, pruritus, breathlessness, swelling and reduced exercise capacity, while considering other explanations. Record blood pressure using appropriate technique, volume status, oedema and cardiopulmonary findings. Ask about diabetes, medications including over-the-counter analgesics and herbal preparations, previous kidney investigations and urinary symptoms. Unexplained anaemia, growth impairment or skeletal symptoms may support more extensive assessment. Do not wait for overt uraemia to initiate evaluation in a person at elevated risk.",
+      "sources": [
+        "ckICMR26All",
+        "kd"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Distinguish chronicity from the underlying disease",
+      "text": "A rising creatinine in an acutely unwell patient could reflect volume depletion, sepsis, medicines or obstruction, either alone or over established CKD. Prior eGFR and ACR results, urinalysis, urine output and imaging when indicated help distinguish these. Diabetes-related kidney disease is common but persistent haematuria, unusual proteinuria patterns and systemic features warrant alternative evaluation. Small kidneys on imaging may support chronic disease, but preserved kidney size does not exclude CKD. Avoid confusing primary glomerular disease with a purely haemodynamic fall in filtration.",
+      "sources": [
+        "kd",
+        "ckICMR26All"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Risk combines eGFR, albuminuria and trajectory",
+      "text": "The KDIGO cause-GFR-albuminuria framework reflects that two patients with the same eGFR can have different kidney and cardiovascular risks. Higher albuminuria generally increases risk at a given GFR. Risk equations such as KFRE can help in appropriate G3–G5 populations, but require correctly measured eGFR and urine ACR and should be applied in their validated context. Consider complications, rate of decline, symptom burden and the patient’s comorbidities when discussing nephrology referral and preparation for possible kidney replacement. A numerical risk estimate is not a decision to start dialysis.",
+      "sources": [
+        "kd",
+        "ckSummary"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Red flags require urgent assessment, not a routine clinic visit",
+      "text": "Pulmonary oedema or respiratory distress, severe symptomatic hyperkalaemia, marked acidosis, progressive confusion or suspected uraemic pericarditis require urgent supervised care. An abrupt fall in urine output may indicate superimposed AKI or obstruction; compare the baseline and assess drug exposure and volume status. Check ECG and relevant laboratory tests as clinically indicated and involve emergency and nephrology teams. Dialysis indications depend on the clinical syndrome and response to appropriate treatment, not a creatinine value alone. Do not manage rapidly changing potassium or unstable breathing with a generic outpatient dietary or drug adjustment.",
+      "sources": [
+        "ckICMR26All",
+        "kd"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Why multisystem assessment matters",
+      "text": "Kidney dysfunction can disturb electrolyte handling, acid-base balance, salt and water control, erythropoiesis and mineral metabolism. Anaemia in CKD may have additional causes including iron deficiency or blood loss; investigate before assuming erythropoietin deficiency. Bone and mineral disturbances call for context-specific laboratory monitoring and treatment. Potassium or bicarbonate abnormalities can be exacerbated by medicines and acute illnesses. Cardiovascular disease is a major competing risk, so prevention and treatment of heart disease cannot be separated from nephrology care. Monitor symptoms as well as laboratory abnormalities.",
+      "sources": [
+        "kd",
+        "ckICMR26All"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Targeted prevention and patient education",
+      "text": "Prevent further kidney injury by identifying people at risk, optimising suitable diabetes and blood pressure management, reviewing medication safety and managing acute illnesses appropriately. Avoid unmonitored nephrotoxic drugs and communicate CKD when new drugs are prescribed. Explain why repeat eGFR and ACR are necessary even when the patient feels well. Individualize nutritional advice, particularly in people at risk of undernutrition, children or those approaching kidney replacement; a one-size-fits-all protein or potassium target is inappropriate. Discuss cardiovascular risk, smoking cessation where relevant, and reliable follow-up.",
+      "sources": [
+        "ckICMR26All",
+        "kd"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Source hierarchy and areas needing local guidance",
+      "text": "KDIGO 2024 provides the international cause-GFR-albuminuria framework and recommendations for risk-guided follow-up and kidney-protective therapy. ICMR’s July 2026 standard workflow supplies the Indian clinical context for recognition, evaluation and referral. For current medication eligibility, exact dosing, anaemia therapy, pregnancy, paediatric considerations and kidney replacement decisions, consult the full updated specialty guidelines and local clinical team. This educational summary is not a verified hospital order set. Previous passages and independent-review limitations remain, and no local prevalence or individual prognosis is asserted without supporting evidence.",
+      "sources": [
+        "kd",
+        "ckSummary",
+        "ckICMR26All"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     }
   ]

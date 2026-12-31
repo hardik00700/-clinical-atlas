@@ -3102,5 +3102,125 @@
         "detail": "Drainage may be necessary in addition to effective antimicrobials."
       }
     ]
+  },
+  {
+    "id": "af-stroke-rate-rhythm",
+    "topic": 95,
+    "outline": 10,
+    "kind": "flow",
+    "title": "Separate the three treatment goals",
+    "caption": "Original teaching diagram; not a substitute for a supervised clinical pathway.",
+    "sources": [
+      "af7",
+      "a95ESC"
+    ],
+    "steps": [
+      {
+        "label": "Comorbidities",
+        "detail": "Treat contributing cardiovascular and systemic conditions."
+      },
+      {
+        "label": "Stroke prevention",
+        "detail": "Risk and valve context determine anticoagulation."
+      },
+      {
+        "label": "Symptom control",
+        "detail": "Rate or rhythm treatment, according to stability and suitability."
+      },
+      {
+        "label": "Re-evaluation",
+        "detail": "Review symptoms, risks and drug safety."
+      }
+    ]
+  },
+  {
+    "id": "af-unstable",
+    "topic": 95,
+    "outline": 11,
+    "kind": "flow",
+    "title": "Emergency versus elective rhythm restoration",
+    "caption": "Original teaching diagram; not a substitute for a supervised clinical pathway.",
+    "sources": [
+      "afnew",
+      "wp"
+    ],
+    "steps": [
+      {
+        "label": "Assess stability",
+        "detail": "Shock, ongoing ischaemia or acute failure."
+      },
+      {
+        "label": "Unstable",
+        "detail": "Emergency supervised electrical cardioversion."
+      },
+      {
+        "label": "Stable",
+        "detail": "Assess duration, anticoagulation and strategy."
+      },
+      {
+        "label": "Irregular broad QRS",
+        "detail": "Consider pre-excitation and seek urgent expert help."
+      }
+    ]
+  },
+  {
+    "id": "nstemi-injury",
+    "topic": 98,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Interpret troponin in clinical context",
+    "caption": "Original teaching diagram; not a substitute for a supervised clinical pathway.",
+    "sources": [
+      "tro",
+      "n98hs"
+    ],
+    "steps": [
+      {
+        "label": "Troponin above assay limit",
+        "detail": "Myocardial injury."
+      },
+      {
+        "label": "Serial rise or fall",
+        "detail": "Supports acute injury."
+      },
+      {
+        "label": "Evidence of acute ischaemia",
+        "detail": "Required to diagnose infarction."
+      },
+      {
+        "label": "Mechanism and ECG",
+        "detail": "Distinguish ACS pathway, type 2 MI and nonischemic injury."
+      }
+    ]
+  },
+  {
+    "id": "nstemi-priority",
+    "topic": 98,
+    "outline": 11,
+    "kind": "flow",
+    "title": "Risk-guided urgency",
+    "caption": "Original teaching diagram; not a substitute for a supervised clinical pathway.",
+    "sources": [
+      "acs7",
+      "ph"
+    ],
+    "steps": [
+      {
+        "label": "Evaluate acute symptoms",
+        "detail": "Prompt ECG and monitored assessment."
+      },
+      {
+        "label": "Instability or evolving STEMI pattern",
+        "detail": "Urgent escalation via the relevant emergency pathway."
+      },
+      {
+        "label": "Stable NSTE-ACS",
+        "detail": "Risk assessment and appropriate invasive strategy."
+      },
+      {
+        "label": "After recovery",
+        "detail": "Therapy safety and secondary prevention."
+      }
+    ]
   }
 ]

@@ -1,0 +1,442 @@
+{
+  "id": 98,
+  "title": "Non-ST elevation myocardial infarction",
+  "related": [
+    100,
+    99,
+    608,
+    399
+  ],
+  "refs": {
+    "tro": [
+      "ACC • troponin interpretation",
+      "https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/10/27/15/01/JACC-State-of-the-Art-Review-Supports-hs-cTn-Classification"
+    ],
+    "ph": [
+      "MSD • ACS",
+      "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/overview-of-acute-coronary-syndromes-acs?ruleredirectid=749"
+    ],
+    "chest": [
+      "NICE CG95",
+      "https://www.nice.org.uk/guidance/cg95/chapter/recommendations"
+    ],
+    "ac": [
+      "NICE NG185",
+      "https://www.nice.org.uk/guidance/NG185/chapter/recommendations"
+    ],
+    "acs7": [
+      "ACC/AHA 2025",
+      "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know"
+    ],
+    "reperf": [
+      "ESC 2023 key messages",
+      "https://dam-assets.escardio.org/download/7d516e1ed04b11f089682a66d932d917#page=4"
+    ],
+    "n98ACC25": [
+      "2025 ACC/AHA ACS guideline summary",
+      "https://www.acc.org/latest-in-cardiology/journal-scans/2025/02/27/17/01/acc-aha-issue-new-acute-coronary-syndromes-guideline"
+    ],
+    "n98CAD": [
+      "MSD overview of coronary artery disease",
+      "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/overview-of-coronary-artery-disease"
+    ],
+    "n98hs": [
+      "ACC 2021 chest pain guideline: hs-cTn interpretation",
+      "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2022/07/14/18/12/high-sensitivity-ctn-and-2021-chest-pain"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Disease boundary",
+      "text": "Acute myocardial injury requires a rise or fall in troponin with at least one result above the assay’s 99th percentile. Infarction also requires evidence of acute ischaemia. Type 1 often involves plaque disruption and thrombosis. Type 2 reflects supply–demand imbalance without acute atherothrombosis. Sepsis or renal disease with elevated troponin alone does not establish NSTEMI.",
+      "sources": [
+        "tro",
+        "ph"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Recognition and differential",
+      "text": "Ask about pressure at rest, increasing episode frequency, radiation, sweating, nausea and dyspnoea. Record onset, bleeding history and anticoagulants. Evaluate vitals, perfusion, crackles, murmurs and pulse asymmetry. Abrupt severe pain with neurological signs suggests dissection. Pleuritic pain with hypoxia can indicate pulmonary embolism. Consider these alternatives before antithrombotics.",
+      "sources": [
+        "chest",
+        "ph"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Serial assessment",
+      "text": "Record ECG immediately and repeat with symptoms or change. Dynamic ST depression and T inversion support ischaemia. A normal tracing does not exclude it. Anterior ST depression with tall R waves may reflect posterior occlusion and requires urgent reassessment. Use serial high-sensitivity troponin with the hospital assay’s validated timing. An early negative result is insufficient on its own.",
+      "sources": [
+        "chest",
+        "tro"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Initial treatment",
+      "text": "Suspected ACS warrants emergency monitored assessment. NICE recommends aspirin 300 mg loading unless contraindicated. Check bleeding, allergy, prior loading and the possibility of dissection. Anticoagulant selection depends on renal function, bleeding and angiography timing. Do not apply a fibrinolytic STEMI pathway to NSTEMI. Reserve routine oxygen for relevant hypoxaemia per protocol.",
+      "sources": [
+        "ac",
+        "acs7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Timing and procedures",
+      "text": "Ongoing refractory pain, shock, life-threatening arrhythmia or acute heart failure requires immediate cardiology escalation. In stable confirmed cases calculate GRACE and assess bleeding. NICE considers angiography within 72 hours for predicted six-month mortality above 3% without contraindications. Other protocols favour earlier intervention in high-risk presentations. Choose PCI, surgery or medical treatment after anatomical and clinical review.",
+      "sources": [
+        "ac",
+        "reperf"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and prevention",
+      "text": "Monitor for recurrent ischaemia, arrhythmia, congestion, bleeding and kidney injury. After ACS, dual antiplatelet therapy for at least 12 months is the ACC/AHA default when bleeding risk is not high. Concurrent anticoagulation changes the plan. Arrange intensive lipid lowering, smoking cessation, ventricular assessment and cardiac rehabilitation.",
+      "sources": [
+        "acs7",
+        "ac"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Exam case · elevated troponin in rapid AF",
+      "text": "First establish an acute change and look for independent evidence of ischaemia. A tachyarrhythmia can produce supply–demand mismatch, but coronary thrombosis can coexist. Use ECG evolution, symptoms and imaging before assigning a mechanism.",
+      "sources": [
+        "tro"
+      ],
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "NSTEMI is ischemic injury, not simply a positive troponin",
+      "text": "NSTEMI is an acute myocardial infarction without the persistent ST-elevation pattern that meets STEMI criteria. Acute myocardial injury is identified by elevated cardiac troponin beyond the assay reference limit with an acute change; infarction also requires evidence of myocardial ischaemia. Unstable angina is acute ischemia without demonstrated acute infarction. Together, NSTEMI and unstable angina belong to non-ST-elevation ACS. Distinguish type 1 infarction related to an acute atherothrombotic coronary process from type 2 infarction related to supply-demand imbalance and nonischemic injury. Troponin can be elevated in systemic illness and chronic cardiac or renal disease; the injury mechanism is not established by one number. Absence of ST elevation does not mean low acuity or exclude an occluded vessel.",
+      "sources": [
+        "tro",
+        "ph",
+        "n98hs"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Coronary disease burden and ascertainment",
+      "text": "Acute coronary syndromes are a major consequence of coronary artery disease and occur across populations with differing risk profiles and access to care. Age, cardiovascular risk factors and prior coronary disease influence the probability of ACS in a symptomatic person. High-sensitivity assays have changed the distinction between unstable angina and infarction, and different testing availability can influence recorded case proportions. In India, clinical access, transport to facilities with angiography and local protocols matter for safe decisions. National or district-specific incidence is not established in this chapter. Do not infer diagnosis from demographics: younger patients and those lacking traditional risk factors can develop coronary syndromes, while many presentations in older patients with risk factors have noncoronary causes.",
+      "sources": [
+        "n98CAD",
+        "ph",
+        "acs7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Atherothrombotic risk and non-type-1 triggers",
+      "text": "Smoking, diabetes, dyslipidaemia, hypertension and a history of atherosclerotic vascular disease are important risk factors for coronary disease. Assess family and personal cardiovascular history, current medications and previous revascularisation. Acute plaque disruption or erosion with thrombosis is a typical type 1 ACS mechanism. Severe anaemia, significant tachyarrhythmia, hypoxia, hypotension and systemic illness can provoke oxygen supply-demand imbalance or nonischemic injury. These are not interchangeable with plaque rupture. Some patients have coronary spasm, embolism or other mechanisms requiring tailored investigations. The history and presentation guide pretest probability and differential rather than making a definitive mechanistic diagnosis. Treat immediate instability and consider potentially life-threatening alternative causes.",
+      "sources": [
+        "n98CAD",
+        "ph",
+        "tro"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Plaque disruption and myocardial oxygen imbalance",
+      "text": "Atherosclerosis forms coronary plaques that may disrupt, exposing thrombogenic material and triggering platelet activation and coagulation. Thrombus and impaired coronary flow can produce acute myocardial ischaemia. If injury becomes irreversible, cardiac troponin is released, marking myocardial injury. The depth and distribution of infarction vary with the vessel, severity and duration of ischaemia; the absence of ST elevation does not prove a uniformly partial obstruction or a purely subendocardial injury. Ischaemia can produce ST depression or T-wave changes, but ECG findings may also be nondiagnostic. Myocardial injury unrelated to acute ischemia can also release troponin. Understanding the mechanism explains why diagnosis integrates symptoms, ECG, serial biomarkers and imaging rather than using any one result alone.",
+      "sources": [
+        "n98CAD",
+        "ph",
+        "tro"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Evolution from initial symptoms to infarction or recovery",
+      "text": "Symptoms may begin at rest, follow exertion or recur after a transient improvement. The ECG and troponin trajectory depend on the timing and mechanism of the event. Early presentation may precede detectable troponin change, whereas late presentation can occur after a peak; validated serial testing accounts for these patterns. During assessment, recurrent ischaemia or dynamic ECG changes may indicate increased urgency. Even after pain resolves, residual risk or myocardial damage may remain, which is why a normal appearance does not establish safety. In confirmed ACS, subsequent recovery depends on timely treatment, infarct burden, ventricular function, bleeding risk and secondary prevention. Do not use symptom resolution alone to decide that further assessment or treatment is unnecessary.",
+      "sources": [
+        "ph",
+        "n98hs",
+        "acs7"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Symptoms and bedside assessment",
+      "text": "Chest pressure, squeezing or discomfort may radiate toward arm, jaw or back and be accompanied by breathlessness, nausea or sweating. Some people present mainly with dyspnoea, fatigue or other less typical symptoms. Ask about onset, duration, provoking factors, prior symptoms, cardiovascular disease and current antianginal or antithrombotic medication. Assess vital signs, oxygenation, perfusion, heart and lung findings and signs of acute heart failure. Ongoing severe symptoms, hypotension, significant arrhythmia or pulmonary congestion require urgent escalation. Consider alternative emergencies, including aortic and pulmonary pathology, especially when findings are atypical. A benign chest examination, reproducible tenderness or a nondiagnostic initial ECG alone does not reliably exclude ACS.",
+      "sources": [
+        "ph",
+        "chest"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Serial ECG and high-sensitivity troponin",
+      "text": "Obtain an ECG promptly and repeat it as clinically indicated, especially with persistent or changing symptoms. NSTEMI can produce ST depression or T inversion, but absence of these findings does not exclude a coronary event. Use the local validated high-sensitivity troponin assay pathway and evaluate the absolute or relative change appropriate to that assay and symptom onset. A value above the reference threshold indicates injury; evidence of acute ischaemia is required to diagnose infarction. Renal dysfunction can be associated with chronically elevated troponin, and sepsis or tachyarrhythmia may cause acute changes. Echocardiography and angiography have distinct roles in functional assessment and coronary evaluation. Do not apply one universal delta cut-off across assays or wait for troponin when an ECG mandates an emergency reperfusion pathway.",
+      "sources": [
+        "tro",
+        "n98hs",
+        "chest",
+        "ph"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Troponin elevation has several causes",
+      "text": "Distinguish NSTEMI from STEMI, unstable angina, type 2 infarction and acute or chronic myocardial injury. Myocarditis, heart failure, renal dysfunction, pulmonary embolism, severe infection and stress cardiomyopathy can produce elevated troponin. The precipitating clinical situation and additional evidence of ischaemia distinguish these mechanisms. Aortic dissection and pulmonary embolism may require competing urgent pathways and antithrombotic therapy can be harmful if given indiscriminately. Noncardiac syndromes include gastrointestinal or musculoskeletal disease, but life-threatening conditions must be addressed first. In a patient with rapid AF and rising troponin, consider supply-demand mismatch and underlying coronary disease rather than automatically declaring acute plaque rupture. Reassess the working diagnosis as ECG, laboratory results and imaging become available.",
+      "sources": [
+        "tro",
+        "n98hs",
+        "ph"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Risk stratification is dynamic",
+      "text": "Assess risk of recurrent ischaemia, acute haemodynamic compromise and bleeding. Ongoing or refractory chest pain, malignant arrhythmias, acute heart failure, shock and dynamic ECG changes require urgent specialist evaluation. Validated scores used in the applicable pathway, such as GRACE, can help assess prognosis in NSTE-ACS, but do not delay response to an unstable patient or determine eligibility based on a number alone. Consider age, renal function, previous bleeding, coronary history, troponin pattern, vital signs and clinical findings. Timing of invasive assessment depends on risk and institutional protocols; low-risk patients may undergo further risk stratification. Distinguish risk of ischaemic events from risk of antithrombotic complications.",
+      "sources": [
+        "acs7",
+        "ph",
+        "reperf"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Antithrombotic and revascularization principles",
+      "text": "Confirmed ACS typically requires appropriate antithrombotic treatment, lipid-lowering therapy and evaluation for invasive management. Aspirin and a P2Y12 inhibitor form dual antiplatelet therapy; choice, timing and duration depend on coronary strategy, bleeding risk, allergy and other indications for anticoagulation. ACC/AHA 2025 describes at least twelve months as the default DAPT strategy for ACS in those not at high bleeding risk, with alternative strategies for higher risk. Parenteral anticoagulant selection and dosing need renal function, timing and procedural context. High-intensity statin treatment is recommended for appropriate ACS patients. Intermediate or high-risk NSTE-ACS patients are evaluated for invasive management, with revascularization choices based on coronary anatomy and comorbidities. Fibrinolysis is not routine NSTEMI treatment. Exclude competing emergencies and use local supervised protocols, not an automatic drug cocktail.",
+      "sources": [
+        "acs7",
+        "n98ACC25",
+        "ph"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Instability and urgent escalation",
+      "text": "For ongoing concerning chest symptoms, obtain urgent monitored clinical assessment. Respiratory failure, haemodynamic instability, acute heart failure, refractory ischaemic pain or serious ventricular arrhythmias require immediate escalation. Assess airway, breathing, circulation and repeat ECG, and involve the emergency and cardiology teams. If the tracing evolves to a STEMI or appropriate equivalent, activate the relevant emergency reperfusion pathway rather than continuing routine NSTEMI observation. Detect alternative emergencies when clinical clues suggest them. Arrange transfer to an appropriate facility when needed, communicating symptoms, ECGs, troponin trends, vital signs, allergies and administered drugs. Do not use fibrinolysis solely for troponin-positive non-ST-elevation ACS. Exact resuscitation, antithrombotic and procedural regimens require local specialist protocols.",
+      "sources": [
+        "acs7",
+        "ph",
+        "reperf"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Acute and later complications",
+      "text": "Acute coronary ischaemia can lead to ventricular arrhythmias, heart failure, haemodynamic compromise and recurrent ischaemic events. The extent of myocardial damage influences ventricular function and longer-term prognosis. Bleeding is an important treatment complication, especially when multiple antithrombotic drugs are prescribed or renal function is impaired. Coronary intervention may introduce additional vascular or renal risk; the procedural team assesses these in context. Monitor for new pain, dyspnoea, syncope, abnormal rhythm, signs of reduced perfusion and bleeding. A later change in symptoms may reflect recurrent ischaemia, heart failure, medication effects or a noncoronary problem. Clinical assessment rather than a single biomarker should guide management of complications.",
+      "sources": [
+        "ph",
+        "acs7",
+        "n98ACC25"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Discharge planning and secondary prevention",
+      "text": "After ACS the patient needs a coherent written plan for antiplatelet and lipid-lowering therapy, other medicines as indicated, control of cardiovascular risks and cardiac rehabilitation. Review intended DAPT duration and potential bleeding or drug interaction issues, particularly when anticoagulation is also necessary. Explain which symptoms require urgent reassessment and why stopping antiplatelet agents independently may be hazardous, especially after stent placement. Assess ventricular function and relevant comorbidities and ensure follow-up and access to medicines. ACC/AHA 2025 supports referral to cardiac rehabilitation and repeat lipid measurement four to eight weeks after lipid-lowering therapy initiation or dose adjustment. The timing of other checks depends on the individual treatment and course.",
+      "sources": [
+        "acs7",
+        "n98ACC25"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevent further coronary events",
+      "text": "Secondary prevention aims to reduce recurrent coronary events and disability. Address smoking, blood pressure, diabetes, lipid levels and physical activity tailored to cardiac status. Cardiac rehabilitation can support recovery, education and safe progression of activity; a home-based option may be appropriate for some patients when center-based care is inaccessible. Support adherence and access to follow-up, and discuss how to respond to recurrent concerning symptoms. High-intensity or maximally tolerated statin therapy and appropriate lipid-lowering intensification are guideline-based cardiovascular prevention strategies. Avoid unverified supplements or independently stopping prescribed antithrombotics. Prevention requires continuing care over time, not only a successful angiographic procedure or disappearance of chest pain.",
+      "sources": [
+        "n98CAD",
+        "acs7",
+        "n98ACC25"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Clinical references and decision boundaries",
+      "text": "The 2025 ACC/AHA ACS guideline summary supports contemporary antithrombotic, invasive and secondary-prevention principles. The October 2026 ACC troponin interpretation review distinguishes acute myocardial injury from infarction and describes assay-specific interpretation. The current MSD clinical overview provides pathophysiological and symptom context. Other referenced sources include 2023 European recommendations and NICE chest-pain and ACS guidance. Timing, population, drug availability and specific procedural pathways differ; confirm current local instructions. Do not merge drug doses or cut-offs from different guidance. The original material is preserved and the new text is educational, not a clinician-approved invasive or prescribing algorithm. Regional incidence, exact assay cut-offs and individualized medication orders remain outside the scope of this chapter.",
+      "sources": [
+        "acs7",
+        "n98ACC25",
+        "n98hs",
+        "tro",
+        "ph",
+        "reperf"
+      ],
+      "fields": [],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ: NSTEMI — raised troponin",
+      "text": "A patient with sepsis has elevated troponin but no evidence of ischaemia. A Automatically type 1 NSTEMI. B Evaluate myocardial injury and its mechanism. C Fibrinolysis. D Ignore. Answer B. MI requires evidence of ischaemia.",
+      "sources": [
+        "tro",
+        "n98hs"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ: NSTEMI — ECG",
+      "text": "Can the first ECG be nondiagnostic in NSTEMI? A No. B Yes; use serial clinical, ECG and biomarker assessment. C It excludes acute MI. D It proves unstable angina. Answer B.",
+      "sources": [
+        "ph",
+        "n98hs"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ: NSTEMI — fibrinolysis",
+      "text": "Confirmed NSTEMI without STEMI criteria. A Routine fibrinolysis. B Risk-guided ACS management and invasive evaluation. C No treatment. D Wait indefinitely. Answer B.",
+      "sources": [
+        "ph"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Original MCQ: NSTEMI — rehabilitation",
+      "text": "After ACS, which is a component of secondary prevention? A Stop lipid therapy on symptom relief. B Cardiac rehabilitation and lipid follow-up. C Never exercise. D No follow-up. Answer B.",
+      "sources": [
+        "acs7"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
