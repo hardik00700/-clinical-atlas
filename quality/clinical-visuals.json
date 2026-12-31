@@ -2923,5 +2923,184 @@
         "detail": "Urgent inpatient assessment and organ support, regardless of pending tests."
       }
     ]
+  },
+  {
+    "id": "scrub-spread",
+    "topic": 5,
+    "outline": 4,
+    "kind": "flow",
+    "title": "From chigger bite to systemic involvement",
+    "caption": "Original educational diagram; use the cited guidance and clinical supervision rather than as a stand-alone protocol.",
+    "sources": [
+      "s5Path",
+      "r5CDCOverview"
+    ],
+    "steps": [
+      {
+        "label": "Inoculation",
+        "detail": "Local skin infection; possible eschar."
+      },
+      {
+        "label": "Lymphatic spread",
+        "detail": "Regional lymphadenopathy may develop."
+      },
+      {
+        "label": "Dissemination",
+        "detail": "Endothelium and macrophages can be involved."
+      },
+      {
+        "label": "Organ assessment",
+        "detail": "Lungs, kidneys, circulation and nervous system."
+      }
+    ]
+  },
+  {
+    "id": "scrub-timing",
+    "topic": 5,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Illness day changes test interpretation",
+    "caption": "Original educational diagram; use the cited guidance and clinical supervision rather than as a stand-alone protocol.",
+    "sources": [
+      "r5CDCOverview"
+    ],
+    "steps": [
+      {
+        "label": "Early illness",
+        "detail": "Clinical suspicion; suitable specimen for PCR if available."
+      },
+      {
+        "label": "Early serology",
+        "detail": "Negative result does not exclude infection."
+      },
+      {
+        "label": "Convalescent specimen",
+        "detail": "Compare paired titres when appropriate."
+      },
+      {
+        "label": "Deterioration",
+        "detail": "Treatment and referral must not await confirmation."
+      }
+    ]
+  },
+  {
+    "id": "tb-containment",
+    "topic": 6,
+    "outline": 4,
+    "kind": "flow",
+    "title": "Infection and progression",
+    "caption": "Original educational diagram; use the cited guidance and clinical supervision rather than as a stand-alone protocol.",
+    "sources": [
+      "tbFact",
+      "tbPath"
+    ],
+    "steps": [
+      {
+        "label": "Exposure",
+        "detail": "Inhalation of airborne bacilli."
+      },
+      {
+        "label": "Host interaction",
+        "detail": "Macrophages and immune containment."
+      },
+      {
+        "label": "Contained infection or disease",
+        "detail": "Progression depends on host and bacterial factors."
+      },
+      {
+        "label": "Disease assessment",
+        "detail": "Site, microbiology and resistance guide care."
+      }
+    ]
+  },
+  {
+    "id": "tb-testing",
+    "topic": 6,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Read molecular and resistance results separately",
+    "caption": "Original educational diagram; use the cited guidance and clinical supervision rather than as a stand-alone protocol.",
+    "sources": [
+      "tbLab",
+      "t6NTEP"
+    ],
+    "steps": [
+      {
+        "label": "Suspect TB",
+        "detail": "Clinical context plus appropriate sample."
+      },
+      {
+        "label": "Rapid molecular test",
+        "detail": "MTB detection and reported resistance marker."
+      },
+      {
+        "label": "Further DST",
+        "detail": "Assess additional susceptibility and culture where indicated."
+      },
+      {
+        "label": "NTEP treatment pathway",
+        "detail": "Choose appropriate regimen; monitor response."
+      }
+    ]
+  },
+  {
+    "id": "uti-localize",
+    "topic": 117,
+    "outline": 6,
+    "kind": "flow",
+    "title": "Localize the syndrome before drug selection",
+    "caption": "Original educational diagram; use the cited guidance and clinical supervision rather than as a stand-alone protocol.",
+    "sources": [
+      "utiEAU",
+      "u117ICMR26"
+    ],
+    "steps": [
+      {
+        "label": "Bladder symptoms",
+        "detail": "Dysuria, frequency, urgency; assess absence of systemic illness."
+      },
+      {
+        "label": "Systemic features",
+        "detail": "Fever, flank pain, rigors or organ dysfunction."
+      },
+      {
+        "label": "Risk factors",
+        "detail": "Pregnancy, obstruction, CKD, devices or procedures."
+      },
+      {
+        "label": "Select pathway",
+        "detail": "Culture, tissue exposure, imaging or referral as indicated."
+      }
+    ]
+  },
+  {
+    "id": "uti-source-control",
+    "topic": 117,
+    "outline": 11,
+    "kind": "flow",
+    "title": "Do not miss infected obstruction",
+    "caption": "Original educational diagram; use the cited guidance and clinical supervision rather than as a stand-alone protocol.",
+    "sources": [
+      "utiEAU",
+      "utiIDSA"
+    ],
+    "steps": [
+      {
+        "label": "Infection plus obstruction",
+        "detail": "Potential rapid deterioration and sepsis."
+      },
+      {
+        "label": "Assess haemodynamics",
+        "detail": "Urgent hospital evaluation if unstable."
+      },
+      {
+        "label": "Microbiology and imaging",
+        "detail": "Guide therapy and detect source-control need."
+      },
+      {
+        "label": "Urological assessment",
+        "detail": "Drainage may be necessary in addition to effective antimicrobials."
+      }
+    ]
   }
 ]

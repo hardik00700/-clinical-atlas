@@ -50,6 +50,26 @@
     "r5IndiaFever": [
       "ICMR antimicrobial guidelines 2019, acute fever differential",
       "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf#page=32"
+    ],
+    "s5DHR": [
+      "DHR-ICMR guidelines for rickettsial diseases in India, 2015",
+      "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/DHR-ICMR%20Guidelines%20on%20Ricketesial%20Diseases.pdf"
+    ],
+    "s5India25": [
+      "Spatiotemporal epidemiology and clinical manifestations of two decades of scrub typhus in India, systematic review, 2025",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12320085/"
+    ],
+    "s5Path": [
+      "Unresolved Problems Related to Scrub Typhus, pathogenesis section",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3741252/"
+    ],
+    "s5Lung": [
+      "Scrub Typhus Pathogenesis: Innate Immune Response and Lung Injury (2019)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6742975/"
+    ],
+    "s5INT": [
+      "INTREST trial, full text, NEJM 2023",
+      "https://www.nejm.org/doi/full/10.1056/NEJMoa2208449"
     ]
   },
   "rows": [
@@ -70,7 +90,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 1
+      "group": 1,
+      "outline": 1
     },
     {
       "section": "pathophysiology",
@@ -88,7 +109,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 2
+      "group": 4,
+      "outline": 4
     },
     {
       "section": "presentation",
@@ -106,7 +128,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 4
+      "group": 6,
+      "outline": 6
     },
     {
       "section": "investigations",
@@ -123,7 +146,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 9
+      "group": 9,
+      "outline": 9
     },
     {
       "section": "investigations",
@@ -138,7 +162,8 @@
         "5.Initial investigation",
         "5.Microbiological investigations"
       ],
-      "group": 5
+      "group": 7,
+      "outline": 7
     },
     {
       "section": "investigations",
@@ -153,7 +178,8 @@
         "5.Serology",
         "5.Confirmatory test"
       ],
-      "group": 5
+      "group": 7,
+      "outline": 7
     },
     {
       "section": "investigations",
@@ -168,7 +194,8 @@
       "fields": [
         "18.Indian guidelines"
       ],
-      "group": 5
+      "group": 7,
+      "outline": 7
     },
     {
       "section": "differential",
@@ -185,7 +212,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 5
+      "group": 8,
+      "outline": 8
     },
     {
       "section": "management",
@@ -205,7 +233,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 6
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "management",
@@ -222,7 +251,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 6
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "pharmacology",
@@ -239,7 +269,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 7
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "contraindications",
@@ -256,7 +287,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 8
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "dose_adjustments",
@@ -272,7 +304,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 8
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "interactions",
@@ -287,7 +320,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 7
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "complications",
@@ -302,7 +336,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 10
+      "group": 12,
+      "outline": 12
     },
     {
       "section": "prognosis",
@@ -317,7 +352,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 11
+      "group": 13,
+      "outline": 13
     },
     {
       "section": "follow_up",
@@ -332,7 +368,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 11
+      "group": 13,
+      "outline": 13
     },
     {
       "section": "investigations",
@@ -347,7 +384,8 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 13
+      "group": 7,
+      "outline": 7
     },
     {
       "section": "references",
@@ -363,10 +401,11 @@
       ],
       "verifiedOn": "2026-12-18",
       "reviewStatus": "source-reviewed",
-      "group": 14
+      "group": 15,
+      "outline": 15
     },
     {
-      "group": 3,
+      "group": 6,
       "section": "presentation",
       "fields": [
         "3.Early manifestations",
@@ -378,10 +417,11 @@
       "heading": "Two skin findings on different timelines",
       "text": "A necrotic bite-site lesion can precede systemic illness. A separate macular or maculopapular eruption may spread outward from the abdomen. Many patients never develop a generalized rash, so record the two findings independently.",
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
-      "group": 4,
+      "group": 6,
       "section": "presentation",
       "fields": [
         "4.Travel and exposure history",
@@ -393,10 +433,11 @@
       "heading": "Reconstruct the illness before interpreting serum tests",
       "text": "Record the first febrile day, possible exposure dates, onset of respiratory or neurological symptoms and date of serum collection. An early negative antibody report has a different meaning from a negative result later in illness.",
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
-      "group": 10,
+      "group": 12,
       "section": "complications",
       "fields": [
         "12.Life-threatening complications"
@@ -408,10 +449,11 @@
       "heading": "Respiratory findings in severe disease",
       "text": "Pneumonia and acute respiratory distress syndrome both occur. In INTREST, respiratory involvement was recorded in 62% of the severe cohort. This figure describes a selected hospital population and includes respiratory complications beyond ARDS.",
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
-      "group": 12,
+      "group": 14,
       "section": "follow_up",
       "fields": [
         "14.Primary prevention",
@@ -423,10 +465,11 @@
       "heading": "Explain the transmission stage",
       "text": "No vaccine is available. Ask which activities bring the patient into contact with scrub or tall grass. Avoid dense vegetation where feasible and use protective clothing and a suitable insect repellent to reduce chigger bites.",
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
-      "group": 13,
+      "group": 7,
       "section": "investigations",
       "fields": [
         "15.Practice MCQs",
@@ -438,10 +481,11 @@
       "heading": "Original MCQ • paired sera",
       "text": "Which finding most strongly supports recent infection by serology? A isolated IgG positivity, B a fourfold increase in paired titres, C a negative IgG on day three, D thrombocytopenia. Answer B. A may represent remote exposure, C may precede seroconversion and D occurs in several febrile diseases.",
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 13,
+      "group": 10,
       "section": "management",
       "fields": [
         "15.Integrated questions",
@@ -453,10 +497,11 @@
       "heading": "Original MCQ • reading a trial endpoint",
       "text": "What did INTREST demonstrate in severe scrub typhus? A lower composite event rate with combination therapy, B proven mortality benefit, C superiority of azithromycin alone over doxycycline alone, D benefit in all outpatient cases. Answer A. Mortality was similar, the monotherapies did not differ significantly and uncomplicated outpatients were outside the study population.",
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 13,
+      "group": 6,
       "section": "presentation",
       "fields": [
         "15.Flashcards",
@@ -468,10 +513,11 @@
       "heading": "Three recall prompts for the ward viva",
       "text": "Which stage transmits infection? Larval mite. Which skin lesion can appear before fever? An eschar. What does a negative IgG early in week one exclude? Very little, because antibody formation can lag behind symptoms.",
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
-      "group": 14,
+      "group": 15,
       "section": "references",
       "fields": [
         "18.Landmark clinical trials",
@@ -483,10 +529,11 @@
       "heading": "INTREST • understand the denominator and endpoints",
       "text": "The modified intention-to-treat analysis included 794 patients aged at least 15 years with severe disease and organ involvement. Seven-day IV regimens were compared. The combined endpoint included death by day 28, persistent complications at day 7 or persistent fever at day 5. Events occurred in 33% with combination therapy, 47% with doxycycline and 48% with azithromycin. Mortality at 28 days was similar across groups.",
       "verifiedOn": "2026-12-20",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
-      "group": 15,
+      "group": 8,
       "section": "differential",
       "fields": [
         "17.Differential diagnoses",
@@ -499,6 +546,344 @@
       "heading": "Connecting fever, renal and neurological chapters",
       "text": "Use dengue, malaria and leptospirosis chapters when fever and thrombocytopenia overlap. Follow the acute kidney injury chapter for rising creatinine. In children with acute encephalopathy, review the paediatric acute encephalitis syndrome pathway while considering scrub typhus as one possible cause.",
       "verifiedOn": "2026-12-20",
+      "reviewStatus": "source-reviewed",
+      "outline": 8
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Scrub typhus is not enteric typhoid",
+      "text": "Scrub typhus (bush typhus) is a zoonotic systemic infection caused by Orientia tsutsugamushi, an obligately intracellular bacterium. It belongs to the broad clinical group of rickettsial infections, but it is not Salmonella Typhi infection and the word typhus should not be confused with typhoid. Infected larval trombiculid mites transmit the organism to people. The clinical spectrum extends from an uncomplicated febrile illness to serious organ dysfunction. The eschar at the inoculation site is an important distinguishing clue, not a requirement for diagnosis. Classification by severity is practical: uncomplicated illness has no established organ failure, whereas respiratory failure, shock, kidney injury or cerebral involvement require prompt assessment. Separate the clinical syndrome from microbiological certainty; urgent treatment may be indicated before laboratory confirmation. In an exam, associate the chigger with scrub typhus and distinguish the vectors and pathogens of flea-borne and tick-borne infections.",
+      "sources": [
+        "r5CDCOverview",
+        "r5Prevent",
+        "s5DHR"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Etiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Burden in India and geographic heterogeneity",
+      "text": "Scrub typhus is endemic in India and other Asia-Pacific regions. In the Indian systematic review of two decades of research published in 2025, manifestations and distributions varied substantially across studies. The pooled frequency of eschar was approximately 26%, illustrating why relying on this sign alone misses many cases. This percentage is a pooled study result, not an invariant population prevalence or a local hospital test sensitivity. Regional reporting depends on clinicians recognising cases, who is tested and which assay is used. Rural and agricultural exposures commonly increase risk, but small areas of infested vegetation may occur near human settlements. Rainfall and changes in the abundance of larval mites influence seasons of transmission; one national calendar cannot account for every district. Use contemporaneous district surveillance information rather than assuming that cases occur only in certain states or months. This chapter does not supply unverified state-specific incidence estimates.",
+      "sources": [
+        "s5India25",
+        "s5DHR",
+        "r5CDCOverview"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Exposure at the larval stage",
+      "text": "The relevant vector is the six-legged larval stage of the trombiculid mite, commonly called a chigger. Contact with vegetation and ground-level habitat can expose people during field work, forest activities or outdoor recreation. A mite bite need not be noticed, and the skin lesion may be concealed in a covered area. Date the exposure and onset, ask about travel, work and outdoor activities, and note whether several people sharing an environment developed fever. Different environmental exposures in one patient may also support malaria, dengue or leptospirosis. Do not classify every fever after rain as scrub typhus, or presume infection only affects farmers. Prevention focuses on reducing contact with infested vegetation and protecting exposed skin and clothing, not eliminating infection by treating an entire community with antibiotics.",
+      "sources": [
+        "r5CDCOverview",
+        "r5Prevent",
+        "s5DHR"
+      ],
+      "fields": [
+        "1.Risk factors",
+        "4.Travel and exposure history"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "From inoculation to systemic vascular and inflammatory injury",
+      "text": "At the inoculation site, Orientia can infect local myeloid cells; the lesion can develop into a necrotic eschar while lymphatic spread may cause regional node enlargement. Organisms subsequently disseminate via the bloodstream, involving endothelial cells and macrophages in multiple tissues. Vascular inflammation and dysregulated host responses are plausible contributors to organ injury and altered permeability, including lung injury. The precise mechanisms of acute respiratory distress syndrome in scrub typhus are incompletely resolved. Clinically, a small skin lesion may therefore accompany systemic illness far beyond the skin. Respiratory symptoms, abnormal liver biochemistry, kidney injury, shock or encephalopathy should prompt direct organ assessment; do not measure severity by eschar diameter or number. The pathology reviews describe biology and hypotheses rather than establishing treatments for cytokine-mediated injury. Use mechanism to explain why sustained fever and systemic complications can coexist.",
+      "sources": [
+        "s5Path",
+        "s5Lung",
+        "r5CDCOverview"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Time course and danger of delayed treatment",
+      "text": "The CDC overview describes onset commonly around seven to ten days after an infected mite bite. The eschar may be apparent before systemic symptoms, while fever, headache and myalgia often develop abruptly. Depending on whether diagnosis and therapy are delayed, a patient can subsequently develop pneumonia, ARDS, encephalitis or other organ dysfunction, particularly after the first week of untreated symptomatic illness. These timings are approximate, not deadlines for safe observation. A patient may develop severe disease earlier, or may not recognise when exposure occurred. Later serology is more likely to be informative than a first-week specimen, but the test timeline should not dictate when antibiotics or referral begin. After treatment, resolution of fever is encouraging but does not demonstrate normal kidney function, circulation or oxygenation. Inadequate treatment can be followed by relapse, so reassess when symptoms recur and investigate other diagnoses if the original course is atypical.",
+      "sources": [
+        "r5CDCOverview",
+        "r5Prevent"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Incubation period"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "History and a respectful skin examination",
+      "text": "Ask about onset and pattern of fever, headache, myalgia, respiratory symptoms, reduced urine, abdominal discomfort, vomiting, new confusion and bleeding. Examine vital signs and oxygenation early. With explanation, consent and an appropriate chaperone when needed, inspect skin areas including axillae, groins and other concealed sites for an eschar. The lesion can have a dark crust with surrounding skin change; multiple lesions are possible. Do not force a sensitive examination or diagnose purely by lesion colour. Look for lymphadenopathy, rash and hepatosplenomegaly. A macular or maculopapular rash may be present, but neither rash nor eschar is obligatory. Evaluate respiratory effort, perfusion, hydration and mental status. A normal rash examination does not reassure when kidney, liver or circulatory findings are abnormal. Use findings to establish a working differential and plan reassessment.",
+      "sources": [
+        "r5CDCOverview",
+        "s5India25"
+      ],
+      "fields": [
+        "4.Clinical assessment",
+        "3.Symptoms",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Testing early and later",
+      "text": "Scrub typhus investigations must be timed to the illness. PCR of blood or a suitable eschar specimen can identify organism DNA when available. A single early antibody test may be negative before the antibody response is detectable. The CDC overview describes IFA as the usual reference serological method and acute/convalescent paired samples with a fourfold titre increase as strong evidence of recent infection. Isolated elevated titres can persist after earlier infection and depend on setting and assay; do not mistake them for proof of the cause of current fever. IgM ELISA is widely used in endemic settings, with locally validated interpretation. CDC cautions against the low-performance Weil-Felix test. Alongside specific testing, obtain relevant blood count, renal and liver testing, electrolytes and oxygenation, and assess alternative febrile illnesses. Treatment for strong clinical suspicion should not be held until confirmation.",
+      "sources": [
+        "r5CDCOverview",
+        "s5DHR"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Confirmatory test"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Fever with low platelets: a diagnostic comparison",
+      "text": "Malaria, dengue, leptospirosis and enteric fever remain important competing causes in India. An eschar and vegetation exposure support scrub typhus; malaria testing may be necessary with a suitable epidemiological history, and dengue testing depends on the illness day. Calf tenderness and conjunctival suffusion raise leptospirosis as a competing diagnosis. Enteric fever typically demands bacteriological evaluation when suspected. Other bacterial sepsis, viral illness and regionally relevant infections may mimic the clinical presentation. Thrombocytopenia, transaminase elevation and fever overlap across these disorders. If the patient has encephalopathy, consider meningoencephalitis and metabolic or septic causes rather than closing the differential. Coinfections are possible, and a positive screening assay does not by itself explain all organ abnormalities. Choose time-sensitive tests by clinical context and reassess when a presumed diagnosis fails to explain the trajectory.",
+      "sources": [
+        "s5DHR",
+        "s5India25",
+        "r5CDCOverview"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Organ dysfunction drives disposition",
+      "text": "An uncomplicated presentation requires stable physiology and reliable reassessment. Severe disease includes involvement of respiratory, renal, cardiovascular, hepatic or neurological systems, especially when intervention or monitoring is necessary. Assess breathing and oxygenation, pulse and blood pressure, peripheral perfusion, urine output, mental state and bleeding, then integrate laboratory evidence. A positive IgM test does not measure severity. Do not wait for all organs to fail or an eschar to become visible. The INTREST trial recruited severe cases aged at least fifteen years with organ involvement requiring intravenous treatment; that study definition describes its population, not a universal bedside severity score. NCDC and other local emergency pathways should guide referral and stabilisation. A validated scrub-specific prognostic score is not supplied here. Progression, comorbidity and inability to obtain follow-up merit a cautious disposition.",
+      "sources": [
+        "r5CDCOverview",
+        "s5DHR",
+        "s5INT"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Uncomplicated treatment and severe disease evidence",
+      "text": "Early antibiotic treatment is important when scrub typhus is clinically suspected. CDC lists doxycycline 100 mg twice daily for people above 45 kg and 2.2 mg/kg twice daily for children below that weight, continuing at least three days after defervescence with clinical improvement. The older DHR-ICMR adult uncomplicated regimen specifies 100 mg twice daily for seven days in those above 45 kg. Use current institutional criteria for actual duration and paediatric weight-based dosing. Pregnancy warrants specialist guidance; the 2015 Indian guideline selects azithromycin. Allergy, interacting drugs, organ function and oral tolerance also alter treatment. In the Indian INTREST study severe disease benefited from combined intravenous doxycycline and azithromycin for the composite outcome, compared with either alone. Mortality alone was similar. This does not imply combination treatment for every uncomplicated outpatient, and pregnancy or breastfeeding were excluded. Hospital protocols should determine severe-disease prescribing; organ support and antimicrobial choice are separate urgent management decisions.",
+      "sources": [
+        "r5CDCOverview",
+        "s5DHR",
+        "s5INT"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Empirical treatment",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Urgent care and referral",
+      "text": "New hypoxaemia or marked breathlessness, haemodynamic instability, progressive confusion, seizure, significant bleeding or reduced urine output require urgent clinical assessment. Begin the institution’s emergency evaluation of airway, breathing, circulation and neurological status while arranging specialist and hospital care. Do not delay transfer simply to obtain a serology result. If the person needs respiratory support, assess for pneumonia and ARDS among competing diagnoses; if hypotensive, use supervised sepsis protocols and reassess fluid and perfusion status. Kidney dysfunction requires measured fluid balance and electrolytes; encephalitic presentations require urgent neurological assessment. The DHR-ICMR guideline advises referral for complications including ARDS, acute renal injury, meningoencephalitis and multiorgan dysfunction. Communicate clinical onset, exposure, allergy history, treatments, test results and physiological trends to the receiving team. This learning summary is not a stand-alone resuscitation order set.",
+      "sources": [
+        "s5DHR",
+        "r5CDCOverview",
+        "s5INT"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications by organ system",
+      "text": "Complications can include respiratory insufficiency or ARDS, acute kidney injury, hepatitis or hepatic dysfunction, shock, cardiac involvement and altered neurological status. Bleeding may accompany severe systemic disease. The underlying vascular and inflammatory injury helps explain simultaneous abnormalities, but additional causes of organ failure must be considered. Pneumonia-like features do not rule out scrub typhus, and neurological symptoms may be the dominant problem in a patient presenting with acute encephalitis syndrome. Monitor oxygenation, haemodynamics, renal and liver indices and cognition as clinically appropriate; repeat assessments rather than basing a management plan on a single fever measurement. The Indian systematic review describes heterogeneous complication frequencies across study populations. Do not apply its pooled estimates directly as individual risk or assume a particular manifestation will occur in every patient.",
+      "sources": [
+        "r5CDCOverview",
+        "s5India25",
+        "s5Lung"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Recovery, persistent symptoms and relapse",
+      "text": "Early treatment generally improves the outlook. Recovery after a severe episode is different from uncomplicated defervescence: some patients require continued organ support, rehabilitation or follow-up of abnormal renal, hepatic or respiratory findings. Reassess adherence, ability to take oral therapy, alternative diagnoses, and whether complications explain persistent fever or clinical deterioration. A short or inadequate treatment course can be followed by relapse, and recurrent fever deserves assessment rather than a blind repeat prescription. The INTREST composite outcome included persistent complications and fever as well as death, illustrating why clinical improvement is multidimensional. Offer clear instructions on urgent return for breathing difficulty, confusion, bleeding, reduced urine or recurrent serious symptoms. Exact post-discharge follow-up frequency should depend on the person’s disease severity and local clinician decisions; no universal surveillance interval is established here.",
+      "sources": [
+        "r5CDCOverview",
+        "r5Prevent",
+        "s5INT"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Avoid bites and protect outdoor workers",
+      "text": "Prevention focuses on avoidance of chigger-infested environments when feasible, clothing that covers exposed skin and suitable labelled repellents. CDC advises registered repellents for exposed skin or clothing and permethrin treatment of clothing or gear as directed, not application of clothing-treatment permethrin to skin. In rural work settings, risk reduction must be practical and should involve occupational and public-health measures rather than blaming infected individuals. A person who becomes febrile after a relevant exposure should seek clinical evaluation and explain travel or activity history. No vaccine is available according to the CDC November 2026 public information. Routine empiric treatment of asymptomatic people is not established by these sources. In endemic communities support clinician awareness and timely diagnostic access.",
+      "sources": [
+        "r5Prevent",
+        "r5CDCOverview"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Use the source links by purpose",
+      "text": "CDC’s November 2026 clinical overview covers clinical suspicion, testing and treatment principles, while the patient-facing CDC page discusses bite prevention. The DHR-ICMR 2015 rickettsial guideline provides historical Indian case recognition and treatment context; local contemporary protocols must be checked rather than assuming every older prescription remains preferred. The peer-reviewed 2023 INTREST trial directly compared three intravenous strategies in severe disease, with defined inclusion and exclusion criteria. The 2025 Indian systematic review describes regional and clinical heterogeneity, not local prospective diagnostic performance. Pathogenesis literature provides explanations rather than prescribing guidance. These links are starting points for independent study. This educational chapter does not claim clinician approval, validated district incidence, an all-population intensive care regimen or an independently established diagnostic score. Review the original guidance for high-risk treatment decisions.",
+      "sources": [
+        "r5CDCOverview",
+        "r5Prevent",
+        "s5DHR",
+        "s5INT",
+        "s5India25",
+        "s5Path"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ: Scrub typhus — early IgG",
+      "text": "On day four of fever after field work, antibody testing is negative and an eschar is seen. Next step? A Exclude scrub typhus. B Assess severity and consider appropriate molecular or repeat testing without withholding indicated treatment. C Diagnose typhoid. D Wait for another week without review. Answer B. Early antibodies may be undetectable.",
+      "sources": [
+        "r5CDCOverview"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ: Scrub typhus — severe trial",
+      "text": "Which outcome improved in the INTREST combination arm? A Definitively mortality alone. B Composite of death, persistent complications or fever. C Prevention of acquisition. D Vaccine efficacy. Answer B. Mortality alone was similar.",
+      "sources": [
+        "s5INT"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ: Scrub typhus — new hypoxaemia",
+      "text": "Patient with suspected scrub typhus develops respiratory distress and hypotension. A Wait for repeat serology. B Urgent inpatient/critical care assessment and syndrome management. C Assume uncomplicated fever. D Check rash only. Answer B. Organ dysfunction determines urgency.",
+      "sources": [
+        "s5DHR",
+        "r5CDCOverview"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Original MCQ: Scrub typhus — prevention",
+      "text": "Which is appropriate? A Apply clothes-treatment permethrin directly to skin. B Avoid vegetation exposure when feasible, use protective clothing and labelled repellent. C Rely on a licensed routine vaccine. D Treat all contacts empirically. Answer B. Follow the product label.",
+      "sources": [
+        "r5Prevent"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     }
   ]

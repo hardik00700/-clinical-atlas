@@ -35,6 +35,10 @@
     "utiTMP": [
       "DailyMed Bactrim label",
       "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f59d0c04-9c66-4d53-a0e1-cb55570deb62"
+    ],
+    "u117ICMR26": [
+      "ICMR Standard Treatment Workflow, urinary tract infections, July 2026, p.9",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=9"
     ]
   },
   "rows": [
@@ -53,10 +57,11 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
-      "group": 1,
+      "group": 2,
       "section": "definition",
       "heading": "Microbiology and predisposition",
       "text": "Most community cystitis involves uropathogenic E. coli; other organisms include Klebsiella, Proteus, Enterococcus and, in selected contexts, S. saprophyticus. Catheter use, recent antimicrobials, hospitalisation, obstruction, calculi, urinary retention, pregnancy, diabetes and immunosuppression influence risk and likely resistance. Local Indian antibiograms are more relevant to empirical choices than an unverified nationwide susceptibility percentage.",
@@ -71,10 +76,11 @@
         "1.Indian epidemiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 2
     },
     {
-      "group": 2,
+      "group": 4,
       "section": "pathophysiology",
       "heading": "Ascending infection and host defence",
       "text": "Periurethral colonisation may progress up the urethra into bladder and then ureters/kidney. Bacterial adherence, urinary flow and mucosal defences influence colonisation and inflammation. Shorter female urethra, sexual activity and postmenopausal changes can contribute; impaired emptying or devices reduce normal clearance. Inflammation of bladder mucosa explains urgency, dysuria and frequency.",
@@ -87,10 +93,11 @@
         "2.Mechanism of symptoms"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
-      "group": 2,
+      "group": 4,
       "section": "pathophysiology",
       "heading": "Obstruction, biofilm and systemic injury",
       "text": "Urinary obstruction promotes bacterial persistence and raises upstream pressure. Infected obstructed collecting systems may progress to sepsis and need source control. Bacterial biofilms on catheters complicate culture interpretation and treatment; antibiotics alone cannot eradicate an untreated obstructive or foreign-body nidus. Pyelonephritis involves renal parenchyma, so a drug confined largely to urine may fail despite in-vitro susceptibility.",
@@ -105,10 +112,11 @@
         "2.Normal physiology"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
-      "group": 3,
+      "group": 6,
       "section": "presentation",
       "heading": "Cystitis versus pyelonephritis",
       "text": "Cystitis typically causes dysuria, frequency, urgency and suprapubic discomfort; haematuria can occur. Fever, rigors, flank pain, costovertebral tenderness, vomiting or signs of sepsis suggest upper/systemic infection. Men with fever and pelvic/perineal pain may have prostatitis. Older and immunocompromised patients may present atypically, but nonspecific confusion without urinary/systemic signs does not establish UTI.",
@@ -123,10 +131,11 @@
         "3.Red flags"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
-      "group": 4,
+      "group": 6,
       "section": "presentation",
       "heading": "History and focused examination",
       "text": "Record time course, fever, flank/pelvic pain, genital discharge or irritation, pregnancy possibility, catheter/instrumentation, stones, retention, previous cultures/antibiotics and allergies. Check temperature, BP, pulse, respiratory rate, hydration and costovertebral tenderness; assess for sepsis. Examine genital or prostate region only as indicated; avoid vigorous prostate massage in suspected acute bacterial prostatitis.",
@@ -141,10 +150,11 @@
         "4.Systemic examination"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "investigations",
       "heading": "Dipstick and microscopy interpretation",
       "text": "Leukocyte esterase and pyuria suggest inflammation; nitrite supports nitrate-reducing bacteria, but a negative test cannot exclude UTI. Pyuria can occur in ASB, stones, sexually transmitted infection or catheterisation. The July 2026 Indian workflow uses symptom pattern plus selected urine findings when fewer typical symptoms occur. Do not use an isolated dipstick or fixed colony threshold to dismiss a symptomatic patient; assess clinical context and collection quality.",
@@ -159,10 +169,11 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "investigations",
       "heading": "Culture, specimen and imaging",
       "text": "Collect clean midstream urine or an appropriate aseptic catheter specimen. Typical uncomplicated cystitis in low-risk women often does not require culture; obtain culture before treatment for systemic infection, pregnancy, recurrence, atypical symptoms or recent resistance, when feasible without delaying urgent care. Check renal function and CBC as indicated; blood cultures in suspected sepsis. Ultrasound or CT may evaluate obstruction, stones, abscess or poor response; urgent imaging when obstruction is suspected.",
@@ -178,10 +189,11 @@
         "5.Diagnostic approach"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 6,
+      "group": 8,
       "section": "differential",
       "heading": "Do not treat culture alone",
       "text": "Vaginitis, cervicitis/urethritis, genital herpes, bladder pain syndrome, calculi and malignancy can mimic UTI. IDSA recommends no ASB treatment for healthy nonpregnant adults, patients with diabetes, most catheterised or older adults without symptoms. Delirium alone without local/systemic findings prompts assessment for other causes. Pregnancy and endoscopic urological procedures expected to cause mucosal trauma are important exceptions.",
@@ -195,10 +207,11 @@
         "15.Important exceptions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
-      "group": 7,
+      "group": 9,
       "section": "investigations",
       "heading": "Risk and disposition",
       "text": "Use severity, vital signs, oral tolerance, pregnancy, renal function, immune status, urinary obstruction, device history and access to follow-up. New hypotension, impaired mentation, rigors with deterioration, severe flank pain or oliguria require urgent assessment. Unstable sepsis, infected obstruction, inability to take oral treatment or severe comorbidity may need admission. A low-risk nonpregnant adult woman with isolated cystitis can often be treated as outpatient.",
@@ -212,10 +225,11 @@
         "7.Management implications"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 9
     },
     {
-      "group": 8,
+      "group": 10,
       "section": "management",
       "heading": "Adult uncomplicated cystitis",
       "text": "Select a local first-line oral agent based on site, allergies, renal function, prior cultures and resistance. Use narrowest effective therapy, not prolonged broad cover. ICMR 2026 lists nitrofurantoin, fosfomycin, co-trimoxazole and fluoroquinolone options; EAU specifically advises against fluoroquinolones and aminopenicillins for routine cystitis. Consider symptom relief, hydration appropriate to the patient and return advice; do not treat surrounding nonspecific bacteriuria.",
@@ -229,10 +243,11 @@
         "8.Conservative management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 8,
+      "group": 11,
       "section": "management",
       "heading": "Systemic UTI and infected obstruction",
       "text": "Assess ABCDE and sepsis promptly; send urine and blood cultures when indicated without delaying urgent treatment. Use an empiric antimicrobial attaining tissue concentrations, guided by severity and local susceptibility, then narrow on results. Infected obstruction requires urgent urology for decompression alongside antibiotics. Evaluate stones or abscess if response is poor. Nitrofurantoin and oral fosfomycin are inappropriate as primary therapy for pyelonephritis.",
@@ -249,10 +264,11 @@
         "11.Emergency recognition"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
-      "group": 8,
+      "group": 10,
       "section": "management",
       "heading": "Duration and oral step-down in systemic infection",
       "text": "IDSA 2025 conditionally supports 5–7 days for an effective fluoroquinolone or seven days for an effective non-fluoroquinolone in clinically improving complicated UTI; count from first day of effective therapy. Consider oral transition when improving, able to swallow, source controlled and an active tissue-penetrating oral option exists. Excluded populations include severe sepsis, abscess, obstruction, prostatitis, CKD and other groups; individualise duration. This is not universal treatment for febrile men or pregnancy.",
@@ -265,10 +281,11 @@
         "9.Duration of treatment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 9,
+      "group": 10,
       "section": "pharmacology",
       "heading": "Adult lower UTI only — nitrofurantoin monohydrate/macrocrystals",
       "text": "Indian 2026 workflow: 100 mg oral twice daily for 5–7 days in suitable uncomplicated cystitis. EAU monohydrate/macrocrystals regimen is 100 mg twice daily for five days; cited US Macrobid label is 100 mg every 12 hours with food for seven days. Check product and jurisdiction. Bacterial reduction of nitrofurantoin generates reactive intermediates; high urinary concentrations do not imply renal parenchymal or prostatic exposure.",
@@ -286,10 +303,11 @@
         "9.Mechanism of action"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 9,
+      "group": 10,
       "section": "pharmacology",
       "heading": "Fosfomycin and co-trimoxazole",
       "text": "For eligible uncomplicated cystitis in women, EAU lists fosfomycin trometamol 3 g oral single dose; the US oral label indication is susceptible E. coli/E. faecalis in uncomplicated cystitis, not pyelonephritis. EAU co-trimoxazole 160/800 mg twice daily for three days is an alternative when local E. coli resistance is <20%; ICMR lists DS twice daily 3–5 days. Select by susceptibilities, contraindications and local policy; do not repeat daily fosfomycin indiscriminately.",
@@ -306,10 +324,11 @@
         "9.Duration of treatment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 9,
+      "group": 10,
       "section": "contraindications",
       "heading": "Nitrofurantoin safety and renal threshold discrepancy",
       "text": "The cited Macrobid US label contraindicates anuria, oliguria or significant renal impairment including CrCl <60 mL/min; EAU contraindicates eGFR <30 mL/min/1.73 m². Do not treat these as interchangeable or invent an Indian threshold. Avoid hypersensitivity, previous nitrofurantoin-associated hepatic injury, term pregnancy/labour and G6PD-related haemolysis risk as applicable. New dyspnoea, jaundice or neuropathy requires prompt evaluation. Avoid use for pyelonephritis.",
@@ -323,10 +342,11 @@
         "9.Withholding criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 9,
+      "group": 10,
       "section": "interactions",
       "heading": "Drug interactions and stewardship safeguards",
       "text": "Trimethoprim may raise potassium, particularly with CKD or potassium-raising drugs (ACE inhibitors/ARBs); check risk and monitor renal function/electrolytes. Co-trimoxazole also interacts with warfarin and dofetilide (contraindicated in cited label); check allergy, marrow effects and pregnancy. ICMR cautions against urine alkalinisers with nitrofurantoin. Fluoroquinolones carry ecological and significant toxicity risks, so use appropriate local indications, not reflex treatment of lower UTI.",
@@ -341,7 +361,8 @@
         "9.Withholding criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 10,
@@ -361,10 +382,11 @@
         "10.Renal impairment"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 11,
+      "group": 10,
       "section": "management",
       "heading": "Catheter-associated infection and monitoring",
       "text": "Remove unnecessary catheter; symptomatic CAUTI requires culture, assessment for systemic infection and catheter removal/replacement when indicated, not suppression of colonising organisms. Assess clinical response, temperature, haemodynamics, intake and output, renal function and culture. Escalate if worsening or persistent symptoms; assess obstruction and resistance. Avoid routine cultures or antimicrobial prophylaxis for asymptomatic catheterised individuals.",
@@ -379,7 +401,8 @@
         "11.Deterioration criteria"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 12,
@@ -398,7 +421,8 @@
         "12.Management"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
       "group": 13,
@@ -415,10 +439,11 @@
         "14.Follow-up schedule"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
-      "group": 13,
+      "group": 14,
       "section": "follow_up",
       "heading": "Prevention, counselling and recurrent UTI strategy",
       "text": "Discuss adequate fluid intake when not restricted, avoiding unnecessary catheters, addressing incomplete emptying and relevant genital irritants. For recurrent women assess modifiable risk and consider vaginal estrogen for postmenopausal patients after reviewing contraindications. Culture-confirm episodes; specialist-selected postcoital or continuous prophylaxis may follow non-antibiotic measures, with periodic reassessment and attention to resistance. Give urgent return precautions for fever, flank pain, vomiting, pregnancy or instability.",
@@ -433,10 +458,11 @@
         "14.Return precautions"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
-      "group": 14,
+      "group": 8,
       "section": "investigations",
       "heading": "Original MCQ: ASB in diabetes",
       "text": "A nonpregnant woman with diabetes has no dysuria, urgency, fever or flank pain but a positive screening culture. Next best approach? A. Treat for 14 days; B. Give repeated fosfomycin; C. No routine antimicrobial treatment; D. Urgent catheter. Answer C. Diabetes alone is not an indication to treat ASB. Pregnancy and specified urological procedures with mucosal trauma differ.",
@@ -449,10 +475,11 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8
     },
     {
-      "group": 14,
+      "group": 10,
       "section": "management",
       "heading": "Original MCQ: susceptible isolate but wrong site",
       "text": "A woman taking nitrofurantoin develops rigors and flank pain. Culture says the isolate is susceptible. What now? A. Continue unchanged without assessment; B. Urgent reassessment for pyelonephritis/obstruction and appropriate systemic therapy; C. Double nitrofurantoin; D. Treat as ASB. Answer B. In-vitro susceptibility does not ensure tissue exposure.",
@@ -467,7 +494,8 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
       "group": 15,
@@ -488,7 +516,8 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-27",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
       "group": 15,
@@ -508,6 +537,339 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-27",
+      "reviewStatus": "source-reviewed",
+      "outline": 15
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Cystitis, systemic UTI and asymptomatic bacteriuria",
+      "text": "A urinary tract infection is a clinical syndrome in which microorganisms cause symptomatic disease in the urinary tract. Localised cystitis generally involves bladder symptoms without systemic features, whereas pyelonephritis or other systemic UTI may involve fever, flank pain and systemic illness, with or without dysuria. The EAU 2026 framework separates localised and systemic infection and considers host risk factors in both. ICMR’s July 2026 workflow distinguishes uncomplicated bladder-limited disease from infection beyond the bladder or systemic illness. Asymptomatic bacteriuria is bacteriological growth without attributable urinary symptoms; it must not be equated with symptomatic UTI. Catheter-associated infection, prostatitis, pregnancy and urinary obstruction have distinct implications for diagnosis and treatment. Classification is practical because it determines the need for cultures, tissue-penetrating antimicrobial therapy, imaging, admission and source control.",
+      "sources": [
+        "utiEAU",
+        "renalASB",
+        "u117ICMR26"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Etiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Epidemiology and why resistance differs",
+      "text": "UTIs occur across age groups, with a differing distribution according to anatomy, sexual activity, health conditions and urinary instrumentation. Enteric organisms commonly cause ascending symptomatic infection; E. coli is a major pathogen. In healthcare-associated or recurrent disease, prior antimicrobial use, catheters and urinary abnormalities affect the expected organisms and resistance. A particular hospital’s urine-culture results often include complicated infections and recurrent cases, so they may not match all community presentations. The ICMR workflow offers Indian clinical triage rather than a district-specific prevalence or antibiogram. Avoid applying susceptibility data from a foreign population unchanged to local patients. Use the local antimicrobial policy, prior cultures and patient-level risk factors. The presence of resistant organisms should prompt appropriate treatment selection and stewardship, rather than routine broad-spectrum treatment for every dysuria episode.",
+      "sources": [
+        "u117ICMR26",
+        "utiEAU"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Predisposing factors and exposure history",
+      "text": "Most symptomatic bacterial UTIs result from organisms entering the urethra and ascending. Host risk factors include impaired urinary drainage, stones, urinary anomalies, catheters or recent instrumentation, immune suppression and pregnancy. Ask about prior infection and culture results, antibiotic exposure, flank pain, urinary retention, neurological bladder symptoms, previous procedures and potential pregnancy. In men, enquire about perineal pain, obstruction and possible prostate involvement; in patients with vaginal symptoms, consider other diagnoses. Diabetes and kidney disease may influence risk and treatment selection but are not in themselves indications to treat asymptomatic bacteriuria. Recurrent infection is an opportunity to examine risk factors and correct modifiable ones rather than simply repeat antibiotic courses. Distinguish an isolated uncomplicated episode from a situation where obstruction or an infected device is preventing recovery.",
+      "sources": [
+        "utiEAU",
+        "u117ICMR26"
+      ],
+      "fields": [
+        "1.Risk factors",
+        "4.Travel and exposure history"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Ascending disease and source control",
+      "text": "Ascending organisms can colonise and inflame the bladder, producing urgency, frequency and dysuria. Extension toward the kidney causes a different anatomical illness and often systemic symptoms. Urinary obstruction may limit drainage and an infected obstructed collecting system may progress rapidly to sepsis. Catheters create a surface for biofilm formation and increase the likelihood of bacteriuria even in the absence of symptomatic infection. This is why identifying bacteria on a routine urine test does not always diagnose disease. Kidney infection requires antimicrobials with adequate renal tissue exposure, whereas agents adequate for bladder-limited infection may be unsuitable for pyelonephritis. Source control connects the mechanism to care: obstruction, infected devices or abscesses may need intervention in addition to an active antibiotic. The severity of infection depends on anatomy, host and physiological response, not simply urine bacterial count.",
+      "sources": [
+        "utiEAU",
+        "u117ICMR26"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Disease trajectory and treatment response",
+      "text": "Bladder-localised disease often has a comparatively short symptomatic course with appropriate treatment, but progression, nonresponse or new systemic features require renewed assessment. In systemic UTI, monitoring clinical improvement helps determine when an effective oral option may replace intravenous therapy. If fever, flank pain or haemodynamic changes worsen or fail to improve, consider a resistant pathogen, inappropriate tissue exposure, poor absorption, urinary obstruction, abscess or an alternative diagnosis. Recurrent symptoms after improvement require assessment for reinfection versus persistent infection and contributing abnormalities. In a catheterised patient, persistence of bacteriuria alone may represent colonisation rather than a continuing symptomatic illness. Do not extend treatment solely because urine remains abnormal in an otherwise recovered person. Use the anatomical syndrome and clinical trajectory to guide tests and care.",
+      "sources": [
+        "utiEAU",
+        "utiIDSA"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Incubation period"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "History, examination and localization",
+      "text": "Dysuria, frequency, urgency and suprapubic discomfort without systemic symptoms suggest bladder-localised infection in a suitable clinical context. Fever, chills, flank pain, vomiting and costovertebral tenderness raise concern for kidney or systemic infection. Symptoms may overlap; some patients with pyelonephritis do not have prominent lower urinary symptoms. Ask about vaginal discharge or irritation, sexual exposures, genital lesions, pregnancy possibility, recent catheter or urology procedures, stone history and medications. Examine temperature, pulse, blood pressure, respiratory rate, hydration, abdomen and renal angles; consider a focused genital or pelvic assessment when indicated and consented. Perineal pain or obstructive symptoms may point toward prostate disease in men. New systemic illness or altered consciousness requires a broad assessment rather than assuming the urinary tract is the source of every abnormal urine test.",
+      "sources": [
+        "u117ICMR26",
+        "utiEAU"
+      ],
+      "fields": [
+        "4.Clinical assessment",
+        "3.Symptoms",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Dipstick, culture and targeted imaging",
+      "text": "A dipstick showing nitrite or leukocyte esterase and microscopy showing pyuria may support UTI in symptomatic people, but no isolated finding confirms the clinical syndrome. Nitrite can be absent despite infection; pyuria can occur with colonisation or nonbacterial inflammation. Obtain urine culture and susceptibility in systemic or complicated disease, pregnancy-related indications, recurrent or atypical illness, and failure of usual therapy according to local guidelines. A properly collected specimen matters; avoid using drainage-bag urine to decide that catheter-associated infection is present. Straightforward localized symptoms in an appropriate low-risk context may not always require culture. Ultrasound or other imaging is important when obstruction, stone, abscess or treatment failure is suspected. In pregnancy select appropriate imaging and specialist advice. Do not defer urgent management for a laboratory report if the patient is unstable.",
+      "sources": [
+        "utiEAU",
+        "u117ICMR26",
+        "renalASB"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Confirmatory test"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Dysuria is not always a bacterial UTI",
+      "text": "The differential includes urethritis and sexually transmitted infections, vaginitis, genital lesions, urinary stones, prostatitis and noninfectious bladder disorders. Discharge or genital irritation may suggest an alternative source of dysuria; colicky flank pain or haematuria may suggest a calculus, but infection and obstruction can coexist. Fever and flank pain can also arise from nonurinary abdominal disease. In older people or catheter users, bacteriuria is common; an abnormal urine result without localizing urinary symptoms or systemic infection does not establish UTI. IDSA recommends considering alternative causes of delirium in bacteriuric older adults without localizing or systemic signs rather than reflexively prescribing antibiotics. When sepsis is present, evaluate urinary and nonurinary sources urgently. Reason from the clinical picture and relevant specimen quality.",
+      "sources": [
+        "utiEAU",
+        "renalASB"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "High-risk situations and disposition",
+      "text": "Assess systemic severity and risk of complications before selecting oral outpatient care. Fever and rigors plus flank pain suggest possible kidney infection; hypotension, tachypnoea, altered consciousness, worsening renal function or inability to take oral fluids and medicines warrant prompt escalation. Pregnant people, patients with stones or obstruction, immune suppression, CKD and recent urinary instrumentation may require specialist or hospital evaluation. Prostate involvement alters treatment needs. Use vital signs, perfusion, organ function and clinical trajectory rather than colony counts as a severity marker. A well-looking patient with suspected infected obstruction can deteriorate; timely imaging and source control assessment matter. No single UTI-specific score is offered as a substitute for institutional sepsis assessment and local disposition decisions. Reliable follow-up and access to urgent care are part of safe outpatient selection.",
+      "sources": [
+        "u117ICMR26",
+        "utiEAU",
+        "utiIDSA"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Choose antibiotics by location and local susceptibility",
+      "text": "For selected adults with uncomplicated bladder-limited infection, the July 2026 Indian ICMR workflow includes nitrofurantoin 100 mg orally twice daily for five to seven days and fosfomycin 3 g as a single oral dose among its treatment options. EAU’s 2026 guidance specifies nitrofurantoin duration and formulation (e.g. monohydrate/macrocrystals 100 mg twice daily for five days) and other first-line options. Do not choose a regimen without checking pregnancy, renal function, allergy, susceptibility and the site of disease. Nitrofurantoin and single-dose oral fosfomycin are not appropriate therapies for kidney infection because tissue exposure is inadequate. Systemic illness requires agents that reach the relevant tissues, local resistance-informed empirical selection and culture-guided modification. Hospital treatment, effective IV-to-oral transition, duration and source control are individual decisions. International resistance thresholds and dosing schedules should not be blended into an invented Indian prescription.",
+      "sources": [
+        "u117ICMR26",
+        "utiEAU",
+        "utiIDSA"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Empirical treatment",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency: infected obstruction and urosepsis",
+      "text": "A patient with suspected infection and hypotension, confusion, respiratory deterioration, reduced urine output, significant vomiting or other organ dysfunction needs urgent assessment. In fever plus known or suspected obstructed urinary drainage, promptly evaluate for infected obstruction and seek urological input; antibiotics may be insufficient without drainage. Use local emergency sepsis pathways, appropriately collected cultures when feasible without delaying care, and hospital-level antimicrobial decisions according to likely organisms and resistance. Monitor circulation, renal function and fluid status, and reassess the source if instability persists. Pregnancy or a recent urological procedure heighten concern and may change investigations and referral needs. Do not wait for a quantitative culture threshold before acting on dangerous physiology. This is educational source control reasoning, not an operative or universal antibiotic algorithm.",
+      "sources": [
+        "u117ICMR26",
+        "utiEAU",
+        "utiIDSA"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and failure mechanisms",
+      "text": "Complications include upper tract infection, bacteremia, sepsis, acute kidney injury and focal abscess, especially when urinary obstruction or underlying anomalies complicate the infection. Recurrent symptoms in men may relate to prostate involvement, whereas devices may sustain biofilm and infection. In pregnancy, febrile kidney infection can have important maternal and fetal consequences and calls for appropriate obstetric assessment. Nonresponse is a clinical signal to review culture results, selected drug exposure at the site, dose, oral absorption and correctable anatomy. The presence of an organism resistant to empiric therapy may require adjustment, but a colonizing isolate does not automatically mandate a change in asymptomatic patients. Monitor toxicity and consider alternative diagnoses. A residual abnormal dipstick alone should not be labelled a serious complication.",
+      "sources": [
+        "utiEAU",
+        "utiIDSA"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Follow-up and recurrent symptoms",
+      "text": "Clinical resolution means relief of attributable symptoms and improvement in systemic findings if present. In uncomplicated infection, routine repeat culture in an asymptomatic recovered patient may not be needed; pregnancy and other special indications should follow their own protocols. Persistent or recurrent symptoms require a new history, appropriate urine culture and assessment of reinfection or unresolved infection. Document prior antimicrobial exposure and susceptibilities, investigate obstruction or stones when indicated and avoid repeated unsupported empiric treatment. Follow systemic UTI until organ function and clinical stability are appropriate; confirm that any planned oral agent is effective for the infection site. Offer return precautions for fever, flank pain, vomiting, new confusion, reduced urine or worsening illness. Follow-up timing is individualized to pregnancy status, host risks and severity.",
+      "sources": [
+        "utiEAU",
+        "utiIDSA",
+        "renalASB"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and asymptomatic bacteriuria stewardship",
+      "text": "Prevention includes correcting modifiable drainage or device-related risks, avoiding unnecessary catheters, and discussing practical measures in recurrent infection. Maintain appropriate hydration according to the person’s health conditions rather than forcing fluids in someone with restricted intake. For recurrent symptomatic UTI, consider risk factors, documented cultures and individualized nonantibiotic or antimicrobial preventive strategies with a clinician. Avoid screening or treating asymptomatic bacteriuria routinely in healthy nonpregnant adults, most catheter users and people with diabetes. IDSA supports screening and targeted treatment in pregnancy and before selected invasive endourologic procedures involving mucosal trauma; these exceptions have specific protocols. Avoid antibiotic use for a positive urine test alone when it does not improve outcomes. Encourage prompt care for systemic features or pregnancy-related concerns.",
+      "sources": [
+        "utiEAU",
+        "renalASB",
+        "u117ICMR26"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Source-specific guidance and learning limits",
+      "text": "The July 2026 ICMR Standard Treatment Workflow outlines Indian recognition of uncomplicated versus systemic or complicated UTI, red flags, referral and selected adult treatments. EAU 2026 discusses localised and systemic infection, recurrent disease, imaging and drug selection in detail. IDSA’s 2025 complicated UTI update addresses effective therapy and intravenous-to-oral transition. The IDSA 2019 asymptomatic bacteriuria guideline explains when bacteriuria should not be screened for or treated and its major exceptions. These links support educational classification and reasoning, not independent medical approval. Actual antibiotic choice, local antibiogram, formulation, duration and dose adjustment require patient-specific assessment and the relevant current hospital protocol. No verified district prevalence or universal empirical regimen is implied. Where guidelines differ in drug choice or renal thresholds, verify the local policy and product label rather than averaging their recommendations.",
+      "sources": [
+        "u117ICMR26",
+        "utiEAU",
+        "utiIDSA",
+        "renalASB"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Original MCQ: UTI — positive culture without symptoms",
+      "text": "A nonpregnant adult with diabetes has bacteriuria but no symptoms. A Treat because of diabetes. B Generally do not treat ASB in diabetes. C Give indefinite prophylaxis. D Diagnose pyelonephritis. Answer B. Diabetes alone is not an indication.",
+      "sources": [
+        "renalASB"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ: UTI — choose the infection site",
+      "text": "A person with fever and flank pain has a susceptible E. coli isolate; is nitrofurantoin a good kidney infection agent? A Yes. B No; use an appropriate tissue-penetrating regimen selected by the treating team. C Any urine-active drug is equivalent. D No treatment needed. Answer B.",
+      "sources": [
+        "utiEAU"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ: UTI — infected obstruction",
+      "text": "Fever, flank pain and imaging evidence of obstruction with hypotension. A Treat as mild cystitis. B Urgent hospital and urology assessment for sepsis and source control. C Wait until the culture is final. D Repeat routine screening in a month. Answer B.",
+      "sources": [
+        "utiEAU",
+        "u117ICMR26"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Original MCQ: UTI — asymptomatic bacteriuria exception",
+      "text": "Which group has a recognized indication for screening and treating ASB? A Healthy nonpregnant adults routinely. B Pregnancy. C All diabetic adults. D All long-term catheter users. Answer B. Pregnancy is a guideline-defined exception.",
+      "sources": [
+        "renalASB"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     }
   ]

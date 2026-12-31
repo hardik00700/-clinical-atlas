@@ -79,6 +79,18 @@
     "tbFact": [
       "WHO TB fact sheet",
       "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+    ],
+    "t6WHO26": [
+      "WHO consolidated TB guidelines, module 4, second edition, Sept 2026",
+      "https://www.who.int/publications/i/item/9789240125124"
+    ],
+    "t6Burden": [
+      "WHO Global TB Report 2026, top findings (2025 estimates)",
+      "https://cdn.who.int/media/docs/default-source/hq-tuberculosis/top-findings-and-messages_english.pdf#page=1"
+    ],
+    "t6NTEP": [
+      "NTEP drug-resistant TB guidelines, integrated DS/DR diagnostic-treatment algorithm, Fig 2.1",
+      "https://tbcindia.mohfw.gov.in/wp-content/uploads/2025/03/National-Guidelines-for-Management-of-DR-TB_27-3-2025.pdf#page=24"
     ]
   },
   "rows": [
@@ -97,7 +109,9 @@
         "3.Asymptomatic disease"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1,
+      "group": 1
     },
     {
       "section": "definition",
@@ -116,7 +130,9 @@
         "10.Malnutrition"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 2,
+      "group": 2
     },
     {
       "section": "pathophysiology",
@@ -135,7 +151,9 @@
         "16.Microbiology"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4,
+      "group": 4
     },
     {
       "section": "pathophysiology",
@@ -153,7 +171,9 @@
         "16.Pathology"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4,
+      "group": 4
     },
     {
       "section": "presentation",
@@ -171,7 +191,9 @@
         "10.Immunocompromised patients"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6,
+      "group": 6
     },
     {
       "section": "presentation",
@@ -190,7 +212,9 @@
         "4.Drug history"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6,
+      "group": 6
     },
     {
       "section": "investigations",
@@ -207,7 +231,9 @@
         "5.False-negative results"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7,
+      "group": 7
     },
     {
       "section": "investigations",
@@ -224,7 +250,9 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7,
+      "group": 7
     },
     {
       "section": "investigations",
@@ -241,7 +269,9 @@
         "8.Targeted treatment"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7,
+      "group": 7
     },
     {
       "section": "differential",
@@ -258,7 +288,9 @@
         "6.Diagnostic pitfalls"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 8,
+      "group": 8
     },
     {
       "section": "management",
@@ -276,7 +308,9 @@
         "18.Guideline comparison"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10,
+      "group": 10
     },
     {
       "section": "management",
@@ -293,7 +327,9 @@
         "8.Treatment escalation"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10,
+      "group": 10
     },
     {
       "section": "pharmacology",
@@ -311,7 +347,9 @@
         "16.Pharmacology"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10,
+      "group": 10
     },
     {
       "section": "pharmacology",
@@ -328,7 +366,9 @@
         "9.Patient counselling"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10,
+      "group": 10
     },
     {
       "section": "contraindications",
@@ -345,7 +385,9 @@
         "16.Ophthalmology"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10,
+      "group": 10
     },
     {
       "section": "interactions",
@@ -361,7 +403,9 @@
         "10.Diabetes mellitus"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10,
+      "group": 10
     },
     {
       "section": "dose_adjustments",
@@ -379,7 +423,9 @@
         "10.Hepatic impairment"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10,
+      "group": 10
     },
     {
       "section": "management",
@@ -398,7 +444,9 @@
         "16.Pediatrics"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10,
+      "group": 10
     },
     {
       "section": "management",
@@ -415,7 +463,9 @@
         "11.Discharge criteria"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11,
+      "group": 11
     },
     {
       "section": "complications",
@@ -432,7 +482,9 @@
         "14.Return precautions"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12,
+      "group": 12
     },
     {
       "section": "follow_up",
@@ -451,7 +503,9 @@
         "14.Rehabilitation"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13,
+      "group": 13
     },
     {
       "section": "prognosis",
@@ -468,7 +522,9 @@
         "14.Recurrence risk"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13,
+      "group": 13
     },
     {
       "section": "follow_up",
@@ -487,7 +543,9 @@
         "16.PSM"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14,
+      "group": 14
     },
     {
       "section": "investigations",
@@ -503,7 +561,9 @@
         "15.Integrated questions"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7,
+      "group": 7
     },
     {
       "section": "investigations",
@@ -520,7 +580,9 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7,
+      "group": 7
     },
     {
       "section": "references",
@@ -535,7 +597,9 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-18",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15,
+      "group": 15
     },
     {
       "section": "references",
@@ -553,6 +617,345 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-18",
+      "reviewStatus": "source-reviewed",
+      "outline": 15,
+      "group": 15
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "TB infection versus TB disease",
+      "text": "Tuberculosis is caused by organisms of the Mycobacterium tuberculosis complex, most commonly affecting the lungs but able to involve other organs. TB infection means the immune response or other evidence indicates infection without clinical evidence of active disease; it is generally not infectious. TB disease is characterised by bacterial multiplication and clinical or bacteriological evidence, and pulmonary or laryngeal forms can transmit through airborne particles. Identify disease location, bacteriological confirmation, previous treatment and drug-susceptibility pattern rather than using the label TB alone. Drug-resistant disease requires a different pathway, and multidrug resistance involves at least isoniazid and rifampicin. Rifampicin resistance on an initial molecular assay triggers further resistance testing and programmatic care. A positive infection test is not equivalent to active disease and using an infection-prevention regimen in unrecognised active disease can be unsafe.",
+      "sources": [
+        "tbFact",
+        "tbLab",
+        "t6NTEP"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Etiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Global burden and the Indian context",
+      "text": "The 2026 WHO global report estimates that India accounted for about one quarter of global incident TB in 2025. This share is a model-based estimate for a population, not an individual risk, and a large case count reflects population size, exposure and disease risk as well as detection. TB disproportionately affects people facing crowding, barriers to care, undernutrition and other health inequities. Incidence means people developing disease during a period; notifications count people identified and reported by healthcare systems. They are not interchangeable. More testing or improved notification can change reported case trends without a matching change in actual incidence. NTEP provides a coordinated clinical and public-health framework. Local knowledge of referral and diagnostic access matters for an intern more than memorising an isolated national percentage.",
+      "sources": [
+        "t6Burden",
+        "tbFact"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Transmission, susceptibility and high-risk contacts",
+      "text": "Airborne transmission occurs when a person with infectious TB releases respiratory particles into shared air. Risk rises with repeated exposure in poorly ventilated spaces, but depends on infectiousness, duration and host factors. HIV and other causes of immune impairment, diabetes, undernutrition and smoking increase the risk of progression to disease in infected individuals. Children are particularly vulnerable to severe forms; pregnant and immunocompromised people need appropriately tailored assessment. Ask about household and occupational contacts, prior TB diagnosis or treatment, symptoms, immunosuppression and previous susceptibility results. Distinguish risk of exposure from risk of progression. A history of contact should trigger appropriate assessment and preventive services, not an automatic diagnosis. Infection prevention relies on early detection, appropriate respiratory precautions and ventilation, not routine surface disinfection alone.",
+      "sources": [
+        "tbFact",
+        "tbLab"
+      ],
+      "fields": [
+        "1.Risk factors",
+        "4.Travel and exposure history"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Immune containment and tissue injury",
+      "text": "Inhaled bacilli reach the respiratory tract and interact with alveolar macrophages. Cellular immune responses can contain infection within granulomatous inflammation, but control may be incomplete. A caseating granuloma is a characteristic pathology teaching pattern, not specific enough alone to prove the organism or its susceptibility. When containment fails, local disease or dissemination can occur. Cavitary pulmonary disease may communicate with airways and support a high bacillary burden, while haematogenous spread can seed distant organs. Host immunity influences the pattern: people with advanced immunosuppression may have atypical imaging or disseminated presentations without classic cavities. These mechanisms explain why imaging and host history help diagnostic reasoning but cannot replace microbiological investigation. The organism’s growth and the need to attack different bacterial populations also underlie the prolonged multidrug treatment approach.",
+      "sources": [
+        "tbPath",
+        "tbFact"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Mechanism of complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Natural history: infection, disease, recovery and recurrence",
+      "text": "Exposure does not inevitably lead to active disease. Infection may be contained for a long period before later progression, or disease may develop relatively soon, especially in vulnerable hosts. Symptoms of pulmonary disease can remain subtle over months, which provides a window for ongoing transmission before recognition. Some people with disease can transmit before recognising symptoms. Appropriate combination treatment can achieve cure, but response must be assessed over the treatment course, not assumed after cough improves. Recurrent symptoms after treatment may reflect relapse, reinfection or a different diagnosis, including structural lung sequelae. Persistent microbiological positivity or deterioration requires reassessment for drug resistance, adherence, complications and alternative causes. Exact infection dates or infectiousness cannot usually be inferred from one symptom timeline.",
+      "sources": [
+        "tbFact",
+        "tbPath",
+        "t6WHO26"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Incubation period"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical presentation beyond chronic cough",
+      "text": "Pulmonary TB can present with persistent cough, fever, night sweats, weight loss, chest discomfort or haemoptysis. Ask about symptom duration and change, prior antibiotics, contact history, previous TB therapy, nutrition and HIV risk with confidentiality. Examine breathing, oxygenation, weight, lymph nodes and relevant systems. The absence of stereotypical night sweats or a normal external chest examination does not exclude disease. Extrapulmonary manifestations depend on site: lymphadenopathy, pleural disease, focal neurological symptoms, vertebral pain or other organ dysfunction can be clues. Children and people with immune suppression can have nonclassic or paucibacillary presentations. Pursue targeted investigation in the appropriate clinical setting and consider competing infections and malignancy. Assess transmission precautions early when pulmonary disease is plausible, and document urgent signs independently of diagnostic confirmation.",
+      "sources": [
+        "tbFact",
+        "tbLab",
+        "tbEP"
+      ],
+      "fields": [
+        "4.Clinical assessment",
+        "3.Symptoms",
+        "4.Systemic examination"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Molecular diagnosis and resistance testing",
+      "text": "WHO recommends rapid diagnostics as the initial investigation in people with symptoms suggestive of TB. NTEP’s integrated approach uses upfront molecular testing and subsequent resistance assessment. A molecular result can identify MTB and, depending on the assay, markers of rifampicin or other drug resistance. Always read the organism and resistance result separately; no rifampicin resistance detected is not proof of susceptibility to all drugs. Smear microscopy is less sensitive in some clinical situations and does not identify species or drug susceptibility by itself. Mycobacterial culture and susceptibility testing remain essential complementary tools; a negative result does not exclude all disease. Obtain appropriate respiratory or site-specific material safely, using infection precautions. Chest imaging supports clinical assessment. TST and IGRA assess immune evidence of infection and cannot by themselves distinguish active disease from infection without disease.",
+      "sources": [
+        "tbLab",
+        "t6NTEP",
+        "tbFact"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Confirmatory test"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnosis in a chronic respiratory or systemic syndrome",
+      "text": "Chronic cough and constitutional symptoms require a broad differential including bacterial infection, malignancy, chronic lung disease and other opportunistic infections, particularly with immunosuppression. Haemoptysis may arise from active TB, previous structural damage or other causes. Imaging findings such as cavitation may also occur in non-TB infection or malignancy. Lymph node enlargement may represent TB, lymphoma or other infectious and inflammatory conditions. For extrapulmonary disease, choose investigations according to the anatomical syndrome, such as sampling fluid or tissue where clinically appropriate. A response to nonspecific antibiotics does not prove an alternative diagnosis, and a positive infection test does not establish that current symptoms are caused by TB. Interpret bacteriological testing, exposure, clinical findings and imaging together, and revise the differential if the course is atypical.",
+      "sources": [
+        "tbFact",
+        "tbLab"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and the distinction from infectivity",
+      "text": "Assess clinical severity separately from probability of transmission and resistance. Respiratory distress, hypoxaemia, major haemoptysis, altered consciousness, severe systemic illness, spinal neurological deficits and inability to sustain oral intake or medication are concerning. Children, people living with HIV or other immune impairment and patients with important comorbidities may require closer specialist monitoring. A patient with mild symptoms may still transmit pulmonary infection; conversely a severe nonpulmonary presentation may have different infection-control implications. Drug resistance affects treatment complexity and prognosis but is not itself a physiological score. Use institutional triage and relevant organ-specific assessments rather than an unverified universal TB severity score. Ensure an accessible plan for obtaining microbiology, initiating appropriate care and follow-up, with emergency pathways for unstable patients. Suspected central nervous system involvement, severe respiratory compromise and major bleeding require specialist assessment even while rapid laboratory results are pending.",
+      "sources": [
+        "tbFact",
+        "tbLab",
+        "t6WHO26"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Drug-sensitive and resistant treatment pathways",
+      "text": "Treatment is a combination of effective antimicrobials selected using susceptibility, disease site, age, weight, interactions and organ function. The NTEP integrated algorithm published in 2025 shows two months HRZE followed by four months HRE for the appropriate drug-susceptible pathway, while completing additional isoniazid/resistance assessment. H is isoniazid, R rifampicin, Z pyrazinamide and E ethambutol. Other WHO regimens and shorter options have specific eligibility criteria, and resistance changes the pathway entirely. The September 2026 WHO module includes updated resistant-TB regimens; do not transpose one regimen between different patients or presume local availability. Use NTEP-approved weight bands and current specialist guidance for actual prescription. Check hepatotoxicity and visual effects, neuropathy, and major rifampicin interactions with antiretrovirals, contraception and other medicines. Counsel about adherence and adverse effects, never simply add a single drug to a failing regimen.",
+      "sources": [
+        "t6NTEP",
+        "t6WHO26",
+        "tbAE"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Empirical treatment",
+        "18.Guideline comparison"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency signs and immediate escalation",
+      "text": "Acute respiratory deterioration, significant haemoptysis, neurological deficit, seizures or altered consciousness require emergency assessment and appropriate supervision. Protect staff and others with airborne precautions when infectious pulmonary TB is suspected, while ensuring that isolation does not delay resuscitation. Severe headache or focal neurology may indicate central nervous system involvement requiring prompt specialist investigation; vertebral symptoms with new weakness or sphincter dysfunction raise concern for spinal complications. During treatment, jaundice, serious rash, vision changes or profound worsening require urgent medication safety assessment instead of reassurance. Communicate previous treatment and resistance history, exposure information and tests to the receiving team. This educational overview does not establish haemoptysis intervention, meningitis therapy or adverse-drug-reaction restart algorithms; those require current specialist pathways.",
+      "sources": [
+        "tbFact",
+        "tbEP",
+        "tbAE"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Referral criteria"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications from disease and treatment",
+      "text": "Pulmonary disease can result in irreversible structural damage and recurrent respiratory morbidity, even after successful antimicrobial treatment. Disseminated TB and extrapulmonary disease can injure the nervous system, spine or other organs. Persistent symptoms therefore do not automatically mean resistance or relapse; investigate new microbiological evidence, damage and alternative conditions. Medicines can also cause significant harm. Isoniazid is associated with neuropathy and liver injury, rifampicin with major interactions and liver injury, pyrazinamide with hepatotoxicity and joint symptoms, and ethambutol with visual toxicity. Orange discoloration of body fluids with rifampicin is an expected effect, unlike jaundice or new visual changes, which merit urgent assessment. Monitoring and dose adjustments must be based on actual treatment and patient characteristics.",
+      "sources": [
+        "tbFact",
+        "tbEP",
+        "tbAE"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "17.Complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Treatment response and sustained care",
+      "text": "Follow-up aims to achieve effective therapy, resolution of symptoms, appropriate bacteriological monitoring, adherence and management of toxicity. Confirm that the patient understands the exact regimen, knows where to obtain medicines and can access help when adverse symptoms arise. Record clinical trajectory, weight and relevant investigations; follow NTEP schedule for microbiological monitoring and ascertain outcomes according to its definitions. Significant nonresponse warrants reassessment of susceptibility, doses, adherence, absorption and alternative diagnoses rather than empirically extending or adding a single drug. A person with prior severe pulmonary involvement may have ongoing respiratory symptoms despite cure, requiring evaluation for sequelae. Recurrent fever, cough or haemoptysis after treatment merits renewed assessment. Avoid assuming the infection is cleared, or relapsed, solely from symptom change.",
+      "sources": [
+        "t6WHO26",
+        "tbLab",
+        "tbFact"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Return precautions"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and contact management",
+      "text": "Prompt diagnosis and appropriate treatment of infectious disease are central to reducing transmission. Use ventilation, respiratory hygiene and appropriate masks or respirators according to risk and healthcare infection-control policy. Household and other significant contacts should be evaluated through the programme, particularly young children and immunocompromised people. Distinguish TB infection from active disease before offering preventive treatment: TST or IGRA may inform infection assessment, but a positive test does not rule out active disease. BCG vaccination protects young children from severe TB manifestations; it is not proof against future disease. NTEP notification and linkage to treatment make individual care part of the public health response. Reduce stigma and support disclosure to relevant health professionals and access to treatment rather than punitive measures.",
+      "sources": [
+        "tbFact",
+        "t6NTEP",
+        "tbNotify"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Patient education"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Guidelines, dates and major care boundaries",
+      "text": "For treatment and care consult the second edition WHO consolidated Module 4 published in September 2026, which updates several drug-resistant pathways and consolidates childhood management. Indian NTEP integrated diagnostic and therapeutic guidance is the local implementation reference; the 2025 drug-resistant TB guideline includes an integrated drug-sensitive and resistant algorithm. Use WHO’s current TB fact sheet and Global TB Report 2026 for disease concepts and population estimates, CDC clinical laboratory information for testing principles, and CDC adverse-event information for drug safety teaching. These links do not establish approval of an autonomous prescribing app. Exact local weight-band dosing, special-site durations, regimen eligibility, drug interactions and toxicity management require the current local programme and clinician advice. The older passages remain preserved, and current recommendations must be reconciled where versions differ.",
+      "sources": [
+        "t6WHO26",
+        "t6NTEP",
+        "tbFact",
+        "tbLab",
+        "tbAE",
+        "t6Burden"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ: TB — infection test versus disease",
+      "text": "A person with cough has a positive IGRA. Does this confirm active pulmonary TB? A Yes. B No; evaluate for TB disease with appropriate clinical and microbiological testing. C It proves rifampicin resistance. D It excludes infection. Answer B. IGRA cannot differentiate infection and disease.",
+      "sources": [
+        "tbFact",
+        "tbLab"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ: TB — rifampicin resistance",
+      "text": "A molecular assay reports MTB detected and rifampicin resistance detected. A Routine drug-sensitive course without review. B Refer to the NTEP resistant-TB pathway and complete appropriate susceptibility testing. C Single-drug add-on. D Ignore the resistance line. Answer B.",
+      "sources": [
+        "t6NTEP"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Original MCQ: TB — medication toxicity",
+      "text": "A patient on ethambutol reports new colour vision difficulty. A Reassure. B Urgent assessment of possible ocular toxicity. C Increase dose. D Assume orange urine causes the change. Answer B. New visual effects are serious.",
+      "sources": [
+        "tbAE"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Original MCQ: TB — household contact",
+      "text": "An exposed young child has no cough. A No assessment needed. B Programme-based contact assessment and preventive care where indicated after excluding active disease. C Automatically diagnose TB. D Treat with one dose of rifampicin. Answer B.",
+      "sources": [
+        "tbFact"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     }
   ]
