@@ -1,0 +1,398 @@
+{
+  "id": 227,
+  "title": "Acute appendicitis — diagnosis and surgical decisions",
+  "related": [],
+  "refs": {
+    "icmrBatch227": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567743_appendicitis.pdf"
+    ],
+    "appWSES": [
+      "WSES Jerusalem guidelines 2025 edition, published 2026",
+      "https://pubmed.ncbi.nlm.nih.gov/41604201/"
+    ],
+    "appMSD": [
+      "MSD Professional appendicitis",
+      "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Definition and classification",
+      "text": "Acute appendicitis is inflammation of the vermiform appendix. Distinguish uncomplicated disease from complicated disease involving perforation, abscess, diffuse peritonitis or other significant complications. This distinction guides the relative roles of operative management, antibiotics and potential drainage. Symptoms alone may not reliably classify disease, so integrate clinical assessment and imaging when appropriate. Appendicitis is an important cause of acute abdomen but is not synonymous with every episode of right iliac fossa pain.",
+      "sources": [
+        "appWSES",
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Epidemiology and clinical relevance",
+      "text": "Appendicitis is among the most frequent abdominal surgical emergencies globally. It can occur across age groups, including children, pregnancy and older adults, although presentation may differ. Referral patterns and imaging access influence reported negative appendectomy and perforation rates. Atypical symptoms may delay recognition in younger, older, pregnant or immunocompromised patients. Maintain clinical suspicion when the pain evolves or initial examination is equivocal.",
+      "sources": [
+        "appWSES",
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Etiology and precipitating processes",
+      "text": "Obstruction of the appendiceal lumen by lymphoid hyperplasia, an appendicolith or less common causes may contribute to inflammation; obstruction is not demonstrable in every case. In older patients, an underlying neoplasm may be relevant in selected presentations. Recent illness, bowel symptoms and exposures help assess other diagnoses rather than prove a specific cause. The presence of an appendicolith can influence treatment selection and recurrence risk when conservative management is considered.",
+      "sources": [
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Pathophysiology and pain migration",
+      "text": "Luminal distension and inflammation activate visceral afferents, producing poorly localized central abdominal pain. Extension to the adjacent parietal peritoneum produces more localized right lower quadrant tenderness. Progressive swelling, bacterial proliferation and impaired perfusion can lead to gangrene and perforation. The anatomical position of the appendix alters local signs, such as pelvic or retrocaecal patterns. A localized abscess may form when surrounding tissues contain perforation.",
+      "sources": [
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Progression and complications",
+      "text": "Some uncomplicated cases remain localized or respond to selected antibiotic treatment, while others progress to perforation. Complicated disease can produce localized phlegmon or abscess, diffuse peritonitis or sepsis. The exact trajectory cannot be inferred from duration alone. Serial reassessment matters if the diagnosis remains uncertain. A patient with worsening pain or systemic illness requires prompt surgical review, even if initial imaging or laboratory results were nondiagnostic.",
+      "sources": [
+        "appWSES",
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical history and examination",
+      "text": "Ask about pain onset, migration, nausea, vomiting, appetite, bowel and urinary symptoms and pregnancy possibility. Examine vital signs, hydration, focal tenderness and peritoneal irritation. McBurney point tenderness, pain with movement and guarding can support suspicion, but no single sign rules appendicitis in or out. A pelvic or retrocaecal appendix may produce less typical localization. Avoid repeated painful provocative maneuvers when peritoneal signs are already present.",
+      "sources": [
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Diagnostic work-up",
+      "text": "Use history, examination, inflammatory markers and risk tools to guide imaging. Ultrasound is helpful when radiation should be minimized; CT is often used in adults with unresolved diagnostic uncertainty, and MRI may be appropriate in pregnancy where available. A nondiagnostic ultrasound is not automatically a negative result. Check pregnancy status and urinalysis where relevant. Imaging and investigation should not delay resuscitation or necessary surgical assessment in an unstable patient.",
+      "sources": [
+        "appWSES",
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnoses",
+      "text": "Consider gastroenteritis, mesenteric adenitis, terminal ileitis, ureteral stones, urinary infection and gynaecologic causes such as ectopic pregnancy, pelvic infection or ovarian torsion. In children and older adults the differential and examination reliability vary. Peritoneal irritation can occur with other surgical emergencies. Pregnancy testing and appropriate pelvic or urinary assessment may change the pathway. Do not anchor on appendicitis when shock or pain pattern suggests a different emergency.",
+      "sources": [
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and risk tools",
+      "text": "Clinical scores such as Alvarado or AIR can support risk stratification and imaging decisions but are not stand-alone diagnoses. Assess peritonitis, fever, haemodynamics, laboratory trends and imaging evidence of complicated disease. Complicated appendicitis, immunocompromise or physiological instability changes management urgency. Consider patient preference, follow-up reliability, appendicolith and risk of failure if discussing a nonoperative pathway. Clinical deterioration overrides a reassuring earlier score.",
+      "sources": [
+        "appWSES"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Management and definitive treatment",
+      "text": "Laparoscopic appendectomy remains a standard definitive surgical approach. Antibiotic-only treatment is an option for carefully selected uncomplicated cases after appropriate confirmation, discussion of recurrence or failure and reliable follow-up. Complicated appendicitis may require surgery, drainage or a tailored staged approach depending on abscess, peritonitis and local expertise. Provide appropriate analgesia, fluids and antimicrobial care under a surgical pathway. Antibiotic choice and duration depend on disease complexity, source control and local policy.",
+      "sources": [
+        "appWSES"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency management and red flags",
+      "text": "Signs of generalized peritonitis, sepsis, hypotension, marked deterioration or uncontrolled pain require urgent surgical and resuscitation assessment. Stabilize airway, circulation and hydration as indicated, obtain appropriate access and arrange senior surgical input. Severe abdominal pain during pregnancy requires prompt evaluation of obstetric and surgical causes. The option of delaying uncomplicated appendectomy within a supervised hospital pathway must never be misapplied as advice to wait at home with worsening symptoms.",
+      "sources": [
+        "appWSES",
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and postoperative concerns",
+      "text": "Complications include perforation, appendiceal abscess, diffuse peritonitis, sepsis and ileus. Postoperative infection, intra-abdominal collection and other procedure-related complications require reassessment if pain, fever or vomiting worsen. Persistent symptoms after nonoperative treatment can indicate failure or recurrence. In selected patients managed for complicated appendicitis with abscess, follow-up evaluation for possible neoplasm is important, especially when age or imaging features raise concern.",
+      "sources": [
+        "appWSES",
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Follow-up and recovery",
+      "text": "Provide postoperative wound and symptom instructions, analgesia review and planned follow-up according to the surgical service. Patients treated nonoperatively need clear information about possible recurrence, treatment failure and how to obtain urgent review. Confirm resolution of complicated disease and any indicated further investigation. Fever, increasing abdominal pain, persistent vomiting or inability to tolerate fluids require reassessment. Recovery expectations depend on disease severity and treatment approach.",
+      "sources": [
+        "appWSES"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and early recognition",
+      "text": "There is no reliable routine lifestyle intervention that prevents appendicitis. Prevention of complications relies on early recognition, timely assessment and appropriate surgical access. Avoid using unprescribed antibiotics or laxatives as substitutes for evaluation of persistent focal abdominal pain. Education should emphasize changing symptoms and red flags, particularly in groups with atypical presentations. Clinically directed follow-up reduces avoidable delay after an inconclusive initial assessment.",
+      "sources": [
+        "appMSD",
+        "appWSES"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Guideline scope",
+      "text": "The 2025 WSES Jerusalem guideline edition published in 2026 covers diagnostic scores, imaging, operative and selected nonoperative treatment, antibiotics and follow-up across populations. MSD Professional provides clinical and anatomical context. The Indian ICMR workflow is retained as a local catalogue resource. Exact operative timing, medication regimens and selection for conservative care are specialist decisions. This educational first pass is not independently clinician-approved.",
+      "sources": [
+        "appWSES",
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Pain migration",
+      "text": "Central pain becomes localized to the right lower quadrant. A Parietal peritoneal irritation. B Always kidney stones. C No inflammation. D Only gastric acid. Answer A.",
+      "sources": [
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Unclear ultrasound",
+      "text": "Appendix not visualized on ultrasound; symptoms persist. A Appendicitis excluded. B Reassess and consider appropriate additional imaging. C Discharge without advice. D Ignore. Answer B.",
+      "sources": [
+        "appWSES"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Score",
+      "text": "How should a clinical risk score be used? A Support assessment, not replace it. B Confirm universally. C Avoid examination. D Ignore complications. Answer A.",
+      "sources": [
+        "appWSES"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Uncomplicated care",
+      "text": "Who may be offered nonoperative treatment? A Carefully selected confirmed uncomplicated cases. B All in shock. C Every perforation. D No follow-up. Answer A.",
+      "sources": [
+        "appWSES"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Peritonitis",
+      "text": "Diffuse guarding and hypotension develop. A Urgent surgical/resuscitation assessment. B Elective review next month. C Oral laxative. D No action. Answer A.",
+      "sources": [
+        "appWSES"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Original MCQ — Reproductive age",
+      "text": "Lower abdominal pain in a patient of reproductive age. A Consider pregnancy-related causes. B Pregnancy irrelevant. C Always appendicitis. D No differential. Answer A.",
+      "sources": [
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Original MCQ — Appendicolith",
+      "text": "An appendicolith is demonstrated. A It can affect nonoperative selection. B All antibiotic decisions identical. C Always harmless. D No relevance. Answer A.",
+      "sources": [
+        "appWSES"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Original MCQ — Abscess",
+      "text": "Complicated appendicitis with abscess treated nonoperatively. A Specialist follow-up for resolution and selected neoplasm evaluation. B Never review. C Assume permanent cure. D Ignore symptoms. Answer A.",
+      "sources": [
+        "appWSES"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Anatomic variation",
+      "text": "Retrocaecal appendix suspected. A Typical findings may be altered. B All signs identical. C Appendicitis impossible. D No exam needed. Answer A.",
+      "sources": [
+        "appMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}

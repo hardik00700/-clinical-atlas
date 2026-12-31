@@ -1,0 +1,397 @@
+{
+  "id": 205,
+  "title": "Psoriasis — clinical pattern and systemic effects",
+  "related": [],
+  "refs": {
+    "icmrBatch205": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_psoriasis.pdf"
+    ],
+    "psoMSD": [
+      "MSD Professional psoriasis",
+      "https://www.msdmanuals.com/professional/dermatologic-disorders/psoriasis-and-other-papulosquamous-disorders/psoriasis"
+    ],
+    "psoNICE": [
+      "NICE CG153 psoriasis assessment and management",
+      "https://www.nice.org.uk/guidance/cg153/chapter/recommendations"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Chronic inflammatory skin disease",
+      "text": "Psoriasis is a chronic immune-mediated disease characterized by inflammatory plaques and accelerated epidermal turnover. Plaque psoriasis is the common pattern; guttate, flexural, palmoplantar, pustular and erythrodermic forms have distinct appearances and management implications. Nail disease and psoriatic arthritis may accompany skin symptoms. It is not a contagious skin infection. The diagnosis and impact extend beyond visible scale: special-site involvement and joint symptoms can substantially impair function.",
+      "sources": [
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Population and burden",
+      "text": "Psoriasis occurs across ages and populations. Its burden includes itch, pain, visible lesions, sleep disturbance, occupational restrictions and stigma in addition to objective skin area. Frequency estimates vary by diagnostic method and population. Patients may first present in primary care with a scalp or nail problem rather than extensive plaques. The burden of joint and cardiometabolic comorbidity warrants attention even if skin symptoms are the presenting concern.",
+      "sources": [
+        "psoMSD",
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Etiology and triggers",
+      "text": "Genetic susceptibility interacts with dysregulated immunity and environmental triggers. Family history supports suspicion; infection such as streptococcal pharyngitis can precede guttate psoriasis. Skin trauma may provoke lesions at injured sites, the Koebner phenomenon. Certain drugs and withdrawal of systemic glucocorticoids can aggravate psoriasis in some patients. Ask about chronology, prior treatments and triggers; avoid claiming that dietary changes or stress alone cause or cure the disease.",
+      "sources": [
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Inflammatory pathway",
+      "text": "Immune signaling involving T cells and cytokines including the IL-23/IL-17 axis drives keratinocyte hyperproliferation and abnormal differentiation. This produces epidermal thickening, scale and inflammatory vascular changes. The pathway explains why topical anti-inflammatory agents, systemic agents and targeted biologic treatments can be effective. A classic histologic pattern can support diagnosis, but not every plaque is psoriasis. Treatment choice reflects severity, phenotypic pattern, comorbidity and safety.",
+      "sources": [
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Variable chronic course",
+      "text": "Psoriasis usually has a relapsing course, with changes in lesion activity and distribution over time. Guttate lesions can improve or evolve into chronic plaque disease. A patient with limited skin involvement may develop joint symptoms independently of the visible skin activity. Generalized pustular or erythrodermic disease can deteriorate rapidly and needs distinct triage. Long-term management aims to control symptoms and inflammation, maintain function and monitor comorbid disease.",
+      "sources": [
+        "psoMSD",
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "History and examination",
+      "text": "Look for sharply demarcated scaly plaques on extensor surfaces, scalp or other characteristic sites. In folds scale may be minimal. Examine nails for pitting, onycholysis and subungual changes. Ask about inflammatory joint pain, morning stiffness, dactylitis and enthesitis symptoms. Assess pain, itch and effects on function. Inspect for widespread redness, pustules and systemic illness. Do not traumatize plaques simply to elicit signs such as pinpoint bleeding.",
+      "sources": [
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Clinical diagnosis and investigations",
+      "text": "Diagnosis is generally clinical. Atypical morphology may warrant scraping to assess a fungal mimic or skin biopsy under specialist guidance. Assess extent, special sites and impact on quality of life, and screen for possible psoriatic arthritis. Before systemic treatment, obtain the drug-specific baseline tests and infection screening required by the selected regimen. Laboratory abnormalities are not diagnostic of psoriasis and should be interpreted in their own clinical context.",
+      "sources": [
+        "psoMSD",
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Recognizing mimics",
+      "text": "Seborrhoeic dermatitis, tinea, eczema, lichen planus and other papulosquamous conditions can resemble psoriasis. Annular plaques with an advancing scaly border suggest dermatophyte infection, while scalp psoriasis may extend beyond the hairline and be well demarcated. Nail fungal disease and psoriasis can coexist. A diffuse red or pustular eruption with illness may have infectious or drug-related causes. Reconsider the diagnosis when lesions are atypical or do not respond as expected.",
+      "sources": [
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and special-site disease",
+      "text": "Assess body surface involvement, plaque severity and patient impact, including scalp, palms, soles, nails and genital areas. PASI and DLQI can support specialist assessment but do not replace evaluation of functional disability or joint disease. NICE advises urgent specialist assessment for generalized pustular or erythrodermic psoriasis and regular assessment for psoriatic arthritis. Children and patients with uncertain or severe disease need appropriate specialist review.",
+      "sources": [
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Treatment pathway",
+      "text": "Topical treatment is usually the starting point for limited plaque disease; emollients, topical corticosteroids and vitamin D analogues may be used according to site and regimen. Face and flexures require particular caution with potent steroids. Phototherapy, conventional systemic agents and targeted biologics are options for selected more extensive or refractory disease under specialist care. Choice depends on efficacy, access, pregnancy plans, infection risk and monitoring. Do not taper or initiate systemic treatment without an agreed plan.",
+      "sources": [
+        "psoNICE",
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Urgent presentations",
+      "text": "Generalized pustular psoriasis and erythroderma may be associated with fever, physiological instability, fluid loss and infection risk. Arrange same-day specialist assessment, and emergency stabilization where the patient is unwell. Consider severe drug reaction, infection and other causes of erythroderma. Worsening joint pain with marked swelling or fever also needs assessment for alternative acute pathology. Do not treat a widespread systemic illness as routine stable plaque psoriasis.",
+      "sources": [
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and associated diseases",
+      "text": "Psoriatic arthritis can cause irreversible joint damage if untreated. Nail changes, painful fissures and special-site lesions can impair activity. Severe psoriasis is associated with cardiometabolic and psychological comorbidity; assess cardiovascular risk and mental health as appropriate. Treatment harms vary by drug, including infection and organ toxicity for some systemic agents. New fever or unexplained symptoms during immunosuppression require clinical assessment instead of attributing everything to psoriasis.",
+      "sources": [
+        "psoMSD",
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Follow-up and monitoring",
+      "text": "Review disease control, tolerability, adherence, quality of life and joint symptoms. NICE recommends annual assessment for psoriatic arthritis, and suspected cases warrant rheumatology referral. Monitor the laboratory and infection risks associated with any systemic regimen. When topical treatment is ineffective, check application technique, site and diagnosis rather than automatically increasing potency. Agree a flare plan and communicate which team is responsible for prescribing and monitoring.",
+      "sources": [
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention of avoidable complications",
+      "text": "There is no guaranteed prevention of psoriasis. Support smoking cessation, cardiovascular risk management, feasible physical activity and treatment of relevant comorbidities without stigma. Gentle skin care and safe medication use may reduce avoidable irritation and complications. Encourage early reporting of joint swelling, prolonged stiffness, widespread pustules or fever. Assess psychological distress and access barriers alongside skin symptoms; supportive measures complement medical treatment rather than replace it.",
+      "sources": [
+        "psoNICE",
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Guidelines and treatment limits",
+      "text": "NICE CG153 gives a staged approach to assessment, topical therapy, phototherapy, systemic treatment and referral. MSD Professional provides phenotype and pathophysiology context. The ICMR catalogue workflow is also linked for Indian practice. Use age- and site-appropriate regimens, specialist eligibility and medication safety monitoring; there is no universal prescription for all phenotypes. This chapter is an educational first pass, not independently clinically approved.",
+      "sources": [
+        "psoNICE",
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Nails",
+      "text": "Which finding supports nail psoriasis? A Pitting. B Clubbing only. C Koilonychia only. D Every nail normal. Answer A.",
+      "sources": [
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Immune axis",
+      "text": "Which signaling pathway is relevant in psoriasis? A IL-23/IL-17. B Insulin only. C Aldosterone only. D No immune contribution. Answer A.",
+      "sources": [
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Original MCQ — Annular lesion",
+      "text": "A single annular plaque has advancing scale. A Consider tinea. B Psoriasis proved. C No differential. D Systemic therapy immediately. Answer A.",
+      "sources": [
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Pustular flare",
+      "text": "Widespread pustules with fever develop. A Urgent specialist assessment. B Routine emollient only. C Ignore. D Delay one month. Answer A.",
+      "sources": [
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Joint risk",
+      "text": "Morning stiffness and swollen digits develop with psoriasis. A Assess possible psoriatic arthritis. B Only skin care. C No arthritis possible. D Ignore. Answer A.",
+      "sources": [
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Treatment site",
+      "text": "Which especially requires careful topical steroid potency choice? A Face and flexures. B No site matters. C Always strongest. D No monitoring. Answer A.",
+      "sources": [
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Original MCQ — Trauma",
+      "text": "New plaques arise at injury sites. A Koebner phenomenon. B Raynaud phenomenon. C Cullen sign. D Trousseau sign. Answer A.",
+      "sources": [
+        "psoMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Original MCQ — Joint screening",
+      "text": "A patient has stable plaques. A Still assess inflammatory joint symptoms regularly. B Never assess joints. C Only PASI matters. D No follow-up. Answer A.",
+      "sources": [
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Original MCQ — Comorbidity",
+      "text": "Severe psoriasis warrants review of which additional domain? A Cardiometabolic risk. B Only hair length. C None. D Always surgery. Answer A.",
+      "sources": [
+        "psoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}

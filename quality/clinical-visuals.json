@@ -3519,5 +3519,184 @@
         "detail": "Specialist interprets morphology, histology and immunology together."
       }
     ]
+  },
+  {
+    "id": "core205-batch4",
+    "topic": 205,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Skin extent and joint risk",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "psoNICE"
+    ],
+    "steps": [
+      {
+        "label": "Describe phenotype",
+        "detail": "Plaque, guttate, special-site or systemic red flags."
+      },
+      {
+        "label": "Measure impact",
+        "detail": "Extent, function and quality of life."
+      },
+      {
+        "label": "Assess joints",
+        "detail": "Inflammatory stiffness, swelling and dactylitis."
+      },
+      {
+        "label": "Select care",
+        "detail": "Topical, specialist treatment or urgent referral based on clinical features."
+      }
+    ]
+  },
+  {
+    "id": "core221-batch4",
+    "topic": 221,
+    "outline": 11,
+    "kind": "flow",
+    "title": "Resuscitate before definitive localization",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "bleedICMR",
+      "bleedNICE"
+    ],
+    "steps": [
+      {
+        "label": "Recognize overt hemorrhage",
+        "detail": "History, perfusion, vital signs and risk factors."
+      },
+      {
+        "label": "Stabilize",
+        "detail": "Access, monitoring, crossmatch and local hemorrhage protocol."
+      },
+      {
+        "label": "Identify pathway",
+        "detail": "Suspected variceal, nonvariceal or lower source."
+      },
+      {
+        "label": "Control bleeding",
+        "detail": "Timely appropriate endoscopy or escalation to interventional/surgical care."
+      }
+    ]
+  },
+  {
+    "id": "core227-batch4",
+    "topic": 227,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Acute right lower quadrant pain",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "appWSES",
+      "appMSD"
+    ],
+    "steps": [
+      {
+        "label": "Triage",
+        "detail": "Look for instability and generalized peritonitis."
+      },
+      {
+        "label": "Assess",
+        "detail": "History, examination, laboratory tests and risk stratification."
+      },
+      {
+        "label": "Image as appropriate",
+        "detail": "Choose population-specific imaging."
+      },
+      {
+        "label": "Decide",
+        "detail": "Uncomplicated or complicated disease; surgical review and individualized treatment."
+      }
+    ]
+  },
+  {
+    "id": "core230-batch4",
+    "topic": 230,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Identify the biliary syndrome",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "gallNICE",
+      "gallMSD"
+    ],
+    "steps": [
+      {
+        "label": "No symptoms",
+        "detail": "Incidental gallbladder stone usually observed."
+      },
+      {
+        "label": "Colic",
+        "detail": "Evaluate for definitive gallbladder treatment."
+      },
+      {
+        "label": "Persistent pain or fever",
+        "detail": "Assess acute cholecystitis and infection."
+      },
+      {
+        "label": "Jaundice or systemic illness",
+        "detail": "Assess duct obstruction/cholangitis urgently."
+      }
+    ]
+  },
+  {
+    "id": "core234-batch4",
+    "topic": 234,
+    "outline": 11,
+    "kind": "flow",
+    "title": "Do not miss dangerous sickle complications",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "scdInf",
+      "scdChest",
+      "scdStroke"
+    ],
+    "steps": [
+      {
+        "label": "Fever",
+        "detail": "Immediate infection assessment."
+      },
+      {
+        "label": "Respiratory symptoms",
+        "detail": "Evaluate acute chest syndrome."
+      },
+      {
+        "label": "Focal neurological change",
+        "detail": "Emergency stroke assessment."
+      },
+      {
+        "label": "Severe anaemia or instability",
+        "detail": "Urgent haematology and resuscitation assessment."
+      }
+    ]
+  },
+  {
+    "id": "core244-batch4",
+    "topic": 244,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Interpret bilirubin before choosing treatment",
+    "caption": "Original teaching diagram; apply local guidance and clinical supervision.",
+    "sources": [
+      "neoNICE"
+    ],
+    "steps": [
+      {
+        "label": "Age and gestation",
+        "detail": "Record postnatal age in hours and gestational age."
+      },
+      {
+        "label": "Measure",
+        "detail": "Use appropriate serum or transcutaneous assessment."
+      },
+      {
+        "label": "Plot on correct chart",
+        "detail": "Compare with treatment and escalation thresholds; review risk."
+      },
+      {
+        "label": "Act and review",
+        "detail": "Phototherapy/urgent escalation if indicated, feeding support and defined follow-up."
+      }
+    ]
   }
 ]

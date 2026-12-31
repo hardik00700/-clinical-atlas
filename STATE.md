@@ -7,19 +7,19 @@ Generated from canonical app data using `node tools/workflow.cjs refresh-state`.
 - topics: 565
 - coreTopics: 100
 - archiveTopics: 465
-- coreExpanded: 44
-- coreExplicit15: 42
+- coreExpanded: 50
+- coreExplicit15: 48
 - coreSubstantiveCandidates: 29
-- explicit15: 49
+- explicit15: 55
 - legacyExpanded: 48
-- brief: 468
-- depthReview: 16
+- brief: 462
+- depthReview: 22
 - substantiveCandidates: 33
-- expanded: 97
+- expanded: 103
 - structuralErrors: 0
 - legacyWarnings: 344
-- mappedCurriculumLinks: 5703
-- missingSectionTags: 4390
+- mappedCurriculumLinks: 5805
+- missingSectionTags: 4360
 - limitedCurrentClaimChecks: 349
 - independentClinicianApprovals: 0
 

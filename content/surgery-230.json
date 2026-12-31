@@ -1,0 +1,401 @@
+{
+  "id": 230,
+  "title": "Gallstone disease — gallbladder, bile duct and complications",
+  "related": [
+    223
+  ],
+  "refs": {
+    "icmrBatch230": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567742_gall_stone_disease.pdf"
+    ],
+    "gallNICE": [
+      "NICE CG188 gallstone disease",
+      "https://www.nice.org.uk/guidance/cg188/chapter/Recommendations"
+    ],
+    "gallMSD": [
+      "MSD Professional cholelithiasis",
+      "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Define the symptomatic and incidental stone",
+      "text": "Gallstone disease includes stones in the gallbladder or bile ducts and the consequences of their migration or obstruction. Asymptomatic gallbladder calculi differ from biliary colic, acute cholecystitis, common bile duct stones, ascending cholangitis and biliary pancreatitis. A stone seen on ultrasound may be incidental and should be correlated with symptoms. These syndromes require different urgency and intervention strategies.",
+      "sources": [
+        "gallNICE",
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Epidemiology and burden",
+      "text": "Gallstones are common and many remain asymptomatic. The frequency of detected stones depends on age, population, metabolic risk and use of abdominal imaging. Symptomatic gallstone disease is a common reason for surgery. Bile duct obstruction, pancreatitis and infection account for important emergency presentations. Do not assume that every person with an incidental stone will become symptomatic or should immediately undergo surgery.",
+      "sources": [
+        "gallMSD",
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Stone types and risk factors",
+      "text": "Cholesterol and pigment stones form through different biochemical processes. Factors linked to cholesterol calculi include age, metabolic conditions, genetics and pregnancy-related changes. Pigment stones can be associated with chronic haemolysis or biliary infection depending on subtype. Biliary stasis contributes to stone formation. Ask about previous symptoms, haemolytic disease and prior biliary procedures. Classical risk associations are neither diagnostic criteria nor a substitute for imaging.",
+      "sources": [
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Pathophysiology of obstruction",
+      "text": "Cholesterol supersaturation, crystal nucleation and impaired gallbladder emptying contribute to cholesterol stones. Transient cystic duct obstruction may generate biliary colic; persistent obstruction and inflammation can lead to acute cholecystitis. A stone in the common bile duct may obstruct bile flow, producing jaundice or cholangitis if infection develops. Obstruction at the ampulla can trigger acute pancreatitis. Distinguish the anatomical level of obstruction by clinical features and investigations.",
+      "sources": [
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Natural history",
+      "text": "Incidentally discovered asymptomatic gallbladder calculi often need no treatment unless symptoms or specific indications develop. Biliary colic may recur and can precede acute cholecystitis or ductal complications. Persistent pain, fever, jaundice or systemic deterioration suggest a complication rather than uncomplicated colic. Clinical decisions depend on stone location and symptoms; an asymptomatic bile duct stone is managed differently from a silent gallbladder stone.",
+      "sources": [
+        "gallNICE",
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical features and examination",
+      "text": "Typical biliary pain is severe, steady epigastric or right upper quadrant pain that may radiate to the back or shoulder and be associated with nausea. Prolonged pain, fever and localized tenderness suggest acute cholecystitis; jaundice with fever raises concern for cholangitis. Assess haemodynamic status, temperature, tenderness and peritoneal signs. Murphy sign supports inflammation but cannot alone establish the diagnosis. Consider cardiac, pancreatic, peptic and other abdominal causes.",
+      "sources": [
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Investigations and sequencing",
+      "text": "NICE recommends liver function tests and ultrasound for suspected gallstone disease. Ultrasound evaluates gallbladder stones, features of inflammation and bile duct dilation. If duct stones are still suspected despite nondiagnostic ultrasound because liver tests are abnormal or the duct is dilated, MRCP may be appropriate; EUS can help when MRCP is inconclusive. In acute illness consider blood count, renal function, inflammatory markers, lipase and cultures as indicated.",
+      "sources": [
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnosis",
+      "text": "Right upper quadrant or epigastric pain may represent peptic disease, pancreatitis, hepatitis, pneumonia, renal colic or cardiac ischaemia. Acute cholecystitis and cholangitis are different: the former concerns gallbladder inflammation while the latter involves infected obstructed bile ducts. Gallstone pancreatitis may coexist with duct stones. A patient with shock or atypical pain needs evaluation for serious alternatives; incidental gallstones must not distract from another diagnosis.",
+      "sources": [
+        "gallMSD",
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Assess syndrome and urgency",
+      "text": "Identify whether the patient has incidental gallbladder stones, symptomatic uncomplicated biliary colic, acute cholecystitis, suspected duct stones, cholangitis or pancreatitis. Vital signs, jaundice, fever, pain duration, liver tests and imaging inform classification. Systemic infection or organ dysfunction requires urgent escalation. Surgical fitness and local expertise influence definitive treatment. A patient with normal initial ultrasound but ongoing suspicion of duct disease may still require further imaging.",
+      "sources": [
+        "gallNICE",
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Management choices",
+      "text": "NICE recommends no routine treatment for asymptomatic gallbladder stones in an otherwise normal gallbladder and biliary tree. Symptomatic gallbladder stones generally warrant laparoscopic cholecystectomy evaluation; acute cholecystitis is offered early laparoscopic surgery within one week of diagnosis in the NICE pathway. Duct stones require appropriate duct clearance, by endoscopic or surgical approaches, and gallbladder management as indicated. Provide analgesia and antibiotics when infection is suspected according to local protocols.",
+      "sources": [
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency cholangitis and severe complications",
+      "text": "Fever, jaundice and biliary pain suggest cholangitis; hypotension or altered consciousness implies dangerous systemic illness. Assess sepsis and organ function, initiate appropriate monitored treatment and arrange urgent specialist assessment for biliary drainage. Severe cholecystitis or pancreatitis also requires appropriate inpatient care. Do not send a febrile jaundiced patient home with uncomplicated-colic advice. Unstable patients need resuscitation and early source-control planning.",
+      "sources": [
+        "gallMSD",
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications",
+      "text": "Gallstones can cause recurrent colic, acute cholecystitis, empyema or perforation of the gallbladder, choledocholithiasis, cholangitis and acute pancreatitis. Longstanding inflammation or abnormal anatomy can complicate surgery. Biliary interventions can also have complications including bleeding, infection or pancreatitis. Monitor clinical course, liver tests and new pain after procedures; reassess signs of obstruction or sepsis. Complication-specific treatment differs from elective cholecystectomy for simple colic.",
+      "sources": [
+        "gallMSD",
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Recovery and follow-up",
+      "text": "Arrange surgical review for recurrent symptomatic gallbladder stones and confirm that ductal clearance and follow-up have been completed when needed. Discuss operation expectations and when to seek care for fever, worsening pain, jaundice or persistent vomiting. After a temporary drainage procedure or stent, ensure a documented definitive treatment or device review plan. Ongoing symptoms after cholecystectomy require assessment for residual biliary disease or alternative causes rather than assumption of recurrent gallbladder colic.",
+      "sources": [
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and symptom counseling",
+      "text": "No dietary change reliably removes established calculi. Advise patients to avoid foods that individually trigger pain pending definitive assessment, without extreme dietary restriction. Support general metabolic health and avoid unsafe rapid weight-loss practices. Silent gallbladder stones need education about potential symptoms rather than routine intervention. Fever, jaundice, sustained pain or inability to tolerate intake warrant review. Appropriate management of haemolytic or metabolic disease may address contributing risk in selected patients.",
+      "sources": [
+        "gallNICE",
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "References and scope",
+      "text": "NICE CG188 provides the ultrasound, liver test, MRCP and treatment sequence for gallstone disease. MSD Professional explains composition, clinical syndromes and mechanisms. The ICMR catalogue workflow is retained for Indian clinical context. Acute cholangitis, biliary pancreatitis and complex ductal anatomy have additional specialist protocols. Do not infer the choice of antibiotics, endoscopic timing or operative suitability without clinical assessment. Independent clinical review remains pending.",
+      "sources": [
+        "gallNICE",
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Initial imaging",
+      "text": "Suspected uncomplicated gallstone disease. A Ultrasound and liver tests. B Brain MRI. C ECG only. D No exam. Answer A.",
+      "sources": [
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Incidental gallbladder stone",
+      "text": "Normal biliary tree with asymptomatic gallbladder stone. A Usually no treatment unless symptoms develop. B Mandatory surgery immediately. C Routine ERCP. D Always antibiotics. Answer A.",
+      "sources": [
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Cystic duct",
+      "text": "Persistent cystic duct obstruction can lead to A Cholecystitis. B Appendicitis. C Pneumonia. D Stroke. Answer A.",
+      "sources": [
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Fever and jaundice",
+      "text": "Fever, jaundice and biliary pain. A Suspect cholangitis and assess urgently. B Routine colic only. C No referral. D Wait. Answer A.",
+      "sources": [
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Duct assessment",
+      "text": "Dilated common bile duct and abnormal liver tests, no stone seen on US. A Consider MRCP. B Dismiss. C No imaging. D Routine brain CT. Answer A.",
+      "sources": [
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Acute cholecystitis",
+      "text": "NICE favors early laparoscopic surgery within what interval from diagnosis when appropriate? A One week. B Ten months. C Never. D One year. Answer A.",
+      "sources": [
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Original MCQ — Haemolysis",
+      "text": "Chronic haemolysis is associated with which stone type? A Pigment. B Cystine urinary stone only. C No association. D Silica always. Answer A.",
+      "sources": [
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Original MCQ — Ampullary obstruction",
+      "text": "A migrating gallstone may trigger A Pancreatitis. B Glaucoma. C Meningitis. D Psoriasis. Answer A.",
+      "sources": [
+        "gallMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Original MCQ — Device follow-up",
+      "text": "A temporary biliary stent is placed. A Arrange documented review or removal plan. B Forget it if pain resolves. C Never follow. D Always permanent. Answer A.",
+      "sources": [
+        "gallNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}

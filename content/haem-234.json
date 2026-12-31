@@ -1,0 +1,429 @@
+{
+  "id": 234,
+  "title": "Sickle cell disease — genotype, crises and longitudinal care",
+  "related": [
+    501
+  ],
+  "refs": {
+    "icmrBatch234": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568229_sickle_cell_disease.pdf"
+    ],
+    "scdCDC": [
+      "CDC sickle cell disease overview",
+      "https://www.cdc.gov/sickle-cell/about/"
+    ],
+    "scdInf": [
+      "CDC infection in sickle cell disease",
+      "https://www.cdc.gov/sickle-cell/complications/complications-of-scd-infection.html"
+    ],
+    "scdChest": [
+      "CDC acute chest syndrome",
+      "https://www.cdc.gov/sickle-cell/complications/acute-chest-syndrome.html"
+    ],
+    "scdStroke": [
+      "CDC stroke in sickle cell disease",
+      "https://www.cdc.gov/sickle-cell/complications/complications-of-scd-stroke.html"
+    ],
+    "scdASH": [
+      "ASH hydroxyurea and transfusion reference",
+      "https://www.hematology.org/-/media/hematology/files/education/clinicians/guidelines-quality/documents/sickle-cell-hydroxyurea.pdf"
+    ],
+    "scdIndia": [
+      "National Sickle Cell Anaemia Elimination Mission",
+      "https://sickle.nhm.gov.in/home/about"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Genotypes and clinical definition",
+      "text": "Sickle cell disease is a group of inherited haemoglobin disorders in which HbS is combined with another clinically important haemoglobin allele. HbSS, HbSC and HbS beta-thalassaemia are distinct disease genotypes with variable phenotype. Sickle cell trait, usually HbAS, is not the same as sickle cell disease. Chronic haemolysis and episodic vaso-occlusive injury are central features. Genotype identification matters for counselling, surveillance and treatment rather than relying on a blood film alone.",
+      "sources": [
+        "scdCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Indian and global burden",
+      "text": "Sickle cell disease affects populations worldwide; in India some tribal and other high-prevalence communities carry a substantial burden. The National Sickle Cell Anaemia Elimination Mission aims to improve screening, counselling, prevention and care in affected regions. Screening counts and carrier frequency are not equivalent to disease prevalence. Access to testing, preventive services and specialist follow-up affects clinical outcomes. Use culturally respectful communication and avoid equating ethnicity with diagnosis.",
+      "sources": [
+        "scdIndia",
+        "scdCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Genetic cause and inheritance",
+      "text": "Sickle haemoglobin results from a beta-globin gene variant that produces an abnormal haemoglobin with propensity to polymerize when deoxygenated. Disease typically follows inheritance of relevant variants from both parents, while carrier status is distinct. Ask about family history and prior testing, and offer appropriate genetic counselling rather than assigning risk from ancestry alone. Haemoglobin co-inheritance, including beta-thalassaemia, changes the laboratory findings and disease phenotype. Acute crises can be precipitated by illness or physiological stress.",
+      "sources": [
+        "scdCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Mechanism: haemolysis and vaso-occlusion",
+      "text": "Deoxygenated HbS polymerization can distort erythrocytes, making them less deformable and prone to haemolysis. Chronic red cell destruction contributes to anaemia and bilirubin production. Adhesion, inflammation and impaired microvascular flow contribute to ischaemic tissue injury and pain. Repeated splenic injury may cause loss of splenic function, increasing infection susceptibility. Acute chest syndrome can involve infection, vaso-occlusion and lung injury; hypoxaemia can worsen sickling. The two interacting mechanisms explain diverse organ complications.",
+      "sources": [
+        "scdCDC",
+        "scdChest"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Lifetime trajectory",
+      "text": "Clinical disease may emerge during infancy as protective fetal haemoglobin falls. Severity varies by genotype, individual factors and access to comprehensive care. Episodes of pain, infections and acute organ complications can occur on a background of chronic anaemia. Chronic damage may accumulate even between crises. Disease-modifying treatment and preventive care can reduce complications, while selected patients may be evaluated for potentially curative therapies. Regular follow-up is needed even when pain is absent.",
+      "sources": [
+        "scdCDC",
+        "scdASH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical features and examination",
+      "text": "Common presentations include pallor, jaundice, episodic limb or bone pain and fatigue. In a child, hand-foot swelling, infection or splenic enlargement may be relevant. Ask about pain pattern, fever, chest symptoms, neurological changes and baseline haemoglobin, prior transfusions and disease-modifying therapy. Examine vital signs, oxygenation, hydration, spleen and neurological status where indicated. New symptoms should not automatically be attributed to a familiar pain crisis.",
+      "sources": [
+        "scdCDC",
+        "scdChest",
+        "scdInf"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Confirmatory testing and acute investigations",
+      "text": "Diagnosis is established with suitable haemoglobin analysis, for example high-performance liquid chromatography or electrophoresis, and additional confirmatory testing when needed. Recent transfusion can complicate interpretation. Blood count, reticulocyte response and haemolysis markers help evaluate anaemia; acute investigations depend on symptoms, including infection studies, chest imaging or neurological assessment. A screening sickling test cannot by itself differentiate trait from all disease genotypes. Document the genotype and baseline clinical data.",
+      "sources": [
+        "scdCDC",
+        "scdIndia"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnosis and crisis classification",
+      "text": "Distinguish chronic haemolytic anaemia from sudden symptomatic anaemia due to aplasia, sequestration or other causes. Fever and localized bone pain may represent osteomyelitis rather than vaso-occlusive pain alone. Chest symptoms need evaluation for acute chest syndrome, pneumonia and other cardiorespiratory causes. Neurological deficits suggest stroke until assessed. A person with sickle cell trait and nonspecific symptoms should not be automatically labeled as having a sickle cell disease crisis.",
+      "sources": [
+        "scdCDC",
+        "scdASH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Risk assessment and severity",
+      "text": "Evaluate respiratory status, fever, perfusion, severe anaemia relative to baseline, neurological changes and uncontrolled pain. Acute chest syndrome, suspected sepsis, acute stroke, splenic sequestration with compromise or rapidly worsening anaemia need urgent specialist care. Chronic risk assessment includes genotype, frequency of severe events, organ health and transfusion history. Do not use the pain intensity alone to classify the severity of systemic complications.",
+      "sources": [
+        "scdChest",
+        "scdInf",
+        "scdStroke",
+        "scdASH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Disease-modifying and acute treatment",
+      "text": "Treat pain promptly and individually under an agreed acute pathway; assess hydration, oxygenation and accompanying complications. Hydroxyurea increases fetal haemoglobin and is an important disease-modifying therapy for eligible patients; blood-count and other monitoring are required. Transfusion or exchange transfusion is indicated for selected complications and preventive programs, not automatically for every uncomplicated pain episode. Specialist teams consider transfusion risks, alloimmunization, iron burden and genotype. Use current haematology guidance for selection and dosing.",
+      "sources": [
+        "scdASH",
+        "scdCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Acute chest, infection and stroke",
+      "text": "Fever in sickle cell disease may indicate life-threatening infection, especially with impaired splenic function, and warrants immediate clinical assessment. Chest pain, cough, fever, hypoxaemia or breathing difficulty require urgent evaluation for acute chest syndrome. New focal weakness, speech changes or seizure require emergency stroke assessment and rapid specialist involvement. Stabilize and investigate in parallel with medical treatment; do not delay because the patient has had prior uncomplicated pain crises.",
+      "sources": [
+        "scdChest",
+        "scdInf",
+        "scdStroke"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications across organs",
+      "text": "Repeated vaso-occlusion and haemolysis contribute to acute chest syndrome, stroke, avascular necrosis, renal injury, gallstones and other complications. Infection risk is increased with functional asplenia. Transfusion-related alloimmunization and iron overload may complicate long-term therapy. Chronic pain, fatigue, school or work absence and emotional burden need attention. Surveillance is age- and genotype-specific; new symptoms should prompt assessment for acute and chronic organ disease.",
+      "sources": [
+        "scdCDC",
+        "scdASH",
+        "scdStroke"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Follow-up and surveillance",
+      "text": "Comprehensive follow-up includes symptom control, blood-count monitoring, review of disease-modifying treatment, vaccination and infection prevention, and surveillance for organ complications as age and genotype indicate. Transcranial Doppler screening can identify children at increased stroke risk in eligible genotypes. Coordinate transfusion records and assessment of iron burden where relevant. Provide a written acute pain and fever action plan and ensure transition between pediatric and adult services.",
+      "sources": [
+        "scdASH",
+        "scdStroke",
+        "scdCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and genetic counseling",
+      "text": "Offer appropriate population-based testing and counselling in high-prevalence settings. Confirm results and explain the difference between disease and trait, inheritance and reproductive options without coercion. Prevent infection through age-appropriate vaccination and prescribed preventive antibiotics when indicated, especially in young children. Encourage adequate hydration where medically appropriate and prompt assessment of illness. Preventive care complements hydroxyurea or other disease-modifying treatment and does not eliminate the need for emergency assessment.",
+      "sources": [
+        "scdIndia",
+        "scdInf",
+        "scdCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Guidance and safety boundaries",
+      "text": "The Indian National Mission provides local screening and care context. CDC resources summarize disease phenotypes and urgent complications; the ASH hydroxyurea/transfusion reference illustrates key therapy distinctions. Use the treating service's current disease-specific guidelines for medication dose, monitoring, vaccination, transfusion and curative treatment eligibility. No one regimen is appropriate for every genotype or age. This source-linked study chapter is not independently clinician-approved.",
+      "sources": [
+        "scdIndia",
+        "scdCDC",
+        "scdASH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Original MCQ — Trait versus disease",
+      "text": "HbAS usually represents A Sickle cell trait. B HbSS. C HbSC. D Normal HbAA. Answer A.",
+      "sources": [
+        "scdCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Hypoxaemia",
+      "text": "What promotes HbS sickling? A Deoxygenation. B Increased HbF always. C Normal oxygenation only. D No mechanism. Answer A.",
+      "sources": [
+        "scdCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Fever",
+      "text": "Child with SCD has fever. A Prompt urgent assessment for infection. B Wait routinely. C Ignore. D Only reassurance. Answer A.",
+      "sources": [
+        "scdInf"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Respiratory symptoms",
+      "text": "SCD patient has chest pain, cough and low saturation. A Assess acute chest syndrome urgently. B Routine pain crisis only. C No imaging. D Discharge without review. Answer A.",
+      "sources": [
+        "scdChest"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Focal deficit",
+      "text": "New hemiparesis in SCD. A Emergency stroke pathway. B Routine review only. C Ignore. D Assume normal. Answer A.",
+      "sources": [
+        "scdStroke"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Hydroxyurea",
+      "text": "What is an important action during hydroxyurea therapy? A Appropriate blood-count monitoring. B No monitoring. C Double missed doses independently. D Stop automatically at first symptom. Answer A.",
+      "sources": [
+        "scdASH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Uncomplicated pain episode",
+      "text": "Is transfusion automatic for uncomplicated vaso-occlusive pain? A No; individualized indications. B Always. C Only by pain score. D Never for any complication. Answer A.",
+      "sources": [
+        "scdASH"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Original MCQ — Stroke prevention",
+      "text": "Which test helps assess stroke risk in eligible children with SCD? A Transcranial Doppler. B ECG alone. C Spirometry only. D Fundus only. Answer A.",
+      "sources": [
+        "scdStroke"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Screening test",
+      "text": "A positive sickling screen requires what? A Confirmatory haemoglobin characterization. B HbSS diagnosis without testing. C No counseling. D Ignore. Answer A.",
+      "sources": [
+        "scdCDC"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}

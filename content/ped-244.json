@@ -1,0 +1,402 @@
+{
+  "id": 244,
+  "title": "Neonatal jaundice — bilirubin interpretation and urgent care",
+  "related": [
+    223
+  ],
+  "refs": {
+    "icmrBatch244": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_jaundice.pdf"
+    ],
+    "neoNICE": [
+      "NICE CG98 jaundice in newborn babies",
+      "https://www.nice.org.uk/guidance/cg98/chapter/Recommendations"
+    ],
+    "neoJaundiceMSD": [
+      "MSD Professional neonatal hyperbilirubinemia",
+      "https://www.msdmanuals.com/professional/pediatrics/metabolic-electrolyte-and-toxic-disorders-in-neonates/neonatal-hyperbilirubinemia"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Definition and classification",
+      "text": "Neonatal jaundice is yellow discoloration due to bilirubin accumulation during the newborn period. Unconjugated hyperbilirubinaemia is common; conjugated hyperbilirubinaemia suggests cholestasis or hepatobiliary disease and requires separate evaluation. Distinguish physiological transition from pathological bilirubin accumulation using age at onset, gestational age, bilirubin measurement and clinical findings. Visual appearance cannot determine treatment need. A jaundiced infant in the first 24 hours requires urgent evaluation.",
+      "sources": [
+        "neoNICE",
+        "neoJaundiceMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Common newborn presentation",
+      "text": "Jaundice is common in the first days of life, especially among premature infants. Most cases do not progress to bilirubin neurotoxicity, but significant hyperbilirubinaemia remains important because timely identification and appropriate treatment can prevent neurological harm. Risk and screening depend on birth gestation, haemolysis, feeding and discharge arrangements. Prevalence figures vary with definition and population; the bedside priority is identifying pathological onset, high-risk infants and those needing follow-up.",
+      "sources": [
+        "neoJaundiceMSD",
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Causes and risk factors",
+      "text": "Unconjugated causes include physiological transition, inadequate milk intake, breast milk jaundice, ABO or Rh isoimmune haemolysis, G6PD deficiency, bruising or increased red cell mass. Prematurity increases susceptibility. Sepsis, metabolic disease and hepatobiliary disorders may cause mixed or conjugated jaundice. Ask about maternal and infant blood group, prior affected siblings, feeding, stool and urine colour and clinical illness. A risk factor does not replace objective bilirubin assessment.",
+      "sources": [
+        "neoJaundiceMSD",
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Bilirubin metabolism and neurotoxicity",
+      "text": "Haem breakdown produces unconjugated bilirubin, which circulates bound to albumin and is conjugated in the liver for biliary excretion. Neonatal red cell turnover, immature conjugation and increased enterohepatic circulation favor a transient rise. Unbound unconjugated bilirubin can enter the central nervous system, particularly with high levels or vulnerability from illness and prematurity. Conjugated bilirubin accumulation has a different mechanism and may indicate impaired bile flow. Distinct mechanisms guide evaluation and treatment.",
+      "sources": [
+        "neoJaundiceMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Physiological course and pathological warning signs",
+      "text": "Physiological jaundice typically becomes apparent after the first 24 hours, rises during the first few days and then declines. Earlier onset, an excessive or rapid rise, abnormal clinical findings or prolonged jaundice require assessment. Feeding-related unconjugated jaundice and later breast milk jaundice differ; evaluate intake and growth rather than assuming milk is harmful. A normal appearing newborn may still have a treatment-level bilirubin. Timing, measurement and trajectory determine the next step.",
+      "sources": [
+        "neoJaundiceMSD",
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical assessment",
+      "text": "Determine exact postnatal age in hours, gestational age, birth history and timing of jaundice. Review milk intake, urine output, stool color, weight trajectory, lethargy, fever and birth trauma. Examine the infant's general state, hydration, tone, feeding and evidence of haemolysis or illness. Visual jaundice may be harder to recognize in darker skin; inspect appropriately but never use visual estimation alone for bilirubin level. Pale stools or dark urine suggest cholestasis.",
+      "sources": [
+        "neoNICE",
+        "neoJaundiceMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Investigations and age-specific interpretation",
+      "text": "Use serum bilirubin when jaundice occurs in the first 24 hours or in babies below 35 weeks gestation according to NICE guidance. Transcutaneous assessment is an option in appropriate infants at least 35 weeks and over 24 hours; serum confirmation is needed at relevant thresholds. Interpret bilirubin using age in hours and gestation-specific treatment charts. Evaluate blood group, direct antiglobulin test, blood count, reticulocytes, G6PD testing, infection or conjugated fraction as clinically indicated.",
+      "sources": [
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnosis",
+      "text": "Separate unconjugated from conjugated or mixed hyperbilirubinaemia. Early jaundice can reflect haemolysis or other pathology; inadequate intake can exacerbate unconjugated bilirubin accumulation. Jaundice with systemic illness suggests infection or another medical cause. Pale stools, dark urine or prolonged jaundice should prompt assessment for cholestasis, including biliary atresia. A breastfed infant with jaundice should receive feeding assessment rather than automatic interruption of breastfeeding. Pathological causes may coexist with physiological transition.",
+      "sources": [
+        "neoJaundiceMSD",
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and treatment threshold charts",
+      "text": "Bilirubin management depends on measured concentration, postnatal age in hours, gestational age and the applicable treatment chart. A single universal threshold is unsafe. Compare serial results with the relevant treatment and escalation thresholds and consider rate of rise and clinical risk. Document the chart, units and sampling time; distinguish mg/dL from micromol/L. A bilirubin result below threshold may require repeat measurement depending on proximity to treatment threshold and clinical circumstances.",
+      "sources": [
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Management and feeding support",
+      "text": "Support effective feeding, evaluate intake and hydration, and provide lactation assistance. Clinically significant unconjugated hyperbilirubinaemia is treated with appropriate phototherapy according to the age- and gestation-specific threshold pathway. Monitor temperature, hydration, bilirubin response and treatment delivery. Escalated care, including exchange transfusion, is reserved for infants meeting specialized criteria or with signs of acute bilirubin encephalopathy. Do not substitute direct sunlight for monitored phototherapy or use a fixed bilirubin cutoff for every baby.",
+      "sources": [
+        "neoNICE",
+        "neoJaundiceMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Urgent assessment and escalation",
+      "text": "Visible jaundice within 24 hours of birth requires urgent serum bilirubin measurement and medical assessment; NICE specifies measurement within two hours and medical review within six hours. A poorly feeding, lethargic or unwell infant, abnormal tone or concerning neurological features requires urgent neonatal assessment. Escalate according to bilirubin thresholds and clinical signs. Pale stools, dark urine and suspected cholestasis need prompt diagnostic referral rather than routine unconjugated-jaundice treatment.",
+      "sources": [
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications",
+      "text": "The principal danger of severe unconjugated hyperbilirubinaemia is acute bilirubin encephalopathy and permanent neurological injury, including hearing and motor impairment. Clinical warning signs may include poor feeding, lethargy and abnormal tone. Underlying haemolysis may contribute to clinically important anaemia. Untreated cholestatic disorders may progress independently of unconjugated bilirubin risk. Phototherapy and exchange transfusion require appropriate monitoring because treatment itself can cause adverse effects.",
+      "sources": [
+        "neoJaundiceMSD",
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Follow-up and prolonged jaundice",
+      "text": "Before discharge assess follow-up needs based on age, bilirubin result, gestation, feeding and risk factors. Provide a clear plan for repeat bilirubin measurement when indicated and assess rebound after phototherapy according to protocol. NICE recommends evaluating prolonged jaundice beyond 14 days in term infants or 21 days in preterm infants, including checking for pale stools, dark urine and conjugated bilirubin. Establish prompt referral when abnormal and ensure results are acted upon.",
+      "sources": [
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and caregiver education",
+      "text": "Early review, effective feeding support and assessment of risk before discharge help prevent severe hyperbilirubinaemia. Explain to caregivers that jaundice in the first day, poor feeding, worsening alertness, pale stools or dark urine require prompt assessment. Do not rely on sunlight or visual monitoring alone. Identify maternal–infant blood group incompatibility and other risk factors through appropriate antenatal and newborn care. Ensure that newborn follow-up is accessible and understood.",
+      "sources": [
+        "neoNICE",
+        "neoJaundiceMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "References and safety limits",
+      "text": "NICE CG98 sets out the hour-specific evaluation, bilirubin measurement, treatment threshold graphs, phototherapy and prolonged-jaundice work-up. MSD Professional explains metabolism and etiologies. The ICMR neonatal jaundice workflow is linked for Indian practice. Treatment graphs and escalation thresholds differ by gestational age and guideline; apply the chart adopted by the neonatal service rather than mixing thresholds. This chapter is educational and has not undergone independent clinical approval.",
+      "sources": [
+        "neoNICE",
+        "neoJaundiceMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — First day",
+      "text": "An infant is visibly jaundiced at 12 hours. A Urgent serum bilirubin and medical review. B Always physiological. C Review next week. D Sunlight only. Answer A.",
+      "sources": [
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Threshold",
+      "text": "A bilirubin result must be interpreted using A Age in hours, gestation and appropriate chart. B Universal cutoff. C Skin color only. D Birth weight alone. Answer A.",
+      "sources": [
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Visual estimate",
+      "text": "Can visual inspection quantify bilirubin accurately? A No, measure when indicated. B Yes always. C No tests ever. D Only photo needed. Answer A.",
+      "sources": [
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Pale stools",
+      "text": "Pale stools and dark urine accompany prolonged jaundice. A Evaluate cholestasis urgently. B Normal physiology always. C Treat with sunlight. D Ignore. Answer A.",
+      "sources": [
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Bilirubin",
+      "text": "Which bilirubin fraction primarily causes bilirubin neurotoxicity? A Unbound unconjugated. B All conjugated exclusively. C Urine bilirubin only. D No bilirubin. Answer A.",
+      "sources": [
+        "neoJaundiceMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Phototherapy",
+      "text": "Which is appropriate when threshold met? A Monitored phototherapy according to chart. B Unsupervised direct sunlight. C No assessment. D Single fixed age-independent regimen. Answer A.",
+      "sources": [
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Original MCQ — Haemolysis",
+      "text": "Which can cause early pathological jaundice? A Isoimmune haemolysis. B Always physiological only. C Normal stool alone. D No cause. Answer A.",
+      "sources": [
+        "neoJaundiceMSD"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Original MCQ — Prolonged jaundice",
+      "text": "Term infant remains jaundiced after 14 days. A Evaluate prolonged jaundice including direct fraction and stool/urine history. B Ignore. C Assume breast milk always. D No follow-up. Answer A.",
+      "sources": [
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Feeding",
+      "text": "A breastfed newborn has jaundice. A Assess feeding and provide support. B Automatically stop breast milk. C No bilirubin testing. D Give arbitrary fluids. Answer A.",
+      "sources": [
+        "neoNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}

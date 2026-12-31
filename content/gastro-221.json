@@ -1,0 +1,405 @@
+{
+  "id": 221,
+  "title": "Acute gastrointestinal bleeding — initial assessment and resuscitation",
+  "related": [
+    623
+  ],
+  "refs": {
+    "icmrBatch221": [
+      "ICMR India • catalogue workflow",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_a.pdf"
+    ],
+    "bleedICMR": [
+      "ICMR 2022 acute GI bleed Part A",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_a.pdf"
+    ],
+    "bleedNICE": [
+      "NICE CG141 acute upper gastrointestinal bleeding",
+      "https://www.nice.org.uk/guidance/cg141/chapter/Recommendations"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Recognize acute gastrointestinal hemorrhage",
+      "text": "Acute GI bleeding includes hematemesis, melena and hematochezia. Upper bleeding originates proximal to the ligament of Treitz; a brisk upper source can present with red blood per rectum. Lower bleeding and obscure bleeding need different localization pathways. Initial management is driven by haemodynamic stability and ongoing blood loss before definitive source identification. Part A emphasizes assessment, resuscitation and referral for source control rather than a single intervention for all causes.",
+      "sources": [
+        "bleedICMR",
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Definition"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Clinical burden",
+      "text": "Acute GI bleeding is a common emergency in adults, with severity ranging from minor self-limited bleeding to shock. Older age, comorbidity, anticoagulants and chronic liver disease may increase complexity and adverse outcome risk. Hospital case mix depends on referral patterns, access to endoscopy and definitions of upper versus lower bleeding. The critical clinical implication is the need for rapid triage, timely resuscitation and availability of specialist endoscopic or surgical care.",
+      "sources": [
+        "bleedICMR",
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Epidemiology"
+      ]
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Causes and risk factors",
+      "text": "Upper causes include peptic ulcer disease, varices, erosions and mucosal tears. Lower bleeding may arise from colonic diverticula, vascular lesions, inflammatory disease or neoplasia. Ask about NSAID and antithrombotic use, prior ulcer or bleeding, alcohol, known cirrhosis and endoscopic history. Distinguish medications that increase bleeding risk from the lesion that actually bleeds. Suspected variceal bleeding requires a different early treatment pathway from nonvariceal bleeding.",
+      "sources": [
+        "bleedICMR",
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Risk factors"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Mechanism and haemodynamic consequences",
+      "text": "Blood loss reduces circulating volume and oxygen delivery. Tachycardia, peripheral vasoconstriction and increased respiratory effort may initially preserve blood pressure. Hypotension and confusion can signal decompensation; beta blockers or other conditions may blunt expected responses. Haemoglobin measured early in acute hemorrhage may underestimate the magnitude of loss because concentration changes with fluid shifts. Assess trends and physiology rather than excluding major bleeding based on one seemingly reassuring result.",
+      "sources": [
+        "bleedICMR"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "2.Pathogenesis"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Course and rebleeding",
+      "text": "Bleeding may stop temporarily and restart, especially with high-risk lesions or portal hypertension. Apparent cessation of vomiting blood does not establish haemostasis. Serial observations, stool or emesis history, haemoglobin trends and endoscopic findings guide further care. After resuscitation, persistent instability or recurrent overt bleeding may require repeat intervention or escalation. A stable disposition requires assessment of risk, cause and follow-up rather than simply the absence of witnessed bleeding.",
+      "sources": [
+        "bleedICMR",
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "1.Natural history"
+      ]
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical history and examination",
+      "text": "Establish timing, appearance and amount of bleeding, syncope, dizziness, abdominal pain and medication exposure. Evaluate pulse, blood pressure, mental state, perfusion and oxygenation. Look for abdominal findings and signs of chronic liver disease; rectal examination may be appropriate when it changes management. Ask about prior cardiovascular disease and anticoagulation because they affect transfusion and reversal decisions. If instability is present, simultaneous resuscitation takes priority over a prolonged history.",
+      "sources": [
+        "bleedICMR"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "4.Clinical assessment"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Initial tests and localization",
+      "text": "Obtain blood count, renal and liver tests, coagulation profile and blood grouping or crossmatch according to severity. Repeat haemoglobin and other observations as necessary. Upper endoscopy is a central diagnostic and therapeutic test in suspected upper bleeding following stabilization. Lower bleeding may need a different pathway involving colon evaluation or CT angiographic localization according to stability and available expertise. Laboratory results inform management, but resuscitation should not await routine testing in shock.",
+      "sources": [
+        "bleedICMR",
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "5.Diagnostic approach"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Think beyond the apparent source",
+      "text": "Swallowed blood from epistaxis or haemoptysis can be confused with hematemesis. Iron or bismuth may darken stools without melena. Hematochezia often suggests a lower lesion but can indicate brisk upper hemorrhage, especially with circulatory instability. Distinguish chronic iron deficiency with occult blood loss from acute major bleeding. Abdominal pain with instability may signal another abdominal emergency. Evaluate the overall pattern rather than rely on color alone.",
+      "sources": [
+        "bleedICMR",
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "6.Clinical differentiation"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Risk stratification",
+      "text": "NICE recommends the Glasgow-Blatchford score at initial upper-GI bleed assessment and the full Rockall score after endoscopy. A Blatchford score of zero may support early discharge consideration in the NICE pathway but not if other clinical issues make discharge unsafe. These tools apply to upper bleeding and do not replace resuscitation or clinical judgment. Consider haemodynamic compromise, ongoing hemorrhage, major comorbidities and suspected varices when prioritizing specialist care.",
+      "sources": [
+        "bleedNICE",
+        "bleedICMR"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "7.Risk stratification"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Resuscitation and source-directed treatment",
+      "text": "Establish access, appropriate monitoring and blood product readiness according to severity. Transfusion decisions depend on physiological status, bleeding rate, haemoglobin trends and comorbidity, with massive hemorrhage managed by local protocol. Suspected variceal bleeding requires early specific therapy and antibiotics under an appropriate protocol; endoscopic treatment then targets the source. Nonvariceal haemostasis and postendoscopy acid suppression depend on lesion findings. Coordinate gastroenterology, anaesthesia, interventional radiology and surgery as needed.",
+      "sources": [
+        "bleedICMR",
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "8.Management algorithm"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Red flags and emergency escalation",
+      "text": "Shock, ongoing major bleeding, impaired consciousness or inability to protect the airway require immediate senior and resuscitation support. Secure airway when clinically indicated with appropriate expertise. NICE recommends endoscopy immediately after resuscitation for unstable patients with severe upper bleeding and within 24 hours of admission for other upper bleeding cases. The Indian workflow also prioritizes prompt endoscopy following stabilization. Do not delay emergency stabilization for an elective endoscopy appointment.",
+      "sources": [
+        "bleedICMR",
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "11.Emergency recognition"
+      ]
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications",
+      "text": "Acute bleeding may cause shock, organ hypoperfusion, acute kidney injury, cardiac ischaemia and death. Aspiration may complicate active hematemesis or impaired consciousness. Rebleeding and transfusion-related complications require monitoring. In cirrhosis, acute bleeding can be associated with infection and worsening encephalopathy. Management of antithrombotic drugs involves the competing risk of thrombosis; seek appropriate specialist input. Reassess after interventions and document trends rather than just one set of observations.",
+      "sources": [
+        "bleedICMR",
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "12.Acute complications"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Follow-up and secondary prevention",
+      "text": "Following haemostasis identify the source and address preventable recurrence. In ulcer disease, test and treat Helicobacter pylori where indicated, and review NSAID or antithrombotic necessity. Variceal bleeding needs the portal hypertension prevention pathway and specialist follow-up. Communicate medication changes and establish a plan for recurrent bleeding or worsening anaemia. Arrange indicated repeat testing or endoscopic assessment and ensure the patient knows whom to contact urgently.",
+      "sources": [
+        "bleedNICE",
+        "bleedICMR"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Prognosis"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and screening",
+      "text": "Prevention depends on etiology: manage peptic ulcer risk, assess gastroprotection when indicated, and treat liver disease and portal hypertension appropriately. Avoid unnecessary NSAID use and review combinations of medicines increasing bleeding risk with the prescribing clinician. Do not recommend stopping essential antithrombotic therapy without a coordinated plan. Screening and follow-up of chronic anaemia or occult bleeding differ from acute emergency care; persistent unexplained iron deficiency requires investigation.",
+      "sources": [
+        "bleedNICE",
+        "bleedICMR"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "14.Primary prevention"
+      ]
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Guidelines and scope of Part A",
+      "text": "The ICMR Part A workflow concerns diagnosis, stabilization, treatment targets and referral for definitive management. NICE CG141 addresses adults with acute upper GI bleeding; lower GI bleeding, paediatric cases and special anticoagulation issues need their own protocols. Exact transfusion, reversal and medication decisions are individualized to the clinical setting and should not be inferred from a single threshold. Source-linked educational content has not undergone independent clinical review.",
+      "sources": [
+        "bleedICMR",
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "18.Clinical limitations"
+      ]
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Early hemoglobin",
+      "text": "A patient is shocked after acute hematemesis but initial Hb is near baseline. A Major bleeding excluded. B Resuscitate and assess trends. C Wait for Hb fall. D Discharge. Answer B.",
+      "sources": [
+        "bleedICMR"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — First score",
+      "text": "Which score is used before endoscopy for acute upper bleeding? A Glasgow-Blatchford. B APGAR. C Wells. D Bishop. Answer A.",
+      "sources": [
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — After endoscopy",
+      "text": "Which full score incorporates endoscopic risk after upper bleeding? A Rockall. B Centor. C MELD alone. D CURB-65. Answer A.",
+      "sources": [
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Original MCQ — Red rectal blood",
+      "text": "Unstable patient has hematochezia. A Upper bleeding impossible. B Brisk upper bleeding remains possible. C Haemorrhoids proved. D No assessment. Answer B.",
+      "sources": [
+        "bleedICMR"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Airway",
+      "text": "Active hematemesis with impaired consciousness. A Assess and protect airway urgently. B Routine oral fluids. C Wait alone. D Outpatient endoscopy. Answer A.",
+      "sources": [
+        "bleedICMR"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Suspected varices",
+      "text": "Cirrhosis and massive hematemesis. A Recognize possible variceal source and activate pathway. B Routine antacid only. C Ignore liver history. D No resuscitation. Answer A.",
+      "sources": [
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Initial access",
+      "text": "Major ongoing hemorrhage. A Type and crossmatch while resuscitating. B Only stool microscopy. C Delay all care. D No blood tests. Answer A.",
+      "sources": [
+        "bleedICMR"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Original MCQ — Ulcer prevention",
+      "text": "After ulcer-related bleeding, what is relevant? A Evaluate H. pylori and medication exposure. B No cause review. C Routine NSAIDs. D No follow-up. Answer A.",
+      "sources": [
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Original MCQ — Rebleeding",
+      "text": "Patient improves then becomes hypotensive with new hematemesis. A Rebleeding needs urgent reassessment. B Prior stability excludes bleed. C Wait. D Routine discharge. Answer A.",
+      "sources": [
+        "bleedNICE"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed",
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ]
+    }
+  ]
+}
