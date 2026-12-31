@@ -6399,6 +6399,426 @@
       "checkedOn": "2026-12-31",
       "reviewStatus": "limited source check",
       "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Enteric fever is invasive infection, not a synonym for gastroenteritis",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+          "locator": "Infectious agent, Transmission, Clinical presentation, Diagnosis, Treatment, Relapse and Prevention",
+          "access": "CDC Yellow Book full text sections inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html",
+          "locator": "Dec 16 2026 clinical guidance: Clinical features and Diagnosis",
+          "access": "CDC public content inspected"
+        }
+      ],
+      "finding": "Definition, invasive serovars and inability to discriminate on clinical features alone; not a diagnostic test.",
+      "rowDigest": "6109387af80627fccd7b82a528006e4a78f4ee46eadf90ed9278e99664750a44",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Indian epidemiology: interpret surveillance populations and denominators",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2209449",
+          "locator": "Methods, Results, and Conclusions, population surveillance 2017–2020",
+          "access": "NEJM public abstract and article excerpts inspected"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/Report/1795081223_amrsnannualreport2025_c.pdf#page=137",
+          "locator": "Annual report 2025: chapter 4 Typhoidal Salmonella; report scope",
+          "access": "ICMR report and chapter identification inspected; existing table values not re-extracted in this new passage"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/Report/1763981012_icmramrsnannualreport2024.pdf#page=9",
+          "locator": "Executive summary Enteric fever pathogens, printed p.6 (PDF p.9)",
+          "access": "ICMR public PDF excerpt inspected"
+        }
+      ],
+      "finding": "Different denominators and surveillance scope; 2024 report supports poor fluoroquinolone susceptibility; 2025 numeric table retained from earlier review.",
+      "rowDigest": "6c5206024a4bed6ee8552815caf0179227573d2c1e3365ec98abdb35d106574d",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Exposure, reservoirs and preventable risk",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+          "locator": "Infectious agent, Transmission, Clinical presentation, Diagnosis, Treatment, Relapse and Prevention",
+          "access": "CDC Yellow Book full text sections inspected"
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid",
+          "locator": "Prevention, Treatment and transmission sections",
+          "access": "WHO fact sheet inspected"
+        },
+        {
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-32/",
+          "locator": "WHO recommendations: Vaccination strategies, Primary vaccination schedule, Catch-up, Booster doses",
+          "access": "Current August 2026 WER text inspected"
+        }
+      ],
+      "finding": "Human source, fecal-oral exposure and prevention; vaccination does not eliminate risk.",
+      "rowDigest": "e5d0254798ef61b13b00b1590c116ce41648af0ea7d99023d2ffff36ec9ca154",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "From the intestinal barrier to bacteremia and tissue injury",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://iris.who.int/bitstream/handle/10665/44752/9789241502610_eng.pdf?sequence=1#page=17",
+          "locator": "Pathogenesis of Salmonella Typhi and Salmonella Paratyphi disease, p.17",
+          "access": "WHO indexed PDF excerpt inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7885405/",
+          "locator": "Intestinal epithelial penetration and intracellular Salmonella-containing vacuole",
+          "access": "Indexed article excerpt inspected; direct PMC page challenge"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+          "locator": "Infectious agent, Transmission, Clinical presentation, Diagnosis, Treatment, Relapse and Prevention",
+          "access": "CDC Yellow Book full text sections inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9337697/",
+          "locator": "Abstract and background; chronic carriage systematic review",
+          "access": "PMC bibliographic page inspected and prior linked evidence retained; not full regimen recheck"
+        }
+      ],
+      "finding": "Mucosal invasion/host-cell survival and relation to bacteremia and carriage; histologic details in earlier passage not independently re-reviewed here.",
+      "rowDigest": "b07aa0e1960562bdd07cc03b79d7c5d9b35b1c5080a8dcd0db5e6ad856d485c1",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "A flexible illness timeline: exposure, systemic disease and recovery",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+          "locator": "Infectious agent, Transmission, Clinical presentation, Diagnosis, Treatment, Relapse and Prevention",
+          "access": "CDC Yellow Book full text sections inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html",
+          "locator": "Dec 16 2026 clinical guidance: Clinical features and Diagnosis",
+          "access": "CDC public content inspected"
+        }
+      ],
+      "finding": "Incubation and course, effect of treatment, non-deterministic clinical progression.",
+      "rowDigest": "320dcb0d9f7d7c4a4a562d72f2fafb9297b3c0cbd3c50a72189fb5d8cf191e15",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Clinical recognition: history, examination and serial change",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html",
+          "locator": "Dec 16 2026 clinical guidance: Clinical features and Diagnosis",
+          "access": "CDC public content inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+          "locator": "Infectious agent, Transmission, Clinical presentation, Diagnosis, Treatment, Relapse and Prevention",
+          "access": "CDC Yellow Book full text sections inspected"
+        },
+        {
+          "url": "https://www.bmj.com/content/372/bmj.n437",
+          "locator": "Clinical features; blood cultures and serological tests; differential diagnoses",
+          "access": "Indexed BMJ article excerpt inspected; direct page unavailable"
+        }
+      ],
+      "finding": "Clinical features and lack of specificity, culture interpretation after antibiotics, reassessment.",
+      "rowDigest": "1c75ad9ffdbcbba3fd04bd5ca7365ed2ea20704b5b4e3faa2b4dc031f378f618",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Diagnostic reasoning: obtain useful specimens and interpret their limits",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+          "locator": "Infectious agent, Transmission, Clinical presentation, Diagnosis, Treatment, Relapse and Prevention",
+          "access": "CDC Yellow Book full text sections inspected"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0163445322000135",
+          "locator": "Diagnosis: recommendations for microbiological investigations and differential",
+          "access": "Indexed guideline excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html",
+          "locator": "Dec 16 2026 clinical guidance: Clinical features and Diagnosis",
+          "access": "CDC public content inspected"
+        },
+        {
+          "url": "https://www.bmj.com/content/372/bmj.n437",
+          "locator": "Clinical features; blood cultures and serological tests; differential diagnoses",
+          "access": "Indexed BMJ article excerpt inspected; direct page unavailable"
+        }
+      ],
+      "finding": "Preferred blood culture, imperfect sensitivity, context of stool result and limits of serology.",
+      "rowDigest": "9814ec4e62976dc0eb952a33f1fa62aeedc9131147f375b60bc98020f378fb28",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Compare competing causes of acute fever rather than trusting a single clue",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.bmj.com/content/372/bmj.n437",
+          "locator": "Clinical features; blood cultures and serological tests; differential diagnoses",
+          "access": "Indexed BMJ article excerpt inspected; direct page unavailable"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0163445322000135",
+          "locator": "Diagnosis: recommendations for microbiological investigations and differential",
+          "access": "Indexed guideline excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html",
+          "locator": "Dec 16 2026 clinical guidance: Clinical features and Diagnosis",
+          "access": "CDC public content inspected"
+        }
+      ],
+      "finding": "Alternative etiologies and targeted testing; clinical reasoning rather than diagnostic rules.",
+      "rowDigest": "0b665426c3a015de9a9868d8c2b7478098aca7bec8938403b297983523aad99c",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Severity is a physiological assessment, not a serologic titre",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+          "locator": "Uncomplicated cases, Severe cases and Additional measures",
+          "access": "MSF clinical guideline excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html",
+          "locator": "Dec 16 2026 clinical guidance: Clinical features and Diagnosis",
+          "access": "CDC public content inspected"
+        }
+      ],
+      "finding": "Severe disease and inability to tolerate oral agents as reasons for monitored care.",
+      "rowDigest": "66c764c6b85d2f77a518779df5a191f5117e3c176050ccdd772d30cb5c64a69f",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Choosing and revising treatment: susceptibility, severity, population and route",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/Report/1763981012_icmramrsnannualreport2024.pdf#page=9",
+          "locator": "Executive summary Enteric fever pathogens, printed p.6 (PDF p.9)",
+          "access": "ICMR public PDF excerpt inspected"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/Report/1795081223_amrsnannualreport2025_c.pdf#page=137",
+          "locator": "Annual report 2025: chapter 4 Typhoidal Salmonella; report scope",
+          "access": "ICMR report and chapter identification inspected; existing table values not re-extracted in this new passage"
+        },
+        {
+          "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+          "locator": "Uncomplicated cases, Severe cases and Additional measures",
+          "access": "MSF clinical guideline excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+          "locator": "Infectious agent, Transmission, Clinical presentation, Diagnosis, Treatment, Relapse and Prevention",
+          "access": "CDC Yellow Book full text sections inspected"
+        }
+      ],
+      "finding": "Indian empirical resistance caveat; susceptibility-guided therapy; MSF and CDC contexts, no added dosage schedule.",
+      "rowDigest": "8a3a58b96515c043e2bf23415729d31c15413588985ac02f9d4452bfc6eaa028",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Emergency recognition and escalation when complications are suspected",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html",
+          "locator": "Dec 16 2026 clinical guidance: Clinical features and Diagnosis",
+          "access": "CDC public content inspected"
+        },
+        {
+          "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+          "locator": "Uncomplicated cases, Severe cases and Additional measures",
+          "access": "MSF clinical guideline excerpt inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+          "locator": "Infectious agent, Transmission, Clinical presentation, Diagnosis, Treatment, Relapse and Prevention",
+          "access": "CDC Yellow Book full text sections inspected"
+        }
+      ],
+      "finding": "Severe neurological, circulatory and surgical complications need urgent assessment and surgical referral as appropriate.",
+      "rowDigest": "14f347f5a627e9308ed8d5b4e532803402e20f9294b93896a82afe5ef288b1dc",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Organ complications change the decision even after antibiotics begin",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html",
+          "locator": "Dec 16 2026 clinical guidance: Clinical features and Diagnosis",
+          "access": "CDC public content inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+          "locator": "Infectious agent, Transmission, Clinical presentation, Diagnosis, Treatment, Relapse and Prevention",
+          "access": "CDC Yellow Book full text sections inspected"
+        },
+        {
+          "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+          "locator": "Uncomplicated cases, Severe cases and Additional measures",
+          "access": "MSF clinical guideline excerpt inspected"
+        }
+      ],
+      "finding": "GI bleeding, perforation, encephalopathy, possible persistent foci; educational physiological reasoning.",
+      "rowDigest": "4c8a4255d32f9799a928463801b980ab856bdfb7cba691731e3c92dd164aa348",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Review after treatment: resolution, recurrent fever and clearance",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+          "locator": "Infectious agent, Transmission, Clinical presentation, Diagnosis, Treatment, Relapse and Prevention",
+          "access": "CDC Yellow Book full text sections inspected"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9337697/",
+          "locator": "Abstract and background; chronic carriage systematic review",
+          "access": "PMC bibliographic page inspected and prior linked evidence retained; not full regimen recheck"
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid",
+          "locator": "Prevention, Treatment and transmission sections",
+          "access": "WHO fact sheet inspected"
+        }
+      ],
+      "finding": "Fever trend, relapse, possible persistent shedding and local return-to-work guidance.",
+      "rowDigest": "0d562b222b65eaad32241b0ce3cfe0942b0234f9ff40130fedfd5121c81fcd88",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "Prevention across clinical care and population programmes",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-32/",
+          "locator": "WHO recommendations: Vaccination strategies, Primary vaccination schedule, Catch-up, Booster doses",
+          "access": "Current August 2026 WER text inspected"
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid",
+          "locator": "Prevention, Treatment and transmission sections",
+          "access": "WHO fact sheet inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html",
+          "locator": "Infectious agent, Transmission, Clinical presentation, Diagnosis, Treatment, Relapse and Prevention",
+          "access": "CDC Yellow Book full text sections inspected"
+        }
+      ],
+      "finding": "WHO 2026 vaccine policy, distinct age/licensure/programme concepts, continued water/food safety.",
+      "rowDigest": "061eecfa638e82e3806e2c82a9ceb3ef1f59a677909308f2c2f79c7abb4a8178",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
+    },
+    {
+      "topic": 3,
+      "heading": "How to use the evidence, including limits of Indian and international guidance",
+      "scope": "Selected current source checks for the new educational passage",
+      "sources": [
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/Report/1795081223_amrsnannualreport2025_c.pdf#page=137",
+          "locator": "Annual report 2025: chapter 4 Typhoidal Salmonella; report scope",
+          "access": "ICMR report and chapter identification inspected; existing table values not re-extracted in this new passage"
+        },
+        {
+          "url": "https://www.icmr.gov.in/icmrobject/uploads/Report/1763981012_icmramrsnannualreport2024.pdf#page=9",
+          "locator": "Executive summary Enteric fever pathogens, printed p.6 (PDF p.9)",
+          "access": "ICMR public PDF excerpt inspected"
+        },
+        {
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-32/",
+          "locator": "WHO recommendations: Vaccination strategies, Primary vaccination schedule, Catch-up, Booster doses",
+          "access": "Current August 2026 WER text inspected"
+        },
+        {
+          "url": "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html",
+          "locator": "Dec 16 2026 clinical guidance: Clinical features and Diagnosis",
+          "access": "CDC public content inspected"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0163445322000135",
+          "locator": "Diagnosis: recommendations for microbiological investigations and differential",
+          "access": "Indexed guideline excerpt inspected"
+        },
+        {
+          "url": "https://medicalguidelines.msf.org/en/viewport/CG/english/enteric-typhoid-and-paratyphoid-fevers-16689926.html",
+          "locator": "Uncomplicated cases, Severe cases and Additional measures",
+          "access": "MSF clinical guideline excerpt inspected"
+        }
+      ],
+      "finding": "Guidance scope and limitations; separate surveillance from prescribing and local implementation.",
+      "rowDigest": "da5720cf9496217916bb7c6b8d7302faf49804ac939832a267db721d4256307b",
+      "checkedOn": "2026-12-31",
+      "reviewStatus": "limited source check",
+      "independentClinicianReview": false
     }
   ]
 }

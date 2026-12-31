@@ -2745,5 +2745,93 @@
       "checkedOn": "2026-12-31",
       "access": "external link only; original unchanged"
     }
+  },
+  {
+    "id": "enteric-pathway",
+    "topic": 3,
+    "outline": 4,
+    "kind": "flow",
+    "title": "From ingestion to systemic illness and carriage",
+    "caption": "Original educational schematic based on cited passages; not a patient-specific protocol.",
+    "sources": [
+      "efWHOPath",
+      "efCDC",
+      "r3Carrier"
+    ],
+    "steps": [
+      {
+        "label": "Fecal contamination",
+        "detail": "Unsafe water or food carries human-adapted organisms."
+      },
+      {
+        "label": "Mucosal invasion",
+        "detail": "Interaction with intestinal lymphoid tissue and phagocytes."
+      },
+      {
+        "label": "Systemic spread",
+        "detail": "Bacteremia makes blood culture useful."
+      },
+      {
+        "label": "Recovery or complications",
+        "detail": "Ileal injury may bleed or perforate; biliary persistence can enable carriage."
+      }
+    ]
+  },
+  {
+    "id": "enteric-diagnostic-reasoning",
+    "topic": 3,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Interpreting a negative or positive result",
+    "caption": "Original educational schematic based on cited passages; not a patient-specific protocol.",
+    "sources": [
+      "efCDC",
+      "efBIA",
+      "r3CDCClinical"
+    ],
+    "steps": [
+      {
+        "label": "Assess severity and exposures",
+        "detail": "Do not delay urgent care in instability."
+      },
+      {
+        "label": "Cultures when feasible before antibiotics",
+        "detail": "Identify organism and susceptibility."
+      },
+      {
+        "label": "If negative but suspicion persists",
+        "detail": "Review volume, timing, antibiotics and alternate diagnoses; consider repeat cultures."
+      },
+      {
+        "label": "Do not rely on serology",
+        "detail": "Antibody tests do not prove bacteremia or susceptibility."
+      }
+    ]
+  },
+  {
+    "id": "enteric-escalation",
+    "topic": 3,
+    "outline": 11,
+    "kind": "flow",
+    "title": "Recognize dangerous change",
+    "caption": "Original educational schematic based on cited passages; not a patient-specific protocol.",
+    "sources": [
+      "r3CDCClinical",
+      "r3MSF"
+    ],
+    "steps": [
+      {
+        "label": "Reassess physiology",
+        "detail": "Circulation, consciousness, oral tolerance, bleeding."
+      },
+      {
+        "label": "Urgent referral if unstable",
+        "detail": "Use local emergency and sepsis pathway."
+      },
+      {
+        "label": "Suspected peritonitis",
+        "detail": "Urgent surgical review and intra-abdominal infection management."
+      }
+    ]
   }
 ]

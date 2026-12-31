@@ -79,6 +79,22 @@
     "r3CDCClinical": [
       "CDC clinical guidance for typhoid and paratyphoid fever",
       "https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/index.html"
+    ],
+    "efWHOFact": [
+      "WHO Typhoid fact sheet, transmission, treatment and prevention",
+      "https://www.who.int/news-room/fact-sheets/detail/typhoid"
+    ],
+    "efWHOPath": [
+      "WHO The immunological basis for immunization series: typhoid, pathogenesis section",
+      "https://iris.who.int/bitstream/handle/10665/44752/9789241502610_eng.pdf?sequence=1#page=17"
+    ],
+    "efIC24": [
+      "ICMR AMRSN 2024 annual report, executive summary, enteric fever pathogens, printed p.6",
+      "https://www.icmr.gov.in/icmrobject/uploads/Report/1763981012_icmramrsnannualreport2024.pdf#page=9"
+    ],
+    "efBIA": [
+      "British Infection Association guidelines for enteric fever in England (2022), diagnosis section",
+      "https://www.sciencedirect.com/science/article/pii/S0163445322000135"
     ]
   },
   "rows": [
@@ -96,7 +112,8 @@
         "1.Definition",
         "1.Etiology"
       ],
-      "group": 1
+      "group": 1,
+      "outline": 1
     },
     {
       "section": "presentation",
@@ -111,7 +128,8 @@
       "fields": [
         "3.Incubation period"
       ],
-      "group": 3
+      "group": 5,
+      "outline": 5
     },
     {
       "section": "presentation",
@@ -126,7 +144,8 @@
       "fields": [
         "3.Red flags"
       ],
-      "group": 9
+      "group": 11,
+      "outline": 11
     },
     {
       "section": "pathophysiology",
@@ -142,7 +161,8 @@
       "fields": [
         "2.Microscopic pathology"
       ],
-      "group": 2
+      "group": 4,
+      "outline": 4
     },
     {
       "section": "investigations",
@@ -159,7 +179,8 @@
         "5.Initial investigation",
         "5.Sensitivity and specificity"
       ],
-      "group": 5
+      "group": 7,
+      "outline": 7
     },
     {
       "section": "investigations",
@@ -175,7 +196,8 @@
       "fields": [
         "5.Serology"
       ],
-      "group": 5
+      "group": 7,
+      "outline": 7
     },
     {
       "section": "differential",
@@ -191,7 +213,8 @@
       "fields": [
         "6.Common differential diagnoses"
       ],
-      "group": 5
+      "group": 8,
+      "outline": 8
     },
     {
       "section": "management",
@@ -208,7 +231,8 @@
       "fields": [
         "9.Adult dosage"
       ],
-      "group": 6
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "management",
@@ -223,7 +247,8 @@
       "fields": [
         "18.Guideline comparison"
       ],
-      "group": 14
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "management",
@@ -239,7 +264,8 @@
       "fields": [
         "8.Treatment de-escalation"
       ],
-      "group": 6
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "management",
@@ -254,7 +280,8 @@
       "fields": [
         "2.Microbiology"
       ],
-      "group": 6
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "pharmacology",
@@ -270,7 +297,8 @@
       "fields": [
         "9.Mechanism of action"
       ],
-      "group": 7
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "contraindications",
@@ -285,7 +313,8 @@
       "fields": [
         "9.Contraindications"
       ],
-      "group": 7
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "dose_adjustments",
@@ -301,7 +330,8 @@
       "fields": [
         "9.Renal dose adjustment"
       ],
-      "group": 8
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "interactions",
@@ -316,7 +346,8 @@
       "fields": [
         "9.Drug interactions"
       ],
-      "group": 7
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "complications",
@@ -332,7 +363,8 @@
       "fields": [
         "12.Acute complications"
       ],
-      "group": 10
+      "group": 12,
+      "outline": 12
     },
     {
       "section": "prognosis",
@@ -347,7 +379,8 @@
       "fields": [
         "8.Treatment failure"
       ],
-      "group": 11
+      "group": 13,
+      "outline": 13
     },
     {
       "section": "follow_up",
@@ -362,7 +395,8 @@
       "fields": [
         "14.Recurrence risk"
       ],
-      "group": 11
+      "group": 13,
+      "outline": 13
     },
     {
       "section": "investigations",
@@ -377,7 +411,8 @@
       "fields": [
         "15.Practice MCQs"
       ],
-      "group": 13
+      "group": 7,
+      "outline": 7
     },
     {
       "section": "references",
@@ -396,7 +431,8 @@
       "fields": [
         "18.Clinical limitations"
       ],
-      "group": 14
+      "group": 15,
+      "outline": 15
     },
     {
       "section": "definition",
@@ -412,7 +448,8 @@
         "1.Indian epidemiology",
         "1.Demographics"
       ],
-      "group": 1
+      "group": 2,
+      "outline": 2
     },
     {
       "section": "definition",
@@ -427,7 +464,8 @@
       "fields": [
         "1.Indian epidemiology"
       ],
-      "group": 1
+      "group": 2,
+      "outline": 2
     },
     {
       "section": "pathophysiology",
@@ -443,7 +481,8 @@
         "2.Mechanism of complications",
         "2.Pathogenesis"
       ],
-      "group": 2
+      "group": 4,
+      "outline": 4
     },
     {
       "section": "presentation",
@@ -463,7 +502,8 @@
         "3.Systemic manifestations",
         "3.Early manifestations"
       ],
-      "group": 3
+      "group": 6,
+      "outline": 6
     },
     {
       "section": "presentation",
@@ -483,7 +523,8 @@
         "4.Relevant negative findings",
         "4.Clinical assessment"
       ],
-      "group": 4
+      "group": 6,
+      "outline": 6
     },
     {
       "section": "management",
@@ -501,7 +542,8 @@
         "13.Surgical options",
         "13.Procedural principles"
       ],
-      "group": 6
+      "group": 11,
+      "outline": 11
     },
     {
       "section": "contraindications",
@@ -517,7 +559,8 @@
         "9.Contraindications",
         "10.Pediatric patients"
       ],
-      "group": 8
+      "group": 10,
+      "outline": 10
     },
     {
       "section": "follow_up",
@@ -535,7 +578,8 @@
         "8.Recurrent disease",
         "14.Screening recommendations"
       ],
-      "group": 12
+      "group": 13,
+      "outline": 13
     },
     {
       "section": "follow_up",
@@ -552,7 +596,8 @@
         "18.Recent advances",
         "18.Guideline publication date"
       ],
-      "group": 12
+      "group": 14,
+      "outline": 14
     },
     {
       "section": "investigations",
@@ -571,7 +616,8 @@
         "15.Clinical case scenarios",
         "15.Common examination traps"
       ],
-      "group": 13
+      "group": 14,
+      "outline": 14
     },
     {
       "section": "pathophysiology",
@@ -591,7 +637,8 @@
         "15.Rapid revision notes",
         "15.Important exceptions"
       ],
-      "group": 13
+      "group": 4,
+      "outline": 4
     },
     {
       "section": "differential",
@@ -616,7 +663,419 @@
         "16.Surgery",
         "16.PSM"
       ],
-      "group": 15
+      "group": 8,
+      "outline": 8
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Enteric fever is invasive infection, not a synonym for gastroenteritis",
+      "text": "Enteric fever is best understood as a systemic infection arising after ingestion of a human-adapted Salmonella serovar. The clinical label groups two microbiologically separate illnesses: typhoid from Typhi and paratyphoid from Paratyphi serovars. The distinction cannot be made by a temperature chart, abdominal symptoms or a response to antibiotics. The laboratory should identify the organism because the result informs resistance interpretation, public-health surveillance and vaccine counseling. Ordinary non-typhoidal Salmonella enteritis is a separate clinical category; some of those infections can also become invasive, particularly in vulnerable hosts, but that does not convert them into typhoid. Likewise the word paratyphoid does not imply a harmless form of illness. An apparently well patient may have bacteremia; a severely ill patient needs assessment before serovar identification. For exams, separate the disease name, causative organism, mechanism of transmission and disease state (acute illness versus relapse versus asymptomatic carriage). This prevents the common mistake of equating every stool isolate or positive antibody result with active enteric fever.",
+      "sources": [
+        "efCDC",
+        "r3CDCClinical"
+      ],
+      "fields": [
+        "1.Definition",
+        "1.Classification",
+        "1.Etiology"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Indian epidemiology: interpret surveillance populations and denominators",
+      "text": "Indian clinicians encounter substantial geographic variability in enteric fever. The SEFI prospective childhood cohorts and hospital-based population estimates use different methods and denominators; neither can be transferred mechanically to an individual district. For example, the urban cohort burden was much higher than that in rural Pune in the same study, demonstrating why a single national figure may obscure important variation. A recorded hospital admission is not the same as a community infection: care-seeking, antibiotic exposure and access to cultures all influence the count. AMRSN monitors susceptibility of specimens from participating institutions rather than counting every ill person in the population. It therefore answers a different question from incidence surveillance. Its 2024 and 2025 reports both identify fluoroquinolone resistance as a major barrier to empirical use. Even a high observed proportion susceptible to a particular drug is not a guarantee of response in an individual patient. Use the epidemiology to set the probability of disease and the antibiogram to guide testing and treatment, but assess each patient and investigate suspected clusters.",
+      "sources": [
+        "r3SEFI",
+        "r3ICMR2025",
+        "efIC24"
+      ],
+      "fields": [
+        "1.Epidemiology",
+        "1.Indian epidemiology",
+        "1.Demographics"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Exposure, reservoirs and preventable risk",
+      "text": "The reservoir is people rather than livestock; transmission can occur through water or food contaminated by human excreta. The chain may involve an acutely symptomatic person, somebody recovering from infection or a carrier with no current fever. Because the last category may be clinically invisible, asking only about obviously ill contacts misses important exposures. Consider interruptions in water supply, unsafe water storage, inadequately handled ready-to-eat food, shared meals and the sanitation conditions at home, work or school. A traveler visiting relatives may eat and drink in settings where residents share the same risk. Vaccination reduces the probability of typhoid but does not eliminate it or substitute for safe water. Prior illness also cannot be used to rule out a new episode. A useful exposure history should be time-bounded to the possible incubation period, rather than a vague inquiry about street food. Public-health prevention acts upstream on sanitation, food handling, safe water and vaccine coverage; antibiotics act downstream on a patient's established infection. Neither approach alone addresses both illness and community transmission.",
+      "sources": [
+        "efCDC",
+        "efWHOFact",
+        "r3WHO2026"
+      ],
+      "fields": [
+        "1.Risk factors",
+        "1.Predisposing factors",
+        "4.Travel and exposure history"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "From the intestinal barrier to bacteremia and tissue injury",
+      "text": "After ingestion the organism must survive the gastrointestinal environment and enter the intestinal mucosa. Microfold cells over lymphoid aggregates are one recognized route into the host. Interaction with phagocytes permits survival and spread beyond the gut; intracellular persistence and involvement of lymphoid and reticuloendothelial tissues help explain why the illness is not simply a localized watery diarrhea. During systemic spread, blood becomes an informative sampling compartment, while liver and spleen involvement may account for enlargement of those organs. The intestinal lymphoid injury described in the older histology passage explains a different clinical problem: loss of tissue integrity may cause bleeding or perforation. Biliary persistence explains why a person without acute symptoms can still transmit infection. These processes are related but should not be conflated: a positive blood culture demonstrates invasive infection at the time of sampling, while a stool culture in a recovered individual can indicate ongoing shedding. Do not infer a specific tissue lesion or exact stage from the day of fever alone.",
+      "sources": [
+        "efWHOPath",
+        "r3Path",
+        "efCDC",
+        "r3Carrier"
+      ],
+      "fields": [
+        "2.Pathogenesis",
+        "2.Microbiology",
+        "2.Mechanism of symptoms",
+        "2.Mechanism of complications"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "A flexible illness timeline: exposure, systemic disease and recovery",
+      "text": "Think in three clocks: time since exposure, time since symptom onset and time since the first dose of active therapy. The clocks rarely coincide, and antibiotics taken before presentation may obscure the natural course. Typhoid often incubates longer than paratyphoid, but distributions overlap. Gradually rising temperature and fatigue can precede recognition of abdominal manifestations. Progressive systemic illness may continue for weeks if untreated, whereas appropriate therapy generally shortens the course and reduces dangerous complications. The traditional description of a fixed sequence of four weekly stages is useful as historical teaching but is not a reliable bedside schedule; not every patient reaches each stage, and serious complications can require action earlier. When improving, daily temperature peaks, hydration and neurological status provide different information from a single temperature reading. When illness recurs after apparent recovery, a new assessment is required to distinguish relapse, reinfection or an unrelated cause of fever. Document both the symptom calendar and antibiotic history so that the next clinician can interpret the trajectory correctly.",
+      "sources": [
+        "efCDC",
+        "r3CDCClinical"
+      ],
+      "fields": [
+        "1.Natural history",
+        "3.Incubation period",
+        "14.Prognosis"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical recognition: history, examination and serial change",
+      "text": "Begin by establishing whether the patient has a prolonged undifferentiated febrile illness, localized infection or an acute surgical syndrome. Ask about onset, temperature pattern, headache, oral intake, vomiting, stool pattern, abdominal pain and bleeding, with particular attention to worsening symptoms rather than textbook signs. Ask which antibiotics were taken, the duration and last dose, because a culture obtained after treatment may be harder to interpret. A complete examination includes vital signs, perfusion and mental state before abdominal findings are interpreted. Examine for enlargement of liver or spleen, tenderness and evolving peritoneal signs; look for rash, jaundice and findings pointing to another source. Constipation or lack of diarrhea is compatible with enteric fever, and the characteristic truncal rash is not required. Children may have more gastrointestinal symptoms than adults. None of these findings individually identifies the Salmonella serovar. Serial examinations are valuable when the initial picture is nonspecific: a new change in mental status, a falling blood pressure or a newly rigid abdomen is more important than whether the original fever pattern seemed typical.",
+      "sources": [
+        "r3CDCClinical",
+        "efCDC",
+        "r3BMJ"
+      ],
+      "fields": [
+        "4.History of presenting illness",
+        "4.Drug history",
+        "4.Clinical assessment",
+        "3.Symptoms"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Diagnostic reasoning: obtain useful specimens and interpret their limits",
+      "text": "Blood culture is preferred when invasive enteric fever is suspected. If clinically safe, obtain appropriate specimens before starting antibiotics and request organism identification plus antimicrobial susceptibility testing. A single culture has imperfect sensitivity: inadequate specimen volume, timing, low organism burden and prior antimicrobial use can affect yield. Persistent suspicion after a negative culture should prompt reassessment and, when appropriate, additional cultures rather than assuming the illness cannot be enteric fever. Bone marrow sampling may increase yield in selected situations but its invasiveness limits routine use. Stool results require context because carriage can yield positive samples without explaining a new systemic febrile illness. Widal and similar antibody assays are not confirmation of bacteremia; they cannot identify a susceptible drug and may be misleading in endemic populations. Assess blood counts, renal function and electrolytes, glucose and liver tests according to severity; these help identify physiological problems rather than confirm a specific serovar. Order alternative pathogen tests according to regional exposure. In shock, do not postpone time-sensitive treatment while waiting to collect ideal specimens.",
+      "sources": [
+        "efCDC",
+        "efBIA",
+        "r3CDCClinical",
+        "r3BMJ"
+      ],
+      "fields": [
+        "5.Diagnostic approach",
+        "5.Confirmatory test",
+        "5.Microbiological investigations",
+        "5.False-positive results"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Compare competing causes of acute fever rather than trusting a single clue",
+      "text": "Fever with headache and abdominal discomfort can reflect several endemic infections. Malaria and dengue should be investigated where exposure is plausible, rather than excluded by a fever pattern. Exposure to scrub vegetation, floodwater or animals can redirect the history toward rickettsial disease or leptospirosis. Look for a localized urinary, respiratory or central nervous system source when accompanying symptoms or examination findings point there. A positive antibody result for typhoid must not close this investigation. Use the relevant diagnostic pathway for each competing condition; for example, evaluate malaria through validated parasite testing, not merely by waiting for a response to empiric treatment. If abdominal pain becomes localized or peritoneal, reassess for appendicitis, perforation or another acute intra-abdominal process. A known enteric fever diagnosis and a surgical complication can coexist. Coexisting infection is also possible. Comparisons in this chapter are prompts for targeted investigations, not rules that assign a disease based upon one clinical feature.",
+      "sources": [
+        "r3BMJ",
+        "efBIA",
+        "r3CDCClinical"
+      ],
+      "fields": [
+        "6.Common differential diagnoses",
+        "6.Clinical differentiation"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity is a physiological assessment, not a serologic titre",
+      "text": "An uncomplicated presentation means the patient is sufficiently stable for a locally approved ambulatory plan with reliable review, not that test results or the presence of bacteremia can be ignored. Assess oral tolerance, hydration, circulation, consciousness, current abdominal findings and ability to access care. A toxic appearance, inability to sustain oral intake, major bleeding, suspected perforation, altered consciousness or shock moves the patient away from routine outpatient management. Clinical scores used for general sepsis recognition may support structured assessment but no serology threshold or universal enteric-specific score is provided here. Use age-appropriate local escalation criteria and clinical judgment; a reassuring initial observation does not exclude subsequent deterioration. Severity and susceptibility are different axes: an uncomplicated resistant infection and a complicated susceptible infection each pose distinct therapeutic problems. Consider comorbid illness, pregnancy, age and renal or hepatic function when choosing the setting of care. Document reasons for admission or outpatient follow-up and what deterioration would trigger urgent review.",
+      "sources": [
+        "r3MSF",
+        "r3CDCClinical"
+      ],
+      "fields": [
+        "7.Risk stratification",
+        "7.Management implications"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Choosing and revising treatment: susceptibility, severity, population and route",
+      "text": "Select antibiotics with the local treatment guideline, susceptibility data and a patient's physiological status, not by applying an old examination mnemonic. Indian surveillance strongly cautions against empiric fluoroquinolones and against routine carbapenems for otherwise ordinary enteric fever. Oral azithromycin may be appropriate in an uncomplicated susceptible setting; parenteral ceftriaxone is a common option for severe illness where activity is expected. Ceftriaxone resistance, including XDR Typhi risk, changes the plan and requires microbiology or infectious diseases input. The existing adult Indian and WHO examples above are different protocols, not ingredients to combine into a higher dose. MSF has a separate severe-illness step-down strategy; it is not automatically the Indian hospital protocol. Check allergies, QT-related medicines and corrected electrolytes, organ function, pregnancy, weight, age and ability to absorb oral agents. Review the culture promptly and narrow appropriately; consider an oral transition only after clinical stabilization and review of the active drug, total duration and follow-up. Ongoing fever can have explanations beyond resistance; new instability or a deep focus requires immediate reassessment. This educational chapter does not authorize individualized dosing.",
+      "sources": [
+        "efIC24",
+        "r3ICMR2025",
+        "r3MSF",
+        "efCDC"
+      ],
+      "fields": [
+        "8.Management algorithm",
+        "8.Treatment de-escalation",
+        "8.Treatment failure",
+        "18.Guideline comparison"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency recognition and escalation when complications are suspected",
+      "text": "Do not manage a patient with acute circulatory collapse, confusion, severe gastrointestinal bleeding or suspected perforation solely as a routine outpatient febrile illness. Immediate clinical assessment should prioritize airway and breathing, circulation and perfusion, consciousness and accessible glucose measurement, with urgent transfer to an appropriate level of care when indicated. In hospital, activate applicable emergency or sepsis pathways, obtain useful cultures when feasible, establish monitoring, assess fluid and blood requirements, and involve the relevant teams. Antibiotic selection must account for severe disease and suspected resistance, and suspected peritonitis requires a separate intra-abdominal infection pathway with urgent surgical review and appropriate coverage. Do not wait for a repeat Widal test, a textbook week of disease, or the planned review date. With bleeding, track physiology as well as blood loss and investigate the source with the appropriate team. Do not infer that corticosteroids, surgery or a carbapenem are required for every severe presentation; such decisions are specialist- and indication-specific. This is a recognition and escalation framework, not a stand-alone resuscitation prescription.",
+      "sources": [
+        "r3CDCClinical",
+        "r3MSF",
+        "efCDC"
+      ],
+      "fields": [
+        "11.Emergency recognition",
+        "11.Immediate interventions",
+        "11.Referral criteria"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Organ complications change the decision even after antibiotics begin",
+      "text": "Separate gastrointestinal tissue injury from systemic organ dysfunction. Loss of intestinal integrity may cause hemorrhage or perforation, with peritoneal contamination and possible shock. The presence of sudden abdominal changes requires urgent reassessment, even during otherwise appropriate antibacterial therapy. New altered mental status can accompany severe systemic disease but also warrants evaluation for alternative neurological or metabolic causes. Circulatory compromise may reflect several processes, including dehydration, severe infection or bleeding, so assess the likely mechanism and trajectory rather than assuming a single cause. Renal and hepatic assessments help characterize organ impairment and may influence safe drug selection. Not every complication is directly proven to result from the infection; review examinations, laboratory trends and imaging as clinically justified. Consider a focal extraintestinal infection when fever fails to resolve as expected; such a focus may require management beyond changing antibiotic class. The late complication pattern is a reason for vigilance, not a timetable that permits dismissing dangerous signs in an earlier presentation.",
+      "sources": [
+        "r3CDCClinical",
+        "efCDC",
+        "r3MSF"
+      ],
+      "fields": [
+        "12.Acute complications",
+        "12.Life-threatening complications",
+        "17.Complications"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Review after treatment: resolution, recurrent fever and clearance",
+      "text": "Clinical recovery includes improving intake, alertness, temperature trend and overall physiological state, not just completion of a prescription. Discuss the expected course and give an explicit review plan. Persistent fever without improvement around the fifth treatment day should prompt reconsideration of diagnosis, susceptibility, absorption, adherence and possible persistent foci; deteriorating patients need earlier assessment. Fever returning after apparent recovery requires fresh evaluation and cultures where appropriate, with the previous isolate and medication course available for comparison. Relapse is symptomatic recurrence, whereas chronic carriage can persist without fever and calls for a different microbiological and public-health assessment. Do not assume clinical well-being means shedding has ceased. Return-to-work or school clearance is jurisdiction-specific, especially for people who handle food or provide care to vulnerable persons; follow the applicable public-health service rather than importing a foreign stool-culture schedule. Contemporary evidence for eradication regimens in resistant carriers is limited; specialist review is particularly important where a biliary reservoir is suspected.",
+      "sources": [
+        "efCDC",
+        "r3Carrier",
+        "efWHOFact"
+      ],
+      "fields": [
+        "14.Prognosis",
+        "14.Recurrence risk",
+        "14.Follow-up schedule",
+        "14.Return precautions"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention across clinical care and population programmes",
+      "text": "Preventing the next infection requires interruption of fecal contamination, safe water and food practices, sanitation and hand hygiene, as well as vaccination when indicated. Conjugate vaccines use a carrier-linked Vi antigen to improve immunological properties compared with unconjugated approaches; programme targets depend on risk and local logistics. WHO revised its recommendations in August 2026; the newer primary-dose age range and conditional booster considerations are discussed in the retained passage, not a declaration that every Indian child follows the same national schedule. Distinguish product age licensure from recommended age for a vaccination programme, and WHO guidance from India's locally implemented policy. Older Vi polysaccharide and oral Ty21a formulations have different age, dosing and revaccination considerations. They are not interchangeable schedules. Current typhoid vaccines do not reliably protect against paratyphoid disease. Vaccinated people still need safe food and water. In recovered patients, counsel on limiting transmission, including food preparation restrictions and local clearance instructions where applicable.",
+      "sources": [
+        "r3WHO2026",
+        "efWHOFact",
+        "efCDC"
+      ],
+      "fields": [
+        "14.Primary prevention",
+        "14.Vaccination",
+        "14.Patient education",
+        "16.PSM"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "How to use the evidence, including limits of Indian and international guidance",
+      "text": "Read guidance according to the question it answers. Indian AMRSN annual reports describe laboratory susceptibility in a defined surveillance network, not a complete prescribing protocol or individual patient outcome prediction. The Indian syndrome guidance and local hospital formulary should be consulted for population-specific regimens. CDC clinical guidance and the Yellow Book are useful for diagnostic principles, clinical course and resistance associated with travel, but their recommendations are not universally transferable to Indian resident populations. MSF offers a pragmatic clinical pathway from a different implementation setting. WHO's August 2026 vaccine position paper supersedes the 2018 statement; it concerns vaccination policy, not treatment dosing. The BIA 2022 diagnostic guidance concerns England, providing independent support for culture-based investigation and the limitations of serology. Where exact regimen tables, product labels, local uptake, pregnancy or age-specific management are not independently rechecked in the new passages, the existing source-linked material remains explicitly limited rather than treated as independently approved. All educational content needs further clinician review before deployment.",
+      "sources": [
+        "r3ICMR2025",
+        "efIC24",
+        "r3WHO2026",
+        "r3CDCClinical",
+        "efBIA",
+        "r3MSF"
+      ],
+      "fields": [
+        "18.Current clinical guidelines",
+        "18.Indian guidelines",
+        "18.International guidelines",
+        "18.Clinical limitations"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Original MCQ: enteric fever — Population data",
+      "text": "A hospital antibiogram reports that most tested Typhi isolates are ceftriaxone susceptible. What does this establish? A Every local patient responds. B The tested isolates had a high susceptibility proportion. C Community prevalence equals susceptibility. D No need for cultures. Answer B. Network susceptibility and population incidence are distinct measures; individual isolate findings still matter.",
+      "sources": [
+        "r3ICMR2025",
+        "efIC24"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Original MCQ: enteric fever — Hidden transmission",
+      "text": "An afebrile household member continues to shed Typhi. Which statement is most appropriate? A No transmission risk. B Carriage can maintain fecal-oral transmission. C Only livestock spread infection. D Blood culture is always positive. Answer B. Asymptomatic shedding can contribute to transmission.",
+      "sources": [
+        "efCDC",
+        "efWHOFact"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ: enteric fever — Prior antibiotic exposure",
+      "text": "A patient with prolonged fever has already taken antibiotics and the first blood culture is negative. Which interpretation is best? A Exclude typhoid absolutely. B A positive Widal proves bacteremia. C Reassess and consider additional cultures. D Stop investigating other causes. Answer C. A single negative culture, especially after antibiotics, does not settle the diagnosis.",
+      "sources": [
+        "efBIA",
+        "efCDC"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ: enteric fever — Severe presentation",
+      "text": "A patient with suspected enteric fever is confused and unable to retain oral fluids. What is the next priority? A Routine ambulatory course. B Urgent hospital assessment. C Repeat antibody titre before referral. D Wait for the next fever peak. Answer B. Severity and oral tolerance dictate the urgency of assessment.",
+      "sources": [
+        "r3MSF",
+        "r3CDCClinical"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ: enteric fever — Resistance",
+      "text": "Typhi susceptibility testing demonstrates ciprofloxacin resistance. Which approach is best? A Continue ciprofloxacin by habit. B Use a locally appropriate active agent guided by susceptibility and clinical severity. C Use carbapenems for every patient. D Choose by Widal titre. Answer B. Antibiotic selection relies on susceptibility and clinical context.",
+      "sources": [
+        "efIC24",
+        "efCDC"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Original MCQ: enteric fever — Fever after recovery",
+      "text": "A patient develops fever again two weeks after clinical recovery. What is most appropriate? A Assume lifelong immunity. B Diagnose chronic carriage by symptoms alone. C Reassess for relapse, reinfection and other causes. D Ignore if previously treated. Answer C. A recurrent febrile illness requires renewed assessment.",
+      "sources": [
+        "efCDC"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Original MCQ: enteric fever — Vaccine scope",
+      "text": "A traveler receives typhoid vaccine. Which counseling is correct? A Food safety no longer matters. B It reliably prevents all paratyphoid. C Continue food and water precautions. D It treats current bacteremia. Answer C. Vaccine protection is incomplete and does not reliably cover paratyphoid disease.",
+      "sources": [
+        "r3WHO2026",
+        "efCDC"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "reviewStatus": "source-reviewed",
+      "verifiedOn": "2026-12-31"
     }
   ]
 }
