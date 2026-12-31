@@ -552,7 +552,9 @@
         "kd",
         "ckICMR26All"
       ],
-      "fields": [],
+      "fields": [
+        "1.Definition"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -566,7 +568,9 @@
         "ckICMR26All",
         "kd"
       ],
-      "fields": [],
+      "fields": [
+        "1.Epidemiology"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -580,7 +584,9 @@
         "kd",
         "ckICMR26All"
       ],
-      "fields": [],
+      "fields": [
+        "1.Risk factors"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -594,7 +600,9 @@
         "kd",
         "ckSummary"
       ],
-      "fields": [],
+      "fields": [
+        "1.Natural history"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -608,7 +616,9 @@
         "ckICMR26All",
         "kd"
       ],
-      "fields": [],
+      "fields": [
+        "4.Clinical assessment"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -622,7 +632,9 @@
         "kd",
         "ckICMR26All"
       ],
-      "fields": [],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -636,7 +648,9 @@
         "kd",
         "ckSummary"
       ],
-      "fields": [],
+      "fields": [
+        "7.Risk stratification"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -650,7 +664,9 @@
         "ckICMR26All",
         "kd"
       ],
-      "fields": [],
+      "fields": [
+        "11.Emergency recognition"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -664,7 +680,9 @@
         "kd",
         "ckICMR26All"
       ],
-      "fields": [],
+      "fields": [
+        "12.Acute complications"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -678,7 +696,9 @@
         "ckICMR26All",
         "kd"
       ],
-      "fields": [],
+      "fields": [
+        "14.Primary prevention"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -693,7 +713,9 @@
         "ckSummary",
         "ckICMR26All"
       ],
-      "fields": [],
+      "fields": [
+        "18.Clinical limitations"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     }

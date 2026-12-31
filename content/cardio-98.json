@@ -43,6 +43,10 @@
     "n98hs": [
       "ACC 2021 chest pain guideline: hs-cTn interpretation",
       "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2022/07/14/18/12/high-sensitivity-ctn-and-2021-chest-pain"
+    ],
+    "icmrNSTEMI98": [
+      "ICMR catalog workflow: NSTEMI",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-4.pdf"
     ]
   },
   "rows": [
@@ -56,7 +60,9 @@
         "tro",
         "ph"
       ],
-      "fields": [],
+      "fields": [
+        "1.Definition"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -70,7 +76,9 @@
         "chest",
         "ph"
       ],
-      "fields": [],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -84,7 +92,9 @@
         "chest",
         "tro"
       ],
-      "fields": [],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -98,7 +108,9 @@
         "ac",
         "acs7"
       ],
-      "fields": [],
+      "fields": [
+        "8.Management algorithm"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -112,7 +124,9 @@
         "ac",
         "reperf"
       ],
-      "fields": [],
+      "fields": [
+        "8.Management algorithm"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -126,7 +140,9 @@
         "acs7",
         "ac"
       ],
-      "fields": [],
+      "fields": [
+        "12.Acute complications"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -156,7 +172,9 @@
         "ph",
         "n98hs"
       ],
-      "fields": [],
+      "fields": [
+        "1.Definition"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -171,7 +189,9 @@
         "ph",
         "acs7"
       ],
-      "fields": [],
+      "fields": [
+        "1.Epidemiology"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -186,7 +206,9 @@
         "ph",
         "tro"
       ],
-      "fields": [],
+      "fields": [
+        "1.Risk factors"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -201,7 +223,9 @@
         "ph",
         "tro"
       ],
-      "fields": [],
+      "fields": [
+        "2.Pathogenesis"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -216,7 +240,9 @@
         "n98hs",
         "acs7"
       ],
-      "fields": [],
+      "fields": [
+        "1.Natural history"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -230,7 +256,9 @@
         "ph",
         "chest"
       ],
-      "fields": [],
+      "fields": [
+        "4.Clinical assessment"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -246,7 +274,9 @@
         "chest",
         "ph"
       ],
-      "fields": [],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -261,7 +291,9 @@
         "n98hs",
         "ph"
       ],
-      "fields": [],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -276,7 +308,9 @@
         "ph",
         "reperf"
       ],
-      "fields": [],
+      "fields": [
+        "7.Risk stratification"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -291,7 +325,9 @@
         "n98ACC25",
         "ph"
       ],
-      "fields": [],
+      "fields": [
+        "8.Management algorithm"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -306,7 +342,9 @@
         "ph",
         "reperf"
       ],
-      "fields": [],
+      "fields": [
+        "11.Emergency recognition"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -321,7 +359,9 @@
         "acs7",
         "n98ACC25"
       ],
-      "fields": [],
+      "fields": [
+        "12.Acute complications"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -335,7 +375,9 @@
         "acs7",
         "n98ACC25"
       ],
-      "fields": [],
+      "fields": [
+        "14.Prognosis"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -350,7 +392,9 @@
         "acs7",
         "n98ACC25"
       ],
-      "fields": [],
+      "fields": [
+        "14.Primary prevention"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -368,7 +412,9 @@
         "ph",
         "reperf"
       ],
-      "fields": [],
+      "fields": [
+        "18.Clinical limitations"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },

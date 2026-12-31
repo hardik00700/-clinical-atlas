@@ -18,7 +18,7 @@ Generated from canonical app data using `node tools/workflow.cjs refresh-state`.
 - expanded: 94
 - structuralErrors: 0
 - legacyWarnings: 344
-- mappedCurriculumLinks: 5587
+- mappedCurriculumLinks: 5622
 - missingSectionTags: 4407
 - limitedCurrentClaimChecks: 349
 - independentClinicianApprovals: 0

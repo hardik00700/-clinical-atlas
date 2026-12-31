@@ -32,6 +32,10 @@
     "a95ESC": [
       "ESC Clinical Practice Guidelines for atrial fibrillation (2024)",
       "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation"
+    ],
+    "icmrAF95": [
+      "ICMR catalog workflow: AF",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823343_cardiology_1-1.pdf"
     ]
   },
   "rows": [
@@ -45,7 +49,9 @@
         "af7",
         "rh7"
       ],
-      "fields": [],
+      "fields": [
+        "2.Pathogenesis"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -59,7 +65,9 @@
         "rh7",
         "af7"
       ],
-      "fields": [],
+      "fields": [
+        "4.Clinical assessment"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -73,7 +81,9 @@
         "rh7",
         "af7"
       ],
-      "fields": [],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -87,7 +97,9 @@
         "wp",
         "rh7"
       ],
-      "fields": [],
+      "fields": [
+        "11.Emergency recognition"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -101,7 +113,9 @@
         "af7",
         "rh7"
       ],
-      "fields": [],
+      "fields": [
+        "7.Risk stratification"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -115,7 +129,9 @@
         "afnew",
         "af7"
       ],
-      "fields": [],
+      "fields": [
+        "8.Management algorithm"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -129,7 +145,9 @@
         "af7",
         "drug"
       ],
-      "fields": [],
+      "fields": [
+        "14.Prognosis"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "draft"
     },
@@ -158,7 +176,9 @@
         "af7",
         "rh7"
       ],
-      "fields": [],
+      "fields": [
+        "1.Definition"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -173,7 +193,9 @@
         "af7",
         "a95ESC"
       ],
-      "fields": [],
+      "fields": [
+        "1.Epidemiology"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -188,7 +210,9 @@
         "a95ESC",
         "rh7"
       ],
-      "fields": [],
+      "fields": [
+        "1.Risk factors"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -203,7 +227,9 @@
         "rh7",
         "a95ESC"
       ],
-      "fields": [],
+      "fields": [
+        "2.Pathogenesis"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -217,7 +243,9 @@
         "af7",
         "afnew"
       ],
-      "fields": [],
+      "fields": [
+        "1.Natural history"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -231,7 +259,9 @@
         "rh7",
         "af7"
       ],
-      "fields": [],
+      "fields": [
+        "4.Clinical assessment"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -246,7 +276,9 @@
         "af7",
         "a95ESC"
       ],
-      "fields": [],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -261,7 +293,9 @@
         "af7",
         "wp"
       ],
-      "fields": [],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -276,7 +310,9 @@
         "afnew",
         "a95ESC"
       ],
-      "fields": [],
+      "fields": [
+        "7.Risk stratification"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -291,7 +327,9 @@
         "afnew",
         "a95ESC"
       ],
-      "fields": [],
+      "fields": [
+        "8.Management algorithm"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -306,7 +344,9 @@
         "wp",
         "af7"
       ],
-      "fields": [],
+      "fields": [
+        "11.Emergency recognition"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -321,7 +361,9 @@
         "afnew",
         "rh7"
       ],
-      "fields": [],
+      "fields": [
+        "12.Acute complications"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -335,7 +377,9 @@
         "afnew",
         "af7"
       ],
-      "fields": [],
+      "fields": [
+        "14.Prognosis"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -350,7 +394,9 @@
         "rh7",
         "a95ESC"
       ],
-      "fields": [],
+      "fields": [
+        "14.Primary prevention"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
@@ -367,7 +413,9 @@
         "rh7",
         "wp"
       ],
-      "fields": [],
+      "fields": [
+        "18.Clinical limitations"
+      ],
       "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     },
