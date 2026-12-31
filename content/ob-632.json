@@ -41,6 +41,10 @@
     "ob24bet": [
       "DailyMed • corticosteroid interactions",
       "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=62b1cf42-c53a-40fa-a39c-fa5d90dc065a&type=display"
+    ],
+    "gdmADA26": [
+      "ADA Standards of Care 2026: management of diabetes in pregnancy",
+      "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
     ]
   },
   "rows": [
@@ -58,10 +62,11 @@
         "1.Classification"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 1
     },
     {
-      "group": 2,
+      "group": 5,
       "section": "pathophysiology",
       "heading": "Why a normal first test can change",
       "text": "Placental hormones increase insulin resistance as pregnancy advances. Maternal beta cells usually increase insulin output. When secretion fails to match demand, fasting or post-meal glucose rises. This is why a normal early result cannot replace testing later in pregnancy.",
@@ -73,10 +78,11 @@
         "16.Physiology"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 5
     },
     {
-      "group": 2,
+      "group": 4,
       "section": "pathophysiology",
       "heading": "Connect maternal glucose to neonatal risk",
       "text": "Maternal glucose crosses the placenta and drives fetal insulin secretion. Fetal hyperinsulinaemia promotes growth. At birth placental glucose delivery stops abruptly while insulin activity may persist, exposing the neonate to hypoglycaemia despite high maternal glucose before delivery.",
@@ -89,10 +95,11 @@
         "16.Pediatrics"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 4
     },
     {
-      "group": 3,
+      "group": 6,
       "section": "presentation",
       "heading": "Why symptoms miss cases",
       "text": "Many patients have no distinctive symptoms. Fetal overgrowth or excess amniotic fluid may prompt reassessment, but neither establishes maternal diabetes. Ask about marked thirst, polyuria, vomiting or acute illness and check whether routine screening was actually completed.",
@@ -105,10 +112,11 @@
         "3.Signs"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
-      "group": 4,
+      "group": 3,
       "section": "presentation",
       "heading": "Booking history",
       "text": "Record previous GDM, previous large baby, diabetes in a first-degree relative, weight history and prior glucose results. Ask about current steroids, usual meal times and access to glucose testing. Prior GDM warrants early assessment in the next pregnancy.",
@@ -122,10 +130,11 @@
         "4.Drug history"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 3
     },
     {
-      "group": 4,
+      "group": 6,
       "section": "presentation",
       "heading": "Review two patients at every visit",
       "text": "Check maternal BP, weight trajectory, symptoms of hypoglycaemia and the glucose record. Review fetal movement and the growth assessment appropriate to gestation. New hypertension or severe headache warrants assessment for hypertensive disease independently of glucose control.",
@@ -138,10 +147,11 @@
         "4.Vital signs"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 6
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "investigations",
       "heading": "Indian programme • single two-hour sample",
       "text": "The cited NHM pathway gives 75 g oral glucose irrespective of the last meal and measures glucose two hours later. A value of at least 140 mg/dL meets the programme criterion. Record the load, time and units. An ordinary two-hour reading after lunch is not this diagnostic test.",
@@ -155,10 +165,11 @@
         "16.PSM"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "investigations",
       "heading": "When to repeat the programme test",
       "text": "Test at first antenatal contact. If negative, repeat at 24–28 weeks with at least four weeks between tests in this programme. For late presentation arrange testing at first opportunity under the local pathway. Document missed, incomplete or mistimed tests separately from negative results.",
@@ -170,10 +181,11 @@
         "14.Screening recommendations"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "differential",
       "heading": "UK comparison • a fasting OGTT",
       "text": "NICE uses a 75 g OGTT with fasting and two-hour values. Fasting glucose at least 5.6 mmol/L or two-hour glucose at least 7.8 mmol/L qualifies. A nonfasting baseline cannot be judged against a fasting threshold. Name the protocol before interpreting an exam stem.",
@@ -187,10 +199,11 @@
         "18.Guideline comparison"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 5,
+      "group": 7,
       "section": "investigations",
       "heading": "Diagnosis and monitoring have different cutoffs",
       "text": "The Indian operational material targets a two-hour post-meal glucose below 120 mg/dL. The diagnostic load threshold is 140 mg/dL. A reading of 132 after an ordinary meal in established GDM exceeds this monitoring target even though the number is below 140.",
@@ -203,10 +216,11 @@
         "14.Monitoring targets"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 6,
+      "group": 10,
       "section": "management",
       "heading": "Make nutrition advice usable",
       "text": "Refer for medical nutrition therapy. Review portions, carbohydrate distribution, snacks, cultural preferences and the timing of glucose checks. Where obstetrically safe, encourage activity such as walking after meals. Compare similar meals on the glucose record before making further changes.",
@@ -219,10 +233,11 @@
         "8.Non-pharmacological treatment"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 6,
+      "group": 10,
       "section": "management",
       "heading": "Review the response",
       "text": "NHM operational material describes review after two weeks of nutrition therapy. A two-hour post-meal result of 120 mg/dL or more warrants facility review for medication. Check adherence, measurement timing and the pattern across days. Severe hyperglycaemia or illness requires earlier specialist assessment.",
@@ -234,10 +249,11 @@
         "8.Treatment endpoints"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 7,
+      "group": 10,
       "section": "pharmacology",
       "heading": "Insulin and metformin in context",
       "text": "The cited Indian operational pathway permits insulin at any gestation and metformin from 20 weeks when indicated. Confirm the current local guideline and product restrictions. Treatment depends on fasting and meal-related excursions, fetal growth and hypoglycaemia risk. A single fixed insulin dose is unsafe across these settings.",
@@ -251,10 +267,11 @@
         "9.Alternative drugs"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 7,
+      "group": 10,
       "section": "contraindications",
       "heading": "Check renal function before metformin",
       "text": "The cited label contraindicates metformin below eGFR 30 mL/min/1.73 m². Acute illness or possible renal deterioration requires urgent reassessment. Pregnancy changes renal physiology, so have the obstetric team interpret renal findings rather than using an automated estimate alone.",
@@ -266,10 +283,11 @@
         "9.Withholding criteria"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 7,
+      "group": 10,
       "section": "interactions",
       "heading": "Iodinated contrast and metformin",
       "text": "The product label calls for interruption around iodinated contrast in specified higher-risk settings including intra-arterial administration. Where interruption is required, reassess renal function after 48 hours and resume only if stable. Coordinate glucose cover during interruption with the diabetes team.",
@@ -281,10 +299,11 @@
         "9.Monitoring parameters"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 8,
+      "group": 10,
       "section": "dose_adjustments",
       "heading": "When antenatal steroids are needed",
       "text": "Corticosteroids can raise glucose and change insulin requirements. Arrange closer glucose monitoring and a supervised adjustment plan before administration where possible. Reassess after the steroid effect wanes to avoid persisting with excessive insulin.",
@@ -298,10 +317,11 @@
         "10.Perioperative patients"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 8,
+      "group": 10,
       "section": "pharmacology",
       "heading": "Teach the units and timing",
       "text": "NICE capillary targets, if achievable without problematic hypoglycaemia, are fasting below 5.3 mmol/L and either one hour below 7.8 or two hours below 6.4 mmol/L. For insulin users NICE advises keeping glucose above 4 mmol/L. Label readings by time and units.",
@@ -313,10 +333,11 @@
         "14.Monitoring targets"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 9,
+      "group": 11,
       "section": "management",
       "heading": "Vomiting or acute illness",
       "text": "An unwell pregnant patient with diabetes and hyperglycaemia needs urgent assessment including ketones. Suspected ketoacidosis requires emergency hospital care with medical and obstetric input. Do not wait for a routine monitoring visit or manage persistent vomiting simply by increasing oral therapy.",
@@ -329,10 +350,11 @@
         "11.Referral criteria"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 11
     },
     {
-      "group": 9,
+      "group": 10,
       "section": "management",
       "heading": "Birth and neonatal handover",
       "text": "Document the maternal regimen, most recent dose and glucose trend. Arrange maternal glucose monitoring during labour and neonatal glucose surveillance. NICE advises feeding the baby as soon as possible within 30 minutes if clinically able. Poor feeding or abnormal behaviour requires prompt neonatal assessment.",
@@ -345,10 +367,11 @@
         "16.Pediatrics"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 10
     },
     {
-      "group": 10,
+      "group": 12,
       "section": "complications",
       "heading": "Maternal and neonatal complications",
       "text": "Review fetal growth and delivery risks including shoulder dystocia with excessive growth. Neonatal problems include hypoglycaemia and respiratory distress. A well-looking newborn may still have low glucose. Follow the neonatal monitoring pathway rather than waiting for obvious symptoms.",
@@ -362,10 +385,11 @@
         "12.Early recognition"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 12
     },
     {
-      "group": 11,
+      "group": 13,
       "section": "prognosis",
       "heading": "After placental delivery",
       "text": "Insulin resistance falls rapidly after birth. NICE advises stopping glucose-lowering treatment for GDM immediately after delivery and checking for persistent hyperglycaemia before transfer to community care. This instruction must not be applied to type 1 diabetes or assumed for overt diabetes.",
@@ -378,10 +402,11 @@
         "14.Recurrence risk"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
-      "group": 11,
+      "group": 13,
       "section": "follow_up",
       "heading": "Book testing before discharge",
       "text": "The cited Indian programme describes a 75 g OGTT around six weeks postpartum. Use nonpregnant interpretation criteria for follow-up. Persistent hyperglycaemia needs diabetes care. Record the result and future screening plan even when glucose normalises.",
@@ -394,10 +419,11 @@
         "14.Monitoring targets"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 13
     },
     {
-      "group": 12,
+      "group": 14,
       "section": "follow_up",
       "heading": "Prevent loss to follow-up",
       "text": "Explain the increased future risk of type 2 diabetes. Discuss physical activity, diet and sustainable weight goals. Arrange ongoing testing even after a normal postpartum result. At the next positive pregnancy test report prior GDM and arrange early glucose assessment.",
@@ -410,10 +436,11 @@
         "14.Patient education"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 14
     },
     {
-      "group": 13,
+      "group": 7,
       "section": "investigations",
       "heading": "Original MCQ • the inclusive threshold",
       "text": "At 26 weeks a woman ate breakfast before the Indian programme glucose load. Two hours after 75 g her result is exactly 140 mg/dL. Choose A negative, B positive, or C invalid solely because of breakfast. Answer B. The cited test permits nonfasting administration and includes 140.",
@@ -426,10 +453,11 @@
         "15.Practice MCQs"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 13,
+      "group": 7,
       "section": "investigations",
       "heading": "Original MCQ • two different tests",
       "text": "Two weeks into nutrition therapy the two-hour glucose after lunch is 128 mg/dL. Choose A ignore because below 140, B review for escalation, or C diagnose overt diabetes from this meal alone. Answer B. This is follow-up monitoring and the Indian programme target is below 120.",
@@ -442,10 +470,11 @@
         "15.Common examination traps"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 7
     },
     {
-      "group": 14,
+      "group": 15,
       "section": "references",
       "heading": "Keep each protocol intact",
       "text": "The NHM documents describe Indian programme practice. NICE targets and diagnostic sampling are separate examples. The metformin label supports drug safety checks and does not establish the obstetric indication. Verify current state-level policy and individual prescriptions before clinical use.",
@@ -460,10 +489,11 @@
         "18.Clinical limitations"
       ],
       "verifiedOn": "2026-12-24",
-      "reviewStatus": "source-reviewed"
+      "reviewStatus": "source-reviewed",
+      "outline": 15
     },
     {
-      "group": 15,
+      "group": 8,
       "section": "differential",
       "heading": "Related decisions",
       "text": "Use Type 1 or Type 2 diabetes for established disease, Hypoglycaemia for maternal symptoms and Neonatal Hypoglycemia for the infant. New hypertension and visual symptoms require the separate Pre-eclampsia and eclampsia pathway.",
@@ -477,6 +507,57 @@
         "17.Complications"
       ],
       "verifiedOn": "2026-12-24",
+      "reviewStatus": "source-reviewed",
+      "outline": 8
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Burden varies with testing strategy",
+      "text": "Gestational diabetes is often asymptomatic, so the measured burden is strongly affected by the testing strategy, diagnostic cutoffs, weeks of pregnancy at testing and distribution of maternal risk factors. Do not compare a prevalence estimate from a fasting multi-sample OGTT directly with one from a nonfasting programme test without describing the criteria. The Indian programme aims to improve access to testing in routine antenatal visits; follow the local approved pathway rather than choose whichever threshold is convenient. Prior GDM and a family history of diabetes are useful history elements, but risk assessment alone cannot replace the screening protocol. No single national prevalence number is implied here.",
+      "sources": [
+        "ob24gt",
+        "ob24dm",
+        "gdmADA26"
+      ],
+      "fields": [
+        "1.Epidemiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Separate diagnosis, control and delivery risk",
+      "text": "A diagnostic threshold identifies the disorder; glucose-monitoring targets guide ongoing management and are not interchangeable with that diagnostic threshold. Review fasting and post-meal patterns, treatment requirement, hypoglycaemia, maternal blood pressure, fetal growth and other obstetric complications. Established diabetes predating pregnancy or marked hyperglycaemia at booking needs assessment for overt diabetes rather than routine GDM classification. Persistent glucose elevation despite the agreed nutrition and activity plan should prompt supervised review of pharmacotherapy. Maternal illness, vomiting, dehydration or altered consciousness warrant immediate assessment. Delivery planning depends on the whole obstetric picture, fetal growth and metabolic control, not merely the label GDM.",
+      "sources": [
+        "ob24gd",
+        "ob24gn",
+        "gdmADA26"
+      ],
+      "fields": [
+        "7.Risk stratification"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "The postpartum transition",
+      "text": "Placental delivery reduces insulin resistance, so treatment requirements often fall rapidly. Plan medication review and neonatal monitoring before delivery. ADA 2026 recommends a 75-g OGTT at 4–12 weeks after delivery using nonpregnancy diagnostic criteria and lifelong diabetes screening every one to three years thereafter. Local Indian guidance may use a different follow-up schedule; record which standard is being used. A normal postpartum test does not erase the increased future risk of type 2 diabetes, and a missed visit is an opportunity for outreach rather than an assumption of recovery. Arrange communication with primary care and future antenatal services.",
+      "sources": [
+        "gdmADA26",
+        "ob24gn"
+      ],
+      "fields": [
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-31",
       "reviewStatus": "source-reviewed"
     }
   ]

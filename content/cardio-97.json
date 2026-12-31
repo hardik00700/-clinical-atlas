@@ -1,0 +1,454 @@
+{
+  "id": 97,
+  "title": "Heart failure in adults",
+  "related": [
+    95,
+    101,
+    114,
+    115,
+    1031
+  ],
+  "refs": {
+    "hfnew": [
+      "AHA/ACC/HFSA 2022",
+      "https://professional.heart.org/en/science-news/2022-guideline-for-the-management-of-heart-failure/-/media/832EA0F4E73948848612F228F7FA2D35.ashx#page=22"
+    ],
+    "hf7": [
+      "NICE NG106 • 2025",
+      "https://www.nice.org.uk/guidance/ng106/chapter/Recommendations"
+    ],
+    "acute": [
+      "NICE CG187",
+      "https://www.nice.org.uk/guidance/cg187/chapter/recommendations"
+    ],
+    "hfWHOref": [
+      "NICE NG106 core treatments for heart failure",
+      "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-core-treatments-for-heart-failure-pdf-6663137725"
+    ],
+    "atlasCatalog97": [
+      "Existing Atlas catalogue reference",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823345_cardiology_1-3.pdf"
+    ]
+  },
+  "rows": [
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Mechanism and phenotype",
+      "text": "Impaired ejection or elevated filling pressure produces exercise intolerance and congestion. Sympathetic and renin–angiotensin activation initially support perfusion but promote sodium retention and remodelling. Right-sided congestion can increase renal venous pressure. Ejection fraction alone cannot establish heart failure.",
+      "sources": [
+        "hfnew",
+        "hf7"
+      ],
+      "fields": [
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "History and examination",
+      "text": "Ask about change in walking distance, pillows, nocturnal breathlessness, weight gain, chest pain, alcohol, missed medication and NSAIDs. Examine JVP, peripheral temperature, pulse, BP, oxygenation, lung bases, displaced apex, gallop, murmurs and dependent oedema. Assess congestion and perfusion separately. A cold confused patient needs urgent assessment even with little ankle swelling.",
+      "sources": [
+        "acute",
+        "hf7"
+      ],
+      "fields": [
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Test and classify",
+      "text": "ECG, blood count, electrolytes, renal and liver profile, thyroid studies, iron assessment and chest imaging help find causes. Echo assesses valves, chamber structure, right ventricular function and filling. HFrEF is LVEF ≤40%, mildly reduced 41–49%, preserved ≥50%. With EF above 40% seek evidence of increased filling pressures and consider pulmonary disease, anaemia or deconditioning.",
+      "sources": [
+        "hfnew",
+        "hf7"
+      ],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Stable outpatient versus acute dyspnoea",
+      "text": "NICE outpatient NT-proBNP above 2,000 ng/L warrants specialist assessment and echo within two weeks. At 400–2,000 the pathway specifies six weeks. Obesity and prior therapy can lower the value. Kidney disease and AF may raise it. Acute breathlessness follows emergency assessment rather than these referral intervals.",
+      "sources": [
+        "hf7",
+        "acute"
+      ],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Decompensation",
+      "text": "Look immediately for acute coronary disease, arrhythmia, infection, uncontrolled BP, pulmonary embolism and acute valve failure. In congested acute heart failure IV loop diuretics require urine, weight, renal and electrolyte monitoring. Serious hypoxaemia or respiratory fatigue warrants escalation for ventilatory support. Shock requires critical care. Avoid routine opioids, nitrates and inotropes in undifferentiated acute heart failure.",
+      "sources": [
+        "acute"
+      ],
+      "fields": [
+        "11.Emergency recognition"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Long-term treatment",
+      "text": "For HFrEF NICE 2025 offers ACE inhibition, a suitable beta blocker, an MRA and an SGLT2 inhibitor. ARNI selection depends on pathway and tolerance. Never overlap ACE inhibitor and sacubitril/valsartan. Allow a 36-hour interval. Start or retitrate beta blockade once stable. Diuretics treat congestion. In preserved EF NICE considers an MRA and SGLT2 inhibitor alongside comorbidity treatment.",
+      "sources": [
+        "hf7",
+        "hfnew"
+      ],
+      "fields": [
+        "8.Management algorithm"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Discharge and complications",
+      "text": "Record baseline weight, orthostatic symptoms, medication changes and who checks labs. NICE recommends renal function and electrolytes before ACE inhibitor, ARNI, ARB or MRA, 1–2 weeks after starting or increasing, then every 3–6 months when stable. Review sooner during illness. Consider rehabilitation, defibrillator or resynchronization assessment when indicated. New syncope or severe resting dyspnoea requires urgent reassessment.",
+      "sources": [
+        "hf7"
+      ],
+      "fields": [
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Exam case · improved EF after treatment",
+      "text": "Improvement may reflect effective suppression of adverse remodelling. Continue indicated HFrEF therapy to prevent relapse even if symptoms and EF have improved. Reassess the need for congestion treatment separately.",
+      "sources": [
+        "hfnew"
+      ],
+      "fields": [
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "draft"
+    },
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Heart failure is a syndrome, not synonymous with low EF",
+      "text": "Heart failure is a syndrome of symptoms and signs resulting from impaired cardiac function or abnormal filling associated with elevated filling pressures or inadequate output. Differentiate reduced ejection fraction (HFrEF), mildly reduced ejection fraction (HFmrEF) and preserved ejection fraction (HFpEF) because evidence and treatment differ. A prior reduced EF that improves after therapy represents improved EF, not proof that the disease is cured. The syndrome may be left-sided, right-sided or biventricular and can be chronic or acutely decompensated. An asymptomatic abnormal echocardiogram alone does not establish a symptomatic syndrome; clinical context and objective findings matter.",
+      "sources": [
+        "hfnew",
+        "hf7"
+      ],
+      "fields": [
+        "1.Definition"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Epidemiology and clinical burden",
+      "text": "Heart failure becomes more common with age and chronic cardiovascular disease, and is a frequent cause of acute admission and recurrent illness. The clinical population is heterogeneous: ischaemic disease, hypertension, valvular and myocardial disorders may underlie the same syndrome. In India, the spectrum may include rheumatic valvular disease and younger patients with nonischaemic cardiomyopathy. Population estimates differ by age, diagnostic definition and access to echocardiography. Avoid assuming that heart failure requires older age, a dilated ventricle or a reduced EF. For study, focus on recognizing the syndrome across cardiac phenotypes and preventing avoidable deterioration.",
+      "sources": [
+        "hfnew",
+        "hf7"
+      ],
+      "fields": [
+        "1.Epidemiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Etiology and triggers",
+      "text": "Ischaemic heart disease, chronic hypertension, valve disease, cardiomyopathies, myocarditis and persistent tachyarrhythmia are among causes. Prior cancer therapies, alcohol exposure and familial cardiomyopathy can be relevant. A new episode of congestion may be triggered by infection, arrhythmia, myocardial ischaemia, renal deterioration, uncontrolled blood pressure or medication issues. Nonsteroidal anti-inflammatory drugs can worsen retention and renal function. Identify both the chronic substrate and the precipitant: treating fluid accumulation without recognizing acute coronary syndrome, severe valve disease or infective illness can miss the dominant problem. Review medication and adherence nonjudgmentally.",
+      "sources": [
+        "hfnew",
+        "hf7",
+        "acute"
+      ],
+      "fields": [
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Pressure, output and maladaptive compensation",
+      "text": "Reduced effective forward flow can activate the sympathetic nervous system and renin–angiotensin–aldosterone system, supporting pressure transiently at the cost of increased vascular load, retention and adverse remodelling. Elevated left-sided filling pressure increases hydrostatic pressure in the pulmonary circulation, producing congestion and breathlessness. Right-sided pressure can cause hepatic congestion, elevated JVP and peripheral oedema. Preserved EF does not imply normal diastolic filling; a stiff ventricle can generate high pressure for a given volume. Assess congestion separately from perfusion, because a patient can be congested yet hypotensive or poorly perfused.",
+      "sources": [
+        "hfnew",
+        "hf7"
+      ],
+      "fields": [
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Course and decompensation",
+      "text": "Heart failure may evolve from structural disease without symptoms to exertional limitation, overt congestion and episodes requiring inpatient care. A patient can be stable for months then deteriorate after a precipitating illness. Admission is a signal to reconsider therapy and follow-up, not evidence that all prior medicines have failed. After stabilization, disease-modifying therapy and treatment of the cause may improve symptoms and ventricular function. Some patients have ongoing severe disease despite appropriate therapy and need specialist device, advanced-heart-failure or palliative assessment. Discuss realistic goals and reassess function and symptoms at each transition.",
+      "sources": [
+        "hfnew",
+        "acute"
+      ],
+      "fields": [
+        "1.Natural history"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical assessment at the bedside",
+      "text": "Elicit exertional limitation, orthopnoea, paroxysmal nocturnal dyspnoea, oedema, functional decline and recent change from baseline. Measure blood pressure, pulse, respiratory rate and oxygenation; inspect JVP and extremities, listen for crackles and murmurs and assess perfusion and mental state. Absence of crackles or oedema does not exclude the syndrome. Evaluate chest pain, infection symptoms, palpitations and medication changes. In an acute presentation, stabilize and seek senior help before a prolonged examination. Document how the patient's activity is limited rather than using the word breathlessness without context.",
+      "sources": [
+        "acute",
+        "hf7"
+      ],
+      "fields": [
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Diagnostic pathway and objective evidence",
+      "text": "When chronic heart failure is suspected, natriuretic peptide testing helps determine referral urgency; renal impairment and AF may raise results and some treatments or obesity can lower them. Values are not a standalone diagnosis. Echocardiography evaluates ejection fraction, valve pathology, chamber structure and right-sided function. ECG, blood count, renal function, electrolytes, liver function, thyroid testing and other tests help assess causes and medication safety. Chest radiography can identify congestion and alternative pulmonary disease. The stable NICE referral thresholds are not acute dyspnoea or shock thresholds; interpret tests in their intended setting.",
+      "sources": [
+        "hf7",
+        "hfnew",
+        "acute"
+      ],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Dyspnoea and oedema: important mimics",
+      "text": "Pneumonia, COPD or asthma, pulmonary embolism, anaemia, renal disease and noncardiac peripheral oedema may resemble heart failure. Symptoms overlap and coexistence is common. Raised venous pressure, orthopnoea and objective cardiac abnormalities support cardiac congestion but are not conclusive individually. Fever and focal lung findings may suggest infection; sudden pleuritic pain or unexplained hypoxaemia requires consideration of pulmonary embolism. Unilateral leg swelling needs a separate evaluation, and renal or hepatic disease can cause generalized oedema. Use chronology, vital signs and appropriate testing rather than a therapeutic diuretic trial as the diagnostic method.",
+      "sources": [
+        "hf7",
+        "acute"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Functional class and acute risk",
+      "text": "NYHA functional class describes symptoms with activity, from no limitation to symptoms at rest, and is distinct from the EF phenotype and anatomical severity. In decompensation assess oxygenation, blood pressure, renal function, perfusion, mental state, congestion and possible precipitating conditions. A patient with hypotension, cool extremities and altered consciousness is high risk even with modest oedema. A stable patient with severe exercise limitation needs specialist optimization even if not in shock. Scores and EF measurements support decisions but cannot replace immediate assessment of physiological instability.",
+      "sources": [
+        "hfnew",
+        "acute"
+      ],
+      "fields": [
+        "7.Risk stratification"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Long-term treatment: classes and aims",
+      "text": "For HFrEF, modern treatment targets several pathways using a renin–angiotensin system inhibitor (ACE inhibitor, ARNI or ARB as appropriate), evidence-based beta blocker, mineralocorticoid receptor antagonist and SGLT2 inhibitor when suitable. Loop diuretics treat congestion rather than replace disease-modifying therapy. Treatment selection and titration depend on blood pressure, heart rate, renal function, potassium, tolerability and clinical phase. HFpEF and HFmrEF management is phenotype-specific and includes treating congestion, comorbidities and suitable disease-modifying medicines. Review valve or ischaemic disease and device indications with specialists. Do not interchange regimens or initiate acute titration during shock.",
+      "sources": [
+        "hfWHOref",
+        "hf7",
+        "hfnew"
+      ],
+      "fields": [
+        "8.Management algorithm"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Acute pulmonary oedema and shock",
+      "text": "Acute severe breathlessness, low oxygen saturation, altered mental state, ischaemic pain, hypotension or poor perfusion demand immediate supervised assessment. Stabilize airway, breathing and circulation; identify the cause in parallel with therapy. Oxygen is guided by hypoxaemia and oxygenation targets; IV diuretic therapy for congestion needs monitoring of urine output, renal function, electrolytes and response. Respiratory failure may warrant ventilatory support. Shock requires rapid senior and critical-care input rather than routine outpatient dose escalation. A new murmur or chest pain can indicate an acute structural or coronary cause.",
+      "sources": [
+        "acute",
+        "hfnew"
+      ],
+      "fields": [
+        "11.Emergency recognition"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and treatment harms",
+      "text": "Complications include repeated haemodynamic decompensation, renal dysfunction, arrhythmia, thromboembolism in relevant patients, hepatic congestion and functional impairment. Low output and venous congestion can both affect kidney function. Monitor volume status, renal function and potassium during diuretic and renin–angiotensin system therapy. Bradycardia or hypotension can limit some medicines. Symptoms of infection or new ischaemia may represent precipitating conditions rather than progression of chronic disease. Avoid reflexively changing long-term therapy on the basis of one laboratory value without considering congestion, perfusion, trajectory and the treatment protocol.",
+      "sources": [
+        "hfnew",
+        "hf7",
+        "acute"
+      ],
+      "fields": [
+        "12.Acute complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Discharge and continuing care",
+      "text": "Before discharge confirm clinical stability, reconcile medications and document why any treatment was withheld or adjusted. Arrange follow-up with appropriate heart failure services, clarify which tests must be repeated and teach symptoms that need urgent assessment. Review exercise or rehabilitation according to functional status and offer support for adherence and access. Reassess EF where results may alter management. A patient with improvement should not discontinue effective medicines independently. Determine whether another service must address the underlying cause, for example cardiology for valve disease, and communicate responsibilities clearly.",
+      "sources": [
+        "hf7",
+        "acute"
+      ],
+      "fields": [
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and reducing subsequent admissions",
+      "text": "Prevention includes identifying and managing hypertension, coronary disease, diabetes and other cardiovascular risks, avoiding tobacco and supporting feasible physical activity. For existing disease, ensure access to follow-up and medication, assess vaccination needs and encourage early reporting of worsening symptoms. Review potentially harmful over-the-counter medicines and clarify whom to contact for fluid overload, dizziness or acute dyspnoea. Do not impose a uniform rigid fluid or dietary restriction on all patients; advice must match congestion, comorbidities and the clinician's plan. Address social and financial barriers to maintaining care.",
+      "sources": [
+        "hf7",
+        "hfnew"
+      ],
+      "fields": [
+        "14.Primary prevention"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Guidelines and application limits",
+      "text": "Read the current NICE chronic heart failure recommendations together with its core-treatment summary and the AHA/ACC/HFSA guideline for the EF-based approach. The NICE acute heart failure recommendations address a different clinical setting. Exact medication doses, renal or potassium limits and device thresholds should be checked against the protocol adopted by the treating service. Diagnostic tests and follow-up intervals also vary by stability and setting. The ICMR catalogue link is retained for Indian practice; the text here is not a prescription or a replacement for bedside supervision. This first-pass chapter has not received independent clinical approval.",
+      "sources": [
+        "hf7",
+        "hfWHOref",
+        "hfnew",
+        "acute"
+      ],
+      "fields": [
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — EF and symptoms",
+      "text": "A patient has orthopnoea, signs of congestion and EF 57%. A Exclude HF. B Assess for HFpEF and other causes. C Diagnose HFrEF. D Stop evaluation. Answer B: EF alone does not exclude heart failure.",
+      "sources": [
+        "hfnew"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Poor perfusion",
+      "text": "A congested patient becomes hypotensive, cool and confused. A Routine outpatient visit. B Immediate escalation for possible shock. C Give oral routine medication and ignore. D No concern if no oedema. Answer B.",
+      "sources": [
+        "acute"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Natriuretic peptides",
+      "text": "A patient with AF and CKD has an elevated NT-proBNP. A It alone proves HF. B Interpret with clinical findings and echocardiography. C It confirms renal failure only. D Ignore. Answer B.",
+      "sources": [
+        "hf7"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

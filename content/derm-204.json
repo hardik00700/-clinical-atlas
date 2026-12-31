@@ -1,0 +1,421 @@
+{
+  "id": 204,
+  "title": "Immunobullous dermatoses",
+  "related": [],
+  "refs": {
+    "bullICMR": [
+      "ICMR Standard Treatment Workflow: immunobullous dermatoses, 2022",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_immunobullous.pdf"
+    ],
+    "bullPV": [
+      "MSD Professional: pemphigus vulgaris",
+      "https://www.msdmanuals.com/professional/dermatologic-disorders/bullous-diseases/pemphigus-vulgaris"
+    ],
+    "bullBP": [
+      "MSD Professional: bullous pemphigoid",
+      "https://www.msdmanuals.com/professional/dermatologic-disorders/bullous-diseases/bullous-pemphigoid"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "A group of autoimmune blistering diseases",
+      "text": "Immunobullous dermatoses are heterogeneous autoimmune conditions in which immune injury to skin or mucosal adhesion structures causes blistering and erosions. In pemphigus, separation occurs within the epidermis; in pemphigoid disorders it occurs at the dermal–epidermal junction. Clinical categories include pemphigus vulgaris and foliaceus, bullous pemphigoid, mucous membrane pemphigoid, linear IgA disease and dermatitis herpetiformis. Morphology and age guide suspicion, but biopsy and immunofluorescence help establish subtype. Mucosal disease and widespread erosions can have serious consequences even if few intact blisters are visible.",
+      "sources": [
+        "bullICMR",
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "1.Definition"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Age groups and distribution",
+      "text": "Bullous pemphigoid typically affects older adults, while pemphigus vulgaris more often affects adults and can involve mucosa prominently. Linear IgA disease can occur in children and adults, and pregnancy-related autoimmune blistering has its own differential. These are tendencies, not strict age exclusions. The apparent burden in a tertiary dermatology clinic depends on referral pathway and access to immunofluorescence. In resource-limited settings, prompt recognition and referral are particularly important because infection, dehydration and delayed diagnosis can complicate care.",
+      "sources": [
+        "bullICMR",
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "1.Epidemiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Etiology and risk assessment",
+      "text": "Autoimmune targeting of adhesion proteins underlies many of these diseases. Some medications can be associated with onset or worsening of blistering disorders, so obtain a detailed drug history including recent additions. Ask about previous blistering, systemic autoimmune disease, pregnancy where relevant, mucosal symptoms and family or childhood history that might suggest inherited blistering disease. Not every blister is autoimmune; infections, burns, drug reactions and mechanical injury can mimic these conditions. Do not discontinue essential medicines independently; coordinate suspected drug review with the treating clinician.",
+      "sources": [
+        "bullPV",
+        "bullBP",
+        "bullICMR"
+      ],
+      "fields": [
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "The level of tissue separation",
+      "text": "In pemphigus vulgaris, antibodies targeting desmoglein adhesion proteins disrupt keratinocyte cohesion and cause acantholysis; intraepidermal blisters rupture readily. Bullous pemphigoid involves immune targeting of basement membrane zone proteins such as BP180 and BP230, leading to inflammatory subepidermal separation and often tense blisters. This anatomic distinction predicts morphology but is not a substitute for testing. Direct immunofluorescence typically shows intercellular epidermal deposition in pemphigus and linear deposition along the basement membrane zone in bullous pemphigoid. Histology and immunopathology must be interpreted together.",
+      "sources": [
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Disease progression and recurrence",
+      "text": "Pemphigus may start with persistent oral erosions before skin findings become apparent. Bullous pemphigoid may begin with itching or urticarial plaques before characteristic bullae emerge. The course may be chronic with flares and remissions; lesions can become infected, and extensive mucosal involvement can impair intake. Some subtypes cause scarring, which is especially concerning when ocular mucosa is involved. Improvement in blister count does not necessarily indicate that treatment can be stopped, and immunosuppressive complications can develop even while the skin looks better. Long-term specialist follow-up is often essential.",
+      "sources": [
+        "bullPV",
+        "bullBP",
+        "bullICMR"
+      ],
+      "fields": [
+        "1.Natural history"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Examination of skin and mucosa",
+      "text": "Describe blister tension, size, distribution, surrounding erythema, itch, pain, crust and erosions. Inspect oral mucosa and ask about swallowing, ocular discomfort, genital lesions and new visual symptoms; examination of sensitive areas requires appropriate consent and chaperoning. Flaccid blisters and mucosal erosions suggest pemphigus; tense itchy bullae on urticarial plaques in an older person suggest pemphigoid. A positive Nikolsky sign may support pemphigus but is not specific, and forceful repeated testing can injure skin. Assess vital signs, hydration, extent of involvement and evidence of infection.",
+      "sources": [
+        "bullICMR",
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Biopsy and immunofluorescence",
+      "text": "When autoimmune blistering is suspected, specialist evaluation usually includes a biopsy from the edge of a fresh lesion for routine histopathology and a separate appropriate perilesional biopsy for direct immunofluorescence. Specimen site and transport requirements differ; confirm with the receiving laboratory. Serological testing for disease-associated antibodies can support diagnosis and sometimes monitoring. Tzanck smear may provide a clue where available but does not replace immunopathologic classification. Obtain baseline clinical and laboratory evaluation before systemic immunosuppression as indicated, and investigate infection if suspected.",
+      "sources": [
+        "bullICMR",
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Distinguish common and dangerous mimics",
+      "text": "Pemphigus typically yields fragile blisters and erosions, with oral involvement characteristic in vulgaris. Pemphigoid often causes more tense, pruritic bullae and less frequent mucosal involvement. Bullous impetigo, herpes infection, contact dermatitis and inherited epidermolysis bullosa can resemble autoimmune disease. A rapidly developing widespread painful blistering eruption after a new medication, particularly with systemic illness or mucosal involvement, raises concern for a severe drug reaction and requires urgent assessment. Diagnosis must integrate onset, exposures, clinical findings and testing rather than rely solely on blister tension.",
+      "sources": [
+        "bullICMR",
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Assess extent, mucosa and systemic impact",
+      "text": "Record extent of skin involvement, number or activity of new lesions, mucosal disease, pain, ability to eat and drink, temperature and signs of infection. Severity is not captured by skin area alone: a small mucosal burden can impair vision or intake. Frailty, age, diabetes, renal disease and other comorbidities affect treatment safety. Specialist scoring instruments may be useful to track subtype-specific activity, but immediate complications guide triage in a general ward or emergency setting. Reassess new widespread erosions, worsening constitutional symptoms and inability to manage dressings.",
+      "sources": [
+        "bullICMR",
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "7.Risk stratification"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Supportive and disease-specific treatment",
+      "text": "Supportive care includes gentle skin handling, appropriate nonadherent dressings, management of pain and oral care, hydration and treatment of clinically suspected infection. Dermatologists select immunosuppressive or immunomodulatory therapy based on subtype, severity and patient factors. Potent topical corticosteroids are important in suitable bullous pemphigoid, while pemphigus may need systemic therapy including corticosteroids and steroid-sparing or targeted agents such as rituximab in specialist care. Baseline screening, infection risks, monitoring and treatment access influence choice. Do not start high-risk systemic treatment without a diagnosis and monitoring plan.",
+      "sources": [
+        "bullICMR",
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "8.Management algorithm"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Urgent referral and stabilization",
+      "text": "Fever, haemodynamic compromise, widespread denuded skin, inability to maintain hydration or nutrition, ocular symptoms or suspected sepsis require urgent assessment. Check vital signs and clinical perfusion, arrange appropriate investigations and manage fluids, infection and pain with supervised care. Rapidly progressive painful blistering with mucosal involvement may represent a serious alternative diagnosis such as a severe drug reaction. Protect fragile skin and avoid unnecessary manipulation. Early dermatology involvement and ophthalmology assessment for possible ocular disease can prevent avoidable harm.",
+      "sources": [
+        "bullICMR",
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "11.Emergency recognition"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and iatrogenic harm",
+      "text": "Loss of skin barrier can contribute to secondary infection, pain, fluid loss and impaired temperature regulation in extensive disease. Oral erosions can make eating and drinking difficult. Some mucosal autoimmune blistering disorders cause scarring and threaten vision. Immunosuppression can increase infection risk, and systemic corticosteroids can worsen glycaemia, bone health and other comorbidities. Monitor treatment effects and laboratory findings as required by the specific regimen; new fever should never be presumed merely part of autoimmune activity. Document suspected adverse effects and escalate promptly.",
+      "sources": [
+        "bullICMR",
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "12.Acute complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Follow-up and monitoring",
+      "text": "Track new blister formation, healing, mucosal symptoms, pain, quality of life and adverse treatment effects. Ensure the patient understands dressing care and medication monitoring. Treatment tapering and maintenance depend on disease control, subtype and clinician assessment; stopping or escalating immunosuppression independently can be hazardous. Arrange review of infection risk, glycaemia and relevant blood or organ-function tests for the prescribed medicine. Persistent ocular, oral or genital symptoms may require additional specialist care. Consider access barriers and continuity between hospital and outpatient dermatology.",
+      "sources": [
+        "bullPV",
+        "bullBP",
+        "bullICMR"
+      ],
+      "fields": [
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention of avoidable injury",
+      "text": "Most autoimmune blistering diseases cannot be reliably prevented by lifestyle change. Prevention in care focuses on early recognition, gentle skin protection, infection control, safe prescribing, appropriate monitoring and follow-up. Patients should know when fever, new painful widespread lesions, reduced intake or visual symptoms warrant urgent review. Discuss medication or vaccination questions with the treating team because immunosuppression changes safety considerations. Avoid unnecessary harsh topical products and trauma to the skin. Supported self-care can reduce complications without implying that patients caused the disease.",
+      "sources": [
+        "bullICMR",
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "14.Primary prevention"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Clinical sources and limits",
+      "text": "The ICMR Indian standard treatment workflow provides the recognition, biopsy, general supportive care and referral approach for immunobullous dermatoses. MSD Professional chapters help distinguish pemphigus vulgaris and bullous pemphigoid anatomically and immunopathologically. Other subtypes and severe drug reactions need their own diagnostic and therapeutic pathways. No immunosuppressant dosing is supplied here; these treatments require specialist confirmation, safety evaluation and laboratory follow-up. The cited guidance is a starting point for study and not proof of independent clinical validation.",
+      "sources": [
+        "bullICMR",
+        "bullPV",
+        "bullBP"
+      ],
+      "fields": [
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Anatomic level",
+      "text": "Pemphigus vulgaris produces which histological phenomenon? A Suprabasal acantholysis. B Pure dermal fibrosis. C No separation. D Vasculitis always. Answer A.",
+      "sources": [
+        "bullPV"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Pemphigoid",
+      "text": "Tense bullae in bullous pemphigoid reflect which level? A Subepidermal separation. B Keratinocyte acantholysis only. C Muscle necrosis. D Bone involvement. Answer A.",
+      "sources": [
+        "bullBP"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Direct immunofluorescence",
+      "text": "Which specimen is typically needed for DIF? A Appropriate perilesional skin. B Nail clipping alone. C Hair shaft alone. D Deroofed blister fluid only. Answer A.",
+      "sources": [
+        "bullICMR",
+        "bullPV"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Clinical phenotype",
+      "text": "An elderly patient has itchy urticarial plaques and tense blisters. A Suspect bullous pemphigoid and confirm. B Always pemphigus. C No investigation. D Diagnose cellulitis solely. Answer A.",
+      "sources": [
+        "bullBP"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Original MCQ — New medication",
+      "text": "Sudden widespread painful blisters with mucosal erosions follow a new drug. A Routine delayed review. B Urgent assessment for severe drug reaction or other serious blistering disease. C Assume eczema. D Ignore. Answer B.",
+      "sources": [
+        "bullICMR"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Fever",
+      "text": "A patient with extensive erosions on immunosuppression becomes febrile and hypotensive. A Routine dressing only. B Urgent assessment for sepsis. C Increase immunosuppression independently. D Wait. Answer B.",
+      "sources": [
+        "bullICMR"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — PV DIF pattern",
+      "text": "Which pattern supports pemphigus vulgaris? A Intercellular epidermal IgG. B Linear basement membrane staining only. C Always absent. D Intramuscular IgG. Answer A.",
+      "sources": [
+        "bullPV"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Mucosal severity",
+      "text": "A patient has limited skin area involved but painful ocular symptoms. A Trivial disease. B Prompt specialist assessment. C No examination. D Stop follow-up. Answer B.",
+      "sources": [
+        "bullICMR"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Original MCQ — Monitoring",
+      "text": "Blisters improve after systemic treatment. A Discontinue independently. B Continue specialist-guided monitoring and taper when appropriate. C Double dose. D No lab follow-up. Answer B.",
+      "sources": [
+        "bullBP",
+        "bullPV"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

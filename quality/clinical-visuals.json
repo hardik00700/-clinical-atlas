@@ -3222,5 +3222,302 @@
         "detail": "Therapy safety and secondary prevention."
       }
     ]
+  },
+  {
+    "id": "core630-batch-9",
+    "topic": 630,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Three decisions in early pregnancy pain",
+    "caption": "Original educational diagram. Apply the locally adopted clinical protocol and seek supervision.",
+    "sources": [
+      "gynectD",
+      "gynectN"
+    ],
+    "steps": [
+      {
+        "label": "Assess stability",
+        "detail": "Shock or suspected rupture: urgent resuscitation and surgical review."
+      },
+      {
+        "label": "Establish pregnancy location",
+        "detail": "Transvaginal ultrasound with appropriate serial assessment when uncertain."
+      },
+      {
+        "label": "Select treatment",
+        "detail": "Confirmed stable tubal ectopic: compare observation, medicine and surgery against eligibility."
+      },
+      {
+        "label": "Complete follow-up",
+        "detail": "Safety-net and confirm resolution."
+      }
+    ]
+  },
+  {
+    "id": "core143-batch-5",
+    "topic": 143,
+    "outline": 5,
+    "kind": "flow",
+    "title": "Stabilization is not catch-up growth",
+    "caption": "Original educational diagram. Apply the locally adopted clinical protocol and seek supervision.",
+    "sources": [
+      "samModule",
+      "samWHO6to59"
+    ],
+    "steps": [
+      {
+        "label": "Identify complicated disease",
+        "detail": "Danger signs, poor intake, severe oedema or acute illness."
+      },
+      {
+        "label": "Stabilize",
+        "detail": "Facility-specific feeding, temperature, glucose and infection management."
+      },
+      {
+        "label": "Transition",
+        "detail": "Once clinically stable and able to feed, reassess readiness."
+      },
+      {
+        "label": "Rehabilitate",
+        "detail": "Supervised therapeutic nutrition and follow-up until recovery criteria."
+      }
+    ]
+  },
+  {
+    "id": "core632-batch-9",
+    "topic": 632,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Diagnosis, monitoring and postpartum tests are different",
+    "caption": "Original educational diagram. Apply the locally adopted clinical protocol and seek supervision.",
+    "sources": [
+      "ob24gd",
+      "gdmADA26"
+    ],
+    "steps": [
+      {
+        "label": "Screen",
+        "detail": "Apply the local pregnancy diagnostic protocol."
+      },
+      {
+        "label": "Monitor",
+        "detail": "Review fasting and post-meal values against treatment targets."
+      },
+      {
+        "label": "Plan birth",
+        "detail": "Coordinate maternal treatment and neonatal surveillance."
+      },
+      {
+        "label": "Postpartum",
+        "detail": "Use a nonpregnancy test and continue long-term screening."
+      }
+    ]
+  },
+  {
+    "id": "core628-batch-7",
+    "topic": 628,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Adult diagnostic pathway and adolescent distinction",
+    "caption": "Original educational diagram. Apply the locally adopted clinical protocol and seek supervision.",
+    "sources": [
+      "g628g"
+    ],
+    "steps": [
+      {
+        "label": "Identify features",
+        "detail": "Ovulatory dysfunction and clinical or biochemical androgen excess."
+      },
+      {
+        "label": "Exclude mimics",
+        "detail": "Evaluate pregnancy, thyroid, prolactin and other indicated causes."
+      },
+      {
+        "label": "Adult criteria",
+        "detail": "Two of three features; ultrasound or AMH only when appropriate."
+      },
+      {
+        "label": "Adolescents",
+        "detail": "Do not use adult ovarian morphology or AMH criteria."
+      }
+    ]
+  },
+  {
+    "id": "core124-batch-9",
+    "topic": 124,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Triage after a witnessed seizure",
+    "caption": "Original educational diagram. Apply the locally adopted clinical protocol and seek supervision.",
+    "sources": [
+      "epiSE",
+      "epiDx"
+    ],
+    "steps": [
+      {
+        "label": "Ongoing or repeated without recovery",
+        "detail": "Emergency status pathway and immediate support."
+      },
+      {
+        "label": "Recovered",
+        "detail": "Assess injury, glucose, ECG and possible provocation."
+      },
+      {
+        "label": "Investigate",
+        "detail": "History, EEG and imaging when clinically indicated."
+      },
+      {
+        "label": "Plan",
+        "detail": "Specialist diagnostic classification, treatment and safety follow-up."
+      }
+    ]
+  },
+  {
+    "id": "core629-batch-7",
+    "topic": 629,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Suspected endometriosis: parallel assessment and care",
+    "caption": "Original educational diagram. Apply the locally adopted clinical protocol and seek supervision.",
+    "sources": [
+      "g629n"
+    ],
+    "steps": [
+      {
+        "label": "Recognise pattern",
+        "detail": "Menstrual pain that affects function, deep dyspareunia, cyclical bowel/bladder symptoms."
+      },
+      {
+        "label": "Evaluate",
+        "detail": "Examination and appropriate ultrasound; exclusion of urgent alternatives."
+      },
+      {
+        "label": "Do not dismiss",
+        "detail": "Normal imaging does not exclude superficial disease."
+      },
+      {
+        "label": "Refer and treat",
+        "detail": "Match referral, symptom therapy and fertility planning to patient priorities."
+      }
+    ]
+  },
+  {
+    "id": "core97-batch-9",
+    "topic": 97,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Separate congestion from perfusion",
+    "caption": "Original educational diagram. Apply the locally adopted clinical protocol and seek supervision.",
+    "sources": [
+      "acute",
+      "hfnew"
+    ],
+    "steps": [
+      {
+        "label": "Congestion",
+        "detail": "JVP, orthopnoea, oedema, pulmonary findings."
+      },
+      {
+        "label": "Perfusion",
+        "detail": "BP, consciousness, extremities and urine output."
+      },
+      {
+        "label": "Unstable",
+        "detail": "Urgent monitored assessment and treat trigger."
+      },
+      {
+        "label": "Stable",
+        "detail": "Confirm phenotype and optimize long-term therapy."
+      }
+    ]
+  },
+  {
+    "id": "core152-batch-9",
+    "topic": 152,
+    "outline": 9,
+    "kind": "flow",
+    "title": "Assessment to treatment pathway",
+    "caption": "Original educational diagram. Apply the locally adopted clinical protocol and seek supervision.",
+    "sources": [
+      "depNICE"
+    ],
+    "steps": [
+      {
+        "label": "Clinical assessment",
+        "detail": "Symptoms, impairment, bipolar history and relevant medical causes."
+      },
+      {
+        "label": "Safety first",
+        "detail": "Direct assessment of suicide and immediate danger."
+      },
+      {
+        "label": "Shared treatment",
+        "detail": "Select psychological and/or medication treatment for severity and preference."
+      },
+      {
+        "label": "Review",
+        "detail": "Check function, safety, response and adverse effects."
+      }
+    ]
+  },
+  {
+    "id": "core166-batch-11",
+    "topic": 166,
+    "outline": 11,
+    "kind": "flow",
+    "title": "When a stone becomes an emergency",
+    "caption": "Original educational diagram. Apply the locally adopted clinical protocol and seek supervision.",
+    "sources": [
+      "stoneEAU"
+    ],
+    "steps": [
+      {
+        "label": "Identify obstruction",
+        "detail": "Symptoms, imaging, urine output and kidney function."
+      },
+      {
+        "label": "Assess infection",
+        "detail": "Fever or systemic illness, cultures and haemodynamics."
+      },
+      {
+        "label": "Urgent source control",
+        "detail": "Infected obstruction or anuria: emergency urological drainage."
+      },
+      {
+        "label": "Definitive care",
+        "detail": "Treat stone after stabilization and plan prevention."
+      }
+    ]
+  },
+  {
+    "id": "core204-batch-7",
+    "topic": 204,
+    "outline": 7,
+    "kind": "flow",
+    "title": "Why two biopsies are requested",
+    "caption": "Original educational diagram. Apply the locally adopted clinical protocol and seek supervision.",
+    "sources": [
+      "bullICMR",
+      "bullPV",
+      "bullBP"
+    ],
+    "steps": [
+      {
+        "label": "Fresh lesion edge",
+        "detail": "Routine histology identifies tissue separation and inflammation."
+      },
+      {
+        "label": "Perilesional specimen",
+        "detail": "Direct immunofluorescence identifies immune deposition pattern."
+      },
+      {
+        "label": "Serology when indicated",
+        "detail": "Disease-associated autoantibodies support classification."
+      },
+      {
+        "label": "Correlate and treat",
+        "detail": "Specialist interprets morphology, histology and immunology together."
+      }
+    ]
   }
 ]

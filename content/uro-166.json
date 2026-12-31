@@ -1,0 +1,396 @@
+{
+  "id": 166,
+  "title": "Renal & Ureteric Stones",
+  "related": [],
+  "refs": {
+    "stoneEAU": [
+      "EAU Urolithiasis guidelines 2026",
+      "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
+    ],
+    "stoneMet": [
+      "EAU metabolic evaluation and recurrence prevention",
+      "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention"
+    ],
+    "atlasCatalog166": [
+      "Existing Atlas catalogue reference",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_renalanduretericstones3.pdf"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Calculi in the kidney and ureter",
+      "text": "Urolithiasis is the formation of calculi in the urinary tract; renal stones may be asymptomatic, whereas ureteral migration can produce obstruction and acute colic. Classify by anatomical location, size, composition, obstruction and associated infection. Calcium-containing stones are common, but uric acid, infection-related struvite, cystine and other stones have distinct implications. The term renal colic refers to the clinical pain syndrome, not necessarily a demonstrated stone. The essential distinction is between uncomplicated symptoms and obstruction with systemic infection, anuria or threatened renal function.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "1.Definition"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Clinical burden and recurrence",
+      "text": "Urinary stones occur worldwide, with prevalence influenced by climate, diet, hydration, genetics and imaging access. In hot environments fluid loss may contribute to concentrated urine, but patients differ substantially in metabolic and anatomical risk. An incidental nonobstructing renal calculus may never have produced symptoms; a symptomatic ureteral stone represents a different clinical group. Recurrence after a first episode is important enough to justify preventive discussion and appropriate metabolic assessment. Avoid extrapolating hospital case numbers to Indian national prevalence without a verified population dataset.",
+      "sources": [
+        "stoneEAU",
+        "stoneMet"
+      ],
+      "fields": [
+        "1.Epidemiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Etiology and risk factors",
+      "text": "Risk relates to urinary supersaturation, urine volume, pH, solute excretion, infection, inherited metabolic abnormalities and urinary stasis. Assess prior stones, family history, occupational heat exposure, gastrointestinal malabsorption, anatomical abnormalities, medication history and recurrent urinary infection. Consider hyperparathyroidism in an appropriate biochemical context, cystinuria with recurrent early stones, and infection stones in patients with urease-producing organisms. High-risk and recurrent stone formers need targeted metabolic evaluation. The stone composition and clinical history guide prevention more reliably than blanket food exclusion.",
+      "sources": [
+        "stoneMet",
+        "stoneEAU"
+      ],
+      "fields": [
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "From crystallization to obstruction",
+      "text": "When urine becomes supersaturated with stone-forming solutes, nucleation, growth and aggregation can occur. Urinary inhibitors, pH and volume influence the process. Acidic urine favors uric acid precipitation; urease-producing organisms can raise urine pH and contribute to infection stones. A stone entering the ureter can obstruct urine flow, increase upstream pressure and trigger pain through ureteral smooth-muscle activity. Persistent obstruction threatens renal function, while concurrent infection can progress to systemic illness. Pain severity alone cannot quantify obstruction or determine renal risk.",
+      "sources": [
+        "stoneEAU",
+        "stoneMet"
+      ],
+      "fields": [
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Natural history and passage",
+      "text": "Small ureteral stones may pass spontaneously, with likelihood dependent on size and location. Some stones remain in the kidney without symptoms or grow over time. Persistent obstruction is not benign merely because pain has improved, and recurrent colic may indicate migration rather than resolution. Observation is suitable only for selected patients without complications, with appropriate analgesia, follow-up and an explicit plan to reassess passage or obstruction. Fever, deteriorating renal function, uncontrolled symptoms or a solitary kidney may change urgency. Counsel that absence of pain is not proof of stone clearance.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "1.Natural history"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "History and examination",
+      "text": "Typical colic is abrupt flank pain that can radiate toward the groin, often with nausea, vomiting or haematuria. The patient may be restless; examine for tenderness, fever, hydration, haemodynamic status and abdominal or alternative pelvic pathology. Ask about urine output, dysuria, prior stones, solitary kidney, pregnancy possibility, anticoagulants, renal disease and prior interventions. Absence of visible haematuria does not exclude calculi. Fever, systemic illness, oliguria, anuria or poor pain control require careful urgent assessment rather than a routine colic label.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Investigations and imaging sequence",
+      "text": "Assess urinalysis and urine culture when infection is suspected, renal function and electrolytes, and blood count or inflammatory markers when indicated. The EAU pathway uses ultrasound as the initial imaging modality, followed by noncontrast CT to confirm stones in acute adult flank pain when appropriate. Ultrasound is useful for hydronephrosis and avoids radiation, but may miss ureteral stones. Imaging strategy differs in pregnancy and children; avoid automatic adult CT protocols. Collect passed stones for analysis where possible. Do not delay emergency care for imaging in a clinically unstable patient.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Mimics of renal colic",
+      "text": "Important alternatives include pyelonephritis without obstruction, appendicitis, biliary disease, musculoskeletal pain, aortic pathology and gynaecological or testicular emergencies. Fever and flank pain can coexist with a stone; infection must not be treated as a reassuring alternative diagnosis. Pregnancy status changes the differential and imaging options. A patient with atypical pain, hypotension or peritoneal signs needs assessment for other urgent pathology. Urinary red cells can occur for other reasons and their presence alone does not establish a stone. Interpret imaging with the clinical presentation.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Assess urgency and likelihood of safe observation",
+      "text": "Assess infection, renal function, obstruction, urine output, pain control, pregnancy and whether there is a solitary functioning kidney. Stone size and location guide the likelihood of passage and suitability for active treatment. Persistent pain despite appropriate analgesia, persistent obstruction or impaired renal function may require intervention. Fever or systemic infection with obstruction and anuria are urological emergencies. A conservative plan requires stable physiology, no complication demanding intervention and reliable follow-up. Do not apply size-based passage estimates to a patient with physiological instability.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "7.Risk stratification"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Analgesia, observation and active removal",
+      "text": "NSAIDs are commonly first-line analgesia for renal colic when appropriate, with renal, gastrointestinal, cardiovascular and other contraindications considered; alternative analgesia is chosen under supervision. Selected uncomplicated ureteral stones may be observed, and medical expulsive therapy can be considered for suitable patients under the relevant pathway. Active options include ureteroscopy, shock-wave lithotripsy and percutaneous nephrolithotomy, chosen according to anatomy, stone size, burden, location and patient factors. Do not force excessive fluids during acute obstruction. Infected obstruction requires source control rather than elective stone treatment alone.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "8.Management algorithm"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Infected obstructed kidney and anuria",
+      "text": "A patient with obstruction plus suspected infection or anuria requires urgent urological assessment. Sepsis management includes immediate appropriate antimicrobial therapy, cultures when feasible without delay and urgent drainage of the collecting system by ureteric stent or nephrostomy according to specialist assessment. Definitive stone treatment is usually deferred until infection has resolved. Seek senior help for hypotension, altered consciousness, significant renal impairment, a solitary kidney with obstruction or refractory symptoms. A patient with fever and an obstructing stone should not be sent home on uncomplicated-colic advice alone.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "11.Emergency recognition"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications",
+      "text": "Obstruction can cause hydronephrosis, acute kidney injury and loss of renal function if prolonged or recurrent. Infection in an obstructed system may progress rapidly to sepsis. Recurrent stones can increase healthcare burden and affect kidney health. Treatment may cause bleeding, infection, ureteral injury or residual fragments, depending on the intervention. Monitor post-procedure fever, pain and urine output and ensure stents or other devices have a planned review or removal. An apparent improvement in symptoms does not prove that obstruction, infection or renal dysfunction has resolved.",
+      "sources": [
+        "stoneEAU",
+        "stoneMet"
+      ],
+      "fields": [
+        "12.Acute complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Recovery and metabolic evaluation",
+      "text": "Confirm stone passage or clearance as clinically appropriate and reassess renal function after obstruction. The EAU recommends reliable assessment of stone composition and basic metabolic evaluation for stone formers; high-risk patients need more specific testing, often including two 24-hour urine collections after recovery. Review prior recurrence, family history and comorbidities. Treatment and prevention depend on the stone type and measured abnormalities. Arrange clear follow-up for residual stones and any devices. Avoid repeated radiation exposure without an appropriate clinical indication.",
+      "sources": [
+        "stoneEAU",
+        "stoneMet"
+      ],
+      "fields": [
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Recurrence prevention",
+      "text": "Encourage adequate fluid intake to produce dilute urine when clinically safe and tailor dietary measures to the patient's stone risk. Normal dietary calcium intake is generally preferable to indiscriminate calcium restriction; excessive salt and certain dietary patterns can influence urinary calcium and other solutes. Patients with heart failure, advanced kidney disease or other fluid restrictions need individualized advice. Targeted measures for uric acid, cystine, infection and calcium stones differ. Where indicated, specialist therapy and monitoring are based on composition, urine findings and contraindications rather than generic supplements.",
+      "sources": [
+        "stoneMet"
+      ],
+      "fields": [
+        "14.Primary prevention"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "References and clinical application",
+      "text": "The EAU Urolithiasis guideline describes the acute imaging, pain treatment, infected obstruction and intervention pathways. Its separate metabolic-evaluation chapter provides recurrence prevention and targeted assessment. Use the retained ICMR catalogue link for local workflow context and follow locally adopted imaging and prescribing rules. The precise choice of analgesic, antibiotics, dose, intervention or follow-up imaging should be determined by the treating service; pregnancy, children, kidney impairment and infection need special care. This first-pass chapter is educational and awaits independent clinical review.",
+      "sources": [
+        "stoneEAU",
+        "stoneMet"
+      ],
+      "fields": [
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Fever with obstruction",
+      "text": "A patient with a ureteral calculus has fever and hydronephrosis. A Routine discharge. B Urgent urology and sepsis/source-control assessment. C Force oral water. D Delay until pain stops. Answer B.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Imaging",
+      "text": "In acute adult flank pain with uncertain ultrasound, which imaging can confirm a stone? A Noncontrast CT when appropriate. B Routine brain MRI. C ECG alone. D No evaluation. Answer A.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Solitary kidney",
+      "text": "A patient with a solitary kidney has oliguria and suspected obstruction. A Routine waiting. B Urgent renal/urological assessment. C Reassure. D Ignore output. Answer B.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Uric acid",
+      "text": "Which urinary environment favors uric acid stone formation? A Acidic urine. B Always neutral urine. C Absence of solute. D No factor. Answer A.",
+      "sources": [
+        "stoneMet"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Original MCQ — Recurrent stones",
+      "text": "A high-risk recurrent stone former brings a passed calculus. A Discard it. B Analyze composition and arrange indicated metabolic testing. C No prevention. D Only repeat pain medication. Answer B.",
+      "sources": [
+        "stoneMet"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Pain treatment",
+      "text": "Which is commonly first-line in uncomplicated renal colic when safe? A NSAID analgesia. B Routine antibiotics for everyone. C No analgesia. D Forced diuresis. Answer A.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Haematuria",
+      "text": "No visible haematuria is present during typical colic. A Excludes stone. B Stone remains possible; assess appropriately. C Proves infection. D Confirms cancer. Answer B.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Original MCQ — Disappearing pain",
+      "text": "Pain resolves but passage was not documented. A Obstruction certainly absent. B Consider appropriate confirmation of clearance. C No follow-up ever. D More pain required. Answer B.",
+      "sources": [
+        "stoneEAU"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Original MCQ — Diet",
+      "text": "For routine calcium stone prevention, what is generally appropriate? A Universal elimination of calcium. B Maintain appropriate normal dietary calcium and individualize prevention. C Dehydrate. D Use random supplements. Answer B.",
+      "sources": [
+        "stoneMet"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}

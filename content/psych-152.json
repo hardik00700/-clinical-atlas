@@ -1,0 +1,401 @@
+{
+  "id": 152,
+  "title": "Depression",
+  "related": [],
+  "refs": {
+    "depNICE": [
+      "NICE NG222 depression in adults, reviewed 2026",
+      "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations"
+    ],
+    "depWHO": [
+      "WHO depressive disorder fact sheet",
+      "https://www.who.int/news-room/fact-sheets/detail/depression"
+    ],
+    "atlasCatalog152": [
+      "Existing Atlas catalogue reference",
+      "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_depression.pdf"
+    ]
+  },
+  "rows": [
+    {
+      "section": "definition",
+      "group": 1,
+      "outline": 1,
+      "heading": "Depressive episode and disorder",
+      "text": "Depression is a disorder of mood and functioning, not simply temporary sadness or a personal weakness. Depressed mood or loss of interest is accompanied by associated cognitive, physical and behavioral symptoms, generally lasting most of the day on most days for at least two weeks. Establish duration, distress and functional impairment and investigate other explanations. Depression may be single or recurrent and may be part of bipolar disorder. Psychotic features, severe impairment and safety concerns change the treatment pathway. Use a recognized diagnostic framework in the clinical setting rather than relying on a symptom checklist alone.",
+      "sources": [
+        "depWHO",
+        "depNICE"
+      ],
+      "fields": [
+        "1.Definition"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 2,
+      "outline": 2,
+      "heading": "Population burden and access to care",
+      "text": "Depression occurs in all age groups and is a major cause of disability. It can coexist with chronic physical illness and contributes to impaired social, educational and occupational functioning. Variation in prevalence reflects diagnostic methods, stigma, access to care and the populations sampled. Patients may seek care for sleep disturbance, fatigue or pain rather than mention mood. Recognize the need for confidential, culturally appropriate assessment, and avoid assuming that good academic or occupational performance rules out depression. The WHO fact sheet provides global context; no unverified Indian population estimate is used here.",
+      "sources": [
+        "depWHO"
+      ],
+      "fields": [
+        "1.Epidemiology"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "definition",
+      "group": 3,
+      "outline": 3,
+      "heading": "Contributing factors",
+      "text": "Depression results from interacting biological, psychological and social influences. Family history, previous episodes, adverse life events, chronic illness, isolation, substance use and ongoing stress may contribute. Medication effects and physical illness can produce similar symptoms or precipitate a change in mood. A patient's circumstances affect access to treatment and the ability to continue follow-up. Ask about supports, previous treatment response and personal strengths as well as risks. A risk factor increases suspicion but is neither necessary nor sufficient for diagnosis, and patients should not be blamed for symptoms.",
+      "sources": [
+        "depWHO",
+        "depNICE"
+      ],
+      "fields": [
+        "1.Risk factors"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Pathophysiology and psychological mechanisms",
+      "text": "No single neurotransmitter concentration or imaging finding is sufficient to explain or diagnose depressive illness. Biological vulnerability interacts with stress responses, sleep and circadian changes, cognition, emotion regulation and environment. Behavioral withdrawal and reduced rewarding activity may perpetuate low mood, while negative thinking patterns can maintain distress. These mechanisms help explain the role of behavioral activation and cognitive therapy alongside medication. Clinical diagnosis still depends on symptom pattern, course and impairment; a simple chemical imbalance explanation is inadequate for individual treatment decisions.",
+      "sources": [
+        "depWHO",
+        "depNICE"
+      ],
+      "fields": [
+        "2.Pathogenesis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "prognosis",
+      "group": 5,
+      "outline": 5,
+      "heading": "Course and recurrence",
+      "text": "Depression can resolve, recur or become persistent. Previous episodes, residual symptoms and ongoing adversity can increase relapse concern. Treatment response varies and may begin before full functional recovery; a patient may appear less distressed but retain concentration problems or safety concerns. Some apparent unipolar episodes are later recognized as part of bipolar disorder after a history of mood elevation is uncovered. Reassess course, treatment response and changing life circumstances rather than interpreting a single symptom scale as a final diagnosis.",
+      "sources": [
+        "depWHO",
+        "depNICE"
+      ],
+      "fields": [
+        "1.Natural history"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Clinical interview and mental status examination",
+      "text": "Ask about mood, pleasure, energy, sleep, appetite, concentration, guilt or hopelessness, psychomotor change, and how symptoms affect daily functioning. Explore timeline, prior episodes, treatment, physical illness and substance use. Observe speech, behavior, affect and thought content; assess psychotic symptoms and cognition where appropriate. Ask directly and sensitively about thoughts of death, self-harm and suicide, including intent and immediate safety. Also ask about past periods of elevated or irritable mood, decreased need for sleep and increased activity. Record protective supports and the patient's own priorities.",
+      "sources": [
+        "depNICE",
+        "depWHO"
+      ],
+      "fields": [
+        "4.Clinical assessment"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Diagnosis and appropriate investigations",
+      "text": "A clinical interview establishes whether symptoms meet diagnostic criteria and cause clinically important distress or impairment. A validated instrument such as PHQ-9 can support screening and track change but cannot by itself diagnose depression, distinguish bipolar disorder or determine a safe disposition. Perform medical and medication review and select examination or laboratory tests when indicated by the history, for example thyroid dysfunction or anaemia. Clarify bereavement, substances and neurological or medical conditions. Obtain collateral history with appropriate consent where helpful; urgent safety concerns take priority.",
+      "sources": [
+        "depNICE"
+      ],
+      "fields": [
+        "5.Diagnostic approach"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Differential diagnoses",
+      "text": "Distinguish bipolar depression by eliciting a history of mania or hypomania, and consider anxiety, grief, adjustment disorder, substance-related symptoms and medical contributors. Psychotic symptoms may occur during severe depression or suggest another disorder depending on their timing and nature. Fatigue and sleep changes can occur in many illnesses; the temporal relationship to mood, medications and physical findings helps guide investigation. Depression and another condition can coexist. Do not assume ordinary grief excludes depression, or that a normal blood test disproves symptoms. Diagnostic uncertainty may warrant specialist review.",
+      "sources": [
+        "depNICE",
+        "depWHO"
+      ],
+      "fields": [
+        "6.Clinical differentiation"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Severity and immediate risk assessment",
+      "text": "Severity depends on symptom intensity, duration and functional consequences rather than a numeric score alone. Evaluate current suicidal thoughts and intent, past self-harm, access to support, psychosis, self-neglect, substance use and ability to remain safe. A person with immediate danger to self or others needs urgent mental-health evaluation. Risk assessment is collaborative, dynamic and documented; no score proves that a person is low risk. Consider safeguards and level of care with the patient and clinical team, including how they can seek help outside office hours.",
+      "sources": [
+        "depNICE"
+      ],
+      "fields": [
+        "7.Risk stratification"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Shared treatment planning",
+      "text": "Discuss treatment in relation to severity, prior response, preferences, accessibility and coexisting conditions. For less severe depression, NICE favors consideration of lower-intensity psychological options such as guided self-help and does not routinely offer antidepressants first-line unless that is the person's informed preference. More severe illness may warrant structured psychological therapy, antidepressant therapy or a combination. Review contraindications, bipolar history, adverse effects and interactions. Psychotic depression, severe or treatment-resistant illness may require specialist treatments. Agree goals, monitoring and follow-up rather than issuing an isolated prescription.",
+      "sources": [
+        "depNICE",
+        "depWHO"
+      ],
+      "fields": [
+        "8.Management algorithm"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Emergency mental-health presentation",
+      "text": "If a patient has imminent suicidal intent, severe self-neglect, psychosis with safety concerns or inability to maintain essential care, arrange urgent supervised assessment and do not leave the person unsupported while awaiting help. Address medical emergencies and intoxication where relevant. Listen without judgment, establish immediate safety with the treating team and involve a trusted support person when appropriate. Do not offer a promise of confidentiality that prevents necessary safeguarding. Ensure clear handover to emergency or specialist services and a documented follow-up plan.",
+      "sources": [
+        "depNICE"
+      ],
+      "fields": [
+        "11.Emergency recognition"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Complications and associated problems",
+      "text": "Depression can impair self-care, relationships, work and adherence to treatment for physical disease. It may coexist with anxiety, substance use and chronic pain. Suicide and self-harm risk require direct, ongoing assessment; they are not inevitable features of every episode. Medication-related adverse effects, discontinuation symptoms and activation require discussion and follow-up. If symptoms deteriorate or unexpected elevated mood emerges after treatment, seek review of diagnosis and management. Stigma and social isolation may themselves worsen access to care and long-term functioning.",
+      "sources": [
+        "depWHO",
+        "depNICE"
+      ],
+      "fields": [
+        "12.Acute complications"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Follow-up and relapse prevention",
+      "text": "Review response, adverse effects, functioning and safety early after treatment begins and according to the person's clinical needs. NICE advises earlier review when suicide risk is a concern; do not wait for a scheduled appointment if symptoms deteriorate. Discuss continuation after remission and relapse prevention based on prior episodes and preferences. If stopping an antidepressant is appropriate, agree an individualized gradual plan with the clinician rather than abrupt cessation. Clarify how to recognize early warning symptoms and how to contact the service.",
+      "sources": [
+        "depNICE"
+      ],
+      "fields": [
+        "14.Prognosis"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 14,
+      "outline": 14,
+      "heading": "Prevention and supportive care",
+      "text": "Promote timely access to mental-health care, social support, appropriate physical activity, regular sleep routines and reduction of harmful alcohol or substance use. Community and school-based interventions may strengthen coping skills. These strategies complement treatment and should not be presented as a cure or a moral obligation. For people who have had depressive episodes, identify early warning signs and establish a plan for seeking help. Address financial, occupational and relationship stress with practical supports when possible.",
+      "sources": [
+        "depWHO",
+        "depNICE"
+      ],
+      "fields": [
+        "14.Primary prevention"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "references",
+      "group": 15,
+      "outline": 15,
+      "heading": "Clinical references and population limits",
+      "text": "The NICE NG222 adult guideline, reviewed in 2026, provides the structured approach to assessment, psychological and pharmacological treatments, follow-up and relapse prevention. WHO provides global context. This chapter concerns adults; treatment of children, pregnancy and postpartum illness, and bipolar or psychotic disorders needs the relevant specialist guidance. The Indian ICMR catalogue workflow is linked separately. Medication dosing and selection require individualized assessment and local protocols; this is teaching content without independent clinician approval.",
+      "sources": [
+        "depNICE",
+        "depWHO"
+      ],
+      "fields": [
+        "18.Clinical limitations"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 7,
+      "outline": 7,
+      "heading": "Original MCQ — Screening questionnaire",
+      "text": "A high PHQ-9 score is found at screening. A Confirms diagnosis without interview. B Perform clinical assessment and evaluate safety and bipolar history. C Rules out medical illness. D Ignore. Answer B.",
+      "sources": [
+        "depNICE"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "differential",
+      "group": 8,
+      "outline": 8,
+      "heading": "Original MCQ — Prior elevated mood",
+      "text": "A patient with low mood describes prior weeks of decreased need for sleep and elevated activity. A Assess for bipolar disorder. B Diagnose grief automatically. C Ignore history. D Diagnose anaemia. Answer A.",
+      "sources": [
+        "depNICE"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 11,
+      "outline": 11,
+      "heading": "Original MCQ — Immediate danger",
+      "text": "A patient expresses immediate suicidal intent. A Routine delayed follow-up. B Urgent specialist or emergency assessment and support. C Reassure and leave alone. D Use score alone. Answer B.",
+      "sources": [
+        "depNICE"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "management",
+      "group": 10,
+      "outline": 10,
+      "heading": "Original MCQ — Less severe episode",
+      "text": "A patient prefers non-drug therapy for less severe depression. A Discuss guided self-help or psychological therapy. B Medication compulsory. C No follow-up. D ECT routinely. Answer A.",
+      "sources": [
+        "depNICE"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "follow_up",
+      "group": 13,
+      "outline": 13,
+      "heading": "Original MCQ — Improved symptoms",
+      "text": "A patient wants to stop medication abruptly after improvement. A Stop alone. B Agree continuation and taper plan with clinician. C Double dose. D Ignore. Answer B.",
+      "sources": [
+        "depNICE"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "presentation",
+      "group": 6,
+      "outline": 6,
+      "heading": "Original MCQ — Hidden symptoms",
+      "text": "Persistent fatigue and lost interest are reported without sadness. A Depression impossible. B Explore mood, duration and impairment while assessing other causes. C No exam needed. D Diagnose from fatigue alone. Answer B.",
+      "sources": [
+        "depWHO",
+        "depNICE"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "investigations",
+      "group": 9,
+      "outline": 9,
+      "heading": "Original MCQ — Score versus risk",
+      "text": "A low questionnaire score accompanies immediate suicidal intent. A Score determines discharge. B Intent requires urgent safety evaluation. C Repeat in a month only. D Ignore. Answer B.",
+      "sources": [
+        "depNICE"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "pathophysiology",
+      "group": 4,
+      "outline": 4,
+      "heading": "Original MCQ — Mechanism",
+      "text": "What explains depression? A One measurable neurotransmitter deficiency in all cases. B Interacting biological, psychological and social factors. C Lack of willpower. D Single scan finding. Answer B.",
+      "sources": [
+        "depWHO"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "section": "complications",
+      "group": 12,
+      "outline": 12,
+      "heading": "Original MCQ — Coexisting illness",
+      "text": "A person with diabetes has depression. A Treat only diabetes. B Recognize and address both conditions. C Symptoms always artificial. D No follow-up. Answer B.",
+      "sources": [
+        "depWHO"
+      ],
+      "fields": [
+        "15.Practice MCQs",
+        "15.Clinical case scenarios"
+      ],
+      "verifiedOn": "2026-12-31",
+      "reviewStatus": "source-reviewed"
+    }
+  ]
+}
